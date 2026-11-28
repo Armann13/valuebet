@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**264/965 tuttu** (isabet %27, beklenen %28) · -124.94 birim · 115 tahmin sonuç bekliyor
+**271/988 tuttu** (isabet %27, beklenen %28) · -125.55 birim · 92 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -404,83 +404,83 @@
 
 **19:15 · Angers – RC Lens**
 
-- ⏳ ↳ MS 2 & KG Var · @3.11
+- ✅ ↳ MS 2 & KG Var · @3.11 · 2-5
 
 **19:15 · LR Vicenza Virtus – AC Cesena**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.95
+- ❌ ↳ MS 2 & 2.5 Üst · @3.95 · 1-1
 
 **20:00 · Torino – Lazio**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.13
+- ✅ ↳ MS 2 & 2.5 Üst · @3.13 · 1-2
 
 **20:15 · Cercle Brugge – Mechelen**
 
-- ⏳ ↳ MS 1 & KG Var · @3.38
+- ✅ ↳ MS 1 & KG Var · @3.38 · 3-1
 
 **20:30 · Hartlepool – Southend**
 
-- ⏳ ↳ MS 2 & KG Var · @2.99
+- ✅ ↳ MS 2 & KG Var · @2.99 · 1-2
 
 **20:30 · Ipswich Town – Aston Villa**
 
-- ⏳ ↳ MS 2 & KG Var · @3.18
+- ❌ ↳ MS 2 & KG Var · @3.18 · 2-2
 
 **20:45 · Motherwell – Hibernian**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.49
+- ❌ ↳ MS 2 & 2.5 Üst · @3.49 · 3-0
 
 **21:00 · AE Kifisia FC – PAE PS Kalamata**
 
-- ⏳ ↳ MS 1 & KG Var · @3.45
+- ❌ ↳ MS 1 & KG Var · @3.45 · 2-2
 
 **21:00 · A. de Viseu  – Alverca FC**
 
-- ⏳ ↳ İY/MS 1/1 · @3.73
-- ⏳ ↳ MS 1 & 2.5 Üst · @4.13
+- ❌ ↳ İY/MS 1/1 · @3.73
+- ❌ ↳ MS 1 & 2.5 Üst · @4.13 · 1-2
 
 **21:30 · US Palermo – Benevento**
 
-- ⏳ ↳ MS 1 & KG Var · @3.16
+- ❌ ↳ MS 1 & KG Var · @3.16 · 3-0
 
 **22:30 · Osnabruck – Hannover 96**
 
-- ⏳ ↳ MS 2 & KG Var · @3.69
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.95
+- ❌ ↳ MS 2 & KG Var · @3.69 · 0-1
+- ❌ ↳ MS 1 & 2.5 Üst · @3.95 · 0-1
 
 **22:45 · Charleroi – SK Beveren**
 
-- ⏳ ↳ MS 1 & KG Var · @2.82
+- ❌ ↳ MS 1 & KG Var · @2.82 · 0-0
 
 **22:45 · Nice – Troyes**
 
-- ⏳ ↳ MS 1 & KG Var · @2.98
+- ✅ ↳ MS 1 & KG Var · @2.98 · 4-1
 
 **22:45 · Le Mans – Lille**
 
-- ⏳ ↳ İY/MS 2/2 · @2.96
+- ❌ ↳ İY/MS 2/2 · @2.96
 
 **22:45 · Lommel SK – Zulte Waregem**
 
-- ⏳ ↳ MS 2 & KG Var · @3.77
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.84
+- ❌ ↳ MS 2 & KG Var · @3.77 · 0-1
+- ❌ ↳ MS 1 & 2.5 Üst · @3.84 · 0-1
 
 **22:45 · Le Havre – Strasbourg**
 
-- ⏳ ↳ MS 2 & KG Var · @3.75
+- ✅ ↳ MS 2 & KG Var · @3.75 · 1-3
 
 **23:00 · Real Valladolid – Real Sociedad B**
 
-- ⏳ ↳ MS 1 & KG Var · @3.05
+- ✅ ↳ MS 1 & KG Var · @3.05 · 3-1
 
 **23:00 · SC Cambuur – Sparta Rotterdam**
 
-- ⏳ ↳ MS 1 & KG Var · @3.02
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.97
+- ❌ ↳ MS 1 & KG Var · @3.02 · 2-2
+- ❌ ↳ MS 2 & 2.5 Üst · @3.97 · 2-2
 
 **23:30 · Vitoria Guimaraes – CF Estrela**
 
-- ⏳ ↳ MS 1 & KG Var · @3.33
+- ❌ ↳ MS 1 & KG Var · @3.33 · 1-1
 
 ## 27.11.2026 Cuma
 

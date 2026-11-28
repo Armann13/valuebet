@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**762/1083 tuttu** (isabet %70, beklenen %74) · -138.40 birim · 123 tahmin sonuç bekliyor
+**781/1106 tuttu** (isabet %71, beklenen %74) · -137.85 birim · 100 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -284,71 +284,71 @@
 
 **19:15 · LR Vicenza Virtus – AC Cesena**
 
-- ⏳ ÇŞ 1-2 · @1.22
-- ⏳ Korner 11.5 Alt · @1.20
+- ❌ ÇŞ 1-2 · @1.22 · 1-1
+- ✅ Korner 11.5 Alt · @1.20 · korner 1-8
 
 **19:15 · Angers – RC Lens**
 
-- ⏳ Korner 11.5 Alt · @1.29
+- ✅ Korner 11.5 Alt · @1.29 · korner 3-2
 
 **20:00 · Torino – Lazio**
 
-- ⏳ ÇŞ 1-2 · @1.21
-- ⏳ Korner 10.5 Alt · @1.21
-- ⏳ ÇŞ X-2 · @1.20
+- ✅ ÇŞ 1-2 · @1.21 · 1-2
+- ❌ Korner 10.5 Alt · @1.21 · korner 3-8
+- ✅ ÇŞ X-2 · @1.20 · 1-2
 
 **20:15 · Cercle Brugge – Mechelen**
 
-- ⏳ ÇŞ 1-X · @1.21
+- ✅ ÇŞ 1-X · @1.21 · 3-1
 
 **20:30 · Stuttgart – Eintracht Frankfurt**
 
-- ⏳ KG Var · @1.20
-- ⏳ Korner 12.5 Alt · @1.21
+- ✅ KG Var · @1.20 · 2-2
+- ❌ Korner 12.5 Alt · @1.21 · korner 6-8
 
 **20:30 · Eibar – CF Burgos**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ✅ ÇŞ 1-2 · @1.20 · 3-0
 
 **20:30 · Elche – Atletico Madrid**
 
-- ⏳ MS 2 · @1.33
+- ✅ MS 2 · @1.33 · 2-3
 
 **20:30 · Ipswich Town – Aston Villa**
 
-- ⏳ ÇŞ X-2 · @1.20
+- ✅ ÇŞ X-2 · @1.20 · 2-2
 
 **20:45 · PSV – Go Ahead Eagles**
 
-- ⏳ MS 1 & 2.5 Üst · @1.27
+- ✅ MS 1 & 2.5 Üst · @1.27 · 4-0
 
 **21:00 · A. de Viseu  – Alverca FC**
 
-- ⏳ ÇŞ 1-2 · @1.23
-- ⏳ Korner 10.5 Alt · @1.28
+- ✅ ÇŞ 1-2 · @1.23 · 1-2
+- ❌ Korner 10.5 Alt · @1.28 · korner 11-3
 
 **22:45 · Le Mans – Lille**
 
-- ⏳ ÇŞ 1-2 · @1.21
+- ✅ ÇŞ 1-2 · @1.21 · 2-1
 
 **22:45 · Le Havre – Strasbourg**
 
-- ⏳ Korner 10.5 Alt · @1.27
-- ⏳ ÇŞ 1-2 · @1.20
-- ⏳ ÇŞ X-2 · @1.24
+- ✅ Korner 10.5 Alt · @1.27 · korner 5-3
+- ✅ ÇŞ 1-2 · @1.20 · 1-3
+- ✅ ÇŞ X-2 · @1.24 · 1-3
 
 **23:00 · SC Cambuur – Sparta Rotterdam**
 
-- ⏳ 2.5 Üst · @1.28
-- ⏳ Korner 12.5 Alt · @1.21
+- ✅ 2.5 Üst · @1.28 · 2-2
+- ✅ Korner 12.5 Alt · @1.21 · korner 4-2
 
 **23:00 · Real Valladolid – Real Sociedad B**
 
-- ⏳ En çok korner 1 · @1.34
+- ✅ En çok korner 1 · @1.34 · korner 7-4
 
 **23:30 · Vitoria Guimaraes – CF Estrela**
 
-- ⏳ En çok korner 1 · @1.26
+- ✅ En çok korner 1 · @1.26 · korner 8-3
 
 ## 27.11.2026 Cuma
 

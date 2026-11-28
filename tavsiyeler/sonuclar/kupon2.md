@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**35/80 tuttu** (isabet %44, beklenen %51) · -8.20 birim · 6 tahmin sonuç bekliyor
+**35/83 tuttu** (isabet %42, beklenen %51) · -11.20 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -11,14 +11,14 @@
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ⏳ 28.11 19:00 Gaziantep FK – Amed Sportif Faaliyetler · MS 2 · @2.12
-- ⏳ 28.11 22:30 Osnabruck – Hannover 96 · En çok korner 2 · @1.72
+- ❌ 28.11 22:30 Osnabruck – Hannover 96 · En çok korner 2 · @1.72 · korner 8-2
 
 ## 27.11 15:43 gönderilen kupon · 2 maç, oran 3,22
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/2 maç tuttu
 
-- ⏳ 28.11 21:00 A. de Viseu  – Alverca FC · En çok korner 2 · @1.87
-- ⏳ 28.11 22:30 Osnabruck – Hannover 96 · En çok korner 2 · @1.72
+- ❌ 28.11 21:00 A. de Viseu  – Alverca FC · En çok korner 2 · @1.87 · korner 11-3
+- ❌ 28.11 22:30 Osnabruck – Hannover 96 · En çok korner 2 · @1.72 · korner 8-2
 
 ## 26.11 20:05 gönderilen kupon · 2 maç, oran 3,68
 

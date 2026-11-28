@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**148/1333 tuttu** (isabet %11, beklenen %11) · -258.35 birim · 136 tahmin sonuç bekliyor
+**150/1363 tuttu** (isabet %11, beklenen %11) · -273.76 birim · 106 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -509,78 +509,78 @@
 
 **19:15 · Angers – RC Lens**
 
-- ⏳ 1-2 · @7.22
+- ❌ 1-2 · @7.22 · 2-5
 
 **19:15 · LR Vicenza Virtus – AC Cesena**
 
-- ⏳ 1-2 · @8.68
+- ❌ 1-2 · @8.68 · 1-1
 
 **20:00 · Torino – Lazio**
 
-- ⏳ 1-2 · @7.89
+- ✅ 1-2 · @7.89 · 1-2
 
 **20:15 · Cercle Brugge – Mechelen**
 
-- ⏳ 2-1 · @7.56
+- ❌ 2-1 · @7.56 · 3-1
 
 **20:30 · Elche – Atletico Madrid**
 
-- ⏳ 1-2 · @7.20
+- ❌ 1-2 · @7.20 · 2-3
 
 **20:30 · Eibar – CF Burgos**
 
-- ⏳ 1-0 · @5.69
+- ❌ 1-0 · @5.69 · 3-0
 
 **20:30 · Hartlepool – Southend**
 
-- ⏳ 1-2 · @6.70
+- ✅ 1-2 · @6.70 · 1-2
 
 **20:30 · Ipswich Town – Aston Villa**
 
-- ⏳ 1-2 · @7.66
+- ❌ 1-2 · @7.66 · 2-2
 
 **20:30 · Stuttgart – Eintracht Frankfurt**
 
-- ⏳ 2-1 · @8.53
+- ❌ 2-1 · @8.53 · 2-2
 
 **20:45 · Motherwell – Hibernian**
 
-- ⏳ 1-2 · @8.54
+- ❌ 1-2 · @8.54 · 3-0
 
 **20:45 · PSV – Go Ahead Eagles**
 
-- ⏳ 3-1 · @8.58
+- ❌ 3-1 · @8.58 · 4-0
 
 **21:00 · AE Kifisia FC – PAE PS Kalamata**
 
-- ⏳ 2-1 · @6.54
+- ❌ 2-1 · @6.54 · 2-2
 
 **21:00 · A. de Viseu  – Alverca FC**
 
-- ⏳ 1-0 · @7.28
-- ⏳ 2-1 · @8.87
+- ❌ 1-0 · @7.28 · 1-2
+- ❌ 2-1 · @8.87 · 1-2
 
 **21:30 · US Palermo – Benevento**
 
-- ⏳ 2-1 · @7.51
+- ❌ 2-1 · @7.51 · 3-0
 
 **22:30 · Osnabruck – Hannover 96**
 
-- ⏳ 1-2 · @8.13
-- ⏳ 2-1 · @9.30
+- ❌ 1-2 · @8.13 · 0-1
+- ❌ 2-1 · @9.30 · 0-1
 
 **22:45 · Paris Saint Germain – Lorient**
 
-- ⏳ 2-1 · @8.19
+- ❌ 2-1 · @8.19 · 2-0
 
 **22:45 · Le Mans – Lille**
 
-- ⏳ 0-1 · @6.12
-- ⏳ 1-1 · @5.54
+- ❌ 0-1 · @6.12 · 2-1
+- ❌ 1-1 · @5.54 · 2-1
 
 **22:45 · Nice – Troyes**
 
-- ⏳ 2-1 · @7.22
+- ❌ 2-1 · @7.22 · 4-1
 
 **22:45 · Inter – Genoa**
 
@@ -588,33 +588,33 @@
 
 **22:45 · Lommel SK – Zulte Waregem**
 
-- ⏳ 1-2 · @8.42
-- ⏳ 2-1 · @9.30
+- ❌ 1-2 · @8.42 · 0-1
+- ❌ 2-1 · @9.30 · 0-1
 
 **22:45 · Charleroi – SK Beveren**
 
-- ⏳ 2-1 · @7.13
+- ❌ 2-1 · @7.13 · 0-0
 
 **22:45 · Le Havre – Strasbourg**
 
-- ⏳ 1-2 · @8.00
+- ❌ 1-2 · @8.00 · 1-3
 
 **23:00 · Real Valladolid – Real Sociedad B**
 
-- ⏳ 2-1 · @7.34
+- ❌ 2-1 · @7.34 · 3-1
 
 **23:00 · Real Madrid – Alaves**
 
-- ⏳ 2-1 · @9.61
+- ❌ 2-1 · @9.61 · 1-2
 
 **23:00 · SC Cambuur – Sparta Rotterdam**
 
-- ⏳ 2-1 · @8.36
-- ⏳ 1-2 · @10.90
+- ❌ 2-1 · @8.36 · 2-2
+- ❌ 1-2 · @10.90 · 2-2
 
 **23:30 · Vitoria Guimaraes – CF Estrela**
 
-- ⏳ 2-1 · @7.24
+- ❌ 2-1 · @7.24 · 1-1
 
 ## 27.11.2026 Cuma
 

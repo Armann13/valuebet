@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**43/120 tuttu** (isabet %36, beklenen %43) · -21.64 birim · 12 tahmin sonuç bekliyor
+**46/128 tuttu** (isabet %36, beklenen %42) · -19.69 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -26,29 +26,29 @@
 
 **20:15 · Cercle Brugge – Mechelen**
 
-- ⏳ MS 1 & KG Var · @3.91
-- ⏳ MS 1 & 2.5 Üst · @3.04
+- ✅ MS 1 & KG Var · @3.91 · 3-1
+- ✅ MS 1 & 2.5 Üst · @3.04 · 3-1
 
 **20:30 · Elche – Atletico Madrid**
 
-- ⏳ MS 2 & KG Var · @3.00
+- ✅ MS 2 & KG Var · @3.00 · 2-3
 
 **21:00 · AE Kifisia FC – PAE PS Kalamata**
 
-- ⏳ MS 1 & KG Var · @3.97
+- ❌ MS 1 & KG Var · @3.97 · 2-2
 
 **22:45 · Lommel SK – Zulte Waregem**
 
-- ⏳ MS 1 & 2.5 Üst · @3.84
+- ❌ MS 1 & 2.5 Üst · @3.84 · 0-1
 
 **22:45 · Paris Saint Germain – Lorient**
 
-- ⏳ MS 1 & KG Var · @2.68
-- ⏳ KG Var · @1.98
+- ❌ MS 1 & KG Var · @2.68 · 2-0
+- ❌ KG Var · @1.98 · 2-0
 
 **23:00 · SC Cambuur – Sparta Rotterdam**
 
-- ⏳ MS 2 · @3.36
+- ❌ MS 2 · @3.36 · 2-2
 
 ## 22.11.2026 Pazar
 
