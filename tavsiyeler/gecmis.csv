@@ -11170,3 +11170,9 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-11-28 20:53,2026-11-28,28.11,I2,Palermo,Benevento,US Palermo – Benevento,I2,🟡 Tier 2 — Orta risk,Korner 9.5 Üst,0.5121115517100887,1.72,-0.11916813105864743,korner,False,,,2026-11-28 21:30,,,,,,kadro
 2026-11-28 20:53,2026-11-28,28.11,I2,Palermo,Benevento,US Palermo – Benevento,I2,🔴 Tier 3 — Yüksek risk,Korner 10.5 Üst,0.41011210482221927,2.18,-0.10595561148756194,korner,True,,,2026-11-28 21:30,,,,,,kadro
 2026-11-28 20:53,2026-11-28,28.11,I2,Palermo,Benevento,US Palermo – Benevento,I2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.10115985175569883,7.58,-0.2332083236918029,piyasa,,,,2026-11-28 21:30,,,,,,kadro
+2026-11-28 21:47,2026-11-28,28.11,F1,Nice,Troyes,Nice – Troyes,F1,🟡 Tier 2 — Orta risk,2.5 Üst,0.5775500141660108,1.59,-0.08169547747604278,piyasa,False,,,2026-11-28 22:45,,,,,,kadro
+2026-11-28 21:47,2026-11-28,28.11,F1,Nice,Troyes,Nice – Troyes,F1,🔴 Tier 3 — Yüksek risk,MS 1 & 2.5 Üst,0.38890224528770584,2.37,-0.07830167866813709,piyasa,True,,,2026-11-28 22:45,,,,,,kadro
+2026-11-28 21:47,2026-11-28,28.11,F1,Nice,Troyes,Nice – Troyes,F1,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.28818426233673544,3.23,-0.06916483265234452,piyasa,True,,,2026-11-28 22:45,,,,,,kadro
+2026-11-28 21:47,2026-11-28,28.11,F1,Nice,Troyes,Nice – Troyes,F1,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.5732833316604571,1.6,-0.08274666934326858,korner,False,,,2026-11-28 22:45,,,,,,kadro
+2026-11-28 21:47,2026-11-28,28.11,F1,Nice,Troyes,Nice – Troyes,F1,🔴 Tier 3 — Yüksek risk,Korner 8.5 Alt,0.4641807674327805,2.04,-0.0530712344371278,korner,True,,,2026-11-28 22:45,,,,,,kadro
+2026-11-28 21:47,2026-11-28,28.11,F1,Nice,Troyes,Nice – Troyes,F1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.1118586224159184,7.3,-0.18343205636379567,piyasa,,,,2026-11-28 22:45,,,,,,kadro
