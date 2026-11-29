@@ -11350,3 +11350,19 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-11-29 18:55,2026-11-29,29.11,N1,Nijmegen,Twente,NEC Nijmegen – Twente,N1,🎲 Çılgın kupon,İY/MS 1/2,0.055123354263297245,19.4,0.06939307270796657,piyasa,,,,2026-11-29 22:00,,,,,,
 2026-11-29 18:55,2026-11-30,30.11,P1,Benfica,Famalicao,Benfica – Famalicao,P1,🎲 Çılgın kupon,İY/MS 2/1,0.045566463375677796,23.15,0.05486362714694093,piyasa,,,,2026-11-30 23:15,,,,,,
 2026-11-29 18:55,2026-11-30,30.11,T1,Goztep,Trabzonspor,Göztepe – Trabzonspor,T1,🎲 Çılgın kupon,İY/MS 1/2,0.046253673316170967,22.7,0.04995838427708099,piyasa,,,,2026-11-30 19:00,,,,,,
+2026-11-29 19:53,2026-11-29,29.11,SP1,Celta,Villarreal,Celta Vigo – Villarreal,SP1,🟢 Tier 1 — Düşük risk,ÇŞ 1-2,0.7268040731740578,1.21,-0.12056707145939005,piyasa,False,,,2026-11-29 20:30,,,,,,kadro
+2026-11-29 19:53,2026-11-29,29.11,SP2,Cadiz,Cordoba,Cadiz – Cordoba,SP2,🟡 Tier 2 — Orta risk,2.5 Üst,0.6489686423280331,1.45,-0.05899546862435201,piyasa,False,,,2026-11-29 20:30,,,,,,kadro
+2026-11-29 19:53,2026-11-29,29.11,B1,Standard,Club Brugge,Standard Liege – Club Brugge,B1,🟡 Tier 2 — Orta risk,MS 2,0.627631554361174,1.42,-0.10876319280713298,piyasa,False,,,2026-11-29 20:30,,,,,,kadro
+2026-11-29 19:53,2026-11-29,29.11,B1,Standard,Club Brugge,Standard Liege – Club Brugge,B1,🔴 Tier 3 — Yüksek risk,MS 2 & 2.5 Üst,0.4840216366189167,1.82,-0.11908062135357167,piyasa,True,,,2026-11-29 20:30,,,,,,kadro
+2026-11-29 19:53,2026-11-29,29.11,SP1,Celta,Villarreal,Celta Vigo – Villarreal,SP1,🔴 Tier 3 — Yüksek risk,MS 2,0.3769357231375666,2.48,-0.06519940661883483,piyasa,True,,,2026-11-29 20:30,,,,,,kadro
+2026-11-29 19:53,2026-11-29,29.11,SP2,Cadiz,Cordoba,Cadiz – Cordoba,SP2,🔴 Tier 3 — Yüksek risk,MS 2 & 2.5 Üst,0.322661804815224,2.68,-0.13526636309519968,piyasa,True,,,2026-11-29 20:30,,,,,,kadro
+2026-11-29 19:53,2026-11-29,29.11,B1,Standard,Club Brugge,Standard Liege – Club Brugge,B1,🟣 Tier 4 — Çok yüksek risk,MS 2 & KG Var,0.34248317257304106,2.44,-0.16434105892177986,piyasa,True,,,2026-11-29 20:30,,,,,,kadro
+2026-11-29 19:53,2026-11-29,29.11,SP2,Cadiz,Cordoba,Cadiz – Cordoba,SP2,🟣 Tier 4 — Çok yüksek risk,MS 2 & KG Var,0.27008591797842596,3.35,-0.09521217477227306,piyasa,True,,,2026-11-29 20:30,,,,,,kadro
+2026-11-29 19:53,2026-11-29,29.11,SP1,Celta,Villarreal,Celta Vigo – Villarreal,SP1,🟣 Tier 4 — Çok yüksek risk,MS 2 & 2.5 Üst,0.24134422983330914,3.89,-0.061170945948427424,piyasa,True,,,2026-11-29 20:30,,,,,,kadro
+2026-11-29 19:53,2026-11-29,29.11,B1,Standard,Club Brugge,Standard Liege – Club Brugge,B1,🟢 Tier 1 — Düşük risk,En çok korner 2,0.717615431934565,1.3,-0.06709993848506546,korner,False,,,2026-11-29 20:30,,,,,,kadro
+2026-11-29 19:53,2026-11-29,29.11,SP1,Celta,Villarreal,Celta Vigo – Villarreal,SP1,🟢 Tier 1 — Düşük risk,Korner 10.5 Alt,0.7157742529442274,1.25,-0.10528218381971577,korner,False,,,2026-11-29 20:30,,,,,,kadro
+2026-11-29 19:53,2026-11-29,29.11,SP2,Cadiz,Cordoba,Cadiz – Cordoba,SP2,🟡 Tier 2 — Orta risk,En çok korner 2,0.6200514540817967,1.52,-0.05752178979566891,korner,False,,,2026-11-29 20:30,,,,,,kadro
+2026-11-29 19:53,2026-11-29,29.11,SP1,Celta,Villarreal,Celta Vigo – Villarreal,SP1,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.6198878217165724,1.48,-0.08256602385947287,korner,True,,,2026-11-29 20:30,,,,,,kadro
+2026-11-29 19:53,2026-11-29,29.11,B1,Standard,Club Brugge,Standard Liege – Club Brugge,B1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.1277530261128332,7.4,-0.0546276067650342,piyasa,,,,2026-11-29 20:30,,,,,,kadro
+2026-11-29 19:53,2026-11-29,29.11,SP2,Cadiz,Cordoba,Cadiz – Cordoba,SP2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.12582674299686883,7.92,-0.003452195464798913,piyasa,,,,2026-11-29 20:30,,,,,,kadro
+2026-11-29 19:53,2026-11-29,29.11,SP1,Celta,Villarreal,Celta Vigo – Villarreal,SP1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.0863650445202877,8.9,-0.23135110376943946,piyasa,,,,2026-11-29 20:30,,,,,,kadro
