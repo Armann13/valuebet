@@ -11383,3 +11383,9 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-11-29 20:49,2026-11-29,29.11,I2,Arezzo,Pisa,SS Arezzo – AC Pisa,I2,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.602231329573806,1.54,-0.07256375245633873,korner,False,,,2026-11-29 21:30,,,,,,kadro
 2026-11-29 20:49,2026-11-29,29.11,I2,Arezzo,Pisa,SS Arezzo – AC Pisa,I2,🔴 Tier 3 — Yüksek risk,Korner 8.5 Alt,0.4930351442558184,1.94,-0.043511820143712354,korner,True,,,2026-11-29 21:30,,,,,,kadro
 2026-11-29 20:49,2026-11-29,29.11,I2,Arezzo,Pisa,SS Arezzo – AC Pisa,I2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),0-1,0.11906814326614715,6.11,-0.27249364464384085,oran,,,,2026-11-29 21:30,,,,,,kadro
+2026-11-29 21:11,2026-11-29,29.11,N1,Nijmegen,Twente,NEC Nijmegen – Twente,N1,🟢 Tier 1 — Düşük risk,2.5 Üst,0.7015013077509666,1.25,-0.12312336531129175,piyasa,False,,,2026-11-29 22:00,,,,,,kadro
+2026-11-29 21:11,2026-11-29,29.11,N1,Nijmegen,Twente,NEC Nijmegen – Twente,N1,🔴 Tier 3 — Yüksek risk,MS 2 & 2.5 Üst,0.41093546398267694,2.1,-0.13703552563637844,piyasa,True,,,2026-11-29 22:00,,,,,,kadro
+2026-11-29 21:11,2026-11-29,29.11,N1,Nijmegen,Twente,NEC Nijmegen – Twente,N1,🟣 Tier 4 — Çok yüksek risk,MS 2 & KG Var,0.33403437508948897,2.61,-0.1281702810164338,piyasa,True,,,2026-11-29 22:00,,,,,,kadro
+2026-11-29 21:11,2026-11-29,29.11,N1,Nijmegen,Twente,NEC Nijmegen – Twente,N1,🟢 Tier 1 — Düşük risk,Korner 11.5 Alt,0.715118888209624,1.24,-0.11325257862006621,korner,False,,,2026-11-29 22:00,,,,,,kadro
+2026-11-29 21:11,2026-11-29,29.11,N1,Nijmegen,Twente,NEC Nijmegen – Twente,N1,🟡 Tier 2 — Orta risk,Korner 10.5 Alt,0.6254058948900443,1.44,-0.09941551135833626,korner,True,,,2026-11-29 22:00,,,,,,kadro
+2026-11-29 21:11,2026-11-29,29.11,N1,Nijmegen,Twente,NEC Nijmegen – Twente,N1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.11977950474378134,8.05,-0.035774986812560194,piyasa,,,,2026-11-29 22:00,,,,,,kadro
