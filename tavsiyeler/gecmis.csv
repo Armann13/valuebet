@@ -11389,3 +11389,6 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-11-29 21:11,2026-11-29,29.11,N1,Nijmegen,Twente,NEC Nijmegen – Twente,N1,🟢 Tier 1 — Düşük risk,Korner 11.5 Alt,0.715118888209624,1.24,-0.11325257862006621,korner,False,,,2026-11-29 22:00,,,,,,kadro
 2026-11-29 21:11,2026-11-29,29.11,N1,Nijmegen,Twente,NEC Nijmegen – Twente,N1,🟡 Tier 2 — Orta risk,Korner 10.5 Alt,0.6254058948900443,1.44,-0.09941551135833626,korner,True,,,2026-11-29 22:00,,,,,,kadro
 2026-11-29 21:11,2026-11-29,29.11,N1,Nijmegen,Twente,NEC Nijmegen – Twente,N1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.11977950474378134,8.05,-0.035774986812560194,piyasa,,,,2026-11-29 22:00,,,,,,kadro
+2026-11-29 21:33,2026-11-29,29.11,G1,AEK,PAOK,AEK Athens – PAOK,G1,🟡 Tier 2 — Orta risk,KG Var,0.5428648583347632,1.56,-0.15313082099776942,piyasa,False,,,2026-11-29 22:00,,,,,,kadro
+2026-11-29 21:33,2026-11-29,29.11,G1,AEK,PAOK,AEK Athens – PAOK,G1,🔴 Tier 3 — Yüksek risk,MS 1 & KG Var,0.2651558567714788,2.93,-0.22309333965956712,piyasa,True,,,2026-11-29 22:00,,,,,,kadro
+2026-11-29 21:33,2026-11-29,29.11,G1,AEK,PAOK,AEK Athens – PAOK,G1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.11342827960614037,6.3,-0.28540183848131573,piyasa,,,,2026-11-29 22:00,,,,,,kadro
