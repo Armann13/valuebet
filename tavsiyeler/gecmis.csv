@@ -11378,3 +11378,8 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-11-29 20:37,2026-11-29,29.11,D1,Dortmund,Leverkusen,B. Dortmund – B. Leverkusen,D1,🟢 Tier 1 — Düşük risk,Korner 11.5 Alt,0.7265945378078764,1.24,-0.09902277311823326,korner,False,,,2026-11-29 21:30,,,,,,kadro
 2026-11-29 20:37,2026-11-29,29.11,D1,Dortmund,Leverkusen,B. Dortmund – B. Leverkusen,D1,🟡 Tier 2 — Orta risk,Korner 10.5 Alt,0.6379583581356689,1.43,-0.08771954786599345,korner,True,,,2026-11-29 21:30,,,,,,kadro
 2026-11-29 20:37,2026-11-29,29.11,D1,Dortmund,Leverkusen,B. Dortmund – B. Leverkusen,D1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.08269424087548728,10.05,-0.16892287920135274,piyasa,,,,2026-11-29 21:30,,,,,,kadro
+2026-11-29 20:49,2026-11-29,29.11,I2,Arezzo,Pisa,SS Arezzo – AC Pisa,I2,🟡 Tier 2 — Orta risk,MS 2,0.5384549855882551,1.7,-0.08462652449996633,oran,False,,,2026-11-29 21:30,,,,,,kadro
+2026-11-29 20:49,2026-11-29,29.11,I2,Arezzo,Pisa,SS Arezzo – AC Pisa,I2,🔴 Tier 3 — Yüksek risk,İY/MS 2/2,0.32509155335202644,2.57,-0.1645147078852921,oran,True,,,2026-11-29 21:30,,,,,,kadro
+2026-11-29 20:49,2026-11-29,29.11,I2,Arezzo,Pisa,SS Arezzo – AC Pisa,I2,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.602231329573806,1.54,-0.07256375245633873,korner,False,,,2026-11-29 21:30,,,,,,kadro
+2026-11-29 20:49,2026-11-29,29.11,I2,Arezzo,Pisa,SS Arezzo – AC Pisa,I2,🔴 Tier 3 — Yüksek risk,Korner 8.5 Alt,0.4930351442558184,1.94,-0.043511820143712354,korner,True,,,2026-11-29 21:30,,,,,,kadro
+2026-11-29 20:49,2026-11-29,29.11,I2,Arezzo,Pisa,SS Arezzo – AC Pisa,I2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),0-1,0.11906814326614715,6.11,-0.27249364464384085,oran,,,,2026-11-29 21:30,,,,,,kadro
