@@ -1,5 +1,5 @@
 {
- "son_ozet": "2026-11-28 18",
+ "son_ozet": "2026-11-29 08",
  "gonderilen": [
   "2026-10-04|Castellon – AD Ceuta|2.5 Alt",
   "2026-10-10|Ajax – NEC Nijmegen|2.5 Alt",
@@ -132,7 +132,9 @@
   "2026-11-28|Paris Saint Germain – Lorient|KG Var",
   "2026-11-28|Paris Saint Germain – Lorient|MS 1 & KG Var",
   "2026-11-28|SC Cambuur – Sparta Rotterdam|MS 2",
-  "2026-11-30|Benfica – Famalicao|2.5 Alt"
+  "2026-11-29|NEC Nijmegen – Twente|MS 1",
+  "2026-11-30|Benfica – Famalicao|2.5 Alt",
+  "2026-11-30|Benfica – Famalicao|İY/MS X/1"
  ],
  "sonuc_gonderilen": [
   "2026-10-01",
@@ -189,13 +191,10 @@
   "2026-11-24",
   "2026-11-25",
   "2026-11-26",
-  "2026-11-27"
+  "2026-11-27",
+  "2026-11-28"
  ],
  "kuponlar": [
-  "3️⃣|Fildişi Sahili – Gambiya:MS 1 & KG Var|Karadağ – Letonya:MS 1 & KG Var|Çekya – İspanya:MS 2 & KG Var",
-  "🎲|Karadağ – Letonya:İY/MS 2/1|Türkiye – Belçika:İY/MS 1/2|Çekya – İspanya:İY/MS 1/2|İngiltere – Hırvatistan:İY/MS 2/1",
-  "2️⃣|Sırbistan – Almanya:MS 2 & KG Var|İngiltere – Hırvatistan:MS 1 & KG Var",
-  "3️⃣|Fildişi Sahili – Gambiya:MS 1 & KG Var|Grenada – ST Kitts ve Nevis:MS 2 & KG Var|Çekya – İspanya:MS 2 & KG Var",
   "4️⃣|Gine – Eritre:MS 1 & KG Var|Karadağ – Letonya:MS 1 & KG Var|Türkiye – Belçika:MS 2 & 2.5 Üst|İskoçya – Kuzey Makedonya:MS 1 & KG Var",
   "🎲|Karadağ – Letonya:İY/MS 2/1|Sırbistan – Almanya:İY/MS 1/2|Çekya – İspanya:İY/MS 1/2|İskoçya – Kuzey Makedonya:İY/MS 2/1",
   "4️⃣|Aruba – Martinik:MS 2 & KG Var|Gine – Eritre:MS 1 & KG Var|Karadağ – Letonya:MS 1 & KG Var|İskoçya – Kuzey Makedonya:MS 1 & KG Var",
@@ -291,6 +290,10 @@
   "2️⃣|Gaziantep FK – Amed Sportif Faaliyetler:MS 2|Osnabruck – Hannover 96:En çok korner 2",
   "3️⃣|Cercle Brugge – Mechelen:MS 1 & 2.5 Üst|Elche – Atletico Madrid:MS 2 & KG Var|Paris Saint Germain – Lorient:MS 1 & KG Var",
   "4️⃣|B. Dortmund – B. Leverkusen:En çok korner 2|Brighton – Newcastle United:En çok korner 2|Charleroi – SK Beveren:En çok korner 2|SC Cambuur – Sparta Rotterdam:MS 2",
-  "🎲|Atromitos – Panathinaikos:İY/MS 1/2|Elche – Atletico Madrid:İY/MS 1/2|Gaziantep FK – Amed Sportif Faaliyetler:MS 2 & 2.5 Üst|Lommel SK – Zulte Waregem:MS 1 & 2.5 Üst|Paris Saint Germain – Lorient:İY/MS 2/1|SC Cambuur – Sparta Rotterdam:İY/MS 1/2"
+  "🎲|Atromitos – Panathinaikos:İY/MS 1/2|Elche – Atletico Madrid:İY/MS 1/2|Gaziantep FK – Amed Sportif Faaliyetler:MS 2 & 2.5 Üst|Lommel SK – Zulte Waregem:MS 1 & 2.5 Üst|Paris Saint Germain – Lorient:İY/MS 2/1|SC Cambuur – Sparta Rotterdam:İY/MS 1/2",
+  "2️⃣|ADO Den Haag – Utrecht:En çok korner 2|Beşiktaş – Galatasaray:En çok korner 2",
+  "3️⃣|B. Dortmund – B. Leverkusen:En çok korner 2|Brighton – Newcastle United:En çok korner 2|Granada – AD Ceuta:En çok korner 2",
+  "4️⃣|Almeria – S.Gijon:En çok korner 2|Antwerp – Anderlecht:En çok korner 1|Eyüpspor – Başakşehir:En çok korner 1|Çorum FK – Kocaelispor:En çok korner 2",
+  "🎲|Atromitos – Panathinaikos:İY/MS 1/2|Benfica – Famalicao:2.5 Alt|Cadiz – Cordoba:İY/MS 1/2|Deportivo La Coruna – Barcelona:İY/MS 1/2|Eyüpspor – Başakşehir:İY/MS 1/2|NEC Nijmegen – Twente:MS 1"
  ]
 }
