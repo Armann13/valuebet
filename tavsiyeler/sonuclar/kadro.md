@@ -6,12 +6,64 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 2436 | 2422 | 1232 | -236.40 |
-| sonra | 1994 | 1982 | 998 | -189.66 |
+| önce | 2474 | 2422 | 1232 | -236.40 |
+| sonra | 2021 | 1982 | 998 | -189.66 |
 
-Değişen tahmin: 542 (536 sonuçlandı: eski 381, yeni 300 tuttu).
+Değişen tahmin: 551 (536 sonuçlandı: eski 381, yeni 300 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
+
+## 29.11 · SS Arezzo – AC Pisa
+
+Kadro mesajı: 29.11 20:49
+
+- 🟢 Tier 1: ⏳ ÇŞ 1-2 @1.20 → — (kalktı)
+- 🟡 Tier 2: ⏳ MS 2 @1.80, ⏳ Korner 9.5 Alt @1.50 → ⏳ MS 2 @1.70, ⏳ Korner 9.5 Alt @1.54 (aynı)
+- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @2.87, ⏳ Korner 8.5 Alt @1.87, ⏳ İY/MS 2/2 @2.67 → ⏳ İY/MS 2/2 @2.57, ⏳ Korner 8.5 Alt @1.94 (değişti)
+- 🟣 Tier 4: ⏳ MS 2 & KG Var @3.82 → — (kalktı)
+
+## 29.11 · B. Dortmund – B. Leverkusen
+
+Kadro mesajı: 29.11 20:37
+
+- 🟢 Tier 1: ⏳ Korner 11.5 Alt @1.20 → ⏳ Korner 11.5 Alt @1.24 (aynı)
+- 🟡 Tier 2: ⏳ ÇŞ X-2 @1.54, ⏳ Korner 9.5 Alt @1.69, ⏳ Korner 10.5 Alt @1.41 → ⏳ ÇŞ X-2 @1.56, ⏳ Korner 10.5 Alt @1.43 (değişti)
+- 🔴 Tier 3: ⏳ MS 2 @2.75 → ⏳ MS 2 @2.80 (aynı)
+- 🟣 Tier 4: ⏳ MS 2 & 2.5 Üst @3.71 → ⏳ MS 2 & 2.5 Üst @3.68 (aynı)
+
+## 29.11 · Gil Vicente – Estoril Praia
+
+Kadro mesajı: 29.11 20:15
+
+- 🟡 Tier 2: ⏳ MS 1 @1.66, ⏳ Korner 9.5 Alt @1.55, ⏳ KG Var @1.66 → ⏳ MS 1 @1.61, ⏳ Korner 9.5 Alt @1.55 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.71, ⏳ Korner 8.5 Alt @1.96 → ⏳ MS 1 & 2.5 Üst @2.52, ⏳ Korner 8.5 Alt @1.95 (aynı)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.71 → ⏳ MS 1 & KG Var @3.45 (aynı)
+
+## 29.11 · Cadiz – Cordoba
+
+Kadro mesajı: 29.11 19:53
+
+- 🟡 Tier 2: ⏳ ÇŞ 1-X @1.51, ⏳ En çok korner 2 @1.52, ⏳ 2.5 Üst @1.52 → ⏳ 2.5 Üst @1.45, ⏳ En çok korner 2 @1.52 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 @2.79, ⏳ MS 2 & 2.5 Üst @2.92 → ⏳ MS 2 & 2.5 Üst @2.68 (değişti)
+- 🟣 Tier 4: ⏳ MS 1 & 2.5 Üst @3.89, ⏳ MS 2 & KG Var @3.64 → ⏳ MS 2 & KG Var @3.35 (değişti)
+
+## 29.11 · Celta Vigo – Villarreal
+
+Kadro mesajı: 29.11 19:53
+
+- 🟢 Tier 1: ⏳ ÇŞ 1-2 @1.20, ⏳ Korner 10.5 Alt @1.25 → ⏳ ÇŞ 1-2 @1.21, ⏳ Korner 10.5 Alt @1.25 (aynı)
+- 🟡 Tier 2: ⏳ Korner 9.5 Alt @1.47, ⏳ 2.5 Üst @1.60 → ⏳ Korner 9.5 Alt @1.48 (değişti)
+- 🔴 Tier 3: ⏳ MS 2 @2.28 → ⏳ MS 2 @2.48 (aynı)
+- 🟣 Tier 4: ⏳ MS 2 & 2.5 Üst @3.48 → ⏳ MS 2 & 2.5 Üst @3.89 (aynı)
+
+## 29.11 · Standard Liege – Club Brugge
+
+Kadro mesajı: 29.11 19:53
+
+- 🟢 Tier 1: ⏳ En çok korner 2 @1.25 → ⏳ En çok korner 2 @1.30 (aynı)
+- 🟡 Tier 2: ⏳ MS 2 @1.42, ⏳ KG Var @1.41 → ⏳ MS 2 @1.42 (değişti)
+- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @1.82, ⏳ KG Yok @2.28 → ⏳ MS 2 & 2.5 Üst @1.82 (değişti)
+- 🟣 Tier 4: ⏳ MS 2 & KG Var @2.44 → ⏳ MS 2 & KG Var @2.44 (aynı)
 
 ## 28.11 · Vitoria Guimaraes – CF Estrela
 

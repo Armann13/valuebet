@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**792/1119 tuttu** (isabet %71, beklenen %73) · -136.96 birim · 98 tahmin sonuç bekliyor
+**798/1128 tuttu** (isabet %71, beklenen %73) · -138.69 birim · 90 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -82,8 +82,8 @@
 
 **17:00 · FC Sudtirol – Mantova 1911**
 
-- ⏳ ÇŞ 1-2 · @1.22
-- ⏳ Korner 10.5 Alt · @1.24
+- ✅ ÇŞ 1-2 · @1.22 · 0-2
+- ✅ Korner 10.5 Alt · @1.24 · korner 0-10
 
 **17:00 · Sassuolo – Napoli**
 
@@ -95,28 +95,28 @@
 
 **17:05 · Fulham – Bournemouth**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ✅ ÇŞ 1-2 · @1.20 · 1-2
 
 **17:05 · Sunderland – Tottenham**
 
-- ⏳ ÇŞ 1-2 · @1.20
-- ⏳ Korner 7.5 Üst · @1.21
+- ✅ ÇŞ 1-2 · @1.20 · 0-2
+- ❌ Korner 7.5 Üst · @1.21 · korner 1-6
 
 **17:05 · Crystal Palace – Hull City**
 
-- ⏳ En çok korner 1 · @1.39
+- ❌ En çok korner 1 · @1.39 · korner 5-5
 
 **17:30 · Freiburg – Leipzig**
 
-- ⏳ Korner 11.5 Alt · @1.20
+- ✅ Korner 11.5 Alt · @1.20 · korner 4-4
 
 **18:00 · Antwerp – Anderlecht**
 
-- ⏳ Korner 11.5 Alt · @1.21
+- ✅ Korner 11.5 Alt · @1.21 · korner 3-6
 
 **18:15 · Mallorca – Castellon**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ❌ ÇŞ 1-2 · @1.20 · 0-0
 
 **19:15 · Sampdoria – Cremonese**
 
@@ -129,6 +129,7 @@
 **19:30 · Arsenal – Manchester City**
 
 - ⏳ Korner 11.5 Alt · @1.21
+- ⏳ ÇŞ 1-X · @1.21
 
 **19:30 · Hoffenheim – Augsburg**
 

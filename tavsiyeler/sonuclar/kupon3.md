@@ -2,16 +2,24 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**47/134 tuttu** (isabet %35, beklenen %39) · -10.59 birim · 7 tahmin sonuç bekliyor
+**48/135 tuttu** (isabet %36, beklenen %39) · -8.66 birim · 9 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
+## 29.11 18:55 gönderilen kupon · 3 maç, oran 14,35
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 29.11 19:15 Toulouse – Rennes · MS 2 · @2.75
+- ⏳ 29.11 21:30 B. Dortmund – B. Leverkusen · En çok korner 2 · @2.57
+- ⏳ 30.11 19:00 Göztepe – Trabzonspor · En çok korner 1 · @2.03
+
 ## 29.11 10:40 gönderilen kupon · 3 maç, oran 21,61
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (2 maç tuttu, diğerleri ⏳)
 
 - ✅ 29.11 16:00 Granada – AD Ceuta · En çok korner 2 · @2.87 · korner 0-4
-- ⏳ 29.11 17:05 Brighton – Newcastle United · En çok korner 2 · @2.93
+- ✅ 29.11 17:05 Brighton – Newcastle United · En çok korner 2 · @2.93 · korner 3-5
 - ⏳ 29.11 21:30 B. Dortmund – B. Leverkusen · En çok korner 2 · @2.57
 
 ## 28.11 18:55 gönderilen kupon · 3 maç, oran 24,44

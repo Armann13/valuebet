@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**152/1381 tuttu** (isabet %11, beklenen %11) · -276.42 birim · 100 tahmin sonuç bekliyor
+**153/1394 tuttu** (isabet %11, beklenen %11) · -281.05 birim · 88 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -102,36 +102,36 @@
 
 **17:00 · FC Sudtirol – Mantova 1911**
 
-- ⏳ 1-2 · @8.46
+- ❌ 1-2 · @8.46 · 0-2
 
 **17:00 · AJ Auxerre – Marsilya**
 
-- ⏳ 1-2 · @7.57
+- ❌ 1-2 · @7.57 · 0-2
 
 **17:05 · Brighton – Newcastle United**
 
-- ⏳ 2-1 · @7.20
+- ❌ 2-1 · @7.20 · 0-1
 
 **17:05 · Sunderland – Tottenham**
 
-- ⏳ 1-2 · @7.65
+- ❌ 1-2 · @7.65 · 0-2
 
 **17:05 · Crystal Palace – Hull City**
 
-- ⏳ 2-1 · @7.46
+- ❌ 2-1 · @7.46 · 2-3
 
 **17:05 · Fulham – Bournemouth**
 
-- ⏳ 1-2 · @8.37
+- ✅ 1-2 · @8.37 · 1-2
 
 **17:30 · Freiburg – Leipzig**
 
-- ⏳ 2-1 · @9.12
-- ⏳ 1-2 · @8.70
+- ❌ 2-1 · @9.12 · 2-2
+- ❌ 1-2 · @8.70 · 2-2
 
 **18:00 · Antwerp – Anderlecht**
 
-- ⏳ 1-2 · @7.57
+- ❌ 1-2 · @7.57 · 0-1
 
 **18:00 · Hearts – Celtic**
 
@@ -139,19 +139,19 @@
 
 **18:15 · Deportivo La Coruna – Barcelona**
 
-- ⏳ 1-2 · @8.70
+- ❌ 1-2 · @8.70 · 1-5
 
 **18:15 · Mallorca – Castellon**
 
-- ⏳ 2-1 · @8.13
+- ❌ 2-1 · @8.13 · 0-0
 
 **18:30 · Ofi Crete – APO Levadeiakos FC**
 
-- ⏳ 2-1 · @6.94
+- ❌ 2-1 · @6.94 · 1-0
 
 **18:45 · Zwolle – AZ Alkmaar**
 
-- ⏳ 1-2 · @7.31
+- ❌ 1-2 · @7.31 · 1-1
 
 **19:00 · Fenerbahçe – Erzurumspor FK**
 
@@ -185,6 +185,7 @@
 **20:30 · Standard Liege – Club Brugge**
 
 - ⏳ 1-2 · @7.42
+- ⏳ 0-3 · @10.90
 
 **20:30 · Celta Vigo – Villarreal**
 

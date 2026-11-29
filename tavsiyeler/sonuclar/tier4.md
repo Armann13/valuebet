@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**276/1004 tuttu** (isabet %27, beklenen %28) · -126.66 birim · 85 tahmin sonuç bekliyor
+**277/1014 tuttu** (isabet %27, beklenen %28) · -133.18 birim · 75 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -86,24 +86,24 @@
 
 **17:00 · FC Sudtirol – Mantova 1911**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.55
+- ❌ ↳ MS 2 & 2.5 Üst · @3.55 · 0-2
 
 **17:05 · Sunderland – Tottenham**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.97
+- ❌ ↳ MS 2 & 2.5 Üst · @2.97 · 0-2
 
 **17:05 · Fulham – Bournemouth**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.48
+- ✅ ↳ MS 2 & 2.5 Üst · @3.48 · 1-2
 
 **17:05 · Crystal Palace – Hull City**
 
-- ⏳ ↳ MS 1 & KG Var · @3.42
+- ❌ ↳ MS 1 & KG Var · @3.42 · 2-3
 
 **17:30 · Freiburg – Leipzig**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.35
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.08
+- ❌ ↳ MS 1 & 2.5 Üst · @3.35 · 2-2
+- ❌ ↳ MS 2 & 2.5 Üst · @3.08 · 2-2
 
 **18:00 · Hearts – Celtic**
 
@@ -111,19 +111,19 @@
 
 **18:00 · Antwerp – Anderlecht**
 
-- ⏳ ↳ MS 2 & KG Var · @3.32
+- ❌ ↳ MS 2 & KG Var · @3.32 · 0-1
 
 **18:15 · Mallorca – Castellon**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.28
+- ❌ ↳ MS 1 & 2.5 Üst · @3.28 · 0-0
 
 **18:30 · Ofi Crete – APO Levadeiakos FC**
 
-- ⏳ ↳ MS 1 & KG Var · @4.26
+- ❌ ↳ MS 1 & KG Var · @4.26 · 1-0
 
 **18:45 · Zwolle – AZ Alkmaar**
 
-- ⏳ ↳ MS 2 & KG Var · @2.52
+- ❌ ↳ MS 2 & KG Var · @2.52 · 1-1
 
 **19:15 · Toulouse – Rennes**
 
