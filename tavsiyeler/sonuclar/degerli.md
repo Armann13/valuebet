@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**46/128 tuttu** (isabet %36, beklenen %42) · -19.69 birim · 4 tahmin sonuç bekliyor
+**46/128 tuttu** (isabet %36, beklenen %42) · -19.69 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -11,6 +11,13 @@
 **23:15 · Benfica – Famalicao**
 
 - ⏳ 2.5 Alt · @2.52
+- ⏳ İY/MS X/1 · @3.86
+
+## 29.11.2026 Pazar
+
+**22:00 · NEC Nijmegen – Twente**
+
+- ⏳ MS 1 · @3.99
 
 ## 28.11.2026 Cumartesi
 

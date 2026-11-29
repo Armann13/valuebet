@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**61/169 tuttu** (isabet %36, beklenen %37) · -3.69 birim · 7 tahmin sonuç bekliyor
+**61/173 tuttu** (isabet %35, beklenen %37) · -7.69 birim · 7 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 29.11 10:40 gönderilen kupon · 4 maç, oran 55,50
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ❌ 29.11 13:30 Çorum FK – Kocaelispor · En çok korner 2 · @2.67 · korner 7-2
+- ❌ 29.11 16:00 Eyüpspor – Başakşehir · En çok korner 1 · @2.97 · korner 5-7
+- ⏳ 29.11 18:00 Antwerp – Anderlecht · En çok korner 1 · @2.31
+- ⏳ 29.11 23:00 Almeria – S.Gijon · En çok korner 2 · @3.03
 
 ## 28.11 18:55 gönderilen kupon · 4 maç, oran 74,13
 
@@ -17,12 +26,12 @@ sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
 ## 28.11 11:02 gönderilen kupon · 4 maç, oran 85,35
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
 - ❌ 28.11 15:30 Lincoln City – Wolverhampton · MS 2 & KG Var · @3.36 · 0-0
 - ❌ 28.11 15:30 Preston – Norwich City · En çok korner 1 · @3.03 · korner 2-13
-- ⏳ 29.11 13:30 Çorum FK – Kocaelispor · En çok korner 2 · @2.67
-- ⏳ 29.11 16:00 Eyüpspor – Başakşehir · En çok korner 1 · @3.14
+- ❌ 29.11 13:30 Çorum FK – Kocaelispor · En çok korner 2 · @2.67 · korner 7-2
+- ❌ 29.11 16:00 Eyüpspor – Başakşehir · En çok korner 1 · @3.14 · korner 5-7
 
 ## 27.11 20:04 gönderilen kupon · 4 maç, oran 31,17
 

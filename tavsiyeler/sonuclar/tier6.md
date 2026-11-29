@@ -2,75 +2,103 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**150/1363 tuttu** (isabet %11, beklenen %11) · -273.76 birim · 106 tahmin sonuç bekliyor
+**152/1381 tuttu** (isabet %11, beklenen %11) · -276.42 birim · 100 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.11.2026 Pazartesi
+
+**19:00 · Göztepe – Trabzonspor**
+
+- ⏳ 1-2 · @7.68
+
+**20:30 · Lecce – Atalanta**
+
+- ⏳ 1-2 · @7.44
+
+**21:00 · Beşiktaş – Galatasaray**
+
+- ⏳ 2-1 · @8.02
+
+**22:30 · Real Oviedo – Celta Vigo B**
+
+- ⏳ 2-1 · @7.16
+
+**22:30 · US Catanzaro 1929 – AS Avellino 1912**
+
+- ⏳ 2-1 · @8.59
+
+**22:45 · Cagliari – AC Milan**
+
+- ⏳ 1-2 · @7.27
 
 ## 29.11.2026 Pazar
 
 **13:30 · Çorum FK – Kocaelispor**
 
-- ⏳ 2-1 · @7.54
+- ❌ 2-1 · @7.54 · 0-1
 
 **14:15 · ADO Den Haag – Utrecht**
 
-- ⏳ 1-2 · @8.41
+- ❌ 1-2 · @8.41 · 3-4
+- ❌ 2-1 · @9.12 · 3-4
 
 **14:30 · Udinese – Fiorentina**
 
-- ⏳ 1-2 · @8.04
+- ❌ 1-2 · @8.04 · 1-0
 
 **15:00 · Everton – Liverpool**
 
-- ⏳ 1-2 · @7.32
+- ❌ 1-2 · @7.32 · 1-1
 
 **15:00 · Swansea City – Cardiff City**
 
-- ⏳ 2-1 · @8.04
+- ❌ 2-1 · @8.04 · 3-0
 
 **15:30 · Braunschweig – Wolfsburg**
 
-- ⏳ 1-2 · @7.73
+- ❌ 1-2 · @7.73 · 1-1
 
 **15:30 · Magdeburg – E. Cottbus**
 
-- ⏳ 2-1 · @7.65
+- ✅ 2-1 · @7.65 · 2-1
 
 **15:30 · St. Truidense – KRC Genk**
 
-- ⏳ 1-2 · @8.94
+- ❌ 1-2 · @8.94 · 3-3
+- ❌ 2-1 · @8.37 · 3-3
 
 **15:30 · Greuther Furth – Arminia Bielefeld**
 
-- ⏳ 1-2 · @7.87
+- ❌ 1-2 · @7.87 · 0-0
 
 **16:00 · Eyüpspor – Başakşehir**
 
-- ⏳ 1-2 · @7.23
+- ❌ 1-2 · @7.23 · 1-5
 
 **16:00 · Valencia – Osasuna**
 
-- ⏳ 1-0 · @5.72
+- ❌ 1-0 · @5.72 · 1-1
 
 **16:00 · Granada – AD Ceuta**
 
-- ⏳ 2-1 · @7.14
+- ❌ 2-1 · @7.14 · 3-1
 
 **16:30 · Fortuna Sittard – Heerenveen**
 
-- ⏳ 1-2 · @7.69
+- ✅ 1-2 · @7.69 · 1-2
 
 **16:30 · Feyenoord – Ajax**
 
-- ⏳ 1-2 · @9.57
+- ❌ 1-2 · @9.57 · 1-1
 
 **17:00 · Modena FC – Padova**
 
-- ⏳ 2-1 · @7.27
+- ❌ 2-1 · @7.27 · 3-0
 
 **17:00 · Sassuolo – Napoli**
 
-- ⏳ 1-2 · @7.23
+- ❌ 1-2 · @7.23 · 0-0
 
 **17:00 · FC Sudtirol – Mantova 1911**
 
@@ -99,6 +127,7 @@
 **17:30 · Freiburg – Leipzig**
 
 - ⏳ 2-1 · @9.12
+- ⏳ 1-2 · @8.70
 
 **18:00 · Antwerp – Anderlecht**
 
@@ -143,6 +172,7 @@
 **19:30 · Arsenal – Manchester City**
 
 - ⏳ 2-1 · @7.64
+- ⏳ 1-1 · @6.08
 
 **20:00 · Aris – Olympiacos**
 
@@ -163,6 +193,7 @@
 **20:30 · Cadiz – Cordoba**
 
 - ⏳ 2-1 · @9.75
+- ⏳ 1-2 · @7.92
 
 **21:00 · Gil Vicente – Estoril Praia**
 
@@ -175,6 +206,7 @@
 **21:30 · SS Arezzo – AC Pisa**
 
 - ⏳ 1-2 · @7.63
+- ⏳ 0-1 · @6.56
 
 **21:30 · B. Dortmund – B. Leverkusen**
 

@@ -2,67 +2,87 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**271/988 tuttu** (isabet %27, beklenen %28) · -125.55 birim · 92 tahmin sonuç bekliyor
+**276/1004 tuttu** (isabet %27, beklenen %28) · -126.66 birim · 85 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.11.2026 Pazartesi
+
+**19:00 · Göztepe – Trabzonspor**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.63
+
+**20:30 · Lecce – Atalanta**
+
+- ⏳ ↳ MS 2 & KG Var · @3.03
+
+**21:00 · Beşiktaş – Galatasaray**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.63
+
+**22:30 · US Catanzaro 1929 – AS Avellino 1912**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.59
 
 ## 29.11.2026 Pazar
 
 **13:30 · Çorum FK – Kocaelispor**
 
-- ⏳ ↳ MS 1 & KG Var · @3.79
+- ❌ ↳ MS 1 & KG Var · @3.79 · 0-1
 
 **14:15 · ADO Den Haag – Utrecht**
 
-- ⏳ ↳ MS 2 & KG Var · @3.80
+- ✅ ↳ MS 2 & KG Var · @3.80 · 3-4
+- ❌ ↳ MS 1 & 2.5 Üst · @3.56 · 3-4
 
 **14:30 · Udinese – Fiorentina**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.05
+- ❌ ↳ MS 2 & 2.5 Üst · @3.05 · 1-0
 
 **15:00 · Swansea City – Cardiff City**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.60
+- ✅ ↳ MS 1 & 2.5 Üst · @2.60 · 3-0
 
 **15:30 · Magdeburg – E. Cottbus**
 
-- ⏳ ↳ MS 1 & KG Var · @2.35
+- ✅ ↳ MS 1 & KG Var · @2.35 · 2-1
 
 **15:30 · Braunschweig – Wolfsburg**
 
-- ⏳ ↳ MS 2 & KG Var · @2.74
+- ❌ ↳ MS 2 & KG Var · @2.74 · 1-1
 
 **15:30 · Greuther Furth – Arminia Bielefeld**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.98
+- ❌ ↳ MS 2 & 2.5 Üst · @2.98 · 0-0
 
 **15:30 · St. Truidense – KRC Genk**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.38
+- ❌ ↳ MS 2 & 2.5 Üst · @3.38 · 3-3
+- ❌ ↳ MS 1 & KG Var · @3.75 · 3-3
 
 **16:00 · Granada – AD Ceuta**
 
-- ⏳ ↳ MS 1 & KG Var · @3.00
+- ✅ ↳ MS 1 & KG Var · @3.00 · 3-1
 
 **16:00 · Valencia – Osasuna**
 
-- ⏳ ↳ İY/MS 1/1 · @3.13
+- ❌ ↳ İY/MS 1/1 · @3.13
 
 **16:30 · Fortuna Sittard – Heerenveen**
 
-- ⏳ ↳ MS 2 & KG Var · @3.14
+- ✅ ↳ MS 2 & KG Var · @3.14 · 1-2
 
 **16:30 · Feyenoord – Ajax**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.21
+- ❌ ↳ MS 2 & 2.5 Üst · @3.21 · 1-1
 
 **17:00 · Modena FC – Padova**
 
-- ⏳ ↳ MS 1 & KG Var · @2.98
+- ❌ ↳ MS 1 & KG Var · @2.98 · 3-0
 
 **17:00 · Sassuolo – Napoli**
 
-- ⏳ ↳ MS 2 & KG Var · @2.84
+- ❌ ↳ MS 2 & KG Var · @2.84 · 0-0
 
 **17:00 · FC Sudtirol – Mantova 1911**
 
@@ -83,6 +103,7 @@
 **17:30 · Freiburg – Leipzig**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @3.35
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.08
 
 **18:00 · Hearts – Celtic**
 
@@ -119,6 +140,7 @@
 **19:30 · Arsenal – Manchester City**
 
 - ⏳ ↳ MS 1 & KG Var · @3.55
+- ⏳ ↳ MS X & KG Var · @4.16
 
 **20:30 · Standard Liege – Club Brugge**
 
@@ -131,6 +153,7 @@
 **20:30 · Cadiz – Cordoba**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @3.89
+- ⏳ ↳ MS 2 & KG Var · @3.64
 
 **21:00 · Gil Vicente – Estoril Praia**
 

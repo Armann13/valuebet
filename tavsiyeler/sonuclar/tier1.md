@@ -2,47 +2,83 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**781/1106 tuttu** (isabet %71, beklenen %74) · -137.85 birim · 100 tahmin sonuç bekliyor
+**792/1119 tuttu** (isabet %71, beklenen %73) · -136.96 birim · 98 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.11.2026 Pazartesi
+
+**19:00 · Göztepe – Trabzonspor**
+
+- ⏳ ÇŞ X-2 · @1.21
+
+**20:30 · Lecce – Atalanta**
+
+- ⏳ Korner 11.5 Alt · @1.24
+
+**21:00 · Beşiktaş – Galatasaray**
+
+- ⏳ ÇŞ 1-X · @1.25
+
+**22:30 · US Catanzaro 1929 – AS Avellino 1912**
+
+- ⏳ ÇŞ 1-2 · @1.22
+
+**22:30 · Real Oviedo – Celta Vigo B**
+
+- ⏳ En çok korner 1 · @1.26
+
+**22:45 · Cagliari – AC Milan**
+
+- ⏳ Korner 10.5 Alt · @1.28
+
+**23:00 · Espanyol – Getafe**
+
+- ⏳ Korner 10.5 Alt · @1.29
+
+**23:15 · Casa Pia AC – Braga**
+
+- ⏳ En çok korner 2 · @1.21
 
 ## 29.11.2026 Pazar
 
 **13:30 · Çorum FK – Kocaelispor**
 
-- ⏳ Korner 10.5 Alt · @1.27
+- ✅ Korner 10.5 Alt · @1.27 · korner 7-2
+- ✅ ÇŞ 1-2 · @1.20 · 0-1
 
 **14:15 · ADO Den Haag – Utrecht**
 
-- ⏳ Korner 11.5 Alt · @1.24
+- ✅ Korner 11.5 Alt · @1.24 · korner 4-4
 
 **14:30 · Udinese – Fiorentina**
 
-- ⏳ ÇŞ X-2 · @1.25
+- ❌ ÇŞ X-2 · @1.25 · 1-0
+- ✅ ÇŞ 1-2 · @1.20 · 1-0
 
 **15:00 · Swansea City – Cardiff City**
 
-- ⏳ ÇŞ 1-X · @1.24
+- ✅ ÇŞ 1-X · @1.24 · 3-0
 
 **15:30 · Greuther Furth – Arminia Bielefeld**
 
-- ⏳ ÇŞ X-2 · @1.23
+- ✅ ÇŞ X-2 · @1.23 · 0-0
 
 **15:30 · Magdeburg – E. Cottbus**
 
-- ⏳ 2.5 Üst · @1.25
+- ✅ 2.5 Üst · @1.25 · 2-1
 
 **15:30 · St. Truidense – KRC Genk**
 
-- ⏳ Korner 11.5 Alt · @1.31
+- ✅ Korner 11.5 Alt · @1.31 · korner 6-2
 
 **16:00 · Valencia – Osasuna**
 
-- ⏳ ÇŞ 1-2 · @1.23
+- ❌ ÇŞ 1-2 · @1.23 · 1-1
 
 **16:30 · Feyenoord – Ajax**
 
-- ⏳ En çok korner 1 · @1.50
+- ✅ En çok korner 1 · @1.50 · korner 8-2
 
 **17:00 · FC Sudtirol – Mantova 1911**
 
@@ -51,11 +87,11 @@
 
 **17:00 · Sassuolo – Napoli**
 
-- ⏳ Korner 11.5 Alt · @1.21
+- ✅ Korner 11.5 Alt · @1.21 · korner 1-10
 
 **17:00 · Modena FC – Padova**
 
-- ⏳ En çok korner 1 · @1.24
+- ✅ En çok korner 1 · @1.24 · korner 12-0
 
 **17:05 · Fulham – Bournemouth**
 
@@ -69,6 +105,10 @@
 **17:05 · Crystal Palace – Hull City**
 
 - ⏳ En çok korner 1 · @1.39
+
+**17:30 · Freiburg – Leipzig**
+
+- ⏳ Korner 11.5 Alt · @1.20
 
 **18:00 · Antwerp – Anderlecht**
 

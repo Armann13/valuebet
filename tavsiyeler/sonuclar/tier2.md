@@ -2,75 +2,121 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1045/1905 tuttu** (isabet %55, beklenen %58) · -273.44 birim · 151 tahmin sonuç bekliyor
+**1064/1935 tuttu** (isabet %55, beklenen %58) · -274.31 birim · 147 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.11.2026 Pazartesi
+
+**19:00 · Göztepe – Trabzonspor**
+
+- ⏳ En çok korner 1 · @2.03
+
+**20:30 · Lecce – Atalanta**
+
+- ⏳ MS 2 · @1.66
+- ⏳ ↳ Korner 10.5 Alt · @1.44
+
+**21:00 · Beşiktaş – Galatasaray**
+
+- ⏳ Korner 9.5 Alt · @1.81
+
+**22:30 · Real Oviedo – Celta Vigo B**
+
+- ⏳ KG Var · @1.66
+
+**22:30 · US Catanzaro 1929 – AS Avellino 1912**
+
+- ⏳ En çok korner 1 · @1.71
+
+**22:45 · Cagliari – AC Milan**
+
+- ⏳ KG Var · @1.71
+- ⏳ ↳ Korner 9.5 Alt · @1.51
+
+**23:00 · Espanyol – Getafe**
+
+- ⏳ 2.5 Alt · @1.41
+- ⏳ ↳ Korner 9.5 Alt · @1.54
+
+**23:15 · Benfica – Famalicao**
+
+- ⏳ KG Yok · @1.56
+- ⏳ Korner 9.5 Üst · @1.50
+
+**23:15 · Casa Pia AC – Braga**
+
+- ⏳ 2.5 Alt · @1.69
 
 ## 29.11.2026 Pazar
 
 **13:30 · Çorum FK – Kocaelispor**
 
-- ⏳ MS 1 · @1.75
-- ⏳ ↳ Korner 9.5 Alt · @1.50
+- ❌ MS 1 · @1.75 · 0-1
+- ✅ ↳ Korner 9.5 Alt · @1.50 · korner 7-2
 
 **14:15 · ADO Den Haag – Utrecht**
 
-- ⏳ 2.5 Üst · @1.45
-- ⏳ ↳ Korner 10.5 Alt · @1.43
+- ✅ 2.5 Üst · @1.45 · 3-4
+- ✅ ↳ Korner 10.5 Alt · @1.43 · korner 4-4
+- ❌ ÇŞ 1-X · @1.43 · 3-4
 
 **14:30 · Udinese – Fiorentina**
 
-- ⏳ Korner 9.5 Alt · @1.58
+- ✅ Korner 9.5 Alt · @1.58 · korner 3-4
 
 **15:00 · Everton – Liverpool**
 
-- ⏳ KG Var · @1.50
-- ⏳ En çok korner 2 · @1.42
+- ✅ KG Var · @1.50 · 1-1
+- ✅ En çok korner 2 · @1.42 · korner 5-9
+- ❌ MS 2 · @1.58 · 1-1
 
 **15:00 · Swansea City – Cardiff City**
 
-- ⏳ Korner 9.5 Alt · @1.84
+- ❌ Korner 9.5 Alt · @1.84 · korner 11-6
 
 **15:30 · St. Truidense – KRC Genk**
 
-- ⏳ ÇŞ X-2 · @1.42
-- ⏳ ↳ Korner 10.5 Alt · @1.54
+- ✅ ÇŞ X-2 · @1.42 · 3-3
+- ✅ ↳ Korner 10.5 Alt · @1.54 · korner 6-2
+- ✅ 2.5 Üst · @1.44 · 3-3
 
 **15:30 · Braunschweig – Wolfsburg**
 
-- ⏳ MS 2 · @1.68
-- ⏳ Korner 11.5 Alt · @1.57
+- ❌ MS 2 · @1.68 · 1-1
+- ✅ Korner 11.5 Alt · @1.57 · korner 3-3
 
 **15:30 · Magdeburg – E. Cottbus**
 
-- ⏳ Korner 11.5 Alt · @1.45
+- ✅ Korner 11.5 Alt · @1.45 · korner 4-5
 
 **15:30 · Greuther Furth – Arminia Bielefeld**
 
-- ⏳ Korner 10.5 Alt · @1.61
+- ❌ Korner 10.5 Alt · @1.61 · korner 5-8
+- ✅ En çok korner 2 · @1.82 · korner 5-8
 
 **16:00 · Granada – AD Ceuta**
 
-- ⏳ MS 1 · @1.42
-- ⏳ Korner 9.5 Alt · @1.54
+- ✅ MS 1 · @1.42 · 3-1
+- ✅ Korner 9.5 Alt · @1.54 · korner 0-4
 
 **16:00 · Eyüpspor – Başakşehir**
 
-- ⏳ KG Var · @1.67
-- ⏳ Korner 9.5 Alt · @1.55
+- ✅ KG Var · @1.67 · 1-5
+- ❌ Korner 9.5 Alt · @1.55 · korner 5-7
 
 **16:00 · Valencia – Osasuna**
 
-- ⏳ En çok korner 1 · @1.54
+- ✅ En çok korner 1 · @1.54 · korner 6-5
 
 **16:30 · Feyenoord – Ajax**
 
-- ⏳ ÇŞ X-2 · @1.47
+- ✅ ÇŞ X-2 · @1.47 · 1-1
 
 **16:30 · Fortuna Sittard – Heerenveen**
 
-- ⏳ MS 2 · @1.80
-- ⏳ Korner 10.5 Alt · @1.61
+- ✅ MS 2 · @1.80 · 1-2
+- ❌ Korner 10.5 Alt · @1.61 · korner 6-7
 
 **17:00 · AJ Auxerre – Marsilya**
 
@@ -79,13 +125,13 @@
 
 **17:00 · Sassuolo – Napoli**
 
-- ⏳ MS 2 · @1.50
-- ⏳ ↳ Korner 10.5 Alt · @1.40
+- ❌ MS 2 · @1.50 · 0-0
+- ❌ ↳ Korner 10.5 Alt · @1.40 · korner 1-10
 
 **17:00 · Modena FC – Padova**
 
-- ⏳ 2.5 Üst · @1.57
-- ⏳ KG Var · @1.78
+- ✅ 2.5 Üst · @1.57 · 3-0
+- ❌ KG Var · @1.78 · 3-0
 
 **17:00 · FC Sudtirol – Mantova 1911**
 
@@ -117,6 +163,7 @@
 
 - ⏳ MS 2 · @1.82
 - ⏳ ↳ Korner 10.5 Alt · @1.40
+- ⏳ 2.5 Üst · @1.50
 
 **18:00 · Atromitos – Panathinaikos**
 
@@ -143,6 +190,7 @@
 
 - ⏳ MS 2 · @1.41
 - ⏳ Korner 10.5 Alt · @1.60
+- ⏳ KG Var · @1.46
 
 **19:00 · Fenerbahçe – Erzurumspor FK**
 
@@ -153,10 +201,12 @@
 
 - ⏳ ÇŞ X-2 · @1.42
 - ⏳ Korner 9.5 Alt · @1.66
+- ⏳ ↳ Korner 10.5 Alt · @1.40
 
 **19:15 · Sampdoria – Cremonese**
 
 - ⏳ Korner 9.5 Alt · @1.47
+- ⏳ En çok korner 1 · @1.61
 
 **19:30 · Hoffenheim – Augsburg**
 
@@ -167,6 +217,7 @@
 
 - ⏳ 2.5 Üst · @1.58
 - ⏳ ↳ Korner 10.5 Alt · @1.40
+- ⏳ ÇŞ X-2 · @1.63
 
 **20:00 · Aris – Olympiacos**
 
@@ -179,11 +230,13 @@
 **20:30 · Standard Liege – Club Brugge**
 
 - ⏳ MS 2 · @1.42
+- ⏳ KG Var · @1.41
 
 **20:30 · Cadiz – Cordoba**
 
 - ⏳ ÇŞ 1-X · @1.51
 - ⏳ En çok korner 2 · @1.52
+- ⏳ 2.5 Üst · @1.52
 
 **20:30 · Celta Vigo – Villarreal**
 
@@ -224,6 +277,7 @@
 
 - ⏳ 2.5 Üst · @1.65
 - ⏳ Korner 9.5 Alt · @1.60
+- ⏳ KG Var · @1.58
 
 **22:45 · Lyon – Monaco**
 
@@ -243,6 +297,7 @@
 
 - ⏳ MS 1 · @1.75
 - ⏳ ↳ Korner 9.5 Alt · @1.42
+- ⏳ KG Var · @1.60
 
 ## 28.11.2026 Cumartesi
 

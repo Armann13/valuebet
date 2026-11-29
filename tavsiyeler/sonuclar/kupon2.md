@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**35/83 tuttu** (isabet %42, beklenen %51) · -11.20 birim · 3 tahmin sonuç bekliyor
+**35/84 tuttu** (isabet %42, beklenen %51) · -12.20 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 29.11 10:40 gönderilen kupon · 2 maç, oran 4,84
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ❌ 29.11 14:15 ADO Den Haag – Utrecht · En çok korner 2 · @2.14 · korner 4-4
+- ⏳ 30.11 21:00 Beşiktaş – Galatasaray · En çok korner 2 · @2.26
 
 ## 28.11 18:55 gönderilen kupon · 2 maç, oran 3,65
 

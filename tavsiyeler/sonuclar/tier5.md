@@ -2,9 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**19/120 tuttu** (isabet %16, beklenen %16) · -14.85 birim · 5 tahmin sonuç bekliyor
+**19/120 tuttu** (isabet %16, beklenen %16) · -14.85 birim · 8 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.11.2026 Pazartesi
+
+**23:00 · Espanyol – Getafe**
+
+- ⏳ 1-0 · @5.00
+
+**23:15 · Benfica – Famalicao**
+
+- ⏳ 1-0 · @7.55
+
+**23:15 · Casa Pia AC – Braga**
+
+- ⏳ 0-1 · @5.22
 
 ## 29.11.2026 Pazar
 
