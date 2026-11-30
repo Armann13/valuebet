@@ -2,26 +2,35 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1066/1993 tuttu** (isabet %53, beklenen %59) · -306.98 birim · 107 tahmin sonuç bekliyor
+**1080/2020 tuttu** (isabet %53, beklenen %59) · -306.59 birim · 84 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 01.12.2026 Salı
+
+**23:00 · Coventry – Ipswich Town**
+
+- ⏳ 🟡 Korner 9.5 Alt · @1.58
+- ⏳ 🔴 ↳ Korner 8.5 Alt · @1.99
 
 ## 30.11.2026 Pazartesi
 
 **19:00 · Göztepe – Trabzonspor**
 
-- ⏳ 🟡 En çok korner 1 · @2.03
-- ⏳ 3 En çok korner 1 · @2.03
+- ✅ 🟡 En çok korner 1 · @2.03 · korner 10-5
+- ✅ 3 En çok korner 1 · @2.03 · korner 10-5
+- ✅ 2 En çok korner 1 · @1.92 · korner 10-5
 
 **20:30 · Lecce – Atalanta**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.24
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.44
+- ❌ 🟢 Korner 11.5 Alt · @1.24 · korner 10-2
+- ❌ 🟡 ↳ Korner 10.5 Alt · @1.44 · korner 10-2
 
 **21:00 · Beşiktaş – Galatasaray**
 
 - ⏳ 🟡 Korner 9.5 Alt · @1.81
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @2.36
+- ⏳ 2 En çok korner 2 · @2.26
 - ⏳ 2 En çok korner 2 · @2.26
 - ⏳ 2 En çok korner 2 · @2.26
 
@@ -196,10 +205,10 @@
 
 **19:00 · Fenerbahçe – Erzurumspor FK**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.44
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.76
-- ⏳ 🟡 Korner 9.5 Üst · @1.67
-- ⏳ 🔴 ↳ Korner 10.5 Üst · @2.12
+- ❌ 🟡 Korner 10.5 Alt · @1.44 · korner 11-0
+- ❌ 🔴 ↳ Korner 9.5 Alt · @1.76 · korner 11-0
+- ✅ 🟡 Korner 9.5 Üst · @1.67 · korner 11-0
+- ✅ 🔴 ↳ Korner 10.5 Üst · @2.12 · korner 11-0
 
 **19:15 · Sampdoria – Cremonese**
 
@@ -209,10 +218,10 @@
 
 **19:15 · Toulouse – Rennes**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.66
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.13
-- ⏳ 🟢 Korner 11.5 Alt · @1.20
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.40
+- ❌ 🟡 Korner 9.5 Alt · @1.66 · korner 2-10
+- ❌ 🔴 ↳ Korner 8.5 Alt · @2.13 · korner 2-10
+- ❌ 🟢 Korner 11.5 Alt · @1.20 · korner 2-10
+- ❌ 🟡 ↳ Korner 10.5 Alt · @1.40 · korner 2-10
 
 **19:30 · Arsenal – Manchester City**
 
@@ -286,10 +295,10 @@
 
 **23:00 · Almeria – S.Gijon**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.24
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.44
-- ⏳ 4 En çok korner 2 · @3.03
-- ⏳ 4 En çok korner 2 · @3.03
+- ✅ 🟢 Korner 11.5 Alt · @1.24 · korner 2-4
+- ✅ 🟡 ↳ Korner 10.5 Alt · @1.44 · korner 2-4
+- ✅ 4 En çok korner 2 · @3.03 · korner 2-4
+- ✅ 4 En çok korner 2 · @3.03 · korner 2-4
 
 **23:00 · Real Sociedad – Sevilla**
 
@@ -297,9 +306,9 @@
 
 **23:30 · Porto – Sporting Lizbon**
 
-- ⏳ 🟢 Korner 10.5 Alt · @1.21
-- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.42
-- ⏳ 4 En çok korner 2 · @2.52
+- ✅ 🟢 Korner 10.5 Alt · @1.21 · korner 2-4
+- ✅ 🟡 ↳ Korner 9.5 Alt · @1.42 · korner 2-4
+- ✅ 4 En çok korner 2 · @2.52 · korner 2-4
 
 ## 28.11.2026 Cumartesi
 
@@ -378,7 +387,7 @@
 
 **17:30 · Köln – Elversberg**
 
-- ⏳ 🟡 En çok korner 1 · @1.53
+- ❌ 🟡 En çok korner 1 · @1.53 · korner 5-10
 
 **17:30 · Paderborn – Schalke 04**
 
@@ -475,8 +484,8 @@
 
 **19:00 · Gaziantep FK – Amed Sportif Faaliyetler**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.54
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @1.94
+- ❌ 🟡 Korner 9.5 Alt · @1.54 · korner 4-6
+- ❌ 🔴 ↳ Korner 8.5 Alt · @1.94 · korner 4-6
 
 **19:15 · Angers – RC Lens**
 
@@ -579,10 +588,10 @@
 
 **22:45 · Inter – Genoa**
 
-- ⏳ 🟡 Korner 9.5 Üst · @1.65
-- ⏳ 🔴 ↳ Korner 10.5 Üst · @2.08
-- ⏳ 🟡 Korner 10.5 Alt · @1.43
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.75
+- ✅ 🟡 Korner 9.5 Üst · @1.65 · korner 4-7
+- ✅ 🔴 ↳ Korner 10.5 Üst · @2.08 · korner 4-7
+- ❌ 🟡 Korner 10.5 Alt · @1.43 · korner 4-7
+- ❌ 🔴 ↳ Korner 9.5 Alt · @1.75 · korner 4-7
 
 **23:00 · Real Valladolid – Real Sociedad B**
 

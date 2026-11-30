@@ -2,19 +2,109 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**155/1415 tuttu** (isabet %11, beklenen %11) · -283.82 birim · 67 tahmin sonuç bekliyor
+**157/1425 tuttu** (isabet %11, beklenen %11) · -278.70 birim · 79 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 01.12.2026 Salı
+
+**22:00 · Leyton Orient – Peterborough**
+
+- ⏳ 1-2 · @8.49
+
+**22:45 · Grimsby Town – Colchester**
+
+- ⏳ 2-1 · @6.37
+
+**22:45 · Barnet – Rotherham**
+
+- ⏳ 2-1 · @6.29
+
+**22:45 · Mansfield – Stockport**
+
+- ⏳ 1-2 · @6.41
+
+**22:45 · Plymouth – Bromley**
+
+- ⏳ 2-1 · @6.40
+
+**22:45 · Gillingham – Swindon Town**
+
+- ⏳ 2-1 · @6.68
+
+**22:45 · Notts County – Wimbledon**
+
+- ⏳ 2-1 · @6.37
+
+**22:45 · Crawley Town – Port Vale**
+
+- ⏳ 1-2 · @6.75
+
+**22:45 · Burton Albion – Wigan Athletic**
+
+- ⏳ 1-2 · @7.10
+
+**22:45 · Cambridge – Leicester City**
+
+- ⏳ 1-2 · @6.71
+
+**22:45 · Northampton – Fleetwood**
+
+- ⏳ 1-0 · @5.87
+
+**22:45 · Newport – Walsall**
+
+- ⏳ 2-1 · @7.16
+
+**22:45 · Accrington – Crewe Alexandra**
+
+- ⏳ 2-1 · @6.80
+
+**22:45 · Oxford – Sheffield Wednesday**
+
+- ⏳ 2-1 · @6.95
+
+**22:45 · G. Morton – Ayr United**
+
+- ⏳ 1-2 · @7.08
+
+**22:45 · Bradford – MK Dons**
+
+- ⏳ 2-1 · @6.73
+
+**22:45 · Oldham – Bristol Rovers**
+
+- ⏳ 2-1 · @7.06
+
+**22:45 · Cheltenham – Rochdale**
+
+- ⏳ 2-1 · @6.92
+
+**22:45 · York City – Shrewsbury**
+
+- ⏳ 2-1 · @6.46
+
+**22:45 · Barnsley – Wycombe**
+
+- ⏳ 1-2 · @7.34
+
+**23:00 · Reading – Doncaster**
+
+- ⏳ 2-1 · @6.36
+
+**23:00 · Coventry – Ipswich Town**
+
+- ⏳ 2-1 · @8.24
 
 ## 30.11.2026 Pazartesi
 
 **19:00 · Göztepe – Trabzonspor**
 
-- ⏳ 1-2 · @7.68
+- ❌ 1-2 · @7.68 · 0-1
 
 **20:30 · Lecce – Atalanta**
 
-- ⏳ 1-2 · @7.44
+- ✅ 1-2 · @7.44 · 1-2
 
 **21:00 · Beşiktaş – Galatasaray**
 
@@ -135,7 +225,7 @@
 
 **18:00 · Hearts – Celtic**
 
-- ⏳ 1-2 · @7.65
+- ❌ 1-2 · @7.65 · 3-1
 
 **18:15 · Deportivo La Coruna – Barcelona**
 
@@ -155,7 +245,7 @@
 
 **19:00 · Fenerbahçe – Erzurumspor FK**
 
-- ⏳ 2-1 · @7.95
+- ❌ 2-1 · @7.95 · 3-0
 
 **19:15 · Sampdoria – Cremonese**
 
@@ -163,7 +253,7 @@
 
 **19:15 · Toulouse – Rennes**
 
-- ⏳ 1-2 · @9.03
+- ❌ 1-2 · @9.03 · 3-2
 
 **19:30 · Hoffenheim – Augsburg**
 
@@ -231,7 +321,7 @@
 
 **23:00 · Almeria – S.Gijon**
 
-- ⏳ 2-1 · @7.26
+- ❌ 2-1 · @7.26 · 1-0
 
 **23:00 · Real Sociedad – Sevilla**
 
@@ -239,7 +329,7 @@
 
 **23:30 · Porto – Sporting Lizbon**
 
-- ⏳ 2-1 · @7.57
+- ❌ 2-1 · @7.57 · 2-0
 
 ## 28.11.2026 Cumartesi
 
@@ -324,7 +414,7 @@
 
 **17:30 · Köln – Elversberg**
 
-- ⏳ 2-1 · @7.65
+- ❌ 2-1 · @7.65 · 5-0
 
 **17:30 · Hamburg – Bayern Münih**
 
@@ -538,7 +628,7 @@
 
 **19:00 · Gaziantep FK – Amed Sportif Faaliyetler**
 
-- ⏳ 1-2 · @7.68
+- ✅ 1-2 · @7.68 · 1-2
 
 **19:15 · Angers – RC Lens**
 
@@ -617,7 +707,7 @@
 
 **22:45 · Inter – Genoa**
 
-- ⏳ 2-1 · @7.50
+- ❌ 2-1 · @7.50 · 4-0
 
 **22:45 · Lommel SK – Zulte Waregem**
 

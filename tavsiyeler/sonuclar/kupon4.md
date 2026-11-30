@@ -2,27 +2,36 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**64/178 tuttu** (isabet %36, beklenen %37) · -4.68 birim · 6 tahmin sonuç bekliyor
+**67/181 tuttu** (isabet %37, beklenen %37) · +0.90 birim · 7 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
+## 30.11 16:57 gönderilen kupon · 4 maç, oran 62,19
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 01.12 22:45 Dunfermline – Arbroath · MS 1 & KG Var · @3.12
+- ⏳ 01.12 22:45 Blackpool – Luton Town · MS 2 & KG Var · @2.66
+- ⏳ 01.12 22:45 Mansfield – Stockport · MS 2 & KG Var · @2.95
+- ⏳ 01.12 23:00 Reading – Doncaster · MS 1 & KG Var · @2.54
+
 ## 29.11 18:55 gönderilen kupon · 4 maç, oran 50,95
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 3/4 maç tuttu
 
 - ❌ 29.11 19:15 Sampdoria – Cremonese · MS 1 · @2.68 · 1-2
 - ✅ 29.11 20:30 Celta Vigo – Villarreal · MS 2 · @2.49 · 1-2
-- ⏳ 29.11 23:00 Almeria – S.Gijon · En çok korner 2 · @3.03
-- ⏳ 29.11 23:30 Porto – Sporting Lizbon · En çok korner 2 · @2.52
+- ✅ 29.11 23:00 Almeria – S.Gijon · En çok korner 2 · @3.03 · korner 2-4
+- ✅ 29.11 23:30 Porto – Sporting Lizbon · En çok korner 2 · @2.52 · korner 2-4
 
 ## 29.11 10:40 gönderilen kupon · 4 maç, oran 55,50
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
 - ❌ 29.11 13:30 Çorum FK – Kocaelispor · En çok korner 2 · @2.67 · korner 7-2
 - ❌ 29.11 16:00 Eyüpspor – Başakşehir · En çok korner 1 · @2.97 · korner 5-7
 - ❌ 29.11 18:00 Antwerp – Anderlecht · En çok korner 1 · @2.31 · korner 3-6
-- ⏳ 29.11 23:00 Almeria – S.Gijon · En çok korner 2 · @3.03
+- ✅ 29.11 23:00 Almeria – S.Gijon · En çok korner 2 · @3.03 · korner 2-4
 
 ## 28.11 18:55 gönderilen kupon · 4 maç, oran 74,13
 

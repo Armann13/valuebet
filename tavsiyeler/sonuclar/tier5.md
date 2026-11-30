@@ -2,9 +2,27 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**19/122 tuttu** (isabet %16, beklenen %16) · -16.85 birim · 7 tahmin sonuç bekliyor
+**19/122 tuttu** (isabet %16, beklenen %16) · -16.85 birim · 11 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 01.12.2026 Salı
+
+**22:45 · Dunfermline – Arbroath**
+
+- ⏳ 1-0 · @4.75
+
+**22:45 · Huddersfield – Stevenage**
+
+- ⏳ 2-1 · @6.34
+
+**22:45 · Chesterfield – Exeter City**
+
+- ⏳ 2-1 · @6.27
+
+**22:45 · Blackpool – Luton Town**
+
+- ⏳ 1-2 · @6.44
 
 ## 30.11.2026 Pazartesi
 

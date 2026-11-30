@@ -2,16 +2,27 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**22/186 tuttu** (isabet %12, beklenen %12) · +188.48 birim · 83 tahmin sonuç bekliyor
+**26/206 tuttu** (isabet %13, beklenen %12) · +217.04 birim · 69 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.11 16:57 gönderilen kupon · 6 maç, oran 2.173.536,73
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 30.11 21:00 Beşiktaş – Galatasaray · MS 1 & KG Var · @3.61
+- ⏳ 30.11 23:15 Benfica – Famalicao · 2.5 Alt · @2.57
+- ⏳ 01.12 22:45 Blackpool – Luton Town · İY/MS 1/2 · @20.45
+- ⏳ 01.12 22:45 Mansfield – Stockport · İY/MS 1/2 · @21.80
+- ⏳ 01.12 22:45 Huddersfield – Stevenage · İY/MS 2/1 · @23.15
+- ⏳ 01.12 22:45 Chesterfield – Exeter City · İY/MS 2/1 · @22.70
 
 ## 29.11 18:55 gönderilen kupon · 4 maç, oran 245.184,87
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 29.11 20:30 Cadiz – Cordoba · İY/MS 1/2 · @24.05
-- ⏳ 29.11 22:00 NEC Nijmegen – Twente · İY/MS 1/2 · @19.40
+- ❌ 29.11 20:30 Cadiz – Cordoba · İY/MS 1/2 · @24.05 · İY 1-1, MS 1-3
+- ❌ 29.11 22:00 NEC Nijmegen – Twente · İY/MS 1/2 · @19.40 · İY 0-1, MS 0-1
 - ⏳ 30.11 19:00 Göztepe – Trabzonspor · İY/MS 1/2 · @22.70
 - ⏳ 30.11 23:15 Benfica – Famalicao · İY/MS 2/1 · @23.15
 
@@ -19,52 +30,52 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 29.11 16:00 Eyüpspor – Başakşehir · İY/MS 1/2 · @21.25
-- ⏳ 29.11 18:00 Atromitos – Panathinaikos · İY/MS 1/2 · @23.60
-- ⏳ 29.11 18:15 Deportivo La Coruna – Barcelona · İY/MS 1/2 · @19.00
-- ⏳ 29.11 20:30 Cadiz – Cordoba · İY/MS 1/2 · @24.05
+- ❌ 29.11 16:00 Eyüpspor – Başakşehir · İY/MS 1/2 · @21.25 · İY 1-3, MS 1-5
+- ❌ 29.11 18:00 Atromitos – Panathinaikos · İY/MS 1/2 · @23.60 · İY 0-1, MS 0-4
+- ❌ 29.11 18:15 Deportivo La Coruna – Barcelona · İY/MS 1/2 · @19.00 · İY 1-2, MS 1-5
+- ❌ 29.11 20:30 Cadiz – Cordoba · İY/MS 1/2 · @24.05 · İY 1-1, MS 1-3
 - ❌ 29.11 22:00 NEC Nijmegen – Twente · MS 1 · @3.99 · 0-1
 - ⏳ 30.11 23:15 Benfica – Famalicao · 2.5 Alt · @2.52
 
 ## 28.11 18:55 gönderilen kupon · 6 maç, oran 5.404.944,92
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/6 maç tuttu
 
-- ⏳ 28.11 19:00 Gaziantep FK – Amed Sportif Faaliyetler · MS 2 & 2.5 Üst · @3.43
-- ⏳ 28.11 20:30 Elche – Atletico Madrid · İY/MS 1/2 · @22.70
-- ⏳ 28.11 22:45 Paris Saint Germain – Lorient · İY/MS 2/1 · @24.05
+- ✅ 28.11 19:00 Gaziantep FK – Amed Sportif Faaliyetler · MS 2 & 2.5 Üst · @3.43 · 1-2
+- ❌ 28.11 20:30 Elche – Atletico Madrid · İY/MS 1/2 · @22.70 · İY 1-3, MS 2-3
+- ❌ 28.11 22:45 Paris Saint Germain – Lorient · İY/MS 2/1 · @24.05 · İY 1-0, MS 2-0
 - ❌ 28.11 22:45 Lommel SK – Zulte Waregem · MS 1 & 2.5 Üst · @4.01 · 0-1
-- ❌ 28.11 23:00 SC Cambuur – Sparta Rotterdam · İY/MS 1/2 · @30.50
-- ⏳ 29.11 18:00 Atromitos – Panathinaikos · İY/MS 1/2 · @23.60
+- ❌ 28.11 23:00 SC Cambuur – Sparta Rotterdam · İY/MS 1/2 · @30.50 · İY 1-0, MS 2-2
+- ❌ 29.11 18:00 Atromitos – Panathinaikos · İY/MS 1/2 · @23.60 · İY 0-1, MS 0-4
 
 ## 28.11 11:02 gönderilen kupon · 6 maç, oran 3.206.039,59
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 2/6 maç tuttu
 
-- ❌ 28.11 15:30 Lincoln City – Wolverhampton · İY/MS 1/2 · @24.45
-- ⏳ 28.11 18:00 Boreham Wood – Gateshead · İY/MS 2/1 · @21.55
-- ⏳ 28.11 19:00 Gaziantep FK – Amed Sportif Faaliyetler · MS 2 & 2.5 Üst · @3.13
-- ⏳ 28.11 20:30 Elche – Atletico Madrid · İY/MS 1/2 · @21.05
+- ❌ 28.11 15:30 Lincoln City – Wolverhampton · İY/MS 1/2 · @24.45 · İY 0-0, MS 0-0
+- ✅ 28.11 18:00 Boreham Wood – Gateshead · İY/MS 2/1 · @21.55 · İY 0-1, MS 3-1
+- ✅ 28.11 19:00 Gaziantep FK – Amed Sportif Faaliyetler · MS 2 & 2.5 Üst · @3.13 · 1-2
+- ❌ 28.11 20:30 Elche – Atletico Madrid · İY/MS 1/2 · @21.05 · İY 1-3, MS 2-3
 - ❌ 28.11 22:45 Lommel SK – Zulte Waregem · MS 1 & 2.5 Üst · @3.84 · 0-1
-- ⏳ 29.11 18:00 Atromitos – Panathinaikos · İY/MS 1/2 · @24.05
+- ❌ 29.11 18:00 Atromitos – Panathinaikos · İY/MS 1/2 · @24.05 · İY 0-1, MS 0-4
 
 ## 27.11 15:43 gönderilen kupon · 4 maç, oran 177.028,30
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
-- ⏳ 28.11 17:00 Frosinone – Parma · İY/MS 2/1 · @18.75
-- ⏳ 28.11 18:00 Rangers – Falkirk · İY/MS 2/1 · @20.45
-- ⏳ 28.11 20:30 Elche – Atletico Madrid · İY/MS 1/2 · @20.75
-- ⏳ 28.11 22:45 Paris Saint Germain – Lorient · İY/MS 2/1 · @22.25
+- ❌ 28.11 17:00 Frosinone – Parma · İY/MS 2/1 · @18.75 · İY 0-0, MS 3-0
+- ✅ 28.11 18:00 Rangers – Falkirk · İY/MS 2/1 · @20.45 · İY 0-1, MS 2-1
+- ❌ 28.11 20:30 Elche – Atletico Madrid · İY/MS 1/2 · @20.75 · İY 1-3, MS 2-3
+- ❌ 28.11 22:45 Paris Saint Germain – Lorient · İY/MS 2/1 · @22.25 · İY 1-0, MS 2-0
 
 ## 26.11 20:05 gönderilen kupon · 4 maç, oran 197.382,26
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ⏳ 26.11 20:45 Dinamo Zagreb – B. Leverkusen · İY/MS 1/2 · @20.25
-- ⏳ 26.11 23:00 Doncaster – Huddersfield · İY/MS 1/2 · @21.40
+- ❌ 26.11 23:00 Doncaster – Huddersfield · İY/MS 1/2 · @21.40 · İY 1-2, MS 2-3
 - ⏳ 26.11 23:00 Torreense – Celtic · İY/MS 1/2 · @19.30
-- ❌ 27.11 23:00 Southampton – Middlesbrough · İY/MS 1/2 · @23.60
+- ❌ 27.11 23:00 Southampton – Middlesbrough · İY/MS 1/2 · @23.60 · İY 0-0, MS 2-0
 
 ## 25.11 11:48 gönderilen kupon · 4 maç, oran 136.930,86
 
@@ -73,7 +84,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 - ❌ 25.11 22:00 Boreham Wood – Aldershot · İY/MS 2/1 · @18.65 · İY 2-1, MS 4-1
 - ⏳ 25.11 23:00 Club Brugge – Liverpool · İY/MS 1/2 · @17.70
 - ⏳ 26.11 20:45 Dinamo Zagreb – B. Leverkusen · İY/MS 1/2 · @19.80
-- ⏳ 26.11 23:00 Doncaster – Huddersfield · İY/MS 1/2 · @20.95
+- ❌ 26.11 23:00 Doncaster – Huddersfield · İY/MS 1/2 · @20.95 · İY 1-2, MS 2-3
 
 ## 24.11 16:55 gönderilen kupon · 4 maç, oran 202.862,01
 

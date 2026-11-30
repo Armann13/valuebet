@@ -2,19 +2,37 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**810/1144 tuttu** (isabet %71, beklenen %73) · -140.06 birim · 74 tahmin sonuç bekliyor
+**816/1152 tuttu** (isabet %71, beklenen %73) · -140.79 birim · 70 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 01.12.2026 Salı
+
+**22:45 · Dunfermline – Arbroath**
+
+- ⏳ MS 1 · @1.24
+
+**22:45 · Plymouth – Bromley**
+
+- ⏳ MS 1 · @1.25
+
+**22:45 · Huddersfield – Stevenage**
+
+- ⏳ MS 1 · @1.32
+
+**22:45 · Oxford – Sheffield Wednesday**
+
+- ⏳ ÇŞ 1-X · @1.20
 
 ## 30.11.2026 Pazartesi
 
 **19:00 · Göztepe – Trabzonspor**
 
-- ⏳ ÇŞ X-2 · @1.21
+- ✅ ÇŞ X-2 · @1.21 · 0-1
 
 **20:30 · Lecce – Atalanta**
 
-- ⏳ Korner 11.5 Alt · @1.24
+- ❌ Korner 11.5 Alt · @1.24 · korner 10-2
 
 **21:00 · Beşiktaş – Galatasaray**
 
@@ -124,7 +142,7 @@
 
 **19:15 · Toulouse – Rennes**
 
-- ⏳ Korner 11.5 Alt · @1.20
+- ❌ Korner 11.5 Alt · @1.20 · korner 2-10
 
 **19:30 · Arsenal – Manchester City**
 
@@ -176,11 +194,11 @@
 
 **23:00 · Almeria – S.Gijon**
 
-- ⏳ Korner 11.5 Alt · @1.24
+- ✅ Korner 11.5 Alt · @1.24 · korner 2-4
 
 **23:30 · Porto – Sporting Lizbon**
 
-- ⏳ Korner 10.5 Alt · @1.21
+- ✅ Korner 10.5 Alt · @1.21 · korner 2-4
 
 ## 28.11.2026 Cumartesi
 
@@ -229,7 +247,7 @@
 
 **17:30 · Köln – Elversberg**
 
-- ⏳ ÇŞ 1-X · @1.20
+- ✅ ÇŞ 1-X · @1.20 · 5-0
 
 **17:30 · Paderborn – Schalke 04**
 
@@ -320,8 +338,8 @@
 
 **19:00 · Gaziantep FK – Amed Sportif Faaliyetler**
 
-- ⏳ ÇŞ X-2 · @1.20
-- ⏳ ÇŞ 1-2 · @1.21
+- ✅ ÇŞ X-2 · @1.20 · 1-2
+- ✅ ÇŞ 1-2 · @1.21 · 1-2
 
 **19:15 · LR Vicenza Virtus – AC Cesena**
 

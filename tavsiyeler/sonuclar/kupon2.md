@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**35/85 tuttu** (isabet %41, beklenen %51) · -13.20 birim · 5 tahmin sonuç bekliyor
+**37/87 tuttu** (isabet %43, beklenen %51) · -11.16 birim · 5 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.11 16:57 gönderilen kupon · 2 maç, oran 4,34
+
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+
+- ✅ 30.11 19:00 Göztepe – Trabzonspor · En çok korner 1 · @1.92 · korner 10-5
+- ⏳ 30.11 21:00 Beşiktaş – Galatasaray · En çok korner 2 · @2.26
 
 ## 29.11 18:55 gönderilen kupon · 2 maç, oran 4,90
 
@@ -22,9 +29,9 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 ## 28.11 18:55 gönderilen kupon · 2 maç, oran 3,65
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/2 maç tuttu
 
-- ⏳ 28.11 19:00 Gaziantep FK – Amed Sportif Faaliyetler · MS 2 · @2.12
+- ✅ 28.11 19:00 Gaziantep FK – Amed Sportif Faaliyetler · MS 2 · @2.12 · 1-2
 - ❌ 28.11 22:30 Osnabruck – Hannover 96 · En çok korner 2 · @1.72 · korner 8-2
 
 ## 27.11 15:43 gönderilen kupon · 2 maç, oran 3,22

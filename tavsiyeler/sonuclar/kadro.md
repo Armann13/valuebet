@@ -6,8 +6,8 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 2499 | 2485 | 1267 | -230.25 |
-| sonra | 2043 | 2031 | 1028 | -178.62 |
+| önce | 2499 | 2486 | 1268 | -228.65 |
+| sonra | 2043 | 2032 | 1029 | -177.06 |
 
 Değişen tahmin: 557 (551 sonuçlandı: eski 392, yeni 312 tuttu).
 
@@ -239,7 +239,7 @@ Kadro mesajı: 28.11 19:48
 
 - 🟢 Tier 1: ✅ ÇŞ 1-2 @1.20 → — (kalktı)
 - 🟡 Tier 2: ✅ MS 1 @1.71, ❌ Korner 9.5 Alt @1.51 → ✅ MS 1 @1.67, ❌ Korner 9.5 Alt @1.55 (aynı)
-- 🔴 Tier 3: ⏳ İY/MS 1/1 @2.60, ❌ Korner 8.5 Alt @1.90 → ⏳ İY/MS 1/1 @2.56, ❌ Korner 8.5 Alt @1.96 (aynı)
+- 🔴 Tier 3: ✅ İY/MS 1/1 @2.60, ❌ Korner 8.5 Alt @1.90 → ✅ İY/MS 1/1 @2.56, ❌ Korner 8.5 Alt @1.96 (aynı)
 
 ## 28.11 · Elche – Atletico Madrid
 

@@ -2,11 +2,15 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**46/129 tuttu** (isabet %36, beklenen %42) · -20.69 birim · 5 tahmin sonuç bekliyor
+**49/132 tuttu** (isabet %37, beklenen %42) · -16.70 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 30.11.2026 Pazartesi
+
+**21:00 · Beşiktaş – Galatasaray**
+
+- ⏳ MS 1 & KG Var · @3.61
 
 **23:15 · Benfica – Famalicao**
 
@@ -27,9 +31,9 @@
 
 **19:00 · Gaziantep FK – Amed Sportif Faaliyetler**
 
-- ⏳ MS 2 & 2.5 Üst · @3.13
-- ⏳ 2.5 Üst · @1.74
-- ⏳ MS 2 · @2.12
+- ✅ MS 2 & 2.5 Üst · @3.13 · 1-2
+- ✅ 2.5 Üst · @1.74 · 1-2
+- ✅ MS 2 · @2.12 · 1-2
 
 **20:15 · Cercle Brugge – Mechelen**
 
