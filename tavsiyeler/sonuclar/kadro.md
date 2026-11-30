@@ -6,64 +6,107 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 2474 | 2422 | 1232 | -236.40 |
-| sonra | 2021 | 1982 | 998 | -189.66 |
+| önce | 2499 | 2485 | 1267 | -230.25 |
+| sonra | 2043 | 2031 | 1028 | -178.62 |
 
-Değişen tahmin: 551 (536 sonuçlandı: eski 381, yeni 300 tuttu).
+Değişen tahmin: 557 (551 sonuçlandı: eski 392, yeni 312 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
+
+## 29.11 · Como 1907 – Juventus
+
+Kadro mesajı: 29.11 22:05
+
+- 🟡 Tier 2: ✅ 2.5 Üst @1.65, ❌ Korner 9.5 Alt @1.60, ❌ KG Var @1.58 → ✅ 2.5 Üst @1.72, ❌ Korner 9.5 Alt @1.59 (değişti)
+- 🔴 Tier 3: ✅ MS 1 & 2.5 Üst @2.78, ❌ Korner 8.5 Alt @2.04 → ✅ MS 1 & 2.5 Üst @2.71, ❌ Korner 8.5 Alt @2.02 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.62 → ❌ MS 1 & KG Var @3.65 (aynı)
+
+## 29.11 · Lyon – Monaco
+
+Kadro mesajı: 29.11 22:05
+
+- 🟢 Tier 1: ✅ ÇŞ 1-2 @1.21 → ✅ ÇŞ 1-2 @1.20 (aynı)
+- 🟡 Tier 2: ✅ Korner 9.5 Alt @1.76, ❌ 2.5 Alt @1.87 → ✅ Korner 9.5 Alt @1.71 (değişti)
+- 🔴 Tier 3: ❌ MS 1 @2.17, ✅ Korner 8.5 Alt @2.29 → ❌ MS 1 @2.06, ✅ Korner 8.5 Alt @2.21 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & 2.5 Üst @3.59 → ❌ MS 1 & 2.5 Üst @3.11 (aynı)
+
+## 29.11 · Real Sociedad – Sevilla
+
+Kadro mesajı: 29.11 22:05
+
+- 🟢 Tier 1: ❌ ÇŞ 1-X @1.23 → ❌ ÇŞ 1-X @1.21, ✅ Korner 11.5 Alt @1.20 (değişti)
+- 🟡 Tier 2: ❌ En çok korner 1 @1.44 → ✅ Korner 9.5 Alt @1.67 (değişti)
+- 🔴 Tier 3: ❌ MS 1 @1.96 → ❌ MS 1 @1.91 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & 2.5 Üst @3.01 → ❌ MS 1 & 2.5 Üst @2.83 (aynı)
+
+## 29.11 · AEK Athens – PAOK
+
+Kadro mesajı: 29.11 21:33
+
+- 🟡 Tier 2: ✅ MS 1 @1.54, ✅ KG Var @1.53 → ✅ KG Var @1.56 (değişti)
+- 🔴 Tier 3: ✅ MS 1 & 2.5 Üst @2.27 → ✅ MS 1 & KG Var @2.93 (değişti)
+- 🟣 Tier 4: ✅ MS 1 & KG Var @3.07 → — (kalktı)
+
+## 29.11 · NEC Nijmegen – Twente
+
+Kadro mesajı: 29.11 21:11
+
+- 🟢 Tier 1: ❌ 2.5 Üst @1.25, ✅ Korner 11.5 Alt @1.25 → ❌ 2.5 Üst @1.25, ✅ Korner 11.5 Alt @1.24 (aynı)
+- 🟡 Tier 2: ✅ Korner 10.5 Alt @1.47 → ✅ Korner 10.5 Alt @1.44 (aynı)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @2.03 → ❌ MS 2 & 2.5 Üst @2.10 (aynı)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @2.56 → ❌ MS 2 & KG Var @2.61 (aynı)
 
 ## 29.11 · SS Arezzo – AC Pisa
 
 Kadro mesajı: 29.11 20:49
 
-- 🟢 Tier 1: ⏳ ÇŞ 1-2 @1.20 → — (kalktı)
-- 🟡 Tier 2: ⏳ MS 2 @1.80, ⏳ Korner 9.5 Alt @1.50 → ⏳ MS 2 @1.70, ⏳ Korner 9.5 Alt @1.54 (aynı)
-- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @2.87, ⏳ Korner 8.5 Alt @1.87, ⏳ İY/MS 2/2 @2.67 → ⏳ İY/MS 2/2 @2.57, ⏳ Korner 8.5 Alt @1.94 (değişti)
-- 🟣 Tier 4: ⏳ MS 2 & KG Var @3.82 → — (kalktı)
+- 🟢 Tier 1: ✅ ÇŞ 1-2 @1.20 → — (kalktı)
+- 🟡 Tier 2: ❌ MS 2 @1.80, ❌ Korner 9.5 Alt @1.50 → ❌ MS 2 @1.70, ❌ Korner 9.5 Alt @1.54 (aynı)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @2.87, ❌ Korner 8.5 Alt @1.87, ❌ İY/MS 2/2 @2.67 → ❌ İY/MS 2/2 @2.57, ❌ Korner 8.5 Alt @1.94 (değişti)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @3.82 → — (kalktı)
 
 ## 29.11 · B. Dortmund – B. Leverkusen
 
 Kadro mesajı: 29.11 20:37
 
-- 🟢 Tier 1: ⏳ Korner 11.5 Alt @1.20 → ⏳ Korner 11.5 Alt @1.24 (aynı)
-- 🟡 Tier 2: ⏳ ÇŞ X-2 @1.54, ⏳ Korner 9.5 Alt @1.69, ⏳ Korner 10.5 Alt @1.41 → ⏳ ÇŞ X-2 @1.56, ⏳ Korner 10.5 Alt @1.43 (değişti)
-- 🔴 Tier 3: ⏳ MS 2 @2.75 → ⏳ MS 2 @2.80 (aynı)
-- 🟣 Tier 4: ⏳ MS 2 & 2.5 Üst @3.71 → ⏳ MS 2 & 2.5 Üst @3.68 (aynı)
+- 🟢 Tier 1: ✅ Korner 11.5 Alt @1.20 → ✅ Korner 11.5 Alt @1.24 (aynı)
+- 🟡 Tier 2: ✅ ÇŞ X-2 @1.54, ✅ Korner 9.5 Alt @1.69, ✅ Korner 10.5 Alt @1.41 → ✅ ÇŞ X-2 @1.56, ✅ Korner 10.5 Alt @1.43 (değişti)
+- 🔴 Tier 3: ✅ MS 2 @2.75 → ✅ MS 2 @2.80 (aynı)
+- 🟣 Tier 4: ✅ MS 2 & 2.5 Üst @3.71 → ✅ MS 2 & 2.5 Üst @3.68 (aynı)
 
 ## 29.11 · Gil Vicente – Estoril Praia
 
 Kadro mesajı: 29.11 20:15
 
-- 🟡 Tier 2: ⏳ MS 1 @1.66, ⏳ Korner 9.5 Alt @1.55, ⏳ KG Var @1.66 → ⏳ MS 1 @1.61, ⏳ Korner 9.5 Alt @1.55 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.71, ⏳ Korner 8.5 Alt @1.96 → ⏳ MS 1 & 2.5 Üst @2.52, ⏳ Korner 8.5 Alt @1.95 (aynı)
-- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.71 → ⏳ MS 1 & KG Var @3.45 (aynı)
+- 🟡 Tier 2: ✅ MS 1 @1.66, ✅ Korner 9.5 Alt @1.55, ✅ KG Var @1.66 → ✅ MS 1 @1.61, ✅ Korner 9.5 Alt @1.55 (değişti)
+- 🔴 Tier 3: ✅ MS 1 & 2.5 Üst @2.71, ❌ Korner 8.5 Alt @1.96 → ✅ MS 1 & 2.5 Üst @2.52, ❌ Korner 8.5 Alt @1.95 (aynı)
+- 🟣 Tier 4: ✅ MS 1 & KG Var @3.71 → ✅ MS 1 & KG Var @3.45 (aynı)
 
 ## 29.11 · Cadiz – Cordoba
 
 Kadro mesajı: 29.11 19:53
 
-- 🟡 Tier 2: ⏳ ÇŞ 1-X @1.51, ⏳ En çok korner 2 @1.52, ⏳ 2.5 Üst @1.52 → ⏳ 2.5 Üst @1.45, ⏳ En çok korner 2 @1.52 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 @2.79, ⏳ MS 2 & 2.5 Üst @2.92 → ⏳ MS 2 & 2.5 Üst @2.68 (değişti)
-- 🟣 Tier 4: ⏳ MS 1 & 2.5 Üst @3.89, ⏳ MS 2 & KG Var @3.64 → ⏳ MS 2 & KG Var @3.35 (değişti)
+- 🟡 Tier 2: ❌ ÇŞ 1-X @1.51, ✅ En çok korner 2 @1.52, ✅ 2.5 Üst @1.52 → ✅ 2.5 Üst @1.45, ✅ En çok korner 2 @1.52 (değişti)
+- 🔴 Tier 3: ❌ MS 1 @2.79, ✅ MS 2 & 2.5 Üst @2.92 → ✅ MS 2 & 2.5 Üst @2.68 (değişti)
+- 🟣 Tier 4: ❌ MS 1 & 2.5 Üst @3.89, ✅ MS 2 & KG Var @3.64 → ✅ MS 2 & KG Var @3.35 (değişti)
 
 ## 29.11 · Celta Vigo – Villarreal
 
 Kadro mesajı: 29.11 19:53
 
-- 🟢 Tier 1: ⏳ ÇŞ 1-2 @1.20, ⏳ Korner 10.5 Alt @1.25 → ⏳ ÇŞ 1-2 @1.21, ⏳ Korner 10.5 Alt @1.25 (aynı)
-- 🟡 Tier 2: ⏳ Korner 9.5 Alt @1.47, ⏳ 2.5 Üst @1.60 → ⏳ Korner 9.5 Alt @1.48 (değişti)
-- 🔴 Tier 3: ⏳ MS 2 @2.28 → ⏳ MS 2 @2.48 (aynı)
-- 🟣 Tier 4: ⏳ MS 2 & 2.5 Üst @3.48 → ⏳ MS 2 & 2.5 Üst @3.89 (aynı)
+- 🟢 Tier 1: ✅ ÇŞ 1-2 @1.20, ✅ Korner 10.5 Alt @1.25 → ✅ ÇŞ 1-2 @1.21, ✅ Korner 10.5 Alt @1.25 (aynı)
+- 🟡 Tier 2: ✅ Korner 9.5 Alt @1.47, ✅ 2.5 Üst @1.60 → ✅ Korner 9.5 Alt @1.48 (değişti)
+- 🔴 Tier 3: ✅ MS 2 @2.28 → ✅ MS 2 @2.48 (aynı)
+- 🟣 Tier 4: ✅ MS 2 & 2.5 Üst @3.48 → ✅ MS 2 & 2.5 Üst @3.89 (aynı)
 
 ## 29.11 · Standard Liege – Club Brugge
 
 Kadro mesajı: 29.11 19:53
 
-- 🟢 Tier 1: ⏳ En çok korner 2 @1.25 → ⏳ En çok korner 2 @1.30 (aynı)
-- 🟡 Tier 2: ⏳ MS 2 @1.42, ⏳ KG Var @1.41 → ⏳ MS 2 @1.42 (değişti)
-- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @1.82, ⏳ KG Yok @2.28 → ⏳ MS 2 & 2.5 Üst @1.82 (değişti)
-- 🟣 Tier 4: ⏳ MS 2 & KG Var @2.44 → ⏳ MS 2 & KG Var @2.44 (aynı)
+- 🟢 Tier 1: ✅ En çok korner 2 @1.25 → ✅ En çok korner 2 @1.30 (aynı)
+- 🟡 Tier 2: ❌ MS 2 @1.42, ✅ KG Var @1.41 → ❌ MS 2 @1.42 (değişti)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @1.82, ❌ KG Yok @2.28 → ❌ MS 2 & 2.5 Üst @1.82 (değişti)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @2.44 → ❌ MS 2 & KG Var @2.44 (aynı)
 
 ## 28.11 · Vitoria Guimaraes – CF Estrela
 

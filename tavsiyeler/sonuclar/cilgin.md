@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**22/185 tuttu** (isabet %12, beklenen %12) · +189.48 birim · 84 tahmin sonuç bekliyor
+**22/186 tuttu** (isabet %12, beklenen %12) · +188.48 birim · 83 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -23,7 +23,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 - ⏳ 29.11 18:00 Atromitos – Panathinaikos · İY/MS 1/2 · @23.60
 - ⏳ 29.11 18:15 Deportivo La Coruna – Barcelona · İY/MS 1/2 · @19.00
 - ⏳ 29.11 20:30 Cadiz – Cordoba · İY/MS 1/2 · @24.05
-- ⏳ 29.11 22:00 NEC Nijmegen – Twente · MS 1 · @3.99
+- ❌ 29.11 22:00 NEC Nijmegen – Twente · MS 1 · @3.99 · 0-1
 - ⏳ 30.11 23:15 Benfica – Famalicao · 2.5 Alt · @2.52
 
 ## 28.11 18:55 gönderilen kupon · 6 maç, oran 5.404.944,92

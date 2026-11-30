@@ -2,25 +2,25 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**48/135 tuttu** (isabet %36, beklenen %39) · -8.66 birim · 9 tahmin sonuç bekliyor
+**51/138 tuttu** (isabet %37, beklenen %39) · -3.97 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 29.11 18:55 gönderilen kupon · 3 maç, oran 14,35
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
 - ⏳ 29.11 19:15 Toulouse – Rennes · MS 2 · @2.75
-- ⏳ 29.11 21:30 B. Dortmund – B. Leverkusen · En çok korner 2 · @2.57
+- ✅ 29.11 21:30 B. Dortmund – B. Leverkusen · En çok korner 2 · @2.57 · korner 2-5
 - ⏳ 30.11 19:00 Göztepe – Trabzonspor · En çok korner 1 · @2.03
 
 ## 29.11 10:40 gönderilen kupon · 3 maç, oran 21,61
 
-sonuç bekleniyor (2 maç tuttu, diğerleri ⏳)
+✅ TUTTU! 1 birim → 21,61 birim
 
 - ✅ 29.11 16:00 Granada – AD Ceuta · En çok korner 2 · @2.87 · korner 0-4
 - ✅ 29.11 17:05 Brighton – Newcastle United · En çok korner 2 · @2.93 · korner 3-5
-- ⏳ 29.11 21:30 B. Dortmund – B. Leverkusen · En çok korner 2 · @2.57
+- ✅ 29.11 21:30 B. Dortmund – B. Leverkusen · En çok korner 2 · @2.57 · korner 2-5
 
 ## 28.11 18:55 gönderilen kupon · 3 maç, oran 24,44
 
@@ -32,11 +32,11 @@ sonuç bekleniyor (2 maç tuttu, diğerleri ⏳)
 
 ## 28.11 11:02 gönderilen kupon · 3 maç, oran 23,23
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (2 maç tuttu, diğerleri ⏳)
 
 - ⏳ 28.11 19:00 Gaziantep FK – Amed Sportif Faaliyetler · MS 2 & 2.5 Üst · @3.13
 - ✅ 28.11 22:45 Charleroi – SK Beveren · En çok korner 2 · @2.91 · korner 3-5
-- ⏳ 29.11 21:30 B. Dortmund – B. Leverkusen · En çok korner 2 · @2.55
+- ✅ 29.11 21:30 B. Dortmund – B. Leverkusen · En çok korner 2 · @2.55 · korner 2-5
 
 ## 27.11 15:43 gönderilen kupon · 3 maç, oran 21,78
 

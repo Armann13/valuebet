@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**277/1014 tuttu** (isabet %27, beklenen %28) · -133.18 birim · 75 tahmin sonuç bekliyor
+**284/1031 tuttu** (isabet %28, beklenen %28) · -125.42 birim · 58 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -131,65 +131,65 @@
 
 **19:15 · Sampdoria – Cremonese**
 
-- ⏳ ↳ İY/MS 1/1 · @4.06
+- ❌ ↳ İY/MS 1/1 · @4.06
 
 **19:30 · Hoffenheim – Augsburg**
 
-- ⏳ ↳ MS 1 & KG Var · @2.37
+- ❌ ↳ MS 1 & KG Var · @2.37 · 0-4
 
 **19:30 · Arsenal – Manchester City**
 
-- ⏳ ↳ MS 1 & KG Var · @3.55
-- ⏳ ↳ MS X & KG Var · @4.16
+- ❌ ↳ MS 1 & KG Var · @3.55 · 2-2
+- ✅ ↳ MS X & KG Var · @4.16 · 2-2
 
 **20:30 · Standard Liege – Club Brugge**
 
-- ⏳ ↳ MS 2 & KG Var · @2.44
+- ❌ ↳ MS 2 & KG Var · @2.44 · 3-1
 
 **20:30 · Celta Vigo – Villarreal**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.48
+- ✅ ↳ MS 2 & 2.5 Üst · @3.48 · 1-2
 
 **20:30 · Cadiz – Cordoba**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.89
-- ⏳ ↳ MS 2 & KG Var · @3.64
+- ❌ ↳ MS 1 & 2.5 Üst · @3.89 · 1-3
+- ✅ ↳ MS 2 & KG Var · @3.64 · 1-3
 
 **21:00 · Gil Vicente – Estoril Praia**
 
-- ⏳ ↳ MS 1 & KG Var · @3.71
+- ✅ ↳ MS 1 & KG Var · @3.71 · 4-1
 
 **21:15 · Union Saint Gilloise – KAA Gent**
 
-- ⏳ ↳ MS 1 & KG Var · @2.99
+- ✅ ↳ MS 1 & KG Var · @2.99 · 3-1
 
 **21:30 · SS Arezzo – AC Pisa**
 
-- ⏳ ↳ MS 2 & KG Var · @3.82
+- ❌ ↳ MS 2 & KG Var · @3.82 · 1-0
 
 **21:30 · B. Dortmund – B. Leverkusen**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.71
+- ✅ ↳ MS 2 & 2.5 Üst · @3.71 · 1-2
 
 **22:00 · NEC Nijmegen – Twente**
 
-- ⏳ ↳ MS 2 & KG Var · @2.56
+- ❌ ↳ MS 2 & KG Var · @2.56 · 0-1
 
 **22:00 · AEK Athens – PAOK**
 
-- ⏳ ↳ MS 1 & KG Var · @3.07
+- ✅ ↳ MS 1 & KG Var · @3.07 · 3-2
 
 **22:45 · Como 1907 – Juventus**
 
-- ⏳ ↳ MS 1 & KG Var · @3.62
+- ❌ ↳ MS 1 & KG Var · @3.62 · 3-0
 
 **22:45 · Lyon – Monaco**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.59
+- ❌ ↳ MS 1 & 2.5 Üst · @3.59 · 1-3
 
 **23:00 · Real Sociedad – Sevilla**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.01
+- ❌ ↳ MS 1 & 2.5 Üst · @3.01 · 2-4
 
 **23:00 · Almeria – S.Gijon**
 

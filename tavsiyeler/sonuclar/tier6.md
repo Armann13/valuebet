@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**153/1394 tuttu** (isabet %11, beklenen %11) · -281.05 birim · 88 tahmin sonuç bekliyor
+**155/1415 tuttu** (isabet %11, beklenen %11) · -283.82 birim · 67 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -159,7 +159,7 @@
 
 **19:15 · Sampdoria – Cremonese**
 
-- ⏳ 1-0 · @7.07
+- ❌ 1-0 · @7.07 · 1-2
 
 **19:15 · Toulouse – Rennes**
 
@@ -167,67 +167,67 @@
 
 **19:30 · Hoffenheim – Augsburg**
 
-- ⏳ 2-1 · @8.13
+- ❌ 2-1 · @8.13 · 0-4
 
 **19:30 · Arsenal – Manchester City**
 
-- ⏳ 2-1 · @7.64
-- ⏳ 1-1 · @6.08
+- ❌ 2-1 · @7.64 · 2-2
+- ❌ 1-1 · @6.08 · 2-2
 
 **20:00 · Aris – Olympiacos**
 
-- ⏳ 0-1 · @4.96
+- ❌ 0-1 · @4.96 · 0-2
 
 **20:00 · AS Roma – AC Monza**
 
-- ⏳ 2-1 · @8.60
+- ❌ 2-1 · @8.60 · 4-0
 
 **20:30 · Standard Liege – Club Brugge**
 
-- ⏳ 1-2 · @7.42
-- ⏳ 0-3 · @10.90
+- ❌ 1-2 · @7.42 · 3-1
+- ❌ 0-3 · @10.90 · 3-1
 
 **20:30 · Celta Vigo – Villarreal**
 
-- ⏳ 1-2 · @8.44
+- ✅ 1-2 · @8.44 · 1-2
 
 **20:30 · Cadiz – Cordoba**
 
-- ⏳ 2-1 · @9.75
-- ⏳ 1-2 · @7.92
+- ❌ 2-1 · @9.75 · 1-3
+- ❌ 1-2 · @7.92 · 1-3
 
 **21:00 · Gil Vicente – Estoril Praia**
 
-- ⏳ 2-1 · @7.42
+- ❌ 2-1 · @7.42 · 4-1
 
 **21:15 · Union Saint Gilloise – KAA Gent**
 
-- ⏳ 2-1 · @7.21
+- ❌ 2-1 · @7.21 · 3-1
 
 **21:30 · SS Arezzo – AC Pisa**
 
-- ⏳ 1-2 · @7.63
-- ⏳ 0-1 · @6.56
+- ❌ 1-2 · @7.63 · 1-0
+- ❌ 0-1 · @6.56 · 1-0
 
 **21:30 · B. Dortmund – B. Leverkusen**
 
-- ⏳ 1-2 · @9.79
+- ✅ 1-2 · @9.79 · 1-2
 
 **22:00 · NEC Nijmegen – Twente**
 
-- ⏳ 1-2 · @7.94
+- ❌ 1-2 · @7.94 · 0-1
 
 **22:00 · AEK Athens – PAOK**
 
-- ⏳ 2-1 · @6.40
+- ❌ 2-1 · @6.40 · 3-2
 
 **22:45 · Como 1907 – Juventus**
 
-- ⏳ 2-1 · @7.58
+- ❌ 2-1 · @7.58 · 3-0
 
 **22:45 · Lyon – Monaco**
 
-- ⏳ 2-1 · @8.28
+- ❌ 2-1 · @8.28 · 1-3
 
 **23:00 · Almeria – S.Gijon**
 
@@ -235,7 +235,7 @@
 
 **23:00 · Real Sociedad – Sevilla**
 
-- ⏳ 2-1 · @7.78
+- ❌ 2-1 · @7.78 · 2-4
 
 **23:30 · Porto – Sporting Lizbon**
 

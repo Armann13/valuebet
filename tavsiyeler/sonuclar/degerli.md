@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**46/128 tuttu** (isabet %36, beklenen %42) · -19.69 birim · 6 tahmin sonuç bekliyor
+**46/129 tuttu** (isabet %36, beklenen %42) · -20.69 birim · 5 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -17,7 +17,7 @@
 
 **22:00 · NEC Nijmegen – Twente**
 
-- ⏳ MS 1 · @3.99
+- ❌ MS 1 · @3.99 · 0-1
 
 ## 28.11.2026 Cumartesi
 

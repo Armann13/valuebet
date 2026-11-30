@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**798/1128 tuttu** (isabet %71, beklenen %73) · -138.69 birim · 90 tahmin sonuç bekliyor
+**810/1144 tuttu** (isabet %71, beklenen %73) · -140.06 birim · 74 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -120,7 +120,7 @@
 
 **19:15 · Sampdoria – Cremonese**
 
-- ⏳ ÇŞ 1-2 · @1.24
+- ✅ ÇŞ 1-2 · @1.24 · 1-2
 
 **19:15 · Toulouse – Rennes**
 
@@ -128,51 +128,51 @@
 
 **19:30 · Arsenal – Manchester City**
 
-- ⏳ Korner 11.5 Alt · @1.21
-- ⏳ ÇŞ 1-X · @1.21
+- ✅ Korner 11.5 Alt · @1.21 · korner 6-3
+- ✅ ÇŞ 1-X · @1.21 · 2-2
 
 **19:30 · Hoffenheim – Augsburg**
 
-- ⏳ Korner 12.5 Alt · @1.21
+- ❌ Korner 12.5 Alt · @1.21 · korner 8-7
 
 **20:00 · AS Roma – AC Monza**
 
-- ⏳ 2.5 Üst · @1.20
-- ⏳ Korner 11.5 Alt · @1.21
+- ✅ 2.5 Üst · @1.20 · 4-0
+- ✅ Korner 11.5 Alt · @1.21 · korner 3-4
 
 **20:30 · Celta Vigo – Villarreal**
 
-- ⏳ ÇŞ 1-2 · @1.20
-- ⏳ Korner 10.5 Alt · @1.25
+- ✅ ÇŞ 1-2 · @1.20 · 1-2
+- ✅ Korner 10.5 Alt · @1.25 · korner 3-2
 
 **20:30 · Standard Liege – Club Brugge**
 
-- ⏳ En çok korner 2 · @1.25
+- ✅ En çok korner 2 · @1.25 · korner 4-10
 
 **21:15 · Union Saint Gilloise – KAA Gent**
 
-- ⏳ En çok korner 1 · @1.21
+- ❌ En çok korner 1 · @1.21 · korner 4-5
 
 **21:30 · SS Arezzo – AC Pisa**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ✅ ÇŞ 1-2 · @1.20 · 1-0
 
 **21:30 · B. Dortmund – B. Leverkusen**
 
-- ⏳ Korner 11.5 Alt · @1.20
+- ✅ Korner 11.5 Alt · @1.20 · korner 2-5
 
 **22:00 · NEC Nijmegen – Twente**
 
-- ⏳ 2.5 Üst · @1.25
-- ⏳ Korner 11.5 Alt · @1.25
+- ❌ 2.5 Üst · @1.25 · 0-1
+- ✅ Korner 11.5 Alt · @1.25 · korner 4-4
 
 **22:45 · Lyon – Monaco**
 
-- ⏳ ÇŞ 1-2 · @1.21
+- ✅ ÇŞ 1-2 · @1.21 · 1-3
 
 **23:00 · Real Sociedad – Sevilla**
 
-- ⏳ ÇŞ 1-X · @1.23
+- ❌ ÇŞ 1-X · @1.23 · 2-4
 
 **23:00 · Almeria – S.Gijon**
 

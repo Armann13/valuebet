@@ -2,16 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**62/175 tuttu** (isabet %35, beklenen %37) · -6.74 birim · 9 tahmin sonuç bekliyor
+**64/178 tuttu** (isabet %36, beklenen %37) · -4.68 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 29.11 18:55 gönderilen kupon · 4 maç, oran 50,95
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
-- ⏳ 29.11 19:15 Sampdoria – Cremonese · MS 1 · @2.68
-- ⏳ 29.11 20:30 Celta Vigo – Villarreal · MS 2 · @2.49
+- ❌ 29.11 19:15 Sampdoria – Cremonese · MS 1 · @2.68 · 1-2
+- ✅ 29.11 20:30 Celta Vigo – Villarreal · MS 2 · @2.49 · 1-2
 - ⏳ 29.11 23:00 Almeria – S.Gijon · En çok korner 2 · @3.03
 - ⏳ 29.11 23:30 Porto – Sporting Lizbon · En çok korner 2 · @2.52
 
@@ -26,12 +26,12 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 ## 28.11 18:55 gönderilen kupon · 4 maç, oran 74,13
 
-sonuç bekleniyor (2 maç tuttu, diğerleri ⏳)
+❌ 3/4 maç tuttu
 
 - ✅ 28.11 22:45 Charleroi – SK Beveren · En çok korner 2 · @2.91 · korner 3-5
 - ❌ 28.11 23:00 SC Cambuur – Sparta Rotterdam · MS 2 · @3.36 · 2-2
 - ✅ 29.11 17:05 Brighton – Newcastle United · En çok korner 2 · @2.95 · korner 3-5
-- ⏳ 29.11 21:30 B. Dortmund – B. Leverkusen · En çok korner 2 · @2.57
+- ✅ 29.11 21:30 B. Dortmund – B. Leverkusen · En çok korner 2 · @2.57 · korner 2-5
 
 ## 28.11 11:02 gönderilen kupon · 4 maç, oran 85,35
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**35/84 tuttu** (isabet %42, beklenen %51) · -12.20 birim · 6 tahmin sonuç bekliyor
+**35/85 tuttu** (isabet %41, beklenen %51) · -13.20 birim · 5 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,7 +10,7 @@
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 29.11 22:00 NEC Nijmegen – Twente · En çok korner 1 · @2.17
+- ❌ 29.11 22:00 NEC Nijmegen – Twente · En çok korner 1 · @2.17 · korner 4-4
 - ⏳ 30.11 21:00 Beşiktaş – Galatasaray · En çok korner 2 · @2.26
 
 ## 29.11 10:40 gönderilen kupon · 2 maç, oran 4,84
