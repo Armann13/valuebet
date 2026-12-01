@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**290/1044 tuttu** (isabet %28, beklenen %28) · -120.34 birim · 66 tahmin sonuç bekliyor
+**291/1046 tuttu** (isabet %28, beklenen %28) · -118.75 birim · 64 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -104,11 +104,11 @@
 
 **21:00 · Beşiktaş – Galatasaray**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.63
+- ❌ ↳ MS 1 & 2.5 Üst · @2.63 · 1-1
 
 **22:30 · US Catanzaro 1929 – AS Avellino 1912**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.59
+- ✅ ↳ MS 1 & 2.5 Üst · @3.59 · 2-1
 
 ## 29.11.2026 Pazar
 

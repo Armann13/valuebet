@@ -2,30 +2,37 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**37/87 tuttu** (isabet %43, beklenen %51) · -11.16 birim · 5 tahmin sonuç bekliyor
+**37/91 tuttu** (isabet %41, beklenen %51) · -15.16 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
+## 30.11 22:48 gönderilen kupon · 2 maç, oran 4,40
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ❌ 30.11 23:00 Espanyol – Getafe · En çok korner 2 · @2.42 · korner 4-3
+- ⏳ 01.12 23:00 Reading – Doncaster · MS 1 & 2.5 Üst · @1.82
+
 ## 30.11 16:57 gönderilen kupon · 2 maç, oran 4,34
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 1/2 maç tuttu
 
 - ✅ 30.11 19:00 Göztepe – Trabzonspor · En çok korner 1 · @1.92 · korner 10-5
-- ⏳ 30.11 21:00 Beşiktaş – Galatasaray · En çok korner 2 · @2.26
+- ❌ 30.11 21:00 Beşiktaş – Galatasaray · En çok korner 2 · @2.26 · korner 3-1
 
 ## 29.11 18:55 gönderilen kupon · 2 maç, oran 4,90
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/2 maç tuttu
 
 - ❌ 29.11 22:00 NEC Nijmegen – Twente · En çok korner 1 · @2.17 · korner 4-4
-- ⏳ 30.11 21:00 Beşiktaş – Galatasaray · En çok korner 2 · @2.26
+- ❌ 30.11 21:00 Beşiktaş – Galatasaray · En çok korner 2 · @2.26 · korner 3-1
 
 ## 29.11 10:40 gönderilen kupon · 2 maç, oran 4,84
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/2 maç tuttu
 
 - ❌ 29.11 14:15 ADO Den Haag – Utrecht · En çok korner 2 · @2.14 · korner 4-4
-- ⏳ 30.11 21:00 Beşiktaş – Galatasaray · En çok korner 2 · @2.26
+- ❌ 30.11 21:00 Beşiktaş – Galatasaray · En çok korner 2 · @2.26 · korner 3-1
 
 ## 28.11 18:55 gönderilen kupon · 2 maç, oran 3,65
 

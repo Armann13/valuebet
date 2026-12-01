@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1080/2020 tuttu** (isabet %53, beklenen %59) · -306.59 birim · 84 tahmin sonuç bekliyor
+**1089/2036 tuttu** (isabet %53, beklenen %59) · -308.23 birim · 71 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -28,11 +28,11 @@
 
 **21:00 · Beşiktaş – Galatasaray**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.81
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.36
-- ⏳ 2 En çok korner 2 · @2.26
-- ⏳ 2 En çok korner 2 · @2.26
-- ⏳ 2 En çok korner 2 · @2.26
+- ✅ 🟡 Korner 9.5 Alt · @1.81 · korner 3-1
+- ✅ 🔴 ↳ Korner 8.5 Alt · @2.36 · korner 3-1
+- ❌ 2 En çok korner 2 · @2.26 · korner 3-1
+- ❌ 2 En çok korner 2 · @2.26 · korner 3-1
+- ❌ 2 En çok korner 2 · @2.26 · korner 3-1
 
 **22:30 · Real Oviedo – Celta Vigo B**
 
@@ -40,26 +40,29 @@
 
 **22:30 · US Catanzaro 1929 – AS Avellino 1912**
 
-- ⏳ 🟡 En çok korner 1 · @1.71
+- ❌ 🟡 En çok korner 1 · @1.71 · korner 3-4
 
 **22:45 · Cagliari – AC Milan**
 
-- ⏳ 🟢 Korner 10.5 Alt · @1.28
-- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.51
+- ✅ 🟢 Korner 10.5 Alt · @1.28 · korner 2-7
+- ✅ 🟡 ↳ Korner 9.5 Alt · @1.51 · korner 2-7
 
 **23:00 · Espanyol – Getafe**
 
-- ⏳ 🟢 Korner 10.5 Alt · @1.29
-- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.54
+- ✅ 🟢 Korner 10.5 Alt · @1.29 · korner 4-3
+- ✅ 🟡 ↳ Korner 9.5 Alt · @1.54 · korner 4-3
+- ❌ 2 En çok korner 2 · @2.42 · korner 4-3
 
 **23:15 · Casa Pia AC – Braga**
 
-- ⏳ 🟢 En çok korner 2 · @1.21
+- ✅ 🟢 En çok korner 2 · @1.21 · korner 2-12
+- ❌ 🟡 Korner 9.5 Alt · @1.58 · korner 2-12
+- ❌ 🔴 ↳ Korner 8.5 Alt · @2.01 · korner 2-12
 
 **23:15 · Benfica – Famalicao**
 
-- ⏳ 🟡 Korner 9.5 Üst · @1.50
-- ⏳ 🔴 ↳ Korner 10.5 Üst · @1.86
+- ✅ 🟡 Korner 9.5 Üst · @1.50 · korner 9-3
+- ✅ 🔴 ↳ Korner 10.5 Üst · @1.86 · korner 9-3
 
 ## 29.11.2026 Pazar
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**157/1425 tuttu** (isabet %11, beklenen %11) · -278.70 birim · 79 tahmin sonuç bekliyor
+**158/1428 tuttu** (isabet %11, beklenen %11) · -273.11 birim · 77 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -51,6 +51,7 @@
 **22:45 · Northampton – Fleetwood**
 
 - ⏳ 1-0 · @5.87
+- ⏳ 0-1 · @6.27
 
 **22:45 · Newport – Walsall**
 
@@ -108,7 +109,7 @@
 
 **21:00 · Beşiktaş – Galatasaray**
 
-- ⏳ 2-1 · @8.02
+- ❌ 2-1 · @8.02 · 1-1
 
 **22:30 · Real Oviedo – Celta Vigo B**
 
@@ -116,11 +117,11 @@
 
 **22:30 · US Catanzaro 1929 – AS Avellino 1912**
 
-- ⏳ 2-1 · @8.59
+- ✅ 2-1 · @8.59 · 2-1
 
 **22:45 · Cagliari – AC Milan**
 
-- ⏳ 1-2 · @7.27
+- ❌ 1-2 · @7.27 · 0-1
 
 ## 29.11.2026 Pazar
 

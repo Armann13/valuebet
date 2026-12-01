@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**67/181 tuttu** (isabet %37, beklenen %37) · +0.90 birim · 7 tahmin sonuç bekliyor
+**67/181 tuttu** (isabet %37, beklenen %37) · +0.90 birim · 11 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.11 22:48 gönderilen kupon · 4 maç, oran 63,55
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 01.12 22:45 Plymouth – Bromley · MS 1 & KG Var · @2.52
+- ⏳ 01.12 22:45 Dunfermline – Arbroath · MS 1 & KG Var · @3.12
+- ⏳ 01.12 22:45 Mansfield – Stockport · MS 2 & KG Var · @2.95
+- ⏳ 01.12 22:45 Barnet – Rotherham · MS 1 & KG Var · @2.74
 
 ## 30.11 16:57 gönderilen kupon · 4 maç, oran 62,19
 

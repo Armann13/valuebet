@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**49/132 tuttu** (isabet %37, beklenen %42) · -16.70 birim · 3 tahmin sonuç bekliyor
+**49/134 tuttu** (isabet %37, beklenen %42) · -18.70 birim · 1 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,11 +10,11 @@
 
 **21:00 · Beşiktaş – Galatasaray**
 
-- ⏳ MS 1 & KG Var · @3.61
+- ❌ MS 1 & KG Var · @3.61 · 1-1
 
 **23:15 · Benfica – Famalicao**
 
-- ⏳ 2.5 Alt · @2.52
+- ❌ 2.5 Alt · @2.52 · 4-0
 - ⏳ İY/MS X/1 · @3.86
 
 ## 29.11.2026 Pazar

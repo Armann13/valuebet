@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**816/1152 tuttu** (isabet %71, beklenen %73) · -140.79 birim · 70 tahmin sonuç bekliyor
+**821/1157 tuttu** (isabet %71, beklenen %73) · -139.54 birim · 65 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -36,11 +36,11 @@
 
 **21:00 · Beşiktaş – Galatasaray**
 
-- ⏳ ÇŞ 1-X · @1.25
+- ✅ ÇŞ 1-X · @1.25 · 1-1
 
 **22:30 · US Catanzaro 1929 – AS Avellino 1912**
 
-- ⏳ ÇŞ 1-2 · @1.22
+- ✅ ÇŞ 1-2 · @1.22 · 2-1
 
 **22:30 · Real Oviedo – Celta Vigo B**
 
@@ -48,15 +48,15 @@
 
 **22:45 · Cagliari – AC Milan**
 
-- ⏳ Korner 10.5 Alt · @1.28
+- ✅ Korner 10.5 Alt · @1.28 · korner 2-7
 
 **23:00 · Espanyol – Getafe**
 
-- ⏳ Korner 10.5 Alt · @1.29
+- ✅ Korner 10.5 Alt · @1.29 · korner 4-3
 
 **23:15 · Casa Pia AC – Braga**
 
-- ⏳ En çok korner 2 · @1.21
+- ✅ En çok korner 2 · @1.21 · korner 2-12
 
 ## 29.11.2026 Pazar
 

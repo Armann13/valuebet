@@ -2,16 +2,26 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/206 tuttu** (isabet %13, beklenen %12) · +217.04 birim · 69 tahmin sonuç bekliyor
+**26/210 tuttu** (isabet %12, beklenen %13) · +213.04 birim · 70 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.11 22:48 gönderilen kupon · 5 maç, oran 609.459,68
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ❌ 30.11 23:15 Benfica – Famalicao · 2.5 Alt · @2.66 · 4-0
+- ⏳ 01.12 22:45 Blackpool – Luton Town · İY/MS 1/2 · @20.00
+- ⏳ 01.12 22:45 Mansfield – Stockport · İY/MS 1/2 · @21.80
+- ⏳ 01.12 22:45 Huddersfield – Stevenage · İY/MS 2/1 · @23.15
+- ⏳ 01.12 22:45 Chesterfield – Exeter City · İY/MS 2/1 · @22.70
 
 ## 30.11 16:57 gönderilen kupon · 6 maç, oran 2.173.536,73
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 30.11 21:00 Beşiktaş – Galatasaray · MS 1 & KG Var · @3.61
-- ⏳ 30.11 23:15 Benfica – Famalicao · 2.5 Alt · @2.57
+- ❌ 30.11 21:00 Beşiktaş – Galatasaray · MS 1 & KG Var · @3.61 · 1-1
+- ❌ 30.11 23:15 Benfica – Famalicao · 2.5 Alt · @2.57 · 4-0
 - ⏳ 01.12 22:45 Blackpool – Luton Town · İY/MS 1/2 · @20.45
 - ⏳ 01.12 22:45 Mansfield – Stockport · İY/MS 1/2 · @21.80
 - ⏳ 01.12 22:45 Huddersfield – Stevenage · İY/MS 2/1 · @23.15
@@ -28,14 +38,14 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 ## 29.11 10:40 gönderilen kupon · 6 maç, oran 2.304.162,24
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/6 maç tuttu
 
 - ❌ 29.11 16:00 Eyüpspor – Başakşehir · İY/MS 1/2 · @21.25 · İY 1-3, MS 1-5
 - ❌ 29.11 18:00 Atromitos – Panathinaikos · İY/MS 1/2 · @23.60 · İY 0-1, MS 0-4
 - ❌ 29.11 18:15 Deportivo La Coruna – Barcelona · İY/MS 1/2 · @19.00 · İY 1-2, MS 1-5
 - ❌ 29.11 20:30 Cadiz – Cordoba · İY/MS 1/2 · @24.05 · İY 1-1, MS 1-3
 - ❌ 29.11 22:00 NEC Nijmegen – Twente · MS 1 · @3.99 · 0-1
-- ⏳ 30.11 23:15 Benfica – Famalicao · 2.5 Alt · @2.52
+- ❌ 30.11 23:15 Benfica – Famalicao · 2.5 Alt · @2.52 · 4-0
 
 ## 28.11 18:55 gönderilen kupon · 6 maç, oran 5.404.944,92
 
