@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/210 tuttu** (isabet %12, beklenen %13) · +213.04 birim · 70 tahmin sonuç bekliyor
+**26/210 tuttu** (isabet %12, beklenen %13) · +213.04 birim · 74 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 01.12 08:55 gönderilen kupon · 4 maç, oran 149.270,12
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 01.12 22:45 Blackpool – Luton Town · İY/MS 1/2 · @20.05
+- ⏳ 01.12 22:45 Mansfield – Stockport · İY/MS 1/2 · @21.65
+- ⏳ 02.12 21:00 Real Sociedad – Real Madrid · İY/MS 1/2 · @17.50
+- ⏳ 02.12 22:45 Dundee – Celtic · İY/MS 1/2 · @19.65
 
 ## 30.11 22:48 gönderilen kupon · 5 maç, oran 609.459,68
 

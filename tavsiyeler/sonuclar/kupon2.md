@@ -2,16 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**37/91 tuttu** (isabet %41, beklenen %51) · -15.16 birim · 3 tahmin sonuç bekliyor
+**37/92 tuttu** (isabet %40, beklenen %51) · -16.16 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
-## 30.11 22:48 gönderilen kupon · 2 maç, oran 4,40
+## 01.12 08:55 gönderilen kupon · 2 maç, oran 4,78
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
+- ⏳ 02.12 22:45 Dundee – Celtic · MS 2 & KG Var · @2.33
+- ⏳ 02.12 23:30 Barcelona – Atletico Madrid · MS 1 & KG Var · @2.05
+
+## 30.11 22:48 gönderilen kupon · 2 maç, oran 4,40
+
+❌ 0/2 maç tuttu
+
 - ❌ 30.11 23:00 Espanyol – Getafe · En çok korner 2 · @2.42 · korner 4-3
-- ⏳ 01.12 23:00 Reading – Doncaster · MS 1 & 2.5 Üst · @1.82
+- ❌ 01.12 23:00 Reading – Doncaster · MS 1 & 2.5 Üst · @1.82 · 1-2
 
 ## 30.11 16:57 gönderilen kupon · 2 maç, oran 4,34
 

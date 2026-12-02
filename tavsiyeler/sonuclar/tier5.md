@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**19/125 tuttu** (isabet %15, beklenen %16) · -19.85 birim · 8 tahmin sonuç bekliyor
+**21/131 tuttu** (isabet %16, beklenen %16) · -16.67 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,19 +10,24 @@
 
 **22:45 · Dunfermline – Arbroath**
 
-- ⏳ 1-0 · @4.75
+- ✅ 1-0 · @4.75 · 1-0
 
 **22:45 · Huddersfield – Stevenage**
 
-- ⏳ 2-1 · @6.34
+- ❌ 2-1 · @6.34 · 1-0
+- ✅ 1-0 · @4.43 · 1-0
 
 **22:45 · Chesterfield – Exeter City**
 
-- ⏳ 2-1 · @6.27
+- ❌ 2-1 · @6.27 · 1-0
 
 **22:45 · Blackpool – Luton Town**
 
-- ⏳ 1-2 · @6.44
+- ❌ 1-2 · @6.44 · 0-2
+
+**22:45 · Notts County – Wimbledon**
+
+- ❌ 1-0 · @4.84 · 1-1
 
 ## 30.11.2026 Pazartesi
 

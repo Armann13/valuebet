@@ -2,100 +2,178 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1115/2027 tuttu** (isabet %55, beklenen %58) · -285.87 birim · 86 tahmin sonuç bekliyor
+**1131/2055 tuttu** (isabet %55, beklenen %58) · -289.36 birim · 86 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 02.12.2026 Çarşamba
+
+**21:00 · Real Sociedad – Real Madrid**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @1.60
+- ⏳ Korner 10.5 Alt · @1.52
+
+**22:30 · Chelsea – Crystal Palace**
+
+- ⏳ MS 1 · @1.42
+
+**22:30 · Manchester City – Leeds United**
+
+- ⏳ MS 1 · @1.50
+
+**22:30 · Liverpool – Sunderland**
+
+- ⏳ MS 1 & 2.5 Üst · @1.65
+- ⏳ Korner 10.5 Alt · @1.61
+
+**22:30 · Hull City – Nottingham Forest**
+
+- ⏳ MS 2 · @1.78
+- ⏳ En çok korner 2 · @1.58
+
+**22:45 · Hearts – Aberdeen**
+
+- ⏳ MS 1 · @1.43
+
+**22:45 · Dundee – Celtic**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @1.57
+
+**22:45 · Falkirk – Motherwell**
+
+- ⏳ 2.5 Üst · @1.50
+
+**22:45 · St Johnstone – St Mirren**
+
+- ⏳ MS 1 · @1.79
+
+**23:15 · Newcastle United – Manchester United**
+
+- ⏳ ÇŞ X-2 · @1.45
+- ⏳ En çok korner 1 · @1.64
+
+**23:15 · Brentford – Arsenal**
+
+- ⏳ MS 2 · @1.76
+- ⏳ ↳ Korner 9.5 Alt · @1.67
+
+**23:15 · Aston Villa – Everton**
+
+- ⏳ MS 1 · @1.80
+- ⏳ En çok korner 1 · @1.42
+
+**23:15 · Bournemouth – Brighton**
+
+- ⏳ En çok korner 1 · @1.66
+
+**23:30 · Barcelona – Atletico Madrid**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.52
+- ⏳ Korner 10.5 Alt · @1.52
 
 ## 01.12.2026 Salı
 
 **22:00 · Leyton Orient – Peterborough**
 
-- ⏳ ÇŞ X-2 · @1.46
+- ❌ ÇŞ X-2 · @1.46 · 2-1
+- ✅ 2.5 Üst · @1.41 · 2-1
 
 **22:45 · Barnet – Rotherham**
 
-- ⏳ MS 1 · @1.41
+- ✅ MS 1 · @1.41 · 3-0
 
 **22:45 · Grimsby Town – Colchester**
 
-- ⏳ MS 1 · @1.46
+- ✅ MS 1 · @1.46 · 2-1
+- ✅ 2.5 Üst · @1.42 · 2-1
 
 **22:45 · Notts County – Wimbledon**
 
-- ⏳ MS 1 · @1.47
+- ❌ MS 1 · @1.47 · 1-1
 
 **22:45 · Blackpool – Luton Town**
 
-- ⏳ MS 2 · @1.49
+- ✅ MS 2 · @1.49 · 0-2
 
 **22:45 · Cambridge – Leicester City**
 
-- ⏳ 2.5 Üst · @1.43
+- ✅ 2.5 Üst · @1.43 · 3-0
 
 **22:45 · Mansfield – Stockport**
 
-- ⏳ MS 2 · @1.55
+- ✅ MS 2 · @1.55 · 0-2
 
 **22:45 · Newport – Walsall**
 
-- ⏳ 2.5 Üst · @1.53
+- ✅ 2.5 Üst · @1.53 · 2-2
 
 **22:45 · York City – Shrewsbury**
 
-- ⏳ MS 1 · @1.61
+- ✅ MS 1 · @1.61 · 4-1
 
 **22:45 · Cheltenham – Rochdale**
 
-- ⏳ 2.5 Üst · @1.54
+- ✅ 2.5 Üst · @1.54 · 1-2
 
 **22:45 · Plymouth – Bromley**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.70
+- ❌ ↳ MS 1 & 2.5 Üst · @1.70 · 2-2
 
 **22:45 · Bradford – MK Dons**
 
-- ⏳ 2.5 Üst · @1.60
+- ❌ 2.5 Üst · @1.60 · 1-1
 
 **22:45 · Burton Albion – Wigan Athletic**
 
-- ⏳ 2.5 Üst · @1.61
+- ❌ 2.5 Üst · @1.61 · 1-1
 
 **22:45 · Crawley Town – Port Vale**
 
-- ⏳ 2.5 Üst · @1.61
+- ✅ 2.5 Üst · @1.61 · 0-3
 
 **22:45 · Chesterfield – Exeter City**
 
-- ⏳ KG Var · @1.66
+- ❌ KG Var · @1.66 · 1-0
 
 **22:45 · Northampton – Fleetwood**
 
-- ⏳ KG Yok · @1.69
+- ✅ KG Yok · @1.69 · 0-1
 
 **22:45 · Oldham – Bristol Rovers**
 
-- ⏳ 2.5 Üst · @1.62
+- ❌ 2.5 Üst · @1.62 · 0-0
 
 **22:45 · G. Morton – Ayr United**
 
 - ⏳ 2.5 Üst · @1.63
+- ⏳ 2.5 Alt · @1.55
 
 **22:45 · Gillingham – Swindon Town**
 
-- ⏳ MS 1 · @1.74
+- ✅ MS 1 · @1.74 · 1-0
+- ❌ 2.5 Üst · @1.54 · 1-0
 
 **22:45 · Accrington – Crewe Alexandra**
 
-- ⏳ 2.5 Üst · @1.64
+- ❌ 2.5 Üst · @1.64 · 0-2
+- ✅ 2.5 Alt · @1.62 · 0-2
+
+**22:45 · Oxford – Sheffield Wednesday**
+
+- ✅ 2.5 Üst · @1.44 · 2-1
+
+**22:45 · Huddersfield – Stevenage**
+
+- ✅ 2.5 Alt · @1.56 · 1-0
 
 **23:00 · Coventry – Ipswich Town**
 
-- ⏳ 2.5 Üst · @1.55
-- ⏳ Korner 9.5 Alt · @1.58
+- ❌ 2.5 Üst · @1.55 · 2-0
+- ❌ Korner 9.5 Alt · @1.58 · korner 4-7
 
 **23:00 · Reading – Doncaster**
 
-- ⏳ MS 1 & 2.5 Üst · @1.82
+- ❌ MS 1 & 2.5 Üst · @1.82 · 1-2
 
 ## 30.11.2026 Pazartesi
 

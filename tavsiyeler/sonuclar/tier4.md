@@ -2,83 +2,131 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**291/1046 tuttu** (isabet %28, beklenen %28) · -118.75 birim · 64 tahmin sonuç bekliyor
+**296/1068 tuttu** (isabet %28, beklenen %28) · -125.33 birim · 55 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 02.12.2026 Çarşamba
+
+**22:30 · Chelsea – Crystal Palace**
+
+- ⏳ ↳ MS 1 & KG Var · @2.58
+
+**22:30 · Manchester City – Leeds United**
+
+- ⏳ ↳ MS 1 & KG Var · @2.84
+
+**22:30 · Hull City – Nottingham Forest**
+
+- ⏳ ↳ MS 2 & KG Var · @3.82
+
+**22:45 · Kilmarnock – Hibernian**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.71
+
+**22:45 · Hearts – Aberdeen**
+
+- ⏳ ↳ MS 1 & KG Var · @2.70
+
+**22:45 · St Johnstone – St Mirren**
+
+- ⏳ ↳ MS 1 & KG Var · @3.30
+
+**22:45 · Falkirk – Motherwell**
+
+- ⏳ ↳ MS 1 & KG Var · @3.76
+
+**23:15 · Bournemouth – Brighton**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.93
+
+**23:15 · Aston Villa – Everton**
+
+- ⏳ ↳ MS 1 & KG Var · @3.41
+
+**23:15 · Newcastle United – Manchester United**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.44
+
+**23:15 · Brentford – Arsenal**
+
+- ⏳ ↳ MS 2 & KG Var · @3.53
 
 ## 01.12.2026 Salı
 
 **22:00 · Leyton Orient – Peterborough**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.85
+- ❌ ↳ MS 2 & 2.5 Üst · @3.85 · 2-1
+- ✅ ↳ MS 1 & KG Var · @3.26 · 2-1
 
 **22:45 · Blackpool – Luton Town**
 
-- ⏳ ↳ MS 2 & KG Var · @2.66
+- ❌ ↳ MS 2 & KG Var · @2.66 · 0-2
 
 **22:45 · Barnet – Rotherham**
 
-- ⏳ ↳ MS 1 & KG Var · @2.74
+- ❌ ↳ MS 1 & KG Var · @2.74 · 3-0
 
 **22:45 · Grimsby Town – Colchester**
 
-- ⏳ ↳ MS 1 & KG Var · @2.79
+- ✅ ↳ MS 1 & KG Var · @2.79 · 2-1
 
 **22:45 · Oxford – Sheffield Wednesday**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.72
+- ✅ ↳ MS 1 & 2.5 Üst · @2.72 · 2-1
+- ✅ ↳ MS 1 & KG Var · @3.36 · 2-1
 
 **22:45 · Huddersfield – Stevenage**
 
-- ⏳ ↳ MS 1 & KG Var · @2.97
+- ❌ ↳ MS 1 & KG Var · @2.97 · 1-0
 
 **22:45 · Mansfield – Stockport**
 
-- ⏳ ↳ MS 2 & KG Var · @2.95
+- ❌ ↳ MS 2 & KG Var · @2.95 · 0-2
 
 **22:45 · Notts County – Wimbledon**
 
-- ⏳ ↳ MS 1 & KG Var · @3.20
+- ❌ ↳ MS 1 & KG Var · @3.20 · 1-1
 
 **22:45 · Gillingham – Swindon Town**
 
-- ⏳ ↳ MS 1 & KG Var · @3.28
+- ❌ ↳ MS 1 & KG Var · @3.28 · 1-0
 
 **22:45 · Cambridge – Leicester City**
 
-- ⏳ ↳ MS 2 & KG Var · @3.18
+- ❌ ↳ MS 2 & KG Var · @3.18 · 3-0
 
 **22:45 · York City – Shrewsbury**
 
-- ⏳ ↳ MS 1 & KG Var · @3.29
+- ✅ ↳ MS 1 & KG Var · @3.29 · 4-1
 
 **22:45 · Barnsley – Wycombe**
 
-- ⏳ ↳ MS 2 & KG Var · @3.42
+- ❌ ↳ MS 2 & KG Var · @3.42 · 2-2
 
 **22:45 · Crawley Town – Port Vale**
 
-- ⏳ ↳ MS 2 & KG Var · @3.60
+- ❌ ↳ MS 2 & KG Var · @3.60 · 0-3
 
 **22:45 · Cheltenham – Rochdale**
 
-- ⏳ ↳ MS 1 & KG Var · @3.61
+- ❌ ↳ MS 1 & KG Var · @3.61 · 1-2
 
 **22:45 · Accrington – Crewe Alexandra**
 
-- ⏳ ↳ MS 1 & KG Var · @3.71
+- ❌ ↳ MS 1 & KG Var · @3.71 · 0-2
 
 **22:45 · Bradford – MK Dons**
 
-- ⏳ ↳ MS 1 & KG Var · @3.63
+- ❌ ↳ MS 1 & KG Var · @3.63 · 1-1
 
 **22:45 · Newport – Walsall**
 
-- ⏳ ↳ MS 1 & KG Var · @3.82
+- ❌ ↳ MS 1 & KG Var · @3.82 · 2-2
 
 **22:45 · Burton Albion – Wigan Athletic**
 
-- ⏳ ↳ MS 2 & KG Var · @3.94
+- ❌ ↳ MS 2 & KG Var · @3.94 · 1-1
 
 **22:45 · G. Morton – Ayr United**
 
@@ -86,11 +134,11 @@
 
 **22:45 · Oldham – Bristol Rovers**
 
-- ⏳ ↳ MS 1 & KG Var · @3.92
+- ❌ ↳ MS 1 & KG Var · @3.92 · 0-0
 
 **23:00 · Coventry – Ipswich Town**
 
-- ⏳ ↳ MS 1 & KG Var · @3.95
+- ❌ ↳ MS 1 & KG Var · @3.95 · 2-0
 
 ## 30.11.2026 Pazartesi
 

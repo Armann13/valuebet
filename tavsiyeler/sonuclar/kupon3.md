@@ -2,25 +2,33 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**53/141 tuttu** (isabet %38, beklenen %39) · -1.81 birim · 9 tahmin sonuç bekliyor
+**53/148 tuttu** (isabet %36, beklenen %39) · -8.81 birim · 5 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
-## 30.11 22:48 gönderilen kupon · 3 maç, oran 22,71
+## 01.12 08:55 gönderilen kupon · 3 maç, oran 17,63
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 01.12 22:45 Blackpool – Luton Town · MS 2 & KG Var · @2.54
-- ⏳ 01.12 22:45 Huddersfield – Stevenage · MS 1 & KG Var · @2.97
-- ⏳ 01.12 22:45 Chesterfield – Exeter City · MS 1 & KG Var · @3.01
+- ❌ 01.12 22:45 Blackpool – Luton Town · MS 2 & KG Var · @2.54 · 0-2
+- ⏳ 02.12 22:30 Liverpool – Sunderland · MS 1 & KG Var · @2.69
+- ⏳ 02.12 22:30 Chelsea – Crystal Palace · MS 1 & KG Var · @2.58
+
+## 30.11 22:48 gönderilen kupon · 3 maç, oran 22,71
+
+❌ 0/3 maç tuttu
+
+- ❌ 01.12 22:45 Blackpool – Luton Town · MS 2 & KG Var · @2.54 · 0-2
+- ❌ 01.12 22:45 Huddersfield – Stevenage · MS 1 & KG Var · @2.97 · 1-0
+- ❌ 01.12 22:45 Chesterfield – Exeter City · MS 1 & KG Var · @3.01 · 1-0
 
 ## 30.11 16:57 gönderilen kupon · 3 maç, oran 22,17
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/3 maç tuttu
 
-- ⏳ 01.12 22:45 Chesterfield – Exeter City · MS 1 & KG Var · @3.01
-- ⏳ 01.12 22:45 Huddersfield – Stevenage · MS 1 & KG Var · @2.97
-- ⏳ 01.12 22:45 Plymouth – Bromley · MS 1 & KG Var · @2.48
+- ❌ 01.12 22:45 Chesterfield – Exeter City · MS 1 & KG Var · @3.01 · 1-0
+- ❌ 01.12 22:45 Huddersfield – Stevenage · MS 1 & KG Var · @2.97 · 1-0
+- ❌ 01.12 22:45 Plymouth – Bromley · MS 1 & KG Var · @2.48 · 2-2
 
 ## 29.11 18:55 gönderilen kupon · 3 maç, oran 14,35
 

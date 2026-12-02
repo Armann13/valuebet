@@ -2,27 +2,69 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**821/1157 tuttu** (isabet %71, beklenen %73) · -139.54 birim · 65 tahmin sonuç bekliyor
+**825/1162 tuttu** (isabet %71, beklenen %73) · -139.58 birim · 70 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 02.12.2026 Çarşamba
+
+**21:00 · Real Sociedad – Real Madrid**
+
+- ⏳ MS 2 · @1.32
+
+**22:30 · Chelsea – Crystal Palace**
+
+- ⏳ En çok korner 1 · @1.21
+
+**22:30 · Manchester City – Leeds United**
+
+- ⏳ En çok korner 1 · @1.24
+
+**22:45 · Dundee – Celtic**
+
+- ⏳ MS 2 · @1.21
+
+**22:45 · Rangers – Dundee Utd**
+
+- ⏳ MS 1 & 2.5 Üst · @1.35
+
+**22:45 · Kilmarnock – Hibernian**
+
+- ⏳ ÇŞ X-2 · @1.22
+
+**23:15 · Bournemouth – Brighton**
+
+- ⏳ ÇŞ 1-X · @1.24
+
+**23:15 · Brentford – Arsenal**
+
+- ⏳ Korner 11.5 Alt · @1.20
+
+**23:30 · Barcelona – Atletico Madrid**
+
+- ⏳ MS 1 · @1.27
 
 ## 01.12.2026 Salı
 
 **22:45 · Dunfermline – Arbroath**
 
-- ⏳ MS 1 · @1.24
+- ✅ MS 1 · @1.24 · 1-0
 
 **22:45 · Plymouth – Bromley**
 
-- ⏳ MS 1 · @1.25
+- ❌ MS 1 · @1.25 · 2-2
 
 **22:45 · Huddersfield – Stevenage**
 
-- ⏳ MS 1 · @1.32
+- ✅ MS 1 · @1.32 · 1-0
 
 **22:45 · Oxford – Sheffield Wednesday**
 
-- ⏳ ÇŞ 1-X · @1.20
+- ✅ ÇŞ 1-X · @1.20 · 2-1
+
+**23:00 · Coventry – Ipswich Town**
+
+- ✅ ÇŞ 1-2 · @1.20 · 2-0
 
 ## 30.11.2026 Pazartesi
 

@@ -2,27 +2,36 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**67/181 tuttu** (isabet %37, beklenen %37) · +0.90 birim · 11 tahmin sonuç bekliyor
+**68/193 tuttu** (isabet %35, beklenen %37) · -8.43 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
+## 01.12 08:55 gönderilen kupon · 4 maç, oran 77,24
+
+❌ 1/4 maç tuttu
+
+- ❌ 01.12 22:45 Chesterfield – Exeter City · MS 1 & KG Var · @3.05 · 1-0
+- ✅ 01.12 22:45 Grimsby Town – Colchester · MS 1 & KG Var · @2.67 · 2-1
+- ❌ 01.12 22:45 Huddersfield – Stevenage · MS 1 & KG Var · @3.50 · 1-0
+- ❌ 01.12 22:45 Plymouth – Bromley · MS 1 & KG Var · @2.71 · 2-2
+
 ## 30.11 22:48 gönderilen kupon · 4 maç, oran 63,55
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
-- ⏳ 01.12 22:45 Plymouth – Bromley · MS 1 & KG Var · @2.52
-- ⏳ 01.12 22:45 Dunfermline – Arbroath · MS 1 & KG Var · @3.12
-- ⏳ 01.12 22:45 Mansfield – Stockport · MS 2 & KG Var · @2.95
-- ⏳ 01.12 22:45 Barnet – Rotherham · MS 1 & KG Var · @2.74
+- ❌ 01.12 22:45 Plymouth – Bromley · MS 1 & KG Var · @2.52 · 2-2
+- ❌ 01.12 22:45 Dunfermline – Arbroath · MS 1 & KG Var · @3.12 · 1-0
+- ❌ 01.12 22:45 Mansfield – Stockport · MS 2 & KG Var · @2.95 · 0-2
+- ❌ 01.12 22:45 Barnet – Rotherham · MS 1 & KG Var · @2.74 · 3-0
 
 ## 30.11 16:57 gönderilen kupon · 4 maç, oran 62,19
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
-- ⏳ 01.12 22:45 Dunfermline – Arbroath · MS 1 & KG Var · @3.12
-- ⏳ 01.12 22:45 Blackpool – Luton Town · MS 2 & KG Var · @2.66
-- ⏳ 01.12 22:45 Mansfield – Stockport · MS 2 & KG Var · @2.95
-- ⏳ 01.12 23:00 Reading – Doncaster · MS 1 & KG Var · @2.54
+- ❌ 01.12 22:45 Dunfermline – Arbroath · MS 1 & KG Var · @3.12 · 1-0
+- ❌ 01.12 22:45 Blackpool – Luton Town · MS 2 & KG Var · @2.66 · 0-2
+- ❌ 01.12 22:45 Mansfield – Stockport · MS 2 & KG Var · @2.95 · 0-2
+- ❌ 01.12 23:00 Reading – Doncaster · MS 1 & KG Var · @2.54 · 1-2
 
 ## 29.11 18:55 gönderilen kupon · 4 maç, oran 50,95
 

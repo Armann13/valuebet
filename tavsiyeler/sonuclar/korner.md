@@ -2,16 +2,62 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1089/2036 tuttu** (isabet %53, beklenen %59) · -308.23 birim · 71 tahmin sonuç bekliyor
+**1089/2038 tuttu** (isabet %53, beklenen %59) · -310.23 birim · 83 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 02.12.2026 Çarşamba
+
+**21:00 · Real Sociedad – Real Madrid**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.52
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.89
+
+**22:30 · Chelsea – Crystal Palace**
+
+- ⏳ 🟢 En çok korner 1 · @1.21
+
+**22:30 · Manchester City – Leeds United**
+
+- ⏳ 🟢 En çok korner 1 · @1.24
+
+**22:30 · Hull City – Nottingham Forest**
+
+- ⏳ 🟡 En çok korner 2 · @1.58
+
+**22:30 · Liverpool – Sunderland**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.61
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.02
+
+**23:15 · Brentford – Arsenal**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.20
+- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.67
+
+**23:15 · Aston Villa – Everton**
+
+- ⏳ 🟡 En çok korner 1 · @1.42
+
+**23:15 · Bournemouth – Brighton**
+
+- ⏳ 🟡 En çok korner 1 · @1.66
+
+**23:15 · Newcastle United – Manchester United**
+
+- ⏳ 🟡 En çok korner 1 · @1.64
+
+**23:30 · Barcelona – Atletico Madrid**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.52
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.88
 
 ## 01.12.2026 Salı
 
 **23:00 · Coventry – Ipswich Town**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.58
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @1.99
+- ❌ 🟡 Korner 9.5 Alt · @1.58 · korner 4-7
+- ❌ 🔴 ↳ Korner 8.5 Alt · @1.99 · korner 4-7
 
 ## 30.11.2026 Pazartesi
 
