@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**649/1611 tuttu** (isabet %40, beklenen %40) · -154.45 birim · 83 tahmin sonuç bekliyor
+**655/1631 tuttu** (isabet %40, beklenen %40) · -160.94 birim · 63 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,25 +10,25 @@
 
 **21:00 · Real Sociedad – Real Madrid**
 
-- ⏳ ↳ MS 2 & KG Var · @2.14
-- ⏳ ↳ Korner 9.5 Alt · @1.89
+- ❌ ↳ MS 2 & KG Var · @2.14 · 0-4
+- ❌ ↳ Korner 9.5 Alt · @1.89 · korner 4-12
 
 **22:30 · Chelsea – Crystal Palace**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.90
+- ✅ ↳ MS 1 & 2.5 Üst · @1.90 · 2-1
 
 **22:30 · Manchester City – Leeds United**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.08
+- ❌ ↳ MS 1 & 2.5 Üst · @2.08 · 2-0
 
 **22:30 · Liverpool – Sunderland**
 
-- ⏳ ↳ MS 1 & KG Var · @2.69
-- ⏳ ↳ Korner 9.5 Alt · @2.02
+- ✅ ↳ MS 1 & KG Var · @2.69 · 2-1
+- ❌ ↳ Korner 9.5 Alt · @2.02 · korner 10-2
 
 **22:30 · Hull City – Nottingham Forest**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.87
+- ❌ ↳ MS 2 & 2.5 Üst · @2.87 · 1-1
 
 **22:45 · Hearts – Aberdeen**
 
@@ -36,44 +36,44 @@
 
 **22:45 · Kilmarnock – Hibernian**
 
-- ⏳ ↳ MS 2 · @1.90
+- ✅ ↳ MS 2 · @1.90 · 1-2
 
 **22:45 · Rangers – Dundee Utd**
 
-- ⏳ ↳ MS 1 & KG Var · @2.00
+- ❌ ↳ MS 1 & KG Var · @2.00 · 3-0
 
 **22:45 · Dundee – Celtic**
 
-- ⏳ ↳ MS 2 & KG Var · @2.33
+- ✅ ↳ MS 2 & KG Var · @2.33 · 1-3
 
 **22:45 · St Johnstone – St Mirren**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.58
+- ❌ ↳ MS 1 & 2.5 Üst · @2.58 · 1-4
 
 **22:45 · Falkirk – Motherwell**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.07
+- ❌ ↳ MS 1 & 2.5 Üst · @3.07 · 1-1
 
 **23:15 · Bournemouth – Brighton**
 
-- ⏳ ↳ MS 1 · @1.99
+- ❌ ↳ MS 1 · @1.99 · 0-0
 
 **23:15 · Newcastle United – Manchester United**
 
-- ⏳ ↳ MS 2 · @2.54
+- ❌ ↳ MS 2 · @2.54 · 2-1
 
 **23:15 · Aston Villa – Everton**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.64
+- ✅ ↳ MS 1 & 2.5 Üst · @2.64 · 2-1
 
 **23:15 · Brentford – Arsenal**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.70
+- ❌ ↳ MS 2 & 2.5 Üst · @2.70 · 1-1
 
 **23:30 · Barcelona – Atletico Madrid**
 
-- ⏳ ↳ MS 1 & KG Var · @2.05
-- ⏳ ↳ Korner 9.5 Alt · @1.88
+- ✅ ↳ MS 1 & KG Var · @2.05 · 2-1
+- ❌ ↳ Korner 9.5 Alt · @1.88 · korner 5-7
 
 ## 01.12.2026 Salı
 
@@ -202,8 +202,8 @@
 
 **22:30 · Real Oviedo – Celta Vigo B**
 
-- ⏳ ↳ MS 1 & KG Var · @2.92
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.17
+- ❌ ↳ MS 1 & KG Var · @2.92 · 2-2
+- ❌ ↳ MS 1 & 2.5 Üst · @2.17 · 2-2
 
 **22:45 · Cagliari – AC Milan**
 

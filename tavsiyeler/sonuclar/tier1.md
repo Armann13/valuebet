@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**825/1162 tuttu** (isabet %71, beklenen %73) · -139.58 birim · 70 tahmin sonuç bekliyor
+**833/1172 tuttu** (isabet %71, beklenen %73) · -139.56 birim · 60 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,39 +10,39 @@
 
 **21:00 · Real Sociedad – Real Madrid**
 
-- ⏳ MS 2 · @1.32
+- ✅ MS 2 · @1.32 · 0-4
 
 **22:30 · Chelsea – Crystal Palace**
 
-- ⏳ En çok korner 1 · @1.21
+- ✅ En çok korner 1 · @1.21 · korner 12-1
 
 **22:30 · Manchester City – Leeds United**
 
-- ⏳ En çok korner 1 · @1.24
+- ❌ En çok korner 1 · @1.24 · korner 5-5
 
 **22:45 · Dundee – Celtic**
 
-- ⏳ MS 2 · @1.21
+- ✅ MS 2 · @1.21 · 1-3
 
 **22:45 · Rangers – Dundee Utd**
 
-- ⏳ MS 1 & 2.5 Üst · @1.35
+- ✅ MS 1 & 2.5 Üst · @1.35 · 3-0
 
 **22:45 · Kilmarnock – Hibernian**
 
-- ⏳ ÇŞ X-2 · @1.22
+- ✅ ÇŞ X-2 · @1.22 · 1-2
 
 **23:15 · Bournemouth – Brighton**
 
-- ⏳ ÇŞ 1-X · @1.24
+- ✅ ÇŞ 1-X · @1.24 · 0-0
 
 **23:15 · Brentford – Arsenal**
 
-- ⏳ Korner 11.5 Alt · @1.20
+- ✅ Korner 11.5 Alt · @1.20 · korner 3-3
 
 **23:30 · Barcelona – Atletico Madrid**
 
-- ⏳ MS 1 · @1.27
+- ✅ MS 1 · @1.27 · 2-1
 
 ## 01.12.2026 Salı
 
@@ -86,7 +86,7 @@
 
 **22:30 · Real Oviedo – Celta Vigo B**
 
-- ⏳ En çok korner 1 · @1.26
+- ❌ En çok korner 1 · @1.26 · korner 2-9
 
 **22:45 · Cagliari – AC Milan**
 

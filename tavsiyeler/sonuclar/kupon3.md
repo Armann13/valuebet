@@ -2,17 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**53/148 tuttu** (isabet %36, beklenen %39) · -8.81 birim · 5 tahmin sonuç bekliyor
+**55/150 tuttu** (isabet %37, beklenen %39) · -5.54 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 01.12 08:55 gönderilen kupon · 3 maç, oran 17,63
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 2/3 maç tuttu
 
 - ❌ 01.12 22:45 Blackpool – Luton Town · MS 2 & KG Var · @2.54 · 0-2
-- ⏳ 02.12 22:30 Liverpool – Sunderland · MS 1 & KG Var · @2.69
-- ⏳ 02.12 22:30 Chelsea – Crystal Palace · MS 1 & KG Var · @2.58
+- ✅ 02.12 22:30 Liverpool – Sunderland · MS 1 & KG Var · @2.69 · 2-1
+- ✅ 02.12 22:30 Chelsea – Crystal Palace · MS 1 & KG Var · @2.58 · 2-1
 
 ## 30.11 22:48 gönderilen kupon · 3 maç, oran 22,71
 

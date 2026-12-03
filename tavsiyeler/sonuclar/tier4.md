@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**296/1068 tuttu** (isabet %28, beklenen %28) · -125.33 birim · 55 tahmin sonuç bekliyor
+**299/1078 tuttu** (isabet %28, beklenen %28) · -126.63 birim · 45 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,19 +10,19 @@
 
 **22:30 · Chelsea – Crystal Palace**
 
-- ⏳ ↳ MS 1 & KG Var · @2.58
+- ✅ ↳ MS 1 & KG Var · @2.58 · 2-1
 
 **22:30 · Manchester City – Leeds United**
 
-- ⏳ ↳ MS 1 & KG Var · @2.84
+- ❌ ↳ MS 1 & KG Var · @2.84 · 2-0
 
 **22:30 · Hull City – Nottingham Forest**
 
-- ⏳ ↳ MS 2 & KG Var · @3.82
+- ❌ ↳ MS 2 & KG Var · @3.82 · 1-1
 
 **22:45 · Kilmarnock – Hibernian**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.71
+- ✅ ↳ MS 2 & 2.5 Üst · @2.71 · 1-2
 
 **22:45 · Hearts – Aberdeen**
 
@@ -30,27 +30,27 @@
 
 **22:45 · St Johnstone – St Mirren**
 
-- ⏳ ↳ MS 1 & KG Var · @3.30
+- ❌ ↳ MS 1 & KG Var · @3.30 · 1-4
 
 **22:45 · Falkirk – Motherwell**
 
-- ⏳ ↳ MS 1 & KG Var · @3.76
+- ❌ ↳ MS 1 & KG Var · @3.76 · 1-1
 
 **23:15 · Bournemouth – Brighton**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.93
+- ❌ ↳ MS 1 & 2.5 Üst · @2.93 · 0-0
 
 **23:15 · Aston Villa – Everton**
 
-- ⏳ ↳ MS 1 & KG Var · @3.41
+- ✅ ↳ MS 1 & KG Var · @3.41 · 2-1
 
 **23:15 · Newcastle United – Manchester United**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.44
+- ❌ ↳ MS 2 & 2.5 Üst · @3.44 · 2-1
 
 **23:15 · Brentford – Arsenal**
 
-- ⏳ ↳ MS 2 & KG Var · @3.53
+- ❌ ↳ MS 2 & KG Var · @3.53 · 1-1
 
 ## 01.12.2026 Salı
 

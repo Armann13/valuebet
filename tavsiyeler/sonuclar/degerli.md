@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**49/134 tuttu** (isabet %37, beklenen %42) · -18.70 birim · 1 tahmin sonuç bekliyor
+**49/135 tuttu** (isabet %36, beklenen %42) · -19.70 birim
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -15,7 +15,7 @@
 **23:15 · Benfica – Famalicao**
 
 - ❌ 2.5 Alt · @2.52 · 4-0
-- ⏳ İY/MS X/1 · @3.86
+- ❌ İY/MS X/1 · @3.86 · İY 1-0, MS 4-0
 
 ## 29.11.2026 Pazar
 

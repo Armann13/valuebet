@@ -2,16 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**37/92 tuttu** (isabet %40, beklenen %51) · -16.16 birim · 4 tahmin sonuç bekliyor
+**39/94 tuttu** (isabet %41, beklenen %51) · -13.78 birim · 2 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 01.12 08:55 gönderilen kupon · 2 maç, oran 4,78
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+✅ TUTTU! 1 birim → 4,78 birim
 
-- ⏳ 02.12 22:45 Dundee – Celtic · MS 2 & KG Var · @2.33
-- ⏳ 02.12 23:30 Barcelona – Atletico Madrid · MS 1 & KG Var · @2.05
+- ✅ 02.12 22:45 Dundee – Celtic · MS 2 & KG Var · @2.33 · 1-3
+- ✅ 02.12 23:30 Barcelona – Atletico Madrid · MS 1 & KG Var · @2.05 · 2-1
 
 ## 30.11 22:48 gönderilen kupon · 2 maç, oran 4,40
 

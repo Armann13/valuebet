@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/210 tuttu** (isabet %12, beklenen %13) · +213.04 birim · 74 tahmin sonuç bekliyor
+**26/212 tuttu** (isabet %12, beklenen %12) · +211.04 birim · 72 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -38,12 +38,12 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 ## 29.11 18:55 gönderilen kupon · 4 maç, oran 245.184,87
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
 - ❌ 29.11 20:30 Cadiz – Cordoba · İY/MS 1/2 · @24.05 · İY 1-1, MS 1-3
 - ❌ 29.11 22:00 NEC Nijmegen – Twente · İY/MS 1/2 · @19.40 · İY 0-1, MS 0-1
-- ⏳ 30.11 19:00 Göztepe – Trabzonspor · İY/MS 1/2 · @22.70
-- ⏳ 30.11 23:15 Benfica – Famalicao · İY/MS 2/1 · @23.15
+- ❌ 30.11 19:00 Göztepe – Trabzonspor · İY/MS 1/2 · @22.70 · İY 0-0, MS 0-1
+- ❌ 30.11 23:15 Benfica – Famalicao · İY/MS 2/1 · @23.15 · İY 1-0, MS 4-0
 
 ## 29.11 10:40 gönderilen kupon · 6 maç, oran 2.304.162,24
 

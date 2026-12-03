@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**162/1452 tuttu** (isabet %11, beklenen %11) · -270.61 birim · 72 tahmin sonuç bekliyor
+**167/1468 tuttu** (isabet %11, beklenen %11) · -248.47 birim · 56 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,35 +10,35 @@
 
 **21:00 · Real Sociedad – Real Madrid**
 
-- ⏳ 1-2 · @7.81
+- ❌ 1-2 · @7.81 · 0-4
 
 **22:30 · Liverpool – Sunderland**
 
-- ⏳ 2-1 · @7.55
+- ✅ 2-1 · @7.55 · 2-1
 
 **22:30 · Manchester City – Leeds United**
 
-- ⏳ 2-1 · @7.23
+- ❌ 2-1 · @7.23 · 2-0
 
 **22:30 · Chelsea – Crystal Palace**
 
-- ⏳ 2-1 · @7.28
+- ✅ 2-1 · @7.28 · 2-1
 
 **22:30 · Hull City – Nottingham Forest**
 
-- ⏳ 1-2 · @7.57
+- ❌ 1-2 · @7.57 · 1-1
 
 **22:45 · Dundee – Celtic**
 
-- ⏳ 1-2 · @7.51
+- ❌ 1-2 · @7.51 · 1-3
 
 **22:45 · Rangers – Dundee Utd**
 
-- ⏳ 2-1 · @8.36
+- ❌ 2-1 · @8.36 · 3-0
 
 **22:45 · St Johnstone – St Mirren**
 
-- ⏳ 2-1 · @7.53
+- ❌ 2-1 · @7.53 · 1-4
 
 **22:45 · Hearts – Aberdeen**
 
@@ -46,31 +46,31 @@
 
 **22:45 · Kilmarnock – Hibernian**
 
-- ⏳ 1-2 · @7.74
+- ✅ 1-2 · @7.74 · 1-2
 
 **22:45 · Falkirk – Motherwell**
 
-- ⏳ 2-1 · @8.09
+- ❌ 2-1 · @8.09 · 1-1
 
 **23:15 · Aston Villa – Everton**
 
-- ⏳ 2-1 · @7.54
+- ✅ 2-1 · @7.54 · 2-1
 
 **23:15 · Brentford – Arsenal**
 
-- ⏳ 1-2 · @7.49
+- ❌ 1-2 · @7.49 · 1-1
 
 **23:15 · Bournemouth – Brighton**
 
-- ⏳ 2-1 · @7.90
+- ❌ 2-1 · @7.90 · 0-0
 
 **23:15 · Newcastle United – Manchester United**
 
-- ⏳ 1-2 · @9.26
+- ❌ 1-2 · @9.26 · 2-1
 
 **23:30 · Barcelona – Atletico Madrid**
 
-- ⏳ 2-1 · @8.03
+- ✅ 2-1 · @8.03 · 2-1
 
 ## 01.12.2026 Salı
 
@@ -182,7 +182,7 @@
 
 **22:30 · Real Oviedo – Celta Vigo B**
 
-- ⏳ 2-1 · @7.16
+- ❌ 2-1 · @7.16 · 2-2
 
 **22:30 · US Catanzaro 1929 – AS Avellino 1912**
 
