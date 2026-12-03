@@ -1,5 +1,5 @@
 {
- "son_ozet": "2026-12-01 08",
+ "son_ozet": "2026-12-03 08",
  "gonderilen": [
   "2026-10-04|Castellon – AD Ceuta|2.5 Alt",
   "2026-10-10|Ajax – NEC Nijmegen|2.5 Alt",
@@ -196,12 +196,10 @@
   "2026-11-28",
   "2026-11-29",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-02"
  ],
  "kuponlar": [
-  "2️⃣|Granada – Las Palmas:MS 1|Haiti – ABD:MS 2 & KG Var",
-  "3️⃣|Eibar – Cadiz:En çok korner 2|Fransa – Türkiye:MS 1 & KG Var|Romanya – Polonya:MS 2 & KG Var",
-  "4️⃣|Cezayir – Togo:MS 1 & KG Var|Hırvatistan – Çekya:MS 1 & KG Var|İspanya – İngiltere:MS 1 & 2.5 Üst|İsveç – Bosna Hersek:MS 1 & KG Var",
   "🎲|Fransa – Türkiye:İY/MS 2/1|Granada – Las Palmas:MS 1|Hırvatistan – Çekya:İY/MS 2/1|Portekiz – Danimarka:İY/MS 2/1|Romanya – Polonya:İY/MS 1/2",
   "2️⃣|Fransa – Türkiye:MS 1 & KG Var|Granada – Las Palmas:MS 1",
   "3️⃣|Eibar – Cadiz:En çok korner 2|Tenerife – AD Ceuta:En çok korner 2|Yunanistan – Sırbistan:MS 1 & KG Var",
@@ -298,6 +296,9 @@
   "2️⃣|Barcelona – Atletico Madrid:MS 1 & KG Var|Dundee – Celtic:MS 2 & KG Var",
   "3️⃣|Blackpool – Luton Town:MS 2 & KG Var|Chelsea – Crystal Palace:MS 1 & KG Var|Liverpool – Sunderland:MS 1 & KG Var",
   "4️⃣|Chesterfield – Exeter City:MS 1 & KG Var|Grimsby Town – Colchester:MS 1 & KG Var|Huddersfield – Stevenage:MS 1 & KG Var|Plymouth – Bromley:MS 1 & KG Var",
-  "🎲|Blackpool – Luton Town:İY/MS 1/2|Dundee – Celtic:İY/MS 1/2|Mansfield – Stockport:İY/MS 1/2|Real Sociedad – Real Madrid:İY/MS 1/2"
+  "🎲|Blackpool – Luton Town:İY/MS 1/2|Dundee – Celtic:İY/MS 1/2|Mansfield – Stockport:İY/MS 1/2|Real Sociedad – Real Madrid:İY/MS 1/2",
+  "2️⃣|Bologna – AS Roma:En çok korner 1|E. Cottbus – Osnabruck:En çok korner 1",
+  "4️⃣|Arminia Bielefeld – Dynamo Dresden:MS 1 & KG Var|Telstar – Groningen:MS 2 & KG Var|Tottenham – Fulham:MS 1 & KG Var|Toulouse – Paris Saint Germain:MS 2 & KG Var",
+  "🎲|Bologna – AS Roma:İY/MS 1/2|Telstar – Groningen:İY/MS 1/2|Tottenham – Fulham:İY/MS 2/1|Toulouse – Paris Saint Germain:İY/MS 1/2"
  ]
 }
