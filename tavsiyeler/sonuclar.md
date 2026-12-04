@@ -1,6 +1,6 @@
 # Tavsiye sonuçları
 
-Son güncelleme: 03.12.2026 08:23. Telegram mesajına giren tahminler (ilk gönderildiği andaki olasılık ve İddaa oranıyla; 29.10'dan beri Telegram'da kuponlar ve 💎 gösteriliyor, Tier'lar tam raporda ve aynı ölçütle burada izleniyor). Kâr/zarar: her tahmine tek başına 1 birim (kombine / MBS hesaba katılmaz). **Beklenen** = tahminlerin ortalama olasılığı; gerçek isabet buna yakınsa olasılıklar doğru demektir. Kâr isabetten değil fiyattan gelir: 💎 dışındaki tahminlerin İddaa fiyatı adil fiyatın altındadır, uzun vadede zarar beklenir.
+Son güncelleme: 04.12.2026 04:33. Telegram mesajına giren tahminler (ilk gönderildiği andaki olasılık ve İddaa oranıyla; 29.10'dan beri Telegram'da kuponlar ve 💎 gösteriliyor, Tier'lar tam raporda ve aynı ölçütle burada izleniyor). Kâr/zarar: her tahmine tek başına 1 birim (kombine / MBS hesaba katılmaz). **Beklenen** = tahminlerin ortalama olasılığı; gerçek isabet buna yakınsa olasılıklar doğru demektir. Kâr isabetten değil fiyattan gelir: 💎 dışındaki tahminlerin İddaa fiyatı adil fiyatın altındadır, uzun vadede zarar beklenir.
 
 ## Tüm zamanlar
 
@@ -8,19 +8,19 @@ Son güncelleme: 03.12.2026 08:23. Telegram mesajına giren tahminler (ilk gönd
 
 | seviye | tahmin | sonuçlanan | tutan | isabet | beklenen | kâr/zarar (birim) | ROI |
 |---|---|---|---|---|---|---|---|
-| [🟢 Tier 1](sonuclar/tier1.md) | 1232 | 1172 | 833 | %71 | %73 | -139.56 | %-12 |
-| [🟡 Tier 2](sonuclar/tier2.md) | 2141 | 2077 | 1142 | %55 | %58 | -293.91 | %-14 |
-| [🔴 Tier 3](sonuclar/tier3.md) | 1694 | 1631 | 655 | %40 | %40 | -160.94 | %-10 |
-| [🟣 Tier 4](sonuclar/tier4.md) | 1123 | 1078 | 299 | %28 | %28 | -126.63 | %-12 |
-| [⚡ Tier 5](sonuclar/tier5.md) | 135 | 131 | 21 | %16 | %16 | -16.67 | %-13 |
-| [🔥 Tier 6](sonuclar/tier6.md) | 1524 | 1468 | 167 | %11 | %11 | -248.47 | %-17 |
-| [🚩 Korner (tüm seviyeler)](sonuclar/korner.md) | 2121 | 2053 | 1094 | %53 | %59 | -318.09 | %-15 |
+| [🟢 Tier 1](sonuclar/tier1.md) | 1244 | 1172 | 833 | %71 | %73 | -139.56 | %-12 |
+| [🟡 Tier 2](sonuclar/tier2.md) | 2167 | 2079 | 1144 | %55 | %58 | -292.59 | %-14 |
+| [🔴 Tier 3](sonuclar/tier3.md) | 1721 | 1633 | 656 | %40 | %40 | -160.83 | %-10 |
+| [🟣 Tier 4](sonuclar/tier4.md) | 1136 | 1078 | 299 | %28 | %28 | -126.63 | %-12 |
+| [⚡ Tier 5](sonuclar/tier5.md) | 136 | 131 | 21 | %16 | %16 | -16.67 | %-13 |
+| [🔥 Tier 6](sonuclar/tier6.md) | 1543 | 1469 | 167 | %11 | %11 | -249.47 | %-17 |
+| [🚩 Korner (tüm seviyeler)](sonuclar/korner.md) | 2145 | 2055 | 1096 | %53 | %59 | -316.31 | %-15 |
 | [🎰 Sistem ayakları](sonuclar/sistem.md) | 311 | 294 | 161 | %55 | %66 | -57.18 | %-19 |
 | [🎯 İdeal kupon ayakları](sonuclar/ideal.md) | 50 | 50 | 31 | %62 | %58 | +1.55 | %3 |
-| [2️⃣ 2'li kupon ayakları](sonuclar/kupon2.md) | 96 | 94 | 39 | %41 | %51 | -13.78 | %-15 |
+| [2️⃣ 2'li kupon ayakları](sonuclar/kupon2.md) | 98 | 94 | 39 | %41 | %51 | -13.78 | %-15 |
 | [3️⃣ 3'lü kupon ayakları](sonuclar/kupon3.md) | 153 | 150 | 55 | %37 | %39 | -5.54 | %-4 |
-| [4️⃣ 4'lü kupon ayakları](sonuclar/kupon4.md) | 196 | 193 | 68 | %35 | %37 | -8.43 | %-4 |
-| [🎲 Çılgın kupon ayakları](sonuclar/cilgin.md) | 284 | 212 | 26 | %12 | %12 | +211.04 | %100 |
+| [4️⃣ 4'lü kupon ayakları](sonuclar/kupon4.md) | 200 | 194 | 68 | %35 | %37 | -9.43 | %-5 |
+| [🎲 Çılgın kupon ayakları](sonuclar/cilgin.md) | 288 | 213 | 26 | %12 | %12 | +210.04 | %99 |
 | [💎 💎 Değerli](sonuclar/degerli.md) | 135 | 135 | 49 | %36 | %42 | -19.70 | %-15 |
 
 ## Sistem kuponları
@@ -138,6 +138,7 @@ Değişen tahmin: 557 (551 sonuçlandı: eski 392, yeni 312 tuttu).
 | 30.11 16:57 | 2 | 4,34 | 1/2 | ❌ |
 | 30.11 22:48 | 2 | 4,40 | 0/2 | ❌ |
 | 01.12 08:55 | 2 | 4,78 | 2/2 | ✅ 4,78 |
+| 03.12 11:23 | 2 | 3,90 | 0/2 | ⏳ |
 | **toplam** (46 kupon) | | | | 46 birim → 35,78 |
 
 ## 3'lü kuponlar
@@ -254,6 +255,7 @@ Değişen tahmin: 557 (551 sonuçlandı: eski 392, yeni 312 tuttu).
 | 30.11 16:57 | 4 | 62,19 | 0/4 | ❌ |
 | 30.11 22:48 | 4 | 63,55 | 0/4 | ❌ |
 | 01.12 08:55 | 4 | 77,24 | 1/4 | ❌ |
+| 03.12 11:23 | 4 | 87,48 | 0/4 | ⏳ |
 | **toplam** (46 kupon) | | | | 46 birim → 80,20 |
 
 ## Çılgın kuponlar
@@ -323,6 +325,7 @@ Değişen tahmin: 557 (551 sonuçlandı: eski 392, yeni 312 tuttu).
 | 30.11 16:57 | 6 | 2.173.536,73 | 0/6 | ⏳ |
 | 30.11 22:48 | 5 | 609.459,68 | 0/5 | ⏳ |
 | 01.12 08:55 | 4 | 149.270,12 | 0/4 | ⏳ |
+| 03.12 11:23 | 4 | 221.100,40 | 0/4 | ⏳ |
 | **toplam** (33 kupon) | | | | 33 birim → 0,00 |
 
 ## İdeal kuponlar
@@ -406,3 +409,5 @@ Değişen tahmin: 557 (551 sonuçlandı: eski 392, yeni 312 tuttu).
 | 30.11.2026 | 64 | 64 | 29 | %45 | %43 | +0.42 |
 | 01.12.2026 | 149 | 132 | 39 | %30 | %34 | -32.73 |
 | 02.12.2026 | 82 | 76 | 36 | %47 | %42 | +19.81 |
+| 04.12.2026 | 101 | 0 | 0 | — | — | — |
+| 03.12.2026 | 7 | 7 | 3 | %43 | %32 | -1.57 |

@@ -2,9 +2,89 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**167/1468 tuttu** (isabet %11, beklenen %11) · -248.47 birim · 56 tahmin sonuç bekliyor
+**167/1469 tuttu** (isabet %11, beklenen %11) · -249.47 birim · 74 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 04.12.2026 Cuma
+
+**20:00 · Galatasaray – Rizespor**
+
+- ⏳ 2-1 · @7.60
+
+**20:30 · Arminia Bielefeld – Dynamo Dresden**
+
+- ⏳ 2-1 · @7.31
+
+**20:30 · E. Cottbus – Osnabruck**
+
+- ⏳ 2-1 · @8.47
+
+**22:00 · US Boulogne – Pau**
+
+- ⏳ 1-0 · @5.99
+
+**22:00 · Dijon – Sochaux**
+
+- ⏳ 2-1 · @7.37
+
+**22:00 · Grenoble – Guingamp**
+
+- ⏳ 1-2 · @7.84
+
+**22:00 · Clermont – Metz**
+
+- ⏳ 1-2 · @7.96
+
+**22:00 · Montpellier – Nantes**
+
+- ⏳ 2-1 · @8.67
+
+**22:00 · Annecy FC – Stade Laval**
+
+- ⏳ 2-1 · @7.87
+
+**22:00 · Telstar – Groningen**
+
+- ⏳ 2-1 · @9.55
+
+**22:30 · Livingston – Raith Rovers**
+
+- ⏳ 1-0 · @5.35
+
+**22:30 · AC Pisa – Sampdoria**
+
+- ⏳ 1-0 · @6.36
+
+**22:30 · Bayern Münih – Paderborn**
+
+- ⏳ 3-1 · @8.51
+
+**22:45 · Bologna – AS Roma**
+
+- ⏳ 1-2 · @7.12
+
+**22:45 · Wealdstone – Woking**
+
+- ⏳ 2-1 · @7.08
+
+**23:00 · Alaves – Espanyol**
+
+- ⏳ 1-0 · @5.71
+
+**23:00 · Sheffield United – West Ham**
+
+- ⏳ 1-2 · @7.81
+
+**23:15 · Sporting Lizbon – Maritimo**
+
+- ⏳ 3-1 · @9.33
+
+## 03.12.2026 Perşembe
+
+**23:00 · Tottenham – Fulham**
+
+- ❌ 2-1 · @7.29 · 1-1
 
 ## 02.12.2026 Çarşamba
 

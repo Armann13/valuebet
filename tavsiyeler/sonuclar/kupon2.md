@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**39/94 tuttu** (isabet %41, beklenen %51) · -13.78 birim · 2 tahmin sonuç bekliyor
+**39/94 tuttu** (isabet %41, beklenen %51) · -13.78 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 03.12 11:23 gönderilen kupon · 2 maç, oran 3,90
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 04.12 20:30 E. Cottbus – Osnabruck · En çok korner 1 · @1.72
+- ⏳ 04.12 22:45 Bologna – AS Roma · En çok korner 1 · @2.27
 
 ## 01.12 08:55 gönderilen kupon · 2 maç, oran 4,78
 

@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/212 tuttu** (isabet %12, beklenen %12) · +211.04 birim · 72 tahmin sonuç bekliyor
+**26/213 tuttu** (isabet %12, beklenen %12) · +210.04 birim · 75 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 03.12 11:23 gönderilen kupon · 4 maç, oran 221.100,40
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ❌ 03.12 23:00 Tottenham – Fulham · İY/MS 2/1 · @24.20
+- ⏳ 04.12 22:00 Telstar – Groningen · İY/MS 1/2 · @22.00
+- ⏳ 04.12 22:45 Toulouse – Paris Saint Germain · İY/MS 1/2 · @19.05
+- ⏳ 04.12 22:45 Bologna – AS Roma · İY/MS 1/2 · @21.80
 
 ## 01.12 08:55 gönderilen kupon · 4 maç, oran 149.270,12
 

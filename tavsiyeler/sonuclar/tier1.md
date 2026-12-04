@@ -2,9 +2,56 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**833/1172 tuttu** (isabet %71, beklenen %73) · -139.56 birim · 60 tahmin sonuç bekliyor
+**833/1172 tuttu** (isabet %71, beklenen %73) · -139.56 birim · 72 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 04.12.2026 Cuma
+
+**20:00 · Galatasaray – Rizespor**
+
+- ⏳ MS 1 · @1.22
+
+**22:00 · Clermont – Metz**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**22:00 · Montpellier – Nantes**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**22:00 · US Boulogne – Pau**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**22:00 · Annecy FC – Stade Laval**
+
+- ⏳ ÇŞ 1-X · @1.21
+
+**22:00 · Grenoble – Guingamp**
+
+- ⏳ ÇŞ X-2 · @1.21
+
+**22:30 · Bayern Münih – Paderborn**
+
+- ⏳ MS 1 & 2.5 Üst · @1.21
+- ⏳ Korner 12.5 Alt · @1.25
+
+**22:45 · Toulouse – Paris Saint Germain**
+
+- ⏳ MS 2 · @1.32
+
+**22:45 · Bologna – AS Roma**
+
+- ⏳ Korner 10.5 Alt · @1.30
+
+**23:00 · Sheffield United – West Ham**
+
+- ⏳ ÇŞ X-2 · @1.22
+
+**23:00 · Alaves – Espanyol**
+
+- ⏳ Korner 11.5 Alt · @1.21
 
 ## 02.12.2026 Çarşamba
 

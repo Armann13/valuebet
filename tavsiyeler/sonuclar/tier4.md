@@ -2,9 +2,63 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**299/1078 tuttu** (isabet %28, beklenen %28) · -126.63 birim · 45 tahmin sonuç bekliyor
+**299/1078 tuttu** (isabet %28, beklenen %28) · -126.63 birim · 58 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 04.12.2026 Cuma
+
+**20:30 · Arminia Bielefeld – Dynamo Dresden**
+
+- ⏳ ↳ MS 1 & KG Var · @3.27
+
+**20:30 · E. Cottbus – Osnabruck**
+
+- ⏳ ↳ MS 1 & KG Var · @3.99
+
+**22:00 · Annecy FC – Stade Laval**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.17
+
+**22:00 · Clermont – Metz**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.17
+
+**22:00 · Grenoble – Guingamp**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.19
+
+**22:00 · Dijon – Sochaux**
+
+- ⏳ ↳ MS 1 & KG Var · @3.37
+
+**22:00 · US Boulogne – Pau**
+
+- ⏳ ↳ İY/MS 1/1 · @3.41
+
+**22:00 · Telstar – Groningen**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.73
+
+**22:00 · Montpellier – Nantes**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.95
+
+**22:45 · Bologna – AS Roma**
+
+- ⏳ ↳ MS 2 & KG Var · @3.00
+
+**22:45 · Dumbarton – Stranraer**
+
+- ⏳ ↳ MS 2 & KG Var · @3.25
+
+**22:45 · Wealdstone – Woking**
+
+- ⏳ ↳ MS 1 & KG Var · @3.63
+
+**23:00 · Sheffield United – West Ham**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.19
 
 ## 02.12.2026 Çarşamba
 

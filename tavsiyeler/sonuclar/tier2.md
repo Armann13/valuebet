@@ -2,9 +2,87 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1142/2077 tuttu** (isabet %55, beklenen %58) · -293.91 birim · 64 tahmin sonuç bekliyor
+**1144/2079 tuttu** (isabet %55, beklenen %58) · -292.59 birim · 88 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 04.12.2026 Cuma
+
+**20:00 · Galatasaray – Rizespor**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.51
+- ⏳ Korner 9.5 Alt · @1.93
+
+**20:30 · E. Cottbus – Osnabruck**
+
+- ⏳ 2.5 Üst · @1.46
+- ⏳ En çok korner 1 · @1.72
+
+**20:30 · Arminia Bielefeld – Dynamo Dresden**
+
+- ⏳ MS 1 · @1.70
+- ⏳ En çok korner 1 · @1.40
+
+**22:00 · Telstar – Groningen**
+
+- ⏳ ÇŞ 1-X · @1.50
+- ⏳ Korner 10.5 Alt · @1.55
+
+**22:00 · Dijon – Sochaux**
+
+- ⏳ MS 1 · @1.69
+
+**22:30 · AC Pisa – Sampdoria**
+
+- ⏳ MS 1 · @1.74
+- ⏳ Korner 9.5 Alt · @1.65
+
+**22:30 · Livingston – Raith Rovers**
+
+- ⏳ KG Yok · @1.66
+
+**22:30 · Bayern Münih – Paderborn**
+
+- ⏳ ↳ Korner 11.5 Alt · @1.45
+
+**22:45 · Bologna – AS Roma**
+
+- ⏳ MS 2 · @1.51
+- ⏳ ↳ Korner 9.5 Alt · @1.56
+
+**22:45 · Wealdstone – Woking**
+
+- ⏳ 2.5 Üst · @1.45
+
+**22:45 · Toulouse – Paris Saint Germain**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @1.71
+- ⏳ Korner 9.5 Alt · @1.48
+
+**22:45 · Dumbarton – Stranraer**
+
+- ⏳ MS 2 · @1.72
+
+**23:00 · Alaves – Espanyol**
+
+- ⏳ MS 1 · @1.74
+- ⏳ ↳ Korner 10.5 Alt · @1.40
+
+**23:00 · Sheffield United – West Ham**
+
+- ⏳ Korner 10.5 Üst · @1.68
+
+**23:15 · Sporting Lizbon – Maritimo**
+
+- ⏳ MS 1 & 2.5 Üst · @1.40
+- ⏳ Korner 9.5 Alt · @1.50
+
+## 03.12.2026 Perşembe
+
+**23:00 · Tottenham – Fulham**
+
+- ✅ KG Var · @1.65 · 1-1
+- ✅ Korner 10.5 Alt · @1.67 · korner 5-1
 
 ## 02.12.2026 Çarşamba
 

@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**68/193 tuttu** (isabet %35, beklenen %37) · -8.43 birim · 3 tahmin sonuç bekliyor
+**68/194 tuttu** (isabet %35, beklenen %37) · -9.43 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 03.12 11:23 gönderilen kupon · 4 maç, oran 87,48
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ❌ 03.12 23:00 Tottenham – Fulham · MS 1 & KG Var · @3.48 · 1-1
+- ⏳ 04.12 20:30 Arminia Bielefeld – Dynamo Dresden · MS 1 & KG Var · @3.27
+- ⏳ 04.12 22:00 Telstar – Groningen · MS 2 & KG Var · @3.23
+- ⏳ 04.12 22:45 Toulouse – Paris Saint Germain · MS 2 & KG Var · @2.38
 
 ## 01.12 08:55 gönderilen kupon · 4 maç, oran 77,24
 
