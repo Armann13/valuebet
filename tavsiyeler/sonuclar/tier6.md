@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**167/1470 tuttu** (isabet %11, beklenen %11) · -250.47 birim · 146 tahmin sonuç bekliyor
+**170/1490 tuttu** (isabet %11, beklenen %11) · -247.08 birim · 127 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -296,73 +296,74 @@
 
 **20:00 · Galatasaray – Rizespor**
 
-- ⏳ 2-1 · @7.60
+- ❌ 2-1 · @7.60 · 3-2
 
 **20:30 · Arminia Bielefeld – Dynamo Dresden**
 
-- ⏳ 2-1 · @7.31
+- ❌ 2-1 · @7.31 · 0-0
 
 **20:30 · E. Cottbus – Osnabruck**
 
-- ⏳ 2-1 · @8.47
+- ✅ 2-1 · @8.47 · 2-1
 
 **22:00 · US Boulogne – Pau**
 
-- ⏳ 1-0 · @5.99
+- ❌ 1-0 · @5.99 · 4-3
 
 **22:00 · Dijon – Sochaux**
 
-- ⏳ 2-1 · @7.37
+- ❌ 2-1 · @7.37 · 0-0
 
 **22:00 · Grenoble – Guingamp**
 
-- ⏳ 1-2 · @7.84
-- ⏳ 0-1 · @6.38
+- ✅ 1-2 · @7.84 · 1-2
+- ❌ 0-1 · @6.38 · 1-2
 
 **22:00 · Clermont – Metz**
 
-- ⏳ 1-2 · @7.96
+- ❌ 1-2 · @7.96 · 0-3
 
 **22:00 · Montpellier – Nantes**
 
-- ⏳ 2-1 · @8.67
+- ❌ 2-1 · @8.67 · 1-1
+- ❌ 1-0 · @7.18 · 1-1
 
 **22:00 · Annecy FC – Stade Laval**
 
-- ⏳ 2-1 · @7.87
+- ❌ 2-1 · @7.87 · 3-3
 
 **22:00 · Telstar – Groningen**
 
-- ⏳ 2-1 · @9.55
-- ⏳ 1-2 · @7.87
+- ❌ 2-1 · @9.55 · 1-1
+- ❌ 1-2 · @7.87 · 1-1
 
 **22:30 · Livingston – Raith Rovers**
 
-- ⏳ 1-0 · @5.35
+- ❌ 1-0 · @5.35 · 3-1
 
 **22:30 · AC Pisa – Sampdoria**
 
-- ⏳ 1-0 · @6.36
+- ❌ 1-0 · @6.36 · 2-0
 
 **22:30 · Bayern Münih – Paderborn**
 
-- ⏳ 3-1 · @8.51
+- ❌ 3-1 · @8.51 · 1-0
 
 **22:45 · Bologna – AS Roma**
 
-- ⏳ 1-2 · @7.12
+- ❌ 1-2 · @7.12 · 1-0
 
 **22:45 · Wealdstone – Woking**
 
-- ⏳ 2-1 · @7.08
+- ✅ 2-1 · @7.08 · 2-1
 
 **23:00 · Alaves – Espanyol**
 
-- ⏳ 1-0 · @5.71
+- ❌ 1-0 · @5.71 · 2-2
 
 **23:00 · Sheffield United – West Ham**
 
-- ⏳ 1-2 · @7.81
+- ❌ 1-2 · @7.81 · 1-1
 
 **23:15 · Sporting Lizbon – Maritimo**
 

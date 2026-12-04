@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**21/131 tuttu** (isabet %16, beklenen %16) · -16.67 birim · 8 tahmin sonuç bekliyor
+**21/132 tuttu** (isabet %16, beklenen %16) · -17.67 birim · 7 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -24,7 +24,7 @@
 
 **22:45 · Toulouse – Paris Saint Germain**
 
-- ⏳ 1-2 · @7.26
+- ❌ 1-2 · @7.26 · 0-2
 
 ## 01.12.2026 Salı
 

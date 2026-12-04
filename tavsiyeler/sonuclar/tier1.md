@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**833/1172 tuttu** (isabet %71, beklenen %73) · -139.56 birim · 130 tahmin sonuç bekliyor
+**842/1190 tuttu** (isabet %71, beklenen %73) · -146.52 birim · 118 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -49,6 +49,7 @@
 **17:00 · AC Cesena – Carrarese Calcio 1908**
 
 - ⏳ ÇŞ 1-X · @1.22
+- ⏳ ÇŞ 1-2 · @1.23
 
 **17:30 · B. Leverkusen – Monchengladbach**
 
@@ -127,11 +128,13 @@
 **20:30 · Villarreal – Real Sociedad**
 
 - ⏳ 2.5 Üst · @1.26
+- ⏳ Korner 12.5 Alt · @1.20
 
 **20:30 · FC Andorra – Real Oviedo**
 
 - ⏳ ÇŞ 1-2 · @1.20
 - ⏳ Korner 11.5 Alt · @1.22
+- ⏳ ÇŞ 1-X · @1.21
 
 **20:30 · Eintracht Frankfurt – Werder Bremen**
 
@@ -176,6 +179,10 @@
 
 - ⏳ Korner 10.5 Alt · @1.20
 
+**22:45 · RC Lens – Le Havre**
+
+- ⏳ 2.5 Üst · @1.30
+
 **23:00 · Barcelona – Celta Vigo**
 
 - ⏳ MS 1 & 2.5 Üst · @1.24
@@ -192,55 +199,57 @@
 
 **20:00 · Galatasaray – Rizespor**
 
-- ⏳ MS 1 · @1.22
+- ✅ MS 1 · @1.22 · 3-2
 
 **22:00 · Clermont – Metz**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ✅ ÇŞ 1-2 · @1.20 · 0-3
 
 **22:00 · Montpellier – Nantes**
 
-- ⏳ ÇŞ 1-2 · @1.21
+- ❌ ÇŞ 1-2 · @1.21 · 1-1
 
 **22:00 · US Boulogne – Pau**
 
-- ⏳ ÇŞ 1-2 · @1.21
-- ⏳ ÇŞ 1-X · @1.20
+- ✅ ÇŞ 1-2 · @1.21 · 4-3
+- ✅ ÇŞ 1-X · @1.20 · 4-3
 
 **22:00 · Annecy FC – Stade Laval**
 
-- ⏳ ÇŞ 1-X · @1.21
+- ✅ ÇŞ 1-X · @1.21 · 3-3
+- ❌ ÇŞ 1-2 · @1.20 · 3-3
 
 **22:00 · Grenoble – Guingamp**
 
-- ⏳ ÇŞ X-2 · @1.21
+- ✅ ÇŞ X-2 · @1.21 · 1-2
 
 **22:30 · Bayern Münih – Paderborn**
 
-- ⏳ MS 1 & 2.5 Üst · @1.21
-- ⏳ Korner 12.5 Alt · @1.25
+- ❌ MS 1 & 2.5 Üst · @1.21 · 1-0
+- ✅ Korner 12.5 Alt · @1.25 · korner 7-4
 
 **22:30 · AC Pisa – Sampdoria**
 
-- ⏳ Korner 11.5 Alt · @1.23
+- ❌ Korner 11.5 Alt · @1.23 · korner 13-6
 
 **22:45 · Toulouse – Paris Saint Germain**
 
-- ⏳ MS 2 · @1.32
+- ✅ MS 2 · @1.32 · 0-2
 
 **22:45 · Bologna – AS Roma**
 
-- ⏳ Korner 10.5 Alt · @1.30
+- ❌ Korner 10.5 Alt · @1.30 · korner 3-10
 
 **23:00 · Sheffield United – West Ham**
 
-- ⏳ ÇŞ X-2 · @1.22
-- ⏳ ÇŞ 1-2 · @1.20
+- ✅ ÇŞ X-2 · @1.22 · 1-1
+- ❌ ÇŞ 1-2 · @1.20 · 1-1
+- ❌ Korner 8.5 Üst · @1.23 · korner 1-7
 
 **23:00 · Alaves – Espanyol**
 
-- ⏳ Korner 11.5 Alt · @1.21
-- ⏳ ÇŞ 1-2 · @1.20
+- ❌ Korner 11.5 Alt · @1.21 · korner 9-7
+- ❌ ÇŞ 1-2 · @1.20 · 2-2
 
 ## 02.12.2026 Çarşamba
 

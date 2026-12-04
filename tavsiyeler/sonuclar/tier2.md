@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1145/2080 tuttu** (isabet %55, beklenen %58) · -292.16 birim · 199 tahmin sonuç bekliyor
+**1154/2108 tuttu** (isabet %55, beklenen %58) · -306.41 birim · 174 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -72,6 +72,7 @@
 **16:00 · Real Sociedad B – Leganes**
 
 - ⏳ ↳ Korner 9.5 Alt · @1.68
+- ⏳ 2.5 Üst · @1.59
 
 **17:00 · Mantova 1911 – Ascoli**
 
@@ -347,61 +348,62 @@
 
 **20:00 · Galatasaray – Rizespor**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.51
-- ⏳ Korner 9.5 Alt · @1.93
+- ✅ ↳ MS 1 & 2.5 Üst · @1.51 · 3-2
+- ❌ Korner 9.5 Alt · @1.93 · korner 7-5
 
 **20:30 · E. Cottbus – Osnabruck**
 
-- ⏳ 2.5 Üst · @1.46
-- ⏳ En çok korner 1 · @1.72
+- ✅ 2.5 Üst · @1.46 · 2-1
+- ❌ En çok korner 1 · @1.72 · korner 5-9
 
 **20:30 · Arminia Bielefeld – Dynamo Dresden**
 
-- ⏳ MS 1 · @1.70
-- ⏳ En çok korner 1 · @1.40
+- ❌ MS 1 · @1.70 · 0-0
+- ✅ En çok korner 1 · @1.40 · korner 8-1
 
 **22:00 · Telstar – Groningen**
 
-- ⏳ ÇŞ 1-X · @1.50
-- ⏳ Korner 10.5 Alt · @1.55
-- ⏳ 2.5 Üst · @1.40
+- ✅ ÇŞ 1-X · @1.50 · 1-1
+- ✅ Korner 10.5 Alt · @1.55 · korner 3-5
+- ❌ 2.5 Üst · @1.40 · 1-1
 
 **22:00 · Dijon – Sochaux**
 
-- ⏳ MS 1 · @1.69
+- ❌ MS 1 · @1.69 · 0-0
 
 **22:00 · Grenoble – Guingamp**
 
-- ⏳ 2.5 Alt · @1.61
+- ❌ 2.5 Alt · @1.61 · 1-2
 
 **22:30 · AC Pisa – Sampdoria**
 
-- ⏳ MS 1 · @1.74
-- ⏳ Korner 9.5 Alt · @1.65
-- ⏳ ↳ Korner 10.5 Alt · @1.44
+- ✅ MS 1 · @1.74 · 2-0
+- ❌ Korner 9.5 Alt · @1.65 · korner 13-6
+- ❌ ↳ Korner 10.5 Alt · @1.44 · korner 13-6
 
 **22:30 · Livingston – Raith Rovers**
 
-- ⏳ KG Yok · @1.66
+- ❌ KG Yok · @1.66 · 3-1
+- ✅ MS 1 · @1.69 · 3-1
 
 **22:30 · Bayern Münih – Paderborn**
 
-- ⏳ ↳ Korner 11.5 Alt · @1.45
-- ⏳ KG Var · @1.49
+- ✅ ↳ Korner 11.5 Alt · @1.45 · korner 7-4
+- ❌ KG Var · @1.49 · 1-0
 
 **22:45 · Bologna – AS Roma**
 
-- ⏳ MS 2 · @1.51
-- ⏳ ↳ Korner 9.5 Alt · @1.56
+- ❌ MS 2 · @1.51 · 1-0
+- ❌ ↳ Korner 9.5 Alt · @1.56 · korner 3-10
 
 **22:45 · Wealdstone – Woking**
 
-- ⏳ 2.5 Üst · @1.45
+- ✅ 2.5 Üst · @1.45 · 2-1
 
 **22:45 · Toulouse – Paris Saint Germain**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @1.71
-- ⏳ Korner 9.5 Alt · @1.48
+- ❌ ↳ MS 2 & 2.5 Üst · @1.71 · 0-2
+- ❌ Korner 9.5 Alt · @1.48 · korner 5-8
 
 **22:45 · Dumbarton – Stranraer**
 
@@ -409,13 +411,14 @@
 
 **23:00 · Alaves – Espanyol**
 
-- ⏳ MS 1 · @1.74
-- ⏳ ↳ Korner 10.5 Alt · @1.40
-- ⏳ Korner 9.5 Alt · @1.65
+- ❌ MS 1 · @1.74 · 2-2
+- ❌ ↳ Korner 10.5 Alt · @1.40 · korner 9-7
+- ❌ Korner 9.5 Alt · @1.65 · korner 9-7
 
 **23:00 · Sheffield United – West Ham**
 
-- ⏳ Korner 10.5 Üst · @1.68
+- ❌ Korner 10.5 Üst · @1.68 · korner 1-7
+- ❌ ↳ Korner 9.5 Üst · @1.45 · korner 1-7
 
 **23:15 · Sporting Lizbon – Maritimo**
 

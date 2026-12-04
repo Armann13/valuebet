@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**300/1079 tuttu** (isabet %28, beklenen %28) · -124.93 birim · 118 tahmin sonuç bekliyor
+**304/1092 tuttu** (isabet %28, beklenen %27) · -123.95 birim · 107 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -51,6 +51,7 @@
 **16:00 · Real Sociedad B – Leganes**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @3.05
+- ⏳ ↳ MS 1 & KG Var · @3.97
 
 **16:00 · Dunkerque – Red Star FC**
 
@@ -252,27 +253,27 @@
 
 **20:30 · Arminia Bielefeld – Dynamo Dresden**
 
-- ⏳ ↳ MS 1 & KG Var · @3.27
+- ❌ ↳ MS 1 & KG Var · @3.27 · 0-0
 
 **20:30 · E. Cottbus – Osnabruck**
 
-- ⏳ ↳ MS 1 & KG Var · @3.99
+- ✅ ↳ MS 1 & KG Var · @3.99 · 2-1
 
 **22:00 · Annecy FC – Stade Laval**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.17
+- ❌ ↳ MS 1 & 2.5 Üst · @3.17 · 3-3
 
 **22:00 · Clermont – Metz**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.17
+- ✅ ↳ MS 2 & 2.5 Üst · @3.17 · 0-3
 
 **22:00 · Grenoble – Guingamp**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.19
+- ✅ ↳ MS 2 & 2.5 Üst · @3.19 · 1-2
 
 **22:00 · Dijon – Sochaux**
 
-- ⏳ ↳ MS 1 & KG Var · @3.37
+- ❌ ↳ MS 1 & KG Var · @3.37 · 0-0
 
 **22:00 · US Boulogne – Pau**
 
@@ -280,16 +281,17 @@
 
 **22:00 · Telstar – Groningen**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.73
-- ⏳ ↳ MS 2 & KG Var · @3.34
+- ❌ ↳ MS 1 & 2.5 Üst · @3.73 · 1-1
+- ❌ ↳ MS 2 & KG Var · @3.34 · 1-1
 
 **22:00 · Montpellier – Nantes**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.95
+- ❌ ↳ MS 1 & 2.5 Üst · @3.95 · 1-1
+- ❌ ↳ İY/MS 1/1 · @3.92
 
 **22:45 · Bologna – AS Roma**
 
-- ⏳ ↳ MS 2 & KG Var · @3.00
+- ❌ ↳ MS 2 & KG Var · @3.00 · 1-0
 
 **22:45 · Dumbarton – Stranraer**
 
@@ -297,11 +299,11 @@
 
 **22:45 · Wealdstone – Woking**
 
-- ⏳ ↳ MS 1 & KG Var · @3.63
+- ✅ ↳ MS 1 & KG Var · @3.63 · 2-1
 
 **23:00 · Sheffield United – West Ham**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.19
+- ❌ ↳ MS 2 & 2.5 Üst · @3.19 · 1-1
 
 ## 02.12.2026 Çarşamba
 
