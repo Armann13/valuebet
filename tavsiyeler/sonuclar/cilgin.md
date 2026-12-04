@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/213 tuttu** (isabet %12, beklenen %12) · +210.04 birim · 75 tahmin sonuç bekliyor
+**26/225 tuttu** (isabet %12, beklenen %12) · +198.04 birim · 63 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -17,33 +17,33 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 ## 01.12 08:55 gönderilen kupon · 4 maç, oran 149.270,12
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
-- ⏳ 01.12 22:45 Blackpool – Luton Town · İY/MS 1/2 · @20.05
-- ⏳ 01.12 22:45 Mansfield – Stockport · İY/MS 1/2 · @21.65
-- ⏳ 02.12 21:00 Real Sociedad – Real Madrid · İY/MS 1/2 · @17.50
-- ⏳ 02.12 22:45 Dundee – Celtic · İY/MS 1/2 · @19.65
+- ❌ 01.12 22:45 Blackpool – Luton Town · İY/MS 1/2 · @20.05 · İY 0-2, MS 0-2
+- ❌ 01.12 22:45 Mansfield – Stockport · İY/MS 1/2 · @21.65 · İY 0-0, MS 0-2
+- ❌ 02.12 21:00 Real Sociedad – Real Madrid · İY/MS 1/2 · @17.50 · İY 0-0, MS 0-4
+- ❌ 02.12 22:45 Dundee – Celtic · İY/MS 1/2 · @19.65 · İY 1-1, MS 1-3
 
 ## 30.11 22:48 gönderilen kupon · 5 maç, oran 609.459,68
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/5 maç tuttu
 
 - ❌ 30.11 23:15 Benfica – Famalicao · 2.5 Alt · @2.66 · 4-0
-- ⏳ 01.12 22:45 Blackpool – Luton Town · İY/MS 1/2 · @20.00
-- ⏳ 01.12 22:45 Mansfield – Stockport · İY/MS 1/2 · @21.80
-- ⏳ 01.12 22:45 Huddersfield – Stevenage · İY/MS 2/1 · @23.15
-- ⏳ 01.12 22:45 Chesterfield – Exeter City · İY/MS 2/1 · @22.70
+- ❌ 01.12 22:45 Blackpool – Luton Town · İY/MS 1/2 · @20.00 · İY 0-2, MS 0-2
+- ❌ 01.12 22:45 Mansfield – Stockport · İY/MS 1/2 · @21.80 · İY 0-0, MS 0-2
+- ❌ 01.12 22:45 Huddersfield – Stevenage · İY/MS 2/1 · @23.15 · İY 1-0, MS 1-0
+- ❌ 01.12 22:45 Chesterfield – Exeter City · İY/MS 2/1 · @22.70 · İY 0-0, MS 1-0
 
 ## 30.11 16:57 gönderilen kupon · 6 maç, oran 2.173.536,73
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/6 maç tuttu
 
 - ❌ 30.11 21:00 Beşiktaş – Galatasaray · MS 1 & KG Var · @3.61 · 1-1
 - ❌ 30.11 23:15 Benfica – Famalicao · 2.5 Alt · @2.57 · 4-0
-- ⏳ 01.12 22:45 Blackpool – Luton Town · İY/MS 1/2 · @20.45
-- ⏳ 01.12 22:45 Mansfield – Stockport · İY/MS 1/2 · @21.80
-- ⏳ 01.12 22:45 Huddersfield – Stevenage · İY/MS 2/1 · @23.15
-- ⏳ 01.12 22:45 Chesterfield – Exeter City · İY/MS 2/1 · @22.70
+- ❌ 01.12 22:45 Blackpool – Luton Town · İY/MS 1/2 · @20.45 · İY 0-2, MS 0-2
+- ❌ 01.12 22:45 Mansfield – Stockport · İY/MS 1/2 · @21.80 · İY 0-0, MS 0-2
+- ❌ 01.12 22:45 Huddersfield – Stevenage · İY/MS 2/1 · @23.15 · İY 1-0, MS 1-0
+- ❌ 01.12 22:45 Chesterfield – Exeter City · İY/MS 2/1 · @22.70 · İY 0-0, MS 1-0
 
 ## 29.11 18:55 gönderilen kupon · 4 maç, oran 245.184,87
 

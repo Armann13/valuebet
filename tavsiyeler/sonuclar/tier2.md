@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1144/2079 tuttu** (isabet %55, beklenen %58) · -292.59 birim · 88 tahmin sonuç bekliyor
+**1145/2080 tuttu** (isabet %55, beklenen %58) · -292.16 birim · 87 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -111,7 +111,7 @@
 
 **22:45 · Hearts – Aberdeen**
 
-- ⏳ MS 1 · @1.43
+- ✅ MS 1 · @1.43 · 4-1
 
 **22:45 · Dundee – Celtic**
 

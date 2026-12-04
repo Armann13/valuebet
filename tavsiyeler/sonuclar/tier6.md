@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**167/1469 tuttu** (isabet %11, beklenen %11) · -249.47 birim · 74 tahmin sonuç bekliyor
+**167/1470 tuttu** (isabet %11, beklenen %11) · -250.47 birim · 73 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -122,7 +122,7 @@
 
 **22:45 · Hearts – Aberdeen**
 
-- ⏳ 2-1 · @7.18
+- ❌ 2-1 · @7.18 · 4-1
 
 **22:45 · Kilmarnock – Hibernian**
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**299/1078 tuttu** (isabet %28, beklenen %28) · -126.63 birim · 58 tahmin sonuç bekliyor
+**300/1079 tuttu** (isabet %28, beklenen %28) · -124.93 birim · 57 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -80,7 +80,7 @@
 
 **22:45 · Hearts – Aberdeen**
 
-- ⏳ ↳ MS 1 & KG Var · @2.70
+- ✅ ↳ MS 1 & KG Var · @2.70 · 4-1
 
 **22:45 · St Johnstone – St Mirren**
 

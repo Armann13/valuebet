@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**656/1633 tuttu** (isabet %40, beklenen %40) · -160.83 birim · 88 tahmin sonuç bekliyor
+**658/1635 tuttu** (isabet %40, beklenen %40) · -159.10 birim · 86 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -123,7 +123,7 @@
 
 **22:45 · Hearts – Aberdeen**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.96
+- ✅ ↳ MS 1 & 2.5 Üst · @1.96 · 4-1
 
 **22:45 · Kilmarnock – Hibernian**
 
@@ -179,7 +179,7 @@
 
 **22:45 · Dunfermline – Arbroath**
 
-- ⏳ ↳ İY/MS 1/1 · @1.77
+- ✅ ↳ İY/MS 1/1 · @1.77 · İY 1-0, MS 1-0
 
 **22:45 · Barnet – Rotherham**
 
@@ -208,7 +208,7 @@
 **22:45 · Notts County – Wimbledon**
 
 - ❌ ↳ MS 1 & 2.5 Üst · @2.27 · 1-1
-- ❌ ↳ İY/MS 1/1 · @2.34
+- ❌ ↳ İY/MS 1/1 · @2.34 · İY 1-0, MS 1-1
 
 **22:45 · York City – Shrewsbury**
 
