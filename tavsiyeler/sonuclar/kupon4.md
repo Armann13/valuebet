@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**68/194 tuttu** (isabet %35, beklenen %37) · -9.43 birim · 6 tahmin sonuç bekliyor
+**68/194 tuttu** (isabet %35, beklenen %37) · -9.43 birim · 10 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 04.12 11:51 gönderilen kupon · 4 maç, oran 67,46
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 04.12 22:45 Bologna – AS Roma · En çok korner 1 · @2.26
+- ⏳ 05.12 16:00 Amed Sportif Faaliyetler – Alanyaspor · En çok korner 2 · @3.46
+- ⏳ 05.12 20:30 Villarreal – Real Sociedad · En çok korner 2 · @2.53
+- ⏳ 05.12 22:45 Paris – Le Mans · En çok korner 2 · @3.41
 
 ## 03.12 11:23 gönderilen kupon · 4 maç, oran 87,48
 

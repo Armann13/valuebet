@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**39/94 tuttu** (isabet %41, beklenen %51) · -13.78 birim · 4 tahmin sonuç bekliyor
+**39/94 tuttu** (isabet %41, beklenen %51) · -13.78 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 04.12 11:51 gönderilen kupon · 2 maç, oran 3,18
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 04.12 20:30 E. Cottbus – Osnabruck · En çok korner 1 · @1.72
+- ⏳ 05.12 19:15 Padova – LR Vicenza Virtus · En çok korner 2 · @1.85
 
 ## 03.12 11:23 gönderilen kupon · 2 maç, oran 3,90
 

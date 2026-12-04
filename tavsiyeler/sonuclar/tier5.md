@@ -2,9 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**21/131 tuttu** (isabet %16, beklenen %16) · -16.67 birim · 5 tahmin sonuç bekliyor
+**21/131 tuttu** (isabet %16, beklenen %16) · -16.67 birim · 8 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 05.12.2026 Cumartesi
+
+**15:30 · Middlesbrough – Derby County**
+
+- ⏳ 2-1 · @7.80
+
+**18:00 · G. Morton – Inverness**
+
+- ⏳ 1-2 · @6.27
+
+**21:00 · Santa Clara – Porto**
+
+- ⏳ 0-1 · @5.12
 
 ## 04.12.2026 Cuma
 

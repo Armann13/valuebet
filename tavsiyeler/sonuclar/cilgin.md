@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/225 tuttu** (isabet %12, beklenen %12) · +198.04 birim · 63 tahmin sonuç bekliyor
+**26/225 tuttu** (isabet %12, beklenen %12) · +198.04 birim · 67 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 04.12 11:51 gönderilen kupon · 4 maç, oran 188.348,72
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 04.12 22:45 Toulouse – Paris Saint Germain · İY/MS 1/2 · @18.70
+- ⏳ 05.12 15:30 Middlesbrough – Derby County · İY/MS 2/1 · @21.40
+- ⏳ 05.12 18:00 G. Morton – Inverness · İY/MS 1/2 · @23.30
+- ⏳ 05.12 18:30 Willem II – Feyenoord · İY/MS 1/2 · @20.20
 
 ## 03.12 11:23 gönderilen kupon · 4 maç, oran 221.100,40
 

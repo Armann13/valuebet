@@ -2,9 +2,346 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1145/2080 tuttu** (isabet %55, beklenen %58) · -292.16 birim · 87 tahmin sonuç bekliyor
+**1145/2080 tuttu** (isabet %55, beklenen %58) · -292.16 birim · 199 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 05.12.2026 Cumartesi
+
+**13:30 · Konyaspor – Gaziantep FK**
+
+- ⏳ MS 1 · @1.71
+- ⏳ Korner 8.5 Üst · @1.57
+
+**15:00 · Karlsruhe – Holstein Kiel**
+
+- ⏳ 2.5 Üst · @1.45
+- ⏳ En çok korner 1 · @1.87
+
+**15:00 · Kaiserslautern – Greuther Furth**
+
+- ⏳ MS 1 · @1.73
+- ⏳ ↳ Korner 10.5 Alt · @1.67
+
+**15:00 · Nürnberg – Bochum**
+
+- ⏳ Korner 10.5 Alt · @1.57
+
+**15:30 · Middlesbrough – Derby County**
+
+- ⏳ MS 1 & 2.5 Üst · @1.48
+- ⏳ Korner 11.5 Alt · @1.48
+
+**15:30 · Bolton – Blackburn Rovers**
+
+- ⏳ 2.5 Üst · @1.53
+- ⏳ ↳ Korner 11.5 Alt · @1.41
+
+**15:30 · Gateshead – Hornchurch**
+
+- ⏳ 2.5 Üst · @1.51
+
+**15:30 · Bristol City – Swansea City**
+
+- ⏳ KG Var · @1.55
+- ⏳ En çok korner 1 · @1.65
+
+**15:30 · Watford – Millwall**
+
+- ⏳ 2.5 Üst · @1.64
+- ⏳ ↳ Korner 10.5 Alt · @1.64
+
+**15:30 · Chelsea – Liverpool**
+
+- ⏳ Korner 10.5 Alt · @1.50
+
+**16:00 · Santander – Deportivo La Coruna**
+
+- ⏳ ÇŞ X-2 · @1.43
+- ⏳ En çok korner 1 · @1.65
+
+**16:00 · Dunkerque – Red Star FC**
+
+- ⏳ 2.5 Üst · @1.58
+
+**16:00 · Amed Sportif Faaliyetler – Alanyaspor**
+
+- ⏳ 2.5 Üst · @1.59
+- ⏳ ↳ Korner 9.5 Alt · @1.49
+
+**16:00 · Real Sociedad B – Leganes**
+
+- ⏳ ↳ Korner 9.5 Alt · @1.68
+
+**17:00 · Mantova 1911 – Ascoli**
+
+- ⏳ 2.5 Üst · @1.50
+- ⏳ Korner 9.5 Alt · @1.60
+
+**17:00 · AC Monza – Como 1907**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @1.66
+- ⏳ ↳ Korner 9.5 Alt · @1.48
+
+**17:00 · Modena FC – SS Arezzo**
+
+- ⏳ Korner 9.5 Alt · @1.49
+
+**17:00 · AC Cesena – Carrarese Calcio 1908**
+
+- ⏳ Korner 9.5 Alt · @1.81
+
+**17:30 · Leipzig – Mainz**
+
+- ⏳ MS 1 & 2.5 Üst · @1.64
+- ⏳ Korner 10.5 Alt · @1.58
+
+**17:30 · Freiburg – Hoffenheim**
+
+- ⏳ MS 1 · @1.68
+- ⏳ Korner 9.5 Alt · @1.54
+
+**17:30 · Union Berlin – Hamburg**
+
+- ⏳ 2.5 Üst · @1.63
+- ⏳ En çok korner 1 · @1.62
+
+**17:30 · Augsburg – Köln**
+
+- ⏳ En çok korner 1 · @1.73
+
+**17:30 · B. Leverkusen – Monchengladbach**
+
+- ⏳ Korner 10.5 Alt · @1.52
+
+**18:00 · G. Morton – Inverness**
+
+- ⏳ MS 2 · @1.47
+
+**18:00 · Aston Villa – Crystal Palace**
+
+- ⏳ MS 1 · @1.51
+
+**18:00 · Elgin City – Annan Athletic**
+
+- ⏳ MS 1 · @1.50
+
+**18:00 · Solihull Moors – Eastleigh**
+
+- ⏳ MS 1 · @1.51
+
+**18:00 · Airdrieonian – Peterhead**
+
+- ⏳ MS 1 · @1.51
+
+**18:00 · Cardiff City – Lincoln City**
+
+- ⏳ MS 1 · @1.55
+- ⏳ Korner 9.5 Üst · @1.41
+
+**18:00 · Forfar – Clyde Bank**
+
+- ⏳ MS 2 · @1.52
+
+**18:00 · Kelty Hearts – Spartans Edinburgh FC**
+
+- ⏳ 2.5 Üst · @1.48
+
+**18:00 · Norwich City – Wrexham**
+
+- ⏳ MS 1 · @1.61
+- ⏳ Korner 9.5 Alt · @1.65
+
+**18:00 · Walsall – Crawley Town**
+
+- ⏳ KG Var · @1.44
+
+**18:00 · Southend – Harrogate**
+
+- ⏳ ÇŞ X-2 · @1.42
+
+**18:00 · Wolverhampton – Southampton**
+
+- ⏳ MS 1 · @1.67
+- ⏳ En çok korner 1 · @1.51
+
+**18:00 · Tranmere – Salford City**
+
+- ⏳ 2.5 Üst · @1.56
+
+**18:00 · Aldershot – Forest Green**
+
+- ⏳ MS 2 · @1.65
+
+**18:00 · Charlton – Birmingham**
+
+- ⏳ MS 2 · @1.72
+- ⏳ ↳ Korner 10.5 Alt · @1.42
+
+**18:00 · Bournemouth – Hull City**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.76
+- ⏳ ↳ Korner 9.5 Üst · @1.41
+
+**18:00 · Stenhousemuir – Ayr United**
+
+- ⏳ KG Yok · @1.67
+
+**18:00 · Manchester United – Coventry**
+
+- ⏳ MS 1 & 2.5 Üst · @1.80
+- ⏳ Korner 9.5 Üst · @1.59
+
+**18:00 · Alloa – Cove Rangers**
+
+- ⏳ 2.5 Üst · @1.62
+
+**18:00 · Queen's Park – Arbroath**
+
+- ⏳ KG Yok · @1.71
+
+**18:00 · Hamilton – East Kilbri**
+
+- ⏳ ÇŞ X-2 · @1.50
+
+**18:00 · P. Thistle – Dunfermline**
+
+- ⏳ 2.5 Alt · @1.63
+
+**18:00 · Yeovil Town – Hartlepool**
+
+- ⏳ MS 1 · @1.75
+
+**18:00 · Leeds United – Ipswich Town**
+
+- ⏳ Korner 9.5 Alt · @1.65
+
+**18:00 · Stoke City – Queens Park Rangers**
+
+- ⏳ En çok korner 1 · @1.72
+
+**18:00 · Portsmouth – West Bromwich**
+
+- ⏳ En çok korner 1 · @1.84
+
+**18:15 · Vallecano – Levante**
+
+- ⏳ MS 1 · @1.58
+- ⏳ Korner 9.5 Üst · @1.54
+
+**18:30 · Willem II – Feyenoord**
+
+- ⏳ ↳ Korner 10.5 Alt · @1.65
+
+**18:30 · N. Madeira – Benfica**
+
+- ⏳ ↳ Korner 10.5 Alt · @1.67
+
+**19:00 · Başakşehir – Fenerbahçe**
+
+- ⏳ MS 2 · @1.72
+- ⏳ ↳ Korner 10.5 Alt · @1.41
+
+**19:15 · Padova – LR Vicenza Virtus**
+
+- ⏳ En çok korner 2 · @1.85
+
+**19:15 · Lille – AJ Auxerre**
+
+- ⏳ ↳ Korner 10.5 Alt · @1.41
+
+**20:00 · Frosinone – Inter**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @1.56
+- ⏳ ↳ Korner 10.5 Alt · @1.66
+
+**20:30 · Nottingham Forest – Brighton**
+
+- ⏳ 2.5 Üst · @1.67
+- ⏳ ↳ Korner 9.5 Alt · @1.68
+
+**20:30 · FC Andorra – Real Oviedo**
+
+- ⏳ ↳ Korner 10.5 Alt · @1.42
+
+**20:30 · Eintracht Frankfurt – Werder Bremen**
+
+- ⏳ ↳ Korner 10.5 Alt · @1.48
+
+**20:30 · Villarreal – Real Sociedad**
+
+- ⏳ Korner 10.5 Alt · @1.63
+
+**20:45 · Sparta Rotterdam – NEC Nijmegen**
+
+- ⏳ ↳ Korner 10.5 Alt · @1.66
+
+**21:00 · Santa Clara – Porto**
+
+- ⏳ ↳ Korner 9.5 Alt · @1.46
+
+**21:30 · Juve Stabia – Benevento**
+
+- ⏳ Korner 8.5 Üst · @1.45
+
+**22:00 · AZ Alkmaar – PSV**
+
+- ⏳ Korner 9.5 Üst · @1.63
+
+**22:30 · Hannover 96 – Hertha Berlin**
+
+- ⏳ 2.5 Üst · @1.45
+- ⏳ En çok korner 1 · @1.86
+
+**22:45 · Monaco – Angers**
+
+- ⏳ MS 1 & 2.5 Üst · @1.52
+- ⏳ ↳ Korner 10.5 Alt · @1.42
+
+**22:45 · RC Lens – Le Havre**
+
+- ⏳ MS 1 & 2.5 Üst · @1.58
+- ⏳ Korner 9.5 Alt · @1.82
+
+**22:45 · St Etienne – AS Nancy**
+
+- ⏳ MS 1 · @1.57
+
+**22:45 · Napoli – Lecce**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.68
+- ⏳ Korner 10.5 Alt · @1.44
+
+**22:45 · Strasbourg – Lorient**
+
+- ⏳ KG Var · @1.65
+- ⏳ ↳ Korner 9.5 Alt · @1.40
+
+**22:45 · Paris – Le Mans**
+
+- ⏳ Korner 9.5 Alt · @1.49
+
+**23:00 · Brentford – Manchester City**
+
+- ⏳ MS 2 · @1.80
+- ⏳ Korner 10.5 Alt · @1.48
+
+**23:00 · Barcelona – Celta Vigo**
+
+- ⏳ Korner 10.5 Alt · @1.43
+
+**23:00 · Fortuna Sittard – Zwolle**
+
+- ⏳ Korner 10.5 Alt · @1.53
+
+**23:00 · Tenerife – Club Deportivo Eldense**
+
+- ⏳ Korner 9.5 Alt · @1.51
+
+**23:30 · Braga – FC Arouca**
+
+- ⏳ MS 1 · @1.43
+- ⏳ Korner 9.5 Alt · @1.50
 
 ## 04.12.2026 Cuma
 
@@ -27,15 +364,21 @@
 
 - ⏳ ÇŞ 1-X · @1.50
 - ⏳ Korner 10.5 Alt · @1.55
+- ⏳ 2.5 Üst · @1.40
 
 **22:00 · Dijon – Sochaux**
 
 - ⏳ MS 1 · @1.69
 
+**22:00 · Grenoble – Guingamp**
+
+- ⏳ 2.5 Alt · @1.61
+
 **22:30 · AC Pisa – Sampdoria**
 
 - ⏳ MS 1 · @1.74
 - ⏳ Korner 9.5 Alt · @1.65
+- ⏳ ↳ Korner 10.5 Alt · @1.44
 
 **22:30 · Livingston – Raith Rovers**
 
@@ -44,6 +387,7 @@
 **22:30 · Bayern Münih – Paderborn**
 
 - ⏳ ↳ Korner 11.5 Alt · @1.45
+- ⏳ KG Var · @1.49
 
 **22:45 · Bologna – AS Roma**
 
@@ -67,6 +411,7 @@
 
 - ⏳ MS 1 · @1.74
 - ⏳ ↳ Korner 10.5 Alt · @1.40
+- ⏳ Korner 9.5 Alt · @1.65
 
 **23:00 · Sheffield United – West Ham**
 

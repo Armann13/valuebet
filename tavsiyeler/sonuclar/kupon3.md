@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**55/150 tuttu** (isabet %37, beklenen %39) · -5.54 birim · 3 tahmin sonuç bekliyor
+**55/150 tuttu** (isabet %37, beklenen %39) · -5.54 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 04.12 11:51 gönderilen kupon · 3 maç, oran 24,05
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 05.12 15:30 Middlesbrough – Derby County · MS 1 & KG Var · @2.44
+- ⏳ 05.12 17:00 AC Monza – Como 1907 · En çok korner 1 · @3.09
+- ⏳ 05.12 18:00 Charlton – Birmingham · En çok korner 1 · @3.19
 
 ## 01.12 08:55 gönderilen kupon · 3 maç, oran 17,63
 
