@@ -12639,3 +12639,9 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-05 21:10,2026-12-05,05.12,N1,AZ Alkmaar,PSV Eindhoven,AZ Alkmaar – PSV,N1,🟡 Tier 2 — Orta risk,Korner 9.5 Üst,0.5206386813888803,1.63,-0.15135894933612526,korner,False,,,2026-12-05 22:00,,,,,,kadro
 2026-12-05 21:10,2026-12-05,05.12,N1,AZ Alkmaar,PSV Eindhoven,AZ Alkmaar – PSV,N1,🔴 Tier 3 — Yüksek risk,Korner 10.5 Üst,0.4186536323877404,2.05,-0.14176005360513222,korner,True,,,2026-12-05 22:00,,,,,,kadro
 2026-12-05 21:10,2026-12-05,05.12,N1,AZ Alkmaar,PSV Eindhoven,AZ Alkmaar – PSV,N1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.08361033758783107,9.94,-0.1689132443769592,piyasa,,,,2026-12-05 22:00,,,,,,kadro
+2026-12-05 21:53,2026-12-05,05.12,F1,Strasbourg,Lorient,Strasbourg – Lorient,F1,🟢 Tier 1 — Düşük risk,ÇŞ 1-X,0.7496054389549225,1.21,-0.0929774188645438,piyasa,False,,,2026-12-05 22:45,,,,,,kadro
+2026-12-05 21:53,2026-12-05,05.12,F1,Strasbourg,Lorient,Strasbourg – Lorient,F1,🔴 Tier 3 — Yüksek risk,MS 1,0.4700671777036602,2.01,-0.05516497281564314,piyasa,True,,,2026-12-05 22:45,,,,,,kadro
+2026-12-05 21:53,2026-12-05,05.12,F1,Strasbourg,Lorient,Strasbourg – Lorient,F1,🟣 Tier 4 — Çok yüksek risk,İY/MS 1/1,0.2748217005633237,3.19,-0.12331877520299739,piyasa,True,,,2026-12-05 22:45,,,,,,kadro
+2026-12-05 21:53,2026-12-05,05.12,F1,Strasbourg,Lorient,Strasbourg – Lorient,F1,🟢 Tier 1 — Düşük risk,Korner 10.5 Alt,0.7207807786516631,1.21,-0.12785525783148766,korner,False,,,2026-12-05 22:45,,,,,,kadro
+2026-12-05 21:53,2026-12-05,05.12,F1,Strasbourg,Lorient,Strasbourg – Lorient,F1,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.6256582170111501,1.43,-0.10530874967405535,korner,True,,,2026-12-05 22:45,,,,,,kadro
+2026-12-05 21:53,2026-12-05,05.12,F1,Strasbourg,Lorient,Strasbourg – Lorient,F1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-0,0.10985201635920781,6.53,-0.28266633317437295,piyasa,,,,2026-12-05 22:45,,,,,,kadro
