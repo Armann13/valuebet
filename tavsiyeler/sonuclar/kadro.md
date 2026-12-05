@@ -6,12 +6,74 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 2499 | 2486 | 1268 | -228.65 |
-| sonra | 2043 | 2032 | 1029 | -177.06 |
+| önce | 2548 | 2486 | 1268 | -228.65 |
+| sonra | 2075 | 2032 | 1029 | -177.06 |
 
-Değişen tahmin: 557 (551 sonuçlandı: eski 392, yeni 312 tuttu).
+Değişen tahmin: 574 (551 sonuçlandı: eski 392, yeni 312 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
+
+## 05.12 · Juve Stabia – Benevento
+
+Kadro mesajı: 05.12 20:48
+
+- 🟢 Tier 1: ⏳ ÇŞ 1-2 @1.20, ⏳ ÇŞ X-2 @1.20 → ⏳ ÇŞ X-2 @1.21 (değişti)
+- 🟡 Tier 2: ⏳ Korner 8.5 Üst @1.45 → ⏳ Korner 8.5 Üst @1.45 (aynı)
+- 🔴 Tier 3: ⏳ MS 2 @1.99, ⏳ Korner 9.5 Üst @1.80 → ⏳ MS 2 @2.04, ⏳ Korner 9.5 Üst @1.80 (aynı)
+- 🟣 Tier 4: ⏳ MS 2 & 2.5 Üst @3.27 → ⏳ MS 2 & 2.5 Üst @3.40 (aynı)
+
+## 05.12 · Santa Clara – Porto
+
+Kadro mesajı: 05.12 20:15
+
+- 🟢 Tier 1: ⏳ MS 2 @1.30, ⏳ Korner 10.5 Alt @1.24 → ⏳ Korner 10.5 Alt @1.24 (değişti)
+- 🟡 Tier 2: ⏳ Korner 9.5 Alt @1.46, ⏳ 2.5 Alt @1.61 → ⏳ KG Yok @1.42, ⏳ Korner 9.5 Alt @1.46 (değişti)
+- 🔴 Tier 3: ⏳ İY/MS 2/2 @1.84 → — (kalktı)
+
+## 05.12 · Eintracht Frankfurt – Werder Bremen
+
+Kadro mesajı: 05.12 20:02
+
+- 🟢 Tier 1: ⏳ 2.5 Üst @1.28, ⏳ Korner 11.5 Alt @1.26, ⏳ ÇŞ 1-X @1.22 → ⏳ ÇŞ 1-X @1.21, ⏳ Korner 11.5 Alt @1.26 (değişti)
+- 🟡 Tier 2: ⏳ Korner 10.5 Alt @1.48 → ⏳ Korner 10.5 Alt @1.48 (aynı)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.37, ⏳ MS 1 @1.88 → ⏳ MS 1 @1.84 (değişti)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @2.90 → ⏳ MS 1 & 2.5 Üst @2.39 (değişti)
+
+## 05.12 · FC Andorra – Real Oviedo
+
+Kadro mesajı: 05.12 20:02
+
+- 🟢 Tier 1: ⏳ ÇŞ 1-2 @1.20, ⏳ Korner 11.5 Alt @1.22, ⏳ ÇŞ 1-X @1.21 → ⏳ Korner 11.5 Alt @1.21 (değişti)
+- 🟡 Tier 2: ⏳ Korner 10.5 Alt @1.42, ⏳ 2.5 Alt @1.81 → ⏳ ÇŞ X-2 @1.66, ⏳ Korner 10.5 Alt @1.40 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 @1.97 → ⏳ MS 2 @3.49 (değişti)
+- 🟣 Tier 4: ⏳ MS 1 & 2.5 Üst @3.22 → — (kalktı)
+
+## 05.12 · Nottingham Forest – Brighton
+
+Kadro mesajı: 05.12 20:02
+
+- 🟢 Tier 1: ⏳ Korner 11.5 Alt @1.20, ⏳ ÇŞ 1-2 @1.20 → ⏳ ÇŞ 1-2 @1.21 (değişti)
+- 🟡 Tier 2: ⏳ 2.5 Üst @1.67, ⏳ Korner 9.5 Alt @1.68 → ⏳ Korner 9.5 Alt @1.63 (değişti)
+- 🔴 Tier 3: ⏳ MS 2 @2.10, ⏳ Korner 8.5 Alt @2.11 → ⏳ MS 2 @2.09, ⏳ Korner 8.5 Alt @2.08 (aynı)
+- 🟣 Tier 4: ⏳ MS 2 & 2.5 Üst @3.52 → ⏳ MS 2 & 2.5 Üst @3.58 (aynı)
+
+## 05.12 · Sparta Rotterdam – NEC Nijmegen
+
+Kadro mesajı: 05.12 20:02
+
+- 🟢 Tier 1: ⏳ 2.5 Üst @1.28, ⏳ Korner 12.5 Alt @1.21 → ⏳ Korner 12.5 Alt @1.21 (değişti)
+- 🟡 Tier 2: ⏳ Korner 10.5 Alt @1.66, ⏳ ÇŞ 1-X @1.45 → ⏳ ÇŞ 1-X @1.50, ⏳ Korner 10.5 Alt @1.66 (aynı)
+- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @2.43, ⏳ MS 1 @2.51 → ⏳ MS 1 @2.63 (değişti)
+- 🟣 Tier 4: ⏳ MS 2 & KG Var @2.97, ⏳ MS 1 & 2.5 Üst @3.26 → ⏳ MS 1 & 2.5 Üst @3.34 (değişti)
+
+## 05.12 · Villarreal – Real Sociedad
+
+Kadro mesajı: 05.12 20:02
+
+- 🟢 Tier 1: ⏳ 2.5 Üst @1.26, ⏳ Korner 12.5 Alt @1.20, ⏳ ÇŞ 1-X @1.21 → ⏳ Korner 12.5 Alt @1.21 (değişti)
+- 🟡 Tier 2: ⏳ Korner 10.5 Alt @1.63, ⏳ MS 1 @1.75, ⏳ Korner 11.5 Alt @1.40 → ⏳ MS 1 @1.73, ⏳ Korner 11.5 Alt @1.41 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.03, ⏳ Korner 9.5 Alt @2.05 → ⏳ MS 1 & 2.5 Üst @2.24 (değişti)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @2.57 → ⏳ MS 1 & KG Var @2.79 (aynı)
 
 ## 29.11 · Como 1907 – Juventus
 

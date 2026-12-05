@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**172/1509 tuttu** (isabet %11, beklenen %11) · -249.03 birim · 170 tahmin sonuç bekliyor
+**178/1547 tuttu** (isabet %12, beklenen %11) · -246.96 birim · 135 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -83,6 +83,7 @@
 **17:00 · Lazio – Atalanta**
 
 - ⏳ 1-2 · @10.45
+- ⏳ 2-1 · @7.77
 
 **17:30 · Schalke 04 – B. Dortmund**
 
@@ -259,11 +260,11 @@
 
 **17:30 · Leipzig – Mainz**
 
-- ⏳ 2-1 · @7.79
+- ❌ 2-1 · @7.79 · 1-3
 
 **17:30 · B. Leverkusen – Monchengladbach**
 
-- ⏳ 2-1 · @7.96
+- ❌ 2-1 · @7.96 · 3-1
 
 **17:30 · Augsburg – Köln**
 
@@ -272,19 +273,19 @@
 
 **17:30 · Freiburg – Hoffenheim**
 
-- ⏳ 2-1 · @7.47
+- ❌ 2-1 · @7.47 · 1-1
 
 **17:30 · Union Berlin – Hamburg**
 
-- ⏳ 2-1 · @8.24
+- ❌ 2-1 · @8.24 · 1-2
 
 **18:00 · Walsall – Crawley Town**
 
-- ⏳ 2-1 · @6.28
+- ❌ 2-1 · @6.28 · 0-2
 
 **18:00 · Cardiff City – Lincoln City**
 
-- ⏳ 2-1 · @7.30
+- ❌ 2-1 · @7.30 · 3-2
 
 **18:00 · Manchester United – Coventry**
 
@@ -292,96 +293,96 @@
 
 **18:00 · Aldershot – Forest Green**
 
-- ⏳ 1-2 · @6.70
-- ⏳ 2-1 · @9.24
+- ❌ 1-2 · @6.70 · 2-5
+- ❌ 2-1 · @9.24 · 2-5
 
 **18:00 · Solihull Moors – Eastleigh**
 
-- ⏳ 2-1 · @6.33
+- ✅ 2-1 · @6.33 · 2-1
 
 **18:00 · Portsmouth – West Bromwich**
 
-- ⏳ 0-1 · @6.23
+- ❌ 0-1 · @6.23 · 0-2
 
 **18:00 · P. Thistle – Dunfermline**
 
-- ⏳ 1-0 · @6.02
-- ⏳ 2-1 · @6.78
+- ❌ 1-0 · @6.02 · 1-1
+- ❌ 2-1 · @6.78 · 1-1
 
 **18:00 · Aston Villa – Crystal Palace**
 
-- ⏳ 2-1 · @7.19
+- ❌ 2-1 · @7.19 · 3-3
 
 **18:00 · Wolverhampton – Southampton**
 
-- ⏳ 2-1 · @7.28
+- ❌ 2-1 · @7.28 · 4-1
 
 **18:00 · Charlton – Birmingham**
 
-- ⏳ 1-2 · @7.43
-- ⏳ 0-1 · @6.71
+- ❌ 1-2 · @7.43 · 2-1
+- ❌ 0-1 · @6.71 · 2-1
 
 **18:00 · Yeovil Town – Hartlepool**
 
-- ⏳ 2-1 · @6.67
+- ❌ 2-1 · @6.67 · 0-3
 
 **18:00 · Bournemouth – Hull City**
 
-- ⏳ 2-1 · @7.18
+- ❌ 2-1 · @7.18 · 0-2
 
 **18:00 · Leeds United – Ipswich Town**
 
-- ⏳ 2-1 · @7.09
+- ✅ 2-1 · @7.09 · 2-1
 
 **18:00 · Stenhousemuir – Ayr United**
 
-- ⏳ 1-0 · @6.04
-- ⏳ 1-1 · @4.66
+- ✅ 1-0 · @6.04 · 1-0
+- ❌ 1-1 · @4.66 · 1-0
 
 **18:00 · Norwich City – Wrexham**
 
-- ⏳ 2-1 · @7.22
+- ❌ 2-1 · @7.22 · 1-1
 
 **18:00 · Stoke City – Queens Park Rangers**
 
-- ⏳ 1-0 · @6.58
-- ⏳ 1-1 · @4.83
+- ✅ 1-0 · @6.58 · 1-0
+- ❌ 1-1 · @4.83 · 1-0
 
 **18:00 · Worthing – Boston United**
 
-- ⏳ 2-1 · @6.76
+- ❌ 2-1 · @6.76 · 2-0
 
 **18:00 · Tranmere – Salford City**
 
-- ⏳ 1-2 · @6.89
+- ❌ 1-2 · @6.89 · 2-1
 
 **18:00 · Queen's Park – Arbroath**
 
-- ⏳ 0-1 · @5.93
-- ⏳ 1-1 · @4.50
+- ❌ 0-1 · @5.93 · 1-3
+- ❌ 1-1 · @4.50 · 1-3
 
 **18:00 · Tamworth – Altrincham**
 
-- ⏳ 2-1 · @7.29
-- ⏳ 1-0 · @9.46
+- ❌ 2-1 · @7.29 · 1-1
+- ❌ 1-0 · @9.46 · 1-1
 
 **18:00 · Peterborough – Oxford**
 
-- ⏳ 1-2 · @7.24
-- ⏳ 2-1 · @8.16
+- ❌ 1-2 · @7.24 · 1-1
+- ❌ 2-1 · @8.16 · 1-1
 
 **18:00 · Southend – Harrogate**
 
-- ⏳ 1-2 · @8.27
+- ❌ 1-2 · @8.27 · 1-1
 
 **18:15 · Vallecano – Levante**
 
-- ⏳ 2-1 · @7.21
+- ✅ 2-1 · @7.21 · 2-1
 
 **18:15 · CE Sabadell FC – Eibar**
 
-- ⏳ 0-1 · @6.43
-- ⏳ 0-0 · @6.82
+- ❌ 0-1 · @6.43 · 0-0
+- ✅ 0-0 · @6.82 · 0-0
 
 **18:30 · N. Madeira – Benfica**
 
@@ -389,11 +390,11 @@
 
 **18:30 · Willem II – Feyenoord**
 
-- ⏳ 1-2 · @8.36
+- ❌ 1-2 · @8.36 · 1-0
 
 **19:00 · Başakşehir – Fenerbahçe**
 
-- ⏳ 1-2 · @7.56
+- ❌ 1-2 · @7.56 · 2-2
 
 **19:15 · Lille – AJ Auxerre**
 
@@ -419,6 +420,7 @@
 **20:30 · FC Andorra – Real Oviedo**
 
 - ⏳ 2-1 · @7.84
+- ⏳ 1-1 · @5.70
 
 **20:30 · Nottingham Forest – Brighton**
 
@@ -454,6 +456,7 @@
 **22:45 · St Etienne – AS Nancy**
 
 - ⏳ 1-0 · @5.92
+- ⏳ 2-1 · @7.43
 
 **22:45 · Monaco – Angers**
 

@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**68/200 tuttu** (isabet %34, beklenen %37) · -15.43 birim · 12 tahmin sonuç bekliyor
+**68/200 tuttu** (isabet %34, beklenen %37) · -15.43 birim · 16 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 05.12 19:01 gönderilen kupon · 4 maç, oran 90,54
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 05.12 20:30 FC Andorra – Real Oviedo · MS 2 · @3.49
+- ⏳ 05.12 20:30 Villarreal – Real Sociedad · En çok korner 2 · @2.51
+- ⏳ 05.12 22:45 Paris – Le Mans · En çok korner 2 · @3.40
+- ⏳ 06.12 17:00 AS Avellino 1912 – FC Sudtirol · En çok korner 2 · @3.04
 
 ## 05.12 11:02 gönderilen kupon · 4 maç, oran 74,93
 

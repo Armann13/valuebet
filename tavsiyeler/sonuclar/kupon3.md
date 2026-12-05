@@ -2,25 +2,33 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**55/153 tuttu** (isabet %36, beklenen %39) · -8.54 birim · 6 tahmin sonuç bekliyor
+**57/155 tuttu** (isabet %37, beklenen %39) · -4.30 birim · 7 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
-## 05.12 11:02 gönderilen kupon · 3 maç, oran 21,07
+## 05.12 19:01 gönderilen kupon · 3 maç, oran 15,25
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
+- ⏳ 06.12 16:30 Go Ahead Eagles – Twente · En çok korner 1 · @3.14
+- ⏳ 06.12 17:00 Troyes – Lyon · En çok korner 1 · @2.04
+- ⏳ 06.12 18:15 Athletic Bilbao – Real Madrid · En çok korner 1 · @2.38
+
+## 05.12 11:02 gönderilen kupon · 3 maç, oran 21,07
+
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+
 - ❌ 05.12 17:00 Mantova 1911 – Ascoli · En çok korner 2 · @2.20 · korner 8-4
-- ⏳ 05.12 18:00 Charlton – Birmingham · En çok korner 1 · @3.05
+- ✅ 05.12 18:00 Charlton – Birmingham · En çok korner 1 · @3.05 · korner 6-3
 - ⏳ 06.12 16:30 Go Ahead Eagles – Twente · En çok korner 1 · @3.14
 
 ## 04.12 11:51 gönderilen kupon · 3 maç, oran 24,05
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/3 maç tuttu
 
 - ❌ 05.12 15:30 Middlesbrough – Derby County · MS 1 & KG Var · @2.44 · 1-1
 - ❌ 05.12 17:00 AC Monza – Como 1907 · En çok korner 1 · @3.09 · korner 1-5
-- ⏳ 05.12 18:00 Charlton – Birmingham · En çok korner 1 · @3.19
+- ✅ 05.12 18:00 Charlton – Birmingham · En çok korner 1 · @3.19 · korner 6-3
 
 ## 01.12 08:55 gönderilen kupon · 3 maç, oran 17,63
 

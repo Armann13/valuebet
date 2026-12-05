@@ -2,9 +2,19 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/229 tuttu** (isabet %11, beklenen %12) · +194.04 birim · 69 tahmin sonuç bekliyor
+**26/231 tuttu** (isabet %11, beklenen %12) · +192.04 birim · 72 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 05.12 19:01 gönderilen kupon · 5 maç, oran 565.651,10
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 05.12 20:30 FC Andorra – Real Oviedo · MS 2 · @3.49
+- ⏳ 06.12 14:15 Heerenveen – SC Cambuur · İY/MS 2/1 · @18.15
+- ⏳ 06.12 16:00 Beşiktaş – Samsunspor · İY/MS 2/1 · @20.55
+- ⏳ 06.12 16:30 Go Ahead Eagles – Twente · İY/MS 1/2 · @18.65
+- ⏳ 06.12 22:45 AC Milan – Parma · İY/MS 2/1 · @23.30
 
 ## 05.12 11:02 gönderilen kupon · 6 maç, oran 1.978.350,85
 
@@ -14,7 +24,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 - ⏳ 05.12 18:00 G. Morton – Inverness · İY/MS 1/2 · @23.30
 - ⏳ 05.12 18:00 Ross County – East Fife · KG Var · @2.02
 - ⏳ 05.12 18:30 N. Madeira – Benfica · İY/MS 1/2 · @22.90
-- ⏳ 05.12 19:00 Başakşehir – Fenerbahçe · MS 1 · @4.06
+- ❌ 05.12 19:00 Başakşehir – Fenerbahçe · MS 1 · @4.06 · 2-2
 - ⏳ 06.12 16:00 Beşiktaş – Samsunspor · İY/MS 2/1 · @20.55
 
 ## 04.12 11:51 gönderilen kupon · 4 maç, oran 188.348,72
@@ -24,7 +34,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 - ⏳ 04.12 22:45 Toulouse – Paris Saint Germain · İY/MS 1/2 · @18.70
 - ❌ 05.12 15:30 Middlesbrough – Derby County · İY/MS 2/1 · @21.40
 - ⏳ 05.12 18:00 G. Morton – Inverness · İY/MS 1/2 · @23.30
-- ⏳ 05.12 18:30 Willem II – Feyenoord · İY/MS 1/2 · @20.20
+- ❌ 05.12 18:30 Willem II – Feyenoord · İY/MS 1/2 · @20.20
 
 ## 03.12 11:23 gönderilen kupon · 4 maç, oran 221.100,40
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**21/133 tuttu** (isabet %16, beklenen %16) · -18.67 birim · 9 tahmin sonuç bekliyor
+**22/134 tuttu** (isabet %16, beklenen %16) · -13.40 birim · 8 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -24,7 +24,7 @@
 
 **18:00 · G. Morton – Inverness**
 
-- ⏳ 1-2 · @6.27
+- ✅ 1-2 · @6.27 · 1-2
 
 **21:00 · Santa Clara – Porto**
 
