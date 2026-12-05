@@ -19,7 +19,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ❌ 03.12 23:00 Tottenham – Fulham · İY/MS 2/1 · @24.20
+- ❌ 03.12 23:00 Tottenham – Fulham · İY/MS 2/1 · @24.20 · İY 0-1, MS 1-1
 - ❌ 04.12 22:00 Telstar – Groningen · İY/MS 1/2 · @22.00
 - ⏳ 04.12 22:45 Toulouse – Paris Saint Germain · İY/MS 1/2 · @19.05
 - ❌ 04.12 22:45 Bologna – AS Roma · İY/MS 1/2 · @21.80
