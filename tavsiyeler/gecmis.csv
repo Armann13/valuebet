@@ -12633,3 +12633,9 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-05 20:48,2026-12-05,05.12,I2,Juve Stabia,Benevento,Juve Stabia – Benevento,I2,🟡 Tier 2 — Orta risk,Korner 8.5 Üst,0.5806043354843142,1.45,-0.15812371354774435,korner,False,,,2026-12-05 21:30,,,,,,kadro
 2026-12-05 20:48,2026-12-05,05.12,I2,Juve Stabia,Benevento,Juve Stabia – Benevento,I2,🔴 Tier 3 — Yüksek risk,Korner 9.5 Üst,0.4726145537106681,1.8,-0.14929380332079745,korner,True,,,2026-12-05 21:30,,,,,,kadro
 2026-12-05 20:48,2026-12-05,05.12,I2,Juve Stabia,Benevento,Juve Stabia – Benevento,I2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.11045851615313385,8.01,-0.1152272856133979,piyasa,,,,2026-12-05 21:30,,,,,,kadro
+2026-12-05 21:10,2026-12-05,05.12,N1,AZ Alkmaar,PSV Eindhoven,AZ Alkmaar – PSV,N1,🟡 Tier 2 — Orta risk,ÇŞ 1-X,0.5785621755982391,1.5,-0.13215673660264138,piyasa,False,,,2026-12-05 22:00,,,,,,kadro
+2026-12-05 21:10,2026-12-05,05.12,N1,AZ Alkmaar,PSV Eindhoven,AZ Alkmaar – PSV,N1,🔴 Tier 3 — Yüksek risk,MS 1,0.3341777208516901,2.64,-0.11777081695153802,piyasa,True,,,2026-12-05 22:00,,,,,,kadro
+2026-12-05 21:10,2026-12-05,05.12,N1,AZ Alkmaar,PSV Eindhoven,AZ Alkmaar – PSV,N1,🟣 Tier 4 — Çok yüksek risk,MS 1 & 2.5 Üst,0.2519482008997042,3.34,-0.15849300899498797,piyasa,True,,,2026-12-05 22:00,,,,,,kadro
+2026-12-05 21:10,2026-12-05,05.12,N1,AZ Alkmaar,PSV Eindhoven,AZ Alkmaar – PSV,N1,🟡 Tier 2 — Orta risk,Korner 9.5 Üst,0.5206386813888803,1.63,-0.15135894933612526,korner,False,,,2026-12-05 22:00,,,,,,kadro
+2026-12-05 21:10,2026-12-05,05.12,N1,AZ Alkmaar,PSV Eindhoven,AZ Alkmaar – PSV,N1,🔴 Tier 3 — Yüksek risk,Korner 10.5 Üst,0.4186536323877404,2.05,-0.14176005360513222,korner,True,,,2026-12-05 22:00,,,,,,kadro
+2026-12-05 21:10,2026-12-05,05.12,N1,AZ Alkmaar,PSV Eindhoven,AZ Alkmaar – PSV,N1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.08361033758783107,9.94,-0.1689132443769592,piyasa,,,,2026-12-05 22:00,,,,,,kadro
