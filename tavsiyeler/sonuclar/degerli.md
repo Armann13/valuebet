@@ -2,9 +2,25 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**49/135 tuttu** (isabet %36, beklenen %42) · -19.70 birim
+**49/135 tuttu** (isabet %36, beklenen %42) · -19.70 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 07.12.2026 Pazartesi
+
+**20:30 · Cordoba – Las Palmas**
+
+- ⏳ 2.5 Alt · @2.29
+
+## 05.12.2026 Cumartesi
+
+**18:00 · Ross County – East Fife**
+
+- ⏳ KG Var · @2.02
+
+**19:00 · Başakşehir – Fenerbahçe**
+
+- ⏳ MS 1 · @4.06
 
 ## 30.11.2026 Pazartesi
 

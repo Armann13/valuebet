@@ -2,15 +2,25 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**21/132 tuttu** (isabet %16, beklenen %16) · -17.67 birim · 7 tahmin sonuç bekliyor
+**21/133 tuttu** (isabet %16, beklenen %16) · -18.67 birim · 9 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 06.12.2026 Pazar
+
+**16:00 · PAE PS Kalamata – APO Levadeiakos FC**
+
+- ⏳ 1-1 · @4.45
+
+**17:00 · Asteras Tripolis – AE Kifisia FC**
+
+- ⏳ 1-1 · @4.37
 
 ## 05.12.2026 Cumartesi
 
 **15:30 · Middlesbrough – Derby County**
 
-- ⏳ 2-1 · @7.80
+- ❌ 2-1 · @7.80 · 1-1
 
 **18:00 · G. Morton – Inverness**
 
@@ -19,6 +29,10 @@
 **21:00 · Santa Clara – Porto**
 
 - ⏳ 0-1 · @5.12
+
+**23:00 · Tenerife – Club Deportivo Eldense**
+
+- ⏳ 1-1 · @5.09
 
 ## 04.12.2026 Cuma
 

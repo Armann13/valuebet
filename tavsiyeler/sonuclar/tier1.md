@@ -2,36 +2,141 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**842/1190 tuttu** (isabet %71, beklenen %73) · -146.52 birim · 118 tahmin sonuç bekliyor
+**849/1202 tuttu** (isabet %71, beklenen %73) · -149.94 birim · 142 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 06.12.2026 Pazar
+
+**14:15 · Heerenveen – SC Cambuur**
+
+- ⏳ 2.5 Üst · @1.21
+- ⏳ En çok korner 1 · @1.26
+
+**15:00 · Burnley – Preston**
+
+- ⏳ En çok korner 1 · @1.28
+
+**15:30 · Darmstadt 98 – Braunschweig**
+
+- ⏳ Korner 12.5 Alt · @1.21
+
+**16:00 · Osasuna – Elche**
+
+- ⏳ Korner 10.5 Alt · @1.21
+
+**16:30 · Go Ahead Eagles – Twente**
+
+- ⏳ 2.5 Üst · @1.22
+
+**16:30 · Ajax – Utrecht**
+
+- ⏳ Korner 11.5 Alt · @1.38
+
+**17:00 · Everton – Fulham**
+
+- ⏳ ÇŞ 1-X · @1.25
+
+**17:00 · Lazio – Atalanta**
+
+- ⏳ Korner 11.5 Alt · @1.20
+
+**17:00 · AS Avellino 1912 – FC Sudtirol**
+
+- ⏳ Korner 10.5 Alt · @1.27
+
+**18:15 · Castellon – Almeria**
+
+- ⏳ En çok korner 1 · @1.21
+
+**18:30 · Rio Ave – Casa Pia AC**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**18:30 · CF Estrela – Gil Vicente**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**18:30 · Panathinaikos – Aris**
+
+- ⏳ MS 1 · @1.21
+
+**18:45 · ADO Den Haag – Excelsior**
+
+- ⏳ Korner 11.5 Alt · @1.21
+
+**19:00 · Trabzonspor – Çorum FK**
+
+- ⏳ MS 1 · @1.27
+
+**19:15 · Rennes – Brest**
+
+- ⏳ ÇŞ 1-X · @1.20
+- ⏳ En çok korner 1 · @1.25
+
+**19:30 · Elversberg – Stuttgart**
+
+- ⏳ 2.5 Üst · @1.22
+- ⏳ Korner 12.5 Alt · @1.22
+
+**19:30 · Tottenham – Arsenal**
+
+- ⏳ Korner 11.5 Alt · @1.27
+
+**20:30 · S.Gijon – Granada**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**20:30 · Getafe – Valencia**
+
+- ⏳ ÇŞ 1-X · @1.25
+
+**21:00 · Estoril Praia – Vitoria Guimaraes**
+
+- ⏳ ÇŞ X-2 · @1.20
+
+**21:30 · Virtus Entella – Empoli**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**23:00 · Atletico Madrid – Real Betis**
+
+- ⏳ En çok korner 1 · @1.24
+
+**23:00 · Girona – Real Valladolid**
+
+- ⏳ Korner 10.5 Alt · @1.28
+
+**23:30 · Famalicao – A. de Viseu **
+
+- ⏳ ÇŞ 1-2 · @1.20
 
 ## 05.12.2026 Cumartesi
 
 **15:00 · Nürnberg – Bochum**
 
-- ⏳ ÇŞ 1-X · @1.21
+- ❌ ÇŞ 1-X · @1.21 · 1-3
 
 **15:00 · Kaiserslautern – Greuther Furth**
 
-- ⏳ Korner 12.5 Alt · @1.21
+- ❌ Korner 12.5 Alt · @1.21 · korner 10-6
 
 **15:30 · Chelsea – Liverpool**
 
-- ⏳ ÇŞ X-2 · @1.20
+- ❌ ÇŞ X-2 · @1.20 · 3-0
 
 **15:30 · Bolton – Blackburn Rovers**
 
-- ⏳ Korner 12.5 Alt · @1.22
+- ✅ Korner 12.5 Alt · @1.22 · korner 6-4
 
 **15:30 · Watford – Millwall**
 
-- ⏳ Korner 12.5 Alt · @1.20
+- ✅ Korner 12.5 Alt · @1.20 · korner 5-3
 
 **16:00 · Real Sociedad B – Leganes**
 
-- ⏳ ÇŞ 1-X · @1.22
-- ⏳ Korner 11.5 Alt · @1.20
+- ✅ ÇŞ 1-X · @1.22 · 2-0
+- ✅ Korner 11.5 Alt · @1.20 · korner 5-4
 
 **16:00 · Amed Sportif Faaliyetler – Alanyaspor**
 
@@ -39,25 +144,34 @@
 
 **17:00 · AC Monza – Como 1907**
 
-- ⏳ MS 2 · @1.23
-- ⏳ Korner 10.5 Alt · @1.25
+- ❌ MS 2 · @1.23 · 2-0
+- ✅ Korner 10.5 Alt · @1.25 · korner 1-5
 
 **17:00 · Modena FC – SS Arezzo**
 
-- ⏳ MS 1 · @1.26
+- ✅ MS 1 · @1.26 · 3-0
 
 **17:00 · AC Cesena – Carrarese Calcio 1908**
 
-- ⏳ ÇŞ 1-X · @1.22
-- ⏳ ÇŞ 1-2 · @1.23
+- ❌ ÇŞ 1-X · @1.22 · 0-2
+- ✅ ÇŞ 1-2 · @1.23 · 0-2
 
 **17:30 · B. Leverkusen – Monchengladbach**
 
 - ⏳ MS 1 & 2.5 Üst · @1.39
+- ⏳ MS 1 · @1.20
 
 **17:30 · Augsburg – Köln**
 
 - ⏳ 2.5 Üst · @1.30
+
+**17:30 · Leipzig – Mainz**
+
+- ⏳ 2.5 Üst · @1.22
+
+**17:30 · Union Berlin – Hamburg**
+
+- ⏳ ÇŞ 1-2 · @1.20
 
 **18:00 · Bournemouth – Hull City**
 
@@ -106,6 +220,7 @@
 
 - ⏳ MS 2 & 2.5 Üst · @1.33
 - ⏳ Korner 12.5 Alt · @1.20
+- ⏳ 2.5 Üst · @1.23
 
 **19:00 · Başakşehir – Fenerbahçe**
 
@@ -140,10 +255,12 @@
 
 - ⏳ 2.5 Üst · @1.28
 - ⏳ Korner 11.5 Alt · @1.26
+- ⏳ ÇŞ 1-X · @1.22
 
 **20:30 · Nottingham Forest – Brighton**
 
 - ⏳ Korner 11.5 Alt · @1.20
+- ⏳ ÇŞ 1-2 · @1.20
 
 **20:45 · Sparta Rotterdam – NEC Nijmegen**
 
@@ -178,6 +295,7 @@
 **22:45 · Strasbourg – Lorient**
 
 - ⏳ Korner 10.5 Alt · @1.20
+- ⏳ ÇŞ 1-X · @1.20
 
 **22:45 · RC Lens – Le Havre**
 
@@ -194,6 +312,10 @@
 **23:00 · Fortuna Sittard – Zwolle**
 
 - ⏳ ÇŞ 1-X · @1.22
+
+**23:00 · Brentford – Manchester City**
+
+- ⏳ ÇŞ X-2 · @1.21
 
 ## 04.12.2026 Cuma
 

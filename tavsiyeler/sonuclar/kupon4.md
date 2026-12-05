@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**68/199 tuttu** (isabet %34, beklenen %37) · -14.43 birim · 9 tahmin sonuç bekliyor
+**68/200 tuttu** (isabet %34, beklenen %37) · -15.43 birim · 12 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 05.12 11:02 gönderilen kupon · 4 maç, oran 74,93
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ❌ 05.12 17:00 AC Monza – Como 1907 · En çok korner 1 · @3.05 · korner 1-5
+- ⏳ 05.12 22:45 Paris – Le Mans · En çok korner 2 · @3.41
+- ⏳ 06.12 17:00 AS Avellino 1912 – FC Sudtirol · En çok korner 2 · @3.04
+- ⏳ 06.12 18:15 Athletic Bilbao – Real Madrid · En çok korner 1 · @2.37
 
 ## 04.12 18:02 gönderilen kupon · 4 maç, oran 43,22
 
