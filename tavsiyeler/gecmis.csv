@@ -12627,3 +12627,9 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-05 20:15,2026-12-05,05.12,P1,Santa Clara,Porto,Santa Clara – Porto,P1,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.6074430118143088,1.46,-0.11313320275110916,korner,True,,,2026-12-05 21:00,,,,,,kadro
 2026-12-05 20:15,2026-12-05,05.12,P1,Santa Clara,Porto,Santa Clara – Porto,P1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),0-1,0.16679129986924032,4.49,-0.2511070635871109,piyasa,,,,2026-12-05 21:00,,,,,,kadro
 2026-12-05 20:15,2026-12-05,05.12,P1,Santa Clara,Porto,Santa Clara – Porto,P1,💎 Değeri pozitif olanlar,MS 2 & KG Var,0.26325031300664803,3.87,0.018778711335727838,piyasa,,,,2026-12-05 21:00,,,,,,kadro
+2026-12-05 20:48,2026-12-05,05.12,I2,Juve Stabia,Benevento,Juve Stabia – Benevento,I2,🟢 Tier 1 — Düşük risk,ÇŞ X-2,0.7190774471237866,1.21,-0.12991628898021823,piyasa,False,,,2026-12-05 21:30,,,,,,kadro
+2026-12-05 20:48,2026-12-05,05.12,I2,Juve Stabia,Benevento,Juve Stabia – Benevento,I2,🔴 Tier 3 — Yüksek risk,MS 2,0.4295539696580105,2.04,-0.12370990189765851,piyasa,True,,,2026-12-05 21:30,,,,,,kadro
+2026-12-05 20:48,2026-12-05,05.12,I2,Juve Stabia,Benevento,Juve Stabia – Benevento,I2,🟣 Tier 4 — Çok yüksek risk,MS 2 & 2.5 Üst,0.25248523960905195,3.4,-0.14155018532922337,piyasa,True,,,2026-12-05 21:30,,,,,,kadro
+2026-12-05 20:48,2026-12-05,05.12,I2,Juve Stabia,Benevento,Juve Stabia – Benevento,I2,🟡 Tier 2 — Orta risk,Korner 8.5 Üst,0.5806043354843142,1.45,-0.15812371354774435,korner,False,,,2026-12-05 21:30,,,,,,kadro
+2026-12-05 20:48,2026-12-05,05.12,I2,Juve Stabia,Benevento,Juve Stabia – Benevento,I2,🔴 Tier 3 — Yüksek risk,Korner 9.5 Üst,0.4726145537106681,1.8,-0.14929380332079745,korner,True,,,2026-12-05 21:30,,,,,,kadro
+2026-12-05 20:48,2026-12-05,05.12,I2,Juve Stabia,Benevento,Juve Stabia – Benevento,I2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.11045851615313385,8.01,-0.1152272856133979,piyasa,,,,2026-12-05 21:30,,,,,,kadro
