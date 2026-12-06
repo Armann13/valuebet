@@ -12848,3 +12848,14 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-06 21:55,2026-12-06,06.12,F1,Marseille,Nice,Marsilya – Nice,F1,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.2685889793737105,3.34,-0.10291280889180687,piyasa,True,,,2026-12-06 22:45,,,,,,kadro
 2026-12-06 21:55,2026-12-06,06.12,F1,Marseille,Nice,Marsilya – Nice,F1,🟡 Tier 2 — Orta risk,En çok korner 1,0.6501629386719001,1.44,-0.06376536831246382,korner,False,,,2026-12-06 22:45,,,,,,kadro
 2026-12-06 21:55,2026-12-06,06.12,F1,Marseille,Nice,Marsilya – Nice,F1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.08383844245841895,7.64,-0.3594742996176792,piyasa,,,,2026-12-06 22:45,,,,,,kadro
+2026-12-06 22:07,2026-12-06,06.12,I1,Milan,Parma,AC Milan – Parma,I1,🟡 Tier 2 — Orta risk,2.5 Üst,0.620239530681198,1.47,-0.08824788989863896,piyasa,False,,,2026-12-06 22:45,,,,,,kadro
+2026-12-06 22:07,2026-12-06,06.12,I1,Milan,Parma,AC Milan – Parma,I1,🔴 Tier 3 — Yüksek risk,MS 1 & KG Var,0.35250134566606617,2.84,0.0011038216916279264,piyasa,True,,,2026-12-06 22:45,,,,,,kadro
+2026-12-06 22:07,2026-12-06,06.12,I1,Milan,Parma,AC Milan – Parma,I1,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.5727549508624181,1.57,-0.10077472714600355,korner,False,,,2026-12-06 22:45,,,,,,kadro
+2026-12-06 22:07,2026-12-06,06.12,I1,Milan,Parma,AC Milan – Parma,I1,🔴 Tier 3 — Yüksek risk,Korner 8.5 Alt,0.464686394832018,1.99,-0.07527407428428412,korner,True,,,2026-12-06 22:45,,,,,,kadro
+2026-12-06 22:07,2026-12-06,06.12,I1,Milan,Parma,AC Milan – Parma,I1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.1318059570243496,7.65,0.008315571236274577,piyasa,,,,2026-12-06 22:45,,,,,,kadro
+2026-12-06 22:07,2026-12-06,06.12,I1,Milan,Parma,AC Milan – Parma,I1,💎 Değeri pozitif olanlar,MS 1 & KG Var,0.35250134566606617,2.84,0.0011038216916279264,piyasa,,,,2026-12-06 22:45,,,,,,kadro
+2026-12-06 22:07,2026-12-06,06.12,SP1,Ath Madrid,Betis,Atletico Madrid – Real Betis,SP1,🟡 Tier 2 — Orta risk,2.5 Üst,0.6290051693557546,1.48,-0.06907234935348328,piyasa,False,,,2026-12-06 23:00,,,,,,kadro
+2026-12-06 22:07,2026-12-06,06.12,SP1,Ath Madrid,Betis,Atletico Madrid – Real Betis,SP1,🔴 Tier 3 — Yüksek risk,MS 1 & 2.5 Üst,0.43631481337271205,2.01,-0.12300722512084883,piyasa,True,,,2026-12-06 23:00,,,,,,kadro
+2026-12-06 22:07,2026-12-06,06.12,SP1,Ath Madrid,Betis,Atletico Madrid – Real Betis,SP1,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.3177735266161141,2.84,-0.09752318441023611,piyasa,True,,,2026-12-06 23:00,,,,,,kadro
+2026-12-06 22:07,2026-12-06,06.12,SP1,Ath Madrid,Betis,Atletico Madrid – Real Betis,SP1,🟢 Tier 1 — Düşük risk,En çok korner 1,0.7399477360348811,1.24,-0.08246480731674743,korner,False,,,2026-12-06 23:00,,,,,,kadro
+2026-12-06 22:07,2026-12-06,06.12,SP1,Ath Madrid,Betis,Atletico Madrid – Real Betis,SP1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.11916387242441417,7.08,-0.1563197832351476,piyasa,,,,2026-12-06 23:00,,,,,,kadro
