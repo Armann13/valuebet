@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**320/1169 tuttu** (isabet %27, beklenen %27) · -150.06 birim · 89 tahmin sonuç bekliyor
+**320/1175 tuttu** (isabet %27, beklenen %27) · -156.06 birim · 83 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -84,23 +84,23 @@
 
 **17:30 · Schalke 04 – B. Dortmund**
 
-- ⏳ ↳ MS 2 & KG Var · @2.77
+- ❌ ↳ MS 2 & KG Var · @2.77 · 0-1
 
 **18:15 · Castellon – Almeria**
 
-- ⏳ ↳ MS 1 & KG Var · @3.03
+- ❌ ↳ MS 1 & KG Var · @3.03 · 2-0
 
 **18:30 · Panathinaikos – Aris**
 
-- ⏳ ↳ MS 1 & KG Var · @2.67
+- ❌ ↳ MS 1 & KG Var · @2.67 · 2-0
 
 **18:30 · Rio Ave – Casa Pia AC**
 
-- ⏳ ↳ İY/MS 1/1 · @3.23
+- ❌ ↳ İY/MS 1/1 · @3.23
 
 **18:30 · CF Estrela – Gil Vicente**
 
-- ⏳ ↳ İY/MS 2/2 · @3.72
+- ❌ ↳ İY/MS 2/2 · @3.72
 
 **18:45 · ADO Den Haag – Excelsior**
 
@@ -108,7 +108,7 @@
 
 **19:00 · Ofi Crete – POT Iraklis**
 
-- ⏳ ↳ MS 1 & KG Var · @3.76
+- ❌ ↳ MS 1 & KG Var · @3.76 · 2-0
 
 **19:15 · Rennes – Brest**
 

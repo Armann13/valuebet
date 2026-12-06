@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**708/1789 tuttu** (isabet %40, beklenen %40) · -202.89 birim · 130 tahmin sonuç bekliyor
+**711/1801 tuttu** (isabet %39, beklenen %40) · -208.98 birim · 120 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -125,35 +125,39 @@
 
 **17:30 · Schalke 04 – B. Dortmund**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.04
-- ⏳ ↳ Korner 8.5 Alt · @2.01
+- ❌ ↳ MS 2 & 2.5 Üst · @2.04 · 0-1
+- ✅ ↳ Korner 8.5 Alt · @2.01 · korner 2-4
 
 **18:15 · Castellon – Almeria**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.23
+- ❌ ↳ MS 1 & 2.5 Üst · @2.23 · 2-0
 
 **18:15 · Athletic Bilbao – Real Madrid**
 
-- ⏳ ↳ MS 2 & KG Var · @2.47
-- ⏳ ↳ Korner 9.5 Alt · @1.71
+- ❌ ↳ MS 2 & KG Var · @2.47 · 1-1
+- ❌ ↳ Korner 9.5 Alt · @1.71 · korner 8-4
 
 **18:30 · Panathinaikos – Aris**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.72
+- ❌ ↳ MS 1 & 2.5 Üst · @1.72 · 2-0
 
 **18:30 · Rio Ave – Casa Pia AC**
 
-- ⏳ ↳ MS 1 · @2.03
-- ⏳ ↳ Korner 9.5 Alt · @1.80
+- ❌ ↳ MS 1 · @2.03 · 2-2
+- ✅ ↳ Korner 9.5 Alt · @1.80 · korner 0-4
 
 **18:30 · CF Estrela – Gil Vicente**
 
-- ⏳ ↳ MS 2 · @2.29
+- ❌ ↳ MS 2 · @2.29 · 1-0
 
 **19:00 · Trabzonspor – Çorum FK**
 
-- ⏳ ↳ MS 1 & KG Var · @2.35
-- ⏳ ↳ Korner 8.5 Alt · @2.10
+- ❌ ↳ MS 1 & KG Var · @2.35 · 3-0
+- ✅ ↳ Korner 8.5 Alt · @2.10 · korner 3-3
+
+**19:00 · Ofi Crete – POT Iraklis**
+
+- ❌ ↳ MS 1 & 2.5 Üst · @3.22 · 2-0
 
 **19:15 · Rennes – Brest**
 
@@ -172,6 +176,7 @@
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @2.00
 - ⏳ ↳ Korner 9.5 Alt · @2.05
+- ⏳ ↳ Korner 10.5 Üst · @1.91
 
 **20:30 · S.Gijon – Granada**
 

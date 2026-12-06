@@ -6,12 +6,53 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 2631 | 2617 | 1317 | -277.93 |
-| sonra | 2126 | 2115 | 1052 | -220.02 |
+| önce | 2653 | 2617 | 1317 | -277.93 |
+| sonra | 2145 | 2115 | 1052 | -220.02 |
 
-Değişen tahmin: 599 (592 sonuçlandı: eski 419, yeni 325 tuttu).
+Değişen tahmin: 601 (592 sonuçlandı: eski 419, yeni 325 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
+
+## 06.12 · Virtus Entella – Empoli
+
+Kadro mesajı: 06.12 20:52
+
+- 🟢 Tier 1: ⏳ ÇŞ 1-2 @1.20 → ⏳ ÇŞ 1-2 @1.20 (aynı)
+- 🟡 Tier 2: ⏳ Korner 9.5 Alt @1.63 → ⏳ Korner 9.5 Alt @1.63 (aynı)
+- 🔴 Tier 3: ⏳ MS 1 @1.88, ⏳ Korner 8.5 Alt @2.07 → ⏳ MS 1 @1.88, ⏳ Korner 8.5 Alt @2.07 (aynı)
+- 🟣 Tier 4: ⏳ MS 1 & 2.5 Üst @3.19 → ⏳ MS 1 & 2.5 Üst @3.19 (aynı)
+
+## 06.12 · Estoril Praia – Vitoria Guimaraes
+
+Kadro mesajı: 06.12 20:10
+
+- 🟢 Tier 1: ⏳ ÇŞ X-2 @1.20 → ⏳ ÇŞ X-2 @1.31 (aynı)
+- 🟡 Tier 2: ⏳ Korner 9.5 Alt @1.51 → ⏳ Korner 9.5 Alt @1.54 (aynı)
+- 🔴 Tier 3: ⏳ MS 2 @1.90, ⏳ Korner 8.5 Alt @1.89 → ⏳ MS 2 @2.30, ⏳ Korner 8.5 Alt @1.94 (aynı)
+- 🟣 Tier 4: ⏳ MS 2 & 2.5 Üst @2.82 → ⏳ MS 2 & 2.5 Üst @3.63 (aynı)
+
+## 06.12 · AD Ceuta – Albacete
+
+Kadro mesajı: 06.12 19:58
+
+- 🟡 Tier 2: ⏳ ÇŞ 1-X @1.43, ⏳ En çok korner 1 @1.67, ⏳ 2.5 Üst @1.59 → ⏳ 2.5 Üst @1.59, ⏳ En çok korner 1 @1.87 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 @2.63 → — (kalktı)
+- 🟣 Tier 4: ⏳ MS 1 & 2.5 Üst @4.13, ⏳ MS 2 & 2.5 Üst @3.58 → ⏳ MS 2 & 2.5 Üst @3.41 (değişti)
+
+## 06.12 · Getafe – Valencia
+
+Kadro mesajı: 06.12 19:58
+
+- 🟢 Tier 1: ⏳ ÇŞ 1-X @1.25 → ⏳ ÇŞ 1-X @1.26 (aynı)
+- 🟡 Tier 2: ⏳ Korner 9.5 Alt @1.50 → ⏳ Korner 9.5 Alt @1.46 (aynı)
+- 🔴 Tier 3: ⏳ MS 1 @2.37, ⏳ Korner 8.5 Alt @1.88 → ⏳ MS 1 @2.46, ⏳ Korner 8.5 Alt @1.82 (aynı)
+- 🟣 Tier 4: ⏳ İY/MS 1/1 @4.00 → ⏳ İY/MS 1/1 @4.16 (aynı)
+
+## 06.12 · PAOK – Volos
+
+Kadro mesajı: 06.12 19:58
+
+- 🟡 Tier 2: ⏳ KG Yok @1.54 → ⏳ KG Yok @1.47 (aynı)
 
 ## 05.12 · Braga – FC Arouca
 

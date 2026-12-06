@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1245/2287 tuttu** (isabet %54, beklenen %58) · -340.69 birim · 142 tahmin sonuç bekliyor
+**1255/2302 tuttu** (isabet %55, beklenen %58) · -339.84 birim · 132 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -48,6 +48,7 @@
 
 - ⏳ MS 1 · @1.74
 - ⏳ ↳ Korner 9.5 Alt · @1.51
+- ⏳ 2.5 Alt · @1.58
 
 ## 06.12.2026 Pazar
 
@@ -157,27 +158,27 @@
 
 **17:30 · Schalke 04 – B. Dortmund**
 
-- ⏳ MS 2 · @1.48
-- ⏳ Korner 9.5 Alt · @1.58
-- ⏳ 2.5 Üst · @1.44
+- ✅ MS 2 · @1.48 · 0-1
+- ✅ Korner 9.5 Alt · @1.58 · korner 2-4
+- ❌ 2.5 Üst · @1.44 · 0-1
 
 **18:15 · Athletic Bilbao – Real Madrid**
 
-- ⏳ KG Var · @1.42
-- ⏳ Korner 10.5 Alt · @1.40
+- ✅ KG Var · @1.42 · 1-1
+- ❌ Korner 10.5 Alt · @1.40 · korner 8-4
 
 **18:15 · Castellon – Almeria**
 
-- ⏳ MS 1 · @1.54
-- ⏳ KG Var · @1.60
+- ✅ MS 1 · @1.54 · 2-0
+- ❌ KG Var · @1.60 · 2-0
 
 **18:30 · Rio Ave – Casa Pia AC**
 
-- ⏳ Korner 10.5 Alt · @1.46
+- ✅ Korner 10.5 Alt · @1.46 · korner 0-4
 
 **18:30 · CF Estrela – Gil Vicente**
 
-- ⏳ En çok korner 2 · @1.81
+- ✅ En çok korner 2 · @1.81 · korner 1-7
 
 **18:45 · ADO Den Haag – Excelsior**
 
@@ -187,13 +188,15 @@
 
 **19:00 · Ofi Crete – POT Iraklis**
 
-- ⏳ KG Var · @1.62
+- ❌ KG Var · @1.62 · 2-0
+- ✅ MS 1 · @1.84 · 2-0
 
 **19:00 · Trabzonspor – Çorum FK**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.65
-- ⏳ Korner 9.5 Alt · @1.65
-- ⏳ KG Var · @1.55
+- ✅ ↳ MS 1 & 2.5 Üst · @1.65 · 3-0
+- ✅ Korner 9.5 Alt · @1.65 · korner 3-3
+- ❌ KG Var · @1.55 · 3-0
+- ✅ ↳ Korner 10.5 Alt · @1.42 · korner 3-3
 
 **19:15 · Hellas Verona – US Palermo**
 
@@ -217,6 +220,7 @@
 
 - ⏳ 2.5 Üst · @1.62
 - ⏳ Korner 10.5 Alt · @1.63
+- ⏳ Korner 9.5 Üst · @1.54
 
 **20:30 · AD Ceuta – Albacete**
 
@@ -260,6 +264,7 @@
 
 - ⏳ MS 1 · @1.43
 - ⏳ 2.5 Üst · @1.46
+- ⏳ KG Var · @1.58
 
 **23:00 · Girona – Real Valladolid**
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**49/137 tuttu** (isabet %36, beklenen %42) · -21.70 birim · 5 tahmin sonuç bekliyor
+**49/137 tuttu** (isabet %36, beklenen %42) · -21.70 birim · 7 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -22,6 +22,11 @@
 **20:30 · S.Gijon – Granada**
 
 - ⏳ MS 2 · @3.26
+
+**21:00 · Estoril Praia – Vitoria Guimaraes**
+
+- ⏳ MS 2 · @2.30
+- ⏳ MS 2 & 2.5 Üst · @3.58
 
 ## 05.12.2026 Cumartesi
 

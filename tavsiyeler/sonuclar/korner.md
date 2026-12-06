@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1178/2252 tuttu** (isabet %52, beklenen %59) · -374.06 birim · 138 tahmin sonuç bekliyor
+**1191/2267 tuttu** (isabet %53, beklenen %58) · -365.75 birim · 129 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -152,29 +152,29 @@
 
 **17:30 · Schalke 04 – B. Dortmund**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.58
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.01
+- ✅ 🟡 Korner 9.5 Alt · @1.58 · korner 2-4
+- ✅ 🔴 ↳ Korner 8.5 Alt · @2.01 · korner 2-4
 
 **18:15 · Castellon – Almeria**
 
-- ⏳ 🟢 En çok korner 1 · @1.21
+- ✅ 🟢 En çok korner 1 · @1.21 · korner 5-4
 
 **18:15 · Athletic Bilbao – Real Madrid**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.40
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.71
-- ⏳ 4 En çok korner 1 · @2.37
-- ⏳ 3 En çok korner 1 · @2.38
-- ⏳ 3 En çok korner 1 · @2.31
+- ❌ 🟡 Korner 10.5 Alt · @1.40 · korner 8-4
+- ❌ 🔴 ↳ Korner 9.5 Alt · @1.71 · korner 8-4
+- ✅ 4 En çok korner 1 · @2.37 · korner 8-4
+- ✅ 3 En çok korner 1 · @2.38 · korner 8-4
+- ✅ 3 En çok korner 1 · @2.31 · korner 8-4
 
 **18:30 · Rio Ave – Casa Pia AC**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.46
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.80
+- ✅ 🟡 Korner 10.5 Alt · @1.46 · korner 0-4
+- ✅ 🔴 ↳ Korner 9.5 Alt · @1.80 · korner 0-4
 
 **18:30 · CF Estrela – Gil Vicente**
 
-- ⏳ 🟡 En çok korner 2 · @1.81
+- ✅ 🟡 En çok korner 2 · @1.81 · korner 1-7
 
 **18:45 · ADO Den Haag – Excelsior**
 
@@ -184,8 +184,10 @@
 
 **19:00 · Trabzonspor – Çorum FK**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.65
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.10
+- ✅ 🟡 Korner 9.5 Alt · @1.65 · korner 3-3
+- ✅ 🔴 ↳ Korner 8.5 Alt · @2.10 · korner 3-3
+- ✅ 🟢 Korner 11.5 Alt · @1.21 · korner 3-3
+- ✅ 🟡 ↳ Korner 10.5 Alt · @1.42 · korner 3-3
 
 **19:15 · Rennes – Brest**
 
@@ -209,10 +211,13 @@
 
 - ⏳ 🟡 Korner 10.5 Alt · @1.63
 - ⏳ 🔴 ↳ Korner 9.5 Alt · @2.05
+- ⏳ 🟡 Korner 9.5 Üst · @1.54
+- ⏳ 🔴 ↳ Korner 10.5 Üst · @1.91
 
 **20:30 · AD Ceuta – Albacete**
 
 - ⏳ 🟡 En çok korner 1 · @1.67
+- ⏳ 2 En çok korner 1 · @1.87
 
 **20:30 · Getafe – Valencia**
 
@@ -252,6 +257,7 @@
 - ⏳ 🟢 Korner 10.5 Alt · @1.28
 - ⏳ 🟡 ↳ Korner 9.5 Alt · @1.53
 - ⏳ 4 En çok korner 2 · @2.62
+- ⏳ 3 En çok korner 2 · @2.62
 
 **23:30 · Famalicao – A. de Viseu **
 

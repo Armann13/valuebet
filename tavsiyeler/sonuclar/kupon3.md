@@ -2,25 +2,33 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**61/160 tuttu** (isabet %38, beklenen %39) · +2.16 birim · 5 tahmin sonuç bekliyor
+**63/162 tuttu** (isabet %39, beklenen %39) · +4.85 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
+## 06.12 19:02 gönderilen kupon · 3 maç, oran 17,53
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 06.12 19:30 Elversberg – Stuttgart · MS 2 & 2.5 Üst · @2.39
+- ⏳ 06.12 22:45 AC Milan – Parma · MS 1 & KG Var · @2.80
+- ⏳ 06.12 23:00 Girona – Real Valladolid · En çok korner 2 · @2.62
+
 ## 06.12 10:47 gönderilen kupon · 3 maç, oran 22,05
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 2/3 maç tuttu
 
 - ✅ 06.12 16:30 Go Ahead Eagles – Twente · En çok korner 1 · @3.14 · korner 7-4
 - ❌ 06.12 17:00 AS Avellino 1912 – FC Sudtirol · En çok korner 2 · @3.04 · korner 3-2
-- ⏳ 06.12 18:15 Athletic Bilbao – Real Madrid · En çok korner 1 · @2.31
+- ✅ 06.12 18:15 Athletic Bilbao – Real Madrid · En çok korner 1 · @2.31 · korner 8-4
 
 ## 05.12 19:01 gönderilen kupon · 3 maç, oran 15,25
 
-sonuç bekleniyor (2 maç tuttu, diğerleri ⏳)
+✅ TUTTU! 1 birim → 15,25 birim
 
 - ✅ 06.12 16:30 Go Ahead Eagles – Twente · En çok korner 1 · @3.14 · korner 7-4
 - ✅ 06.12 17:00 Troyes – Lyon · En çok korner 1 · @2.04 · korner 7-1
-- ⏳ 06.12 18:15 Athletic Bilbao – Real Madrid · En çok korner 1 · @2.38
+- ✅ 06.12 18:15 Athletic Bilbao – Real Madrid · En çok korner 1 · @2.38 · korner 8-4
 
 ## 05.12 11:02 gönderilen kupon · 3 maç, oran 21,07
 

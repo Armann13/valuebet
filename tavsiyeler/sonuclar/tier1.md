@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**887/1267 tuttu** (isabet %70, beklenen %73) · -168.24 birim · 90 tahmin sonuç bekliyor
+**893/1274 tuttu** (isabet %70, beklenen %73) · -167.89 birim · 85 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -11,6 +11,7 @@
 **20:30 · Venezia – Sassuolo**
 
 - ⏳ ÇŞ 1-X · @1.21
+- ⏳ ÇŞ 1-2 · @1.20
 
 **22:45 · Fiorentina – Cagliari**
 
@@ -75,20 +76,20 @@
 
 **18:15 · Castellon – Almeria**
 
-- ⏳ En çok korner 1 · @1.21
+- ✅ En çok korner 1 · @1.21 · korner 5-4
 
 **18:30 · Rio Ave – Casa Pia AC**
 
-- ⏳ ÇŞ 1-2 · @1.21
-- ⏳ ÇŞ 1-X · @1.24
+- ❌ ÇŞ 1-2 · @1.21 · 2-2
+- ✅ ÇŞ 1-X · @1.24 · 2-2
 
 **18:30 · CF Estrela – Gil Vicente**
 
-- ⏳ ÇŞ 1-2 · @1.21
+- ✅ ÇŞ 1-2 · @1.21 · 1-0
 
 **18:30 · Panathinaikos – Aris**
 
-- ⏳ MS 1 · @1.21
+- ✅ MS 1 · @1.21 · 2-0
 
 **18:45 · ADO Den Haag – Excelsior**
 
@@ -96,7 +97,8 @@
 
 **19:00 · Trabzonspor – Çorum FK**
 
-- ⏳ MS 1 · @1.27
+- ✅ MS 1 · @1.27 · 3-0
+- ✅ Korner 11.5 Alt · @1.21 · korner 3-3
 
 **19:15 · Rennes – Brest**
 
