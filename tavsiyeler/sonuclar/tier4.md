@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**315/1134 tuttu** (isabet %28, beklenen %27) · -130.57 birim · 115 tahmin sonuç bekliyor
+**318/1154 tuttu** (isabet %28, beklenen %27) · -142.07 birim · 95 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -346,71 +346,71 @@
 
 **19:15 · Padova – LR Vicenza Virtus**
 
-- ⏳ ↳ İY/MS 1/1 · @3.41
+- ❌ ↳ İY/MS 1/1 · @3.41
 
 **19:15 · Lille – AJ Auxerre**
 
-- ⏳ ↳ MS 1 & KG Var · @3.16
+- ❌ ↳ MS 1 & KG Var · @3.16 · 1-1
 
 **20:30 · Villarreal – Real Sociedad**
 
-- ⏳ ↳ MS 1 & KG Var · @2.57
+- ✅ ↳ MS 1 & KG Var · @2.57 · 3-1
 
 **20:30 · Eintracht Frankfurt – Werder Bremen**
 
-- ⏳ ↳ MS 1 & KG Var · @2.90
+- ✅ ↳ MS 1 & KG Var · @2.90 · 2-1
 
 **20:30 · FC Andorra – Real Oviedo**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.22
+- ❌ ↳ MS 1 & 2.5 Üst · @3.22 · 1-0
 
 **20:30 · Nottingham Forest – Brighton**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.52
+- ❌ ↳ MS 2 & 2.5 Üst · @3.52 · 0-0
 
 **20:45 · Sparta Rotterdam – NEC Nijmegen**
 
-- ⏳ ↳ MS 2 & KG Var · @2.97
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.26
+- ❌ ↳ MS 2 & KG Var · @2.97 · 0-3
+- ❌ ↳ MS 1 & 2.5 Üst · @3.26 · 0-3
 
 **21:30 · Juve Stabia – Benevento**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.27
+- ❌ ↳ MS 2 & 2.5 Üst · @3.27 · 2-1
 
 **22:00 · AZ Alkmaar – PSV**
 
-- ⏳ ↳ MS 2 & KG Var · @3.03
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.21
+- ✅ ↳ MS 2 & KG Var · @3.03 · 1-2
+- ❌ ↳ MS 1 & 2.5 Üst · @3.21 · 1-2
 
 **22:30 · Hannover 96 – Hertha Berlin**
 
-- ⏳ ↳ MS 2 & KG Var · @3.62
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.84
+- ❌ ↳ MS 2 & KG Var · @3.62 · 3-3
+- ❌ ↳ MS 1 & 2.5 Üst · @3.84 · 3-3
 
 **22:45 · Paris – Le Mans**
 
-- ⏳ ↳ MS 1 & KG Var · @2.71
+- ❌ ↳ MS 1 & KG Var · @2.71 · 0-0
 
 **22:45 · Strasbourg – Lorient**
 
-- ⏳ ↳ MS 1 & KG Var · @4.09
-- ⏳ ↳ İY/MS 1/1 · @3.11
+- ❌ ↳ MS 1 & KG Var · @4.09 · 0-2
+- ❌ ↳ İY/MS 1/1 · @3.11
 
 **22:45 · St Etienne – AS Nancy**
 
-- ⏳ ↳ MS 1 & KG Var · @3.80
+- ❌ ↳ MS 1 & KG Var · @3.80 · 0-0
 
 **23:00 · Fortuna Sittard – Zwolle**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.86
+- ❌ ↳ MS 1 & 2.5 Üst · @2.86 · 0-0
 
 **23:00 · Brentford – Manchester City**
 
-- ⏳ ↳ MS 2 & KG Var · @3.08
+- ❌ ↳ MS 2 & KG Var · @3.08 · 1-1
 
 **23:00 · Tenerife – Club Deportivo Eldense**
 
-- ⏳ ↳ İY/MS 1/1 · @3.06
+- ❌ ↳ İY/MS 1/1 · @3.06
 
 ## 04.12.2026 Cuma
 

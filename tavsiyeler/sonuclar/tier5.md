@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**22/134 tuttu** (isabet %16, beklenen %16) · -13.40 birim · 8 tahmin sonuç bekliyor
+**23/136 tuttu** (isabet %17, beklenen %16) · -10.31 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -28,11 +28,11 @@
 
 **21:00 · Santa Clara – Porto**
 
-- ⏳ 0-1 · @5.12
+- ❌ 0-1 · @5.12 · 2-2
 
 **23:00 · Tenerife – Club Deportivo Eldense**
 
-- ⏳ 1-1 · @5.09
+- ✅ 1-1 · @5.09 · 1-1
 
 ## 04.12.2026 Cuma
 

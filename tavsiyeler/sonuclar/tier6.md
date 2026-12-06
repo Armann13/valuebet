@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**178/1547 tuttu** (isabet %12, beklenen %11) · -246.96 birim · 135 tahmin sonuç bekliyor
+**181/1576 tuttu** (isabet %11, beklenen %11) · -251.71 birim · 106 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -289,7 +289,7 @@
 
 **18:00 · Manchester United – Coventry**
 
-- ⏳ 2-1 · @7.19
+- ❌ 2-1 · @7.19 · 3-1
 
 **18:00 · Aldershot – Forest Green**
 
@@ -398,12 +398,12 @@
 
 **19:15 · Lille – AJ Auxerre**
 
-- ⏳ 1-0 · @5.65
-- ⏳ 2-1 · @7.28
+- ❌ 1-0 · @5.65 · 1-1
+- ❌ 2-1 · @7.28 · 1-1
 
 **19:15 · Padova – LR Vicenza Virtus**
 
-- ⏳ 1-0 · @6.93
+- ❌ 1-0 · @6.93 · 1-1
 
 **20:00 · Frosinone – Inter**
 
@@ -411,85 +411,85 @@
 
 **20:30 · Eintracht Frankfurt – Werder Bremen**
 
-- ⏳ 2-1 · @8.05
+- ✅ 2-1 · @8.05 · 2-1
 
 **20:30 · Villarreal – Real Sociedad**
 
-- ⏳ 2-1 · @7.65
+- ❌ 2-1 · @7.65 · 3-1
 
 **20:30 · FC Andorra – Real Oviedo**
 
-- ⏳ 2-1 · @7.84
-- ⏳ 1-1 · @5.70
+- ❌ 2-1 · @7.84 · 1-0
+- ❌ 1-1 · @5.70 · 1-0
 
 **20:30 · Nottingham Forest – Brighton**
 
-- ⏳ 1-2 · @8.27
+- ❌ 1-2 · @8.27 · 0-0
 
 **20:45 · Sparta Rotterdam – NEC Nijmegen**
 
-- ⏳ 1-2 · @8.05
-- ⏳ 2-1 · @9.42
+- ❌ 1-2 · @8.05 · 0-3
+- ❌ 2-1 · @9.42 · 0-3
 
 **21:30 · Juve Stabia – Benevento**
 
-- ⏳ 1-2 · @7.89
+- ❌ 1-2 · @7.89 · 2-1
 
 **22:00 · AZ Alkmaar – PSV**
 
-- ⏳ 1-2 · @8.54
-- ⏳ 2-1 · @9.50
+- ✅ 1-2 · @8.54 · 1-2
+- ❌ 2-1 · @9.50 · 1-2
 
 **22:30 · Hannover 96 – Hertha Berlin**
 
-- ⏳ 1-2 · @8.02
-- ⏳ 2-1 · @9.37
+- ❌ 1-2 · @8.02 · 3-3
+- ❌ 2-1 · @9.37 · 3-3
 
 **22:45 · Paris – Le Mans**
 
-- ⏳ 2-1 · @7.08
+- ❌ 2-1 · @7.08 · 0-0
 
 **22:45 · Napoli – Lecce**
 
-- ⏳ 2-1 · @7.29
+- ❌ 2-1 · @7.29 · 0-1
 
 **22:45 · St Etienne – AS Nancy**
 
-- ⏳ 1-0 · @5.92
-- ⏳ 2-1 · @7.43
+- ❌ 1-0 · @5.92 · 0-0
+- ❌ 2-1 · @7.43 · 0-0
 
 **22:45 · Monaco – Angers**
 
-- ⏳ 2-1 · @7.66
+- ✅ 2-1 · @7.66 · 2-1
 
 **22:45 · RC Lens – Le Havre**
 
-- ⏳ 2-1 · @7.38
+- ❌ 2-1 · @7.38 · 0-1
 
 **22:45 · Strasbourg – Lorient**
 
-- ⏳ 2-1 · @7.71
-- ⏳ 1-0 · @6.53
+- ❌ 2-1 · @7.71 · 0-2
+- ❌ 1-0 · @6.53 · 0-2
 
 **23:00 · Tenerife – Club Deportivo Eldense**
 
-- ⏳ 1-0 · @5.28
+- ❌ 1-0 · @5.28 · 1-1
 
 **23:00 · Brentford – Manchester City**
 
-- ⏳ 1-2 · @7.63
+- ❌ 1-2 · @7.63 · 1-1
 
 **23:00 · Barcelona – Celta Vigo**
 
-- ⏳ 2-1 · @8.93
+- ❌ 2-1 · @8.93 · 4-1
 
 **23:00 · Fortuna Sittard – Zwolle**
 
-- ⏳ 2-1 · @7.75
+- ❌ 2-1 · @7.75 · 0-0
 
 **23:30 · Braga – FC Arouca**
 
-- ⏳ 1-0 · @5.53
+- ❌ 1-0 · @5.53 · 3-2
 
 ## 04.12.2026 Cuma
 

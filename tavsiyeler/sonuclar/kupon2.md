@@ -2,30 +2,30 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**39/97 tuttu** (isabet %40, beklenen %51) · -16.78 birim · 7 tahmin sonuç bekliyor
+**43/101 tuttu** (isabet %43, beklenen %51) · -13.44 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 05.12 11:02 gönderilen kupon · 2 maç, oran 3,82
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
-- ⏳ 05.12 19:15 Padova – LR Vicenza Virtus · En çok korner 2 · @1.80
+- ✅ 05.12 19:15 Padova – LR Vicenza Virtus · En çok korner 2 · @1.80 · korner 4-5
 - ⏳ 06.12 17:00 Troyes – Lyon · En çok korner 1 · @2.12
 
 ## 04.12 18:02 gönderilen kupon · 2 maç, oran 3,40
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+✅ TUTTU! 1 birim → 3,40 birim
 
-- ⏳ 05.12 19:15 Padova – LR Vicenza Virtus · En çok korner 2 · @1.85
-- ⏳ 05.12 22:30 Hannover 96 – Hertha Berlin · En çok korner 1 · @1.84
+- ✅ 05.12 19:15 Padova – LR Vicenza Virtus · En çok korner 2 · @1.85 · korner 4-5
+- ✅ 05.12 22:30 Hannover 96 – Hertha Berlin · En çok korner 1 · @1.84 · korner 6-2
 
 ## 04.12 11:51 gönderilen kupon · 2 maç, oran 3,18
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/2 maç tuttu
 
 - ❌ 04.12 20:30 E. Cottbus – Osnabruck · En çok korner 1 · @1.72 · korner 5-9
-- ⏳ 05.12 19:15 Padova – LR Vicenza Virtus · En çok korner 2 · @1.85
+- ✅ 05.12 19:15 Padova – LR Vicenza Virtus · En çok korner 2 · @1.85 · korner 4-5
 
 ## 03.12 11:23 gönderilen kupon · 2 maç, oran 3,90
 

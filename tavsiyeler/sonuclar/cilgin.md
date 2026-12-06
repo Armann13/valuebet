@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/231 tuttu** (isabet %11, beklenen %12) · +192.04 birim · 72 tahmin sonuç bekliyor
+**26/232 tuttu** (isabet %11, beklenen %12) · +191.04 birim · 71 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,7 +10,7 @@
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 05.12 20:30 FC Andorra – Real Oviedo · MS 2 · @3.49
+- ❌ 05.12 20:30 FC Andorra – Real Oviedo · MS 2 · @3.49 · 1-0
 - ⏳ 06.12 14:15 Heerenveen – SC Cambuur · İY/MS 2/1 · @18.15
 - ⏳ 06.12 16:00 Beşiktaş – Samsunspor · İY/MS 2/1 · @20.55
 - ⏳ 06.12 16:30 Go Ahead Eagles – Twente · İY/MS 1/2 · @18.65

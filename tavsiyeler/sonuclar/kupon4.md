@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**68/200 tuttu** (isabet %34, beklenen %37) · -15.43 birim · 16 tahmin sonuç bekliyor
+**68/208 tuttu** (isabet %33, beklenen %37) · -23.43 birim · 8 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,9 +10,9 @@
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 05.12 20:30 FC Andorra – Real Oviedo · MS 2 · @3.49
-- ⏳ 05.12 20:30 Villarreal – Real Sociedad · En çok korner 2 · @2.51
-- ⏳ 05.12 22:45 Paris – Le Mans · En çok korner 2 · @3.40
+- ❌ 05.12 20:30 FC Andorra – Real Oviedo · MS 2 · @3.49 · 1-0
+- ❌ 05.12 20:30 Villarreal – Real Sociedad · En çok korner 2 · @2.51 · korner 8-6
+- ❌ 05.12 22:45 Paris – Le Mans · En çok korner 2 · @3.40 · korner 5-1
 - ⏳ 06.12 17:00 AS Avellino 1912 – FC Sudtirol · En çok korner 2 · @3.04
 
 ## 05.12 11:02 gönderilen kupon · 4 maç, oran 74,93
@@ -20,7 +20,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ❌ 05.12 17:00 AC Monza – Como 1907 · En çok korner 1 · @3.05 · korner 1-5
-- ⏳ 05.12 22:45 Paris – Le Mans · En çok korner 2 · @3.41
+- ❌ 05.12 22:45 Paris – Le Mans · En çok korner 2 · @3.41 · korner 5-1
 - ⏳ 06.12 17:00 AS Avellino 1912 – FC Sudtirol · En çok korner 2 · @3.04
 - ⏳ 06.12 18:15 Athletic Bilbao – Real Madrid · En çok korner 1 · @2.37
 
@@ -30,8 +30,8 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ❌ 04.12 22:45 Bologna – AS Roma · En çok korner 1 · @2.25 · korner 3-10
 - ⏳ 05.12 18:00 Ross County – East Fife · MS 1 & KG Var · @2.29
-- ⏳ 05.12 20:30 Villarreal – Real Sociedad · En çok korner 2 · @2.46
-- ⏳ 05.12 22:45 Paris – Le Mans · En çok korner 2 · @3.41
+- ❌ 05.12 20:30 Villarreal – Real Sociedad · En çok korner 2 · @2.46 · korner 8-6
+- ❌ 05.12 22:45 Paris – Le Mans · En çok korner 2 · @3.41 · korner 5-1
 
 ## 04.12 11:51 gönderilen kupon · 4 maç, oran 67,46
 
@@ -39,8 +39,8 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ❌ 04.12 22:45 Bologna – AS Roma · En çok korner 1 · @2.26 · korner 3-10
 - ⏳ 05.12 16:00 Amed Sportif Faaliyetler – Alanyaspor · En çok korner 2 · @3.46
-- ⏳ 05.12 20:30 Villarreal – Real Sociedad · En çok korner 2 · @2.53
-- ⏳ 05.12 22:45 Paris – Le Mans · En çok korner 2 · @3.41
+- ❌ 05.12 20:30 Villarreal – Real Sociedad · En çok korner 2 · @2.53 · korner 8-6
+- ❌ 05.12 22:45 Paris – Le Mans · En çok korner 2 · @3.41 · korner 5-1
 
 ## 03.12 11:23 gönderilen kupon · 4 maç, oran 87,48
 

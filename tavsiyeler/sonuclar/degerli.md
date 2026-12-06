@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**49/136 tuttu** (isabet %36, beklenen %42) · -20.70 birim · 3 tahmin sonuç bekliyor
+**49/137 tuttu** (isabet %36, beklenen %42) · -21.70 birim · 2 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -24,7 +24,7 @@
 
 **20:30 · FC Andorra – Real Oviedo**
 
-- ⏳ MS 2 · @3.49
+- ❌ MS 2 · @3.49 · 1-0
 
 ## 30.11.2026 Pazartesi
 
