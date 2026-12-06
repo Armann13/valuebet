@@ -12817,3 +12817,15 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-06 19:02,2026-12-06,06.12,I1,Juventus,Udinese,Juventus – Udinese,I1,🎲 Çılgın kupon,İY/MS 2/1,0.03891801329434676,27.0,0.0507863589473625,piyasa,,,,2026-12-06 20:00,,,,,,
 2026-12-06 19:02,2026-12-07,07.12,SP2,Cordoba,Las Palmas,Cordoba – Las Palmas,SP2,🎲 Çılgın kupon,2.5 Alt,0.4486933903574052,2.48,0.11275960808636487,piyasa,,,,2026-12-07 20:30,,,,,,
 2026-12-06 19:02,2026-12-06,06.12,SP2,Sp Gijon,Granada,S.Gijon – Granada,SP2,🎲 Çılgın kupon,MS 2,0.3189003726437627,3.26,0.03961521481866637,piyasa,,,,2026-12-06 20:30,,,,,,
+2026-12-06 19:58,2026-12-06,06.12,SP1,Getafe,Valencia,Getafe – Valencia,SP1,🟢 Tier 1 — Düşük risk,ÇŞ 1-X,0.7059463126962352,1.26,-0.11050764600274365,piyasa,False,,,2026-12-06 20:30,,,,,,kadro
+2026-12-06 19:58,2026-12-06,06.12,G1,PAOK,Volos NFC,PAOK – Volos,G1,🟡 Tier 2 — Orta risk,KG Yok,0.551033373804964,1.47,-0.189980940506703,piyasa,False,,,2026-12-06 20:30,,,,,,kadro
+2026-12-06 19:58,2026-12-06,06.12,SP2,Ceuta,Albacete,AD Ceuta – Albacete,SP2,🟡 Tier 2 — Orta risk,2.5 Üst,0.5401284078811924,1.59,-0.14119583146890402,piyasa,False,,,2026-12-06 20:30,,,,,,kadro
+2026-12-06 19:58,2026-12-06,06.12,SP1,Getafe,Valencia,Getafe – Valencia,SP1,🔴 Tier 3 — Yüksek risk,MS 1,0.3771355097612157,2.46,-0.07224664598740949,piyasa,True,,,2026-12-06 20:30,,,,,,kadro
+2026-12-06 19:58,2026-12-06,06.12,SP2,Ceuta,Albacete,AD Ceuta – Albacete,SP2,🟣 Tier 4 — Çok yüksek risk,MS 2 & 2.5 Üst,0.24429952400617883,3.41,-0.16693862313893015,piyasa,True,,,2026-12-06 20:30,,,,,,kadro
+2026-12-06 19:58,2026-12-06,06.12,SP1,Getafe,Valencia,Getafe – Valencia,SP1,🟣 Tier 4 — Çok yüksek risk,İY/MS 1/1,0.20851663535200646,4.16,-0.1325707969356531,piyasa,True,,,2026-12-06 20:30,,,,,,kadro
+2026-12-06 19:58,2026-12-06,06.12,SP2,Ceuta,Albacete,AD Ceuta – Albacete,SP2,🟡 Tier 2 — Orta risk,En çok korner 1,0.6377513850024072,1.87,0.1925950899545017,korner,False,,,2026-12-06 20:30,,,,,,kadro
+2026-12-06 19:58,2026-12-06,06.12,SP1,Getafe,Valencia,Getafe – Valencia,SP1,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.6022553502784612,1.46,-0.12070718859344665,korner,False,,,2026-12-06 20:30,,,,,,kadro
+2026-12-06 19:58,2026-12-06,06.12,SP1,Getafe,Valencia,Getafe – Valencia,SP1,🔴 Tier 3 — Yüksek risk,Korner 8.5 Alt,0.49317329964095746,1.82,-0.10242459465345743,korner,True,,,2026-12-06 20:30,,,,,,kadro
+2026-12-06 19:58,2026-12-06,06.12,SP1,Getafe,Valencia,Getafe – Valencia,SP1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-0,0.1344257389303086,5.32,-0.2848550688907582,piyasa,,,,2026-12-06 20:30,,,,,,kadro
+2026-12-06 19:58,2026-12-06,06.12,G1,PAOK,Volos NFC,PAOK – Volos,G1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-0,0.13170284310079441,4.77,-0.37177743840921074,piyasa,,,,2026-12-06 20:30,,,,,,kadro
+2026-12-06 19:58,2026-12-06,06.12,SP2,Ceuta,Albacete,AD Ceuta – Albacete,SP2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.08563522107482066,8.24,-0.29436577834347777,piyasa,,,,2026-12-06 20:30,,,,,,kadro
