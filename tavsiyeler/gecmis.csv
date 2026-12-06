@@ -12837,3 +12837,9 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-06 20:10,2026-12-06,06.12,P1,Estoril,Guimaraes,Estoril Praia – Vitoria Guimaraes,P1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.11036420657331784,8.42,-0.07073338065266377,piyasa,,,,2026-12-06 21:00,,,,,,kadro
 2026-12-06 20:10,2026-12-06,06.12,P1,Estoril,Guimaraes,Estoril Praia – Vitoria Guimaraes,P1,💎 Değeri pozitif olanlar,MS 2,0.46509707840288594,2.3,0.06972328032663766,piyasa,,,,2026-12-06 21:00,,,,,,kadro
 2026-12-06 20:10,2026-12-06,06.12,P1,Estoril,Guimaraes,Estoril Praia – Vitoria Guimaraes,P1,💎 Değeri pozitif olanlar,MS 2 & 2.5 Üst,0.2943266952832165,3.63,0.06840590387807577,piyasa,,,,2026-12-06 21:00,,,,,,kadro
+2026-12-06 20:52,2026-12-06,06.12,I2,Virtus Entella,Empoli,Virtus Entella – Empoli,I2,🟢 Tier 1 — Düşük risk,ÇŞ 1-2,0.7176117267100075,1.2,-0.13886592794799102,piyasa,False,,,2026-12-06 21:30,,,,,,kadro
+2026-12-06 20:52,2026-12-06,06.12,I2,Virtus Entella,Empoli,Virtus Entella – Empoli,I2,🔴 Tier 3 — Yüksek risk,MS 1,0.4557007491945868,1.88,-0.14328259151417688,piyasa,True,,,2026-12-06 21:30,,,,,,kadro
+2026-12-06 20:52,2026-12-06,06.12,I2,Virtus Entella,Empoli,Virtus Entella – Empoli,I2,🟣 Tier 4 — Çok yüksek risk,MS 1 & 2.5 Üst,0.2590170618394377,3.19,-0.17373557273219387,piyasa,True,,,2026-12-06 21:30,,,,,,kadro
+2026-12-06 20:52,2026-12-06,06.12,I2,Virtus Entella,Empoli,Virtus Entella – Empoli,I2,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.5308010871792324,1.63,-0.13479422789785134,korner,False,,,2026-12-06 21:30,,,,,,kadro
+2026-12-06 20:52,2026-12-06,06.12,I2,Virtus Entella,Empoli,Virtus Entella – Empoli,I2,🔴 Tier 3 — Yüksek risk,Korner 8.5 Alt,0.4227625970870026,2.07,-0.12488142402990465,korner,True,,,2026-12-06 21:30,,,,,,kadro
+2026-12-06 20:52,2026-12-06,06.12,I2,Virtus Entella,Empoli,Virtus Entella – Empoli,I2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.10573034022342366,7.77,-0.1784752564639982,piyasa,,,,2026-12-06 21:30,,,,,,kadro
