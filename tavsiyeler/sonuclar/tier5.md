@@ -2,19 +2,29 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**23/136 tuttu** (isabet %17, beklenen %16) · -10.31 birim · 6 tahmin sonuç bekliyor
+**23/138 tuttu** (isabet %17, beklenen %16) · -12.31 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 07.12.2026 Pazartesi
+
+**18:15 · CF Burgos – Cadiz**
+
+- ⏳ 1-0 · @5.72
+
+**23:15 · Alverca FC – Moreirense**
+
+- ⏳ 1-0 · @5.89
 
 ## 06.12.2026 Pazar
 
 **16:00 · PAE PS Kalamata – APO Levadeiakos FC**
 
-- ⏳ 1-1 · @4.45
+- ❌ 1-1 · @4.45 · 3-1
 
 **17:00 · Asteras Tripolis – AE Kifisia FC**
 
-- ⏳ 1-1 · @4.37
+- ❌ 1-1 · @4.37 · 1-4
 
 ## 05.12.2026 Cumartesi
 

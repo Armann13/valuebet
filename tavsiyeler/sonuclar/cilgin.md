@@ -2,9 +2,20 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/232 tuttu** (isabet %11, beklenen %12) · +191.04 birim · 71 tahmin sonuç bekliyor
+**26/234 tuttu** (isabet %11, beklenen %12) · +189.04 birim · 75 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 06.12 10:47 gönderilen kupon · 6 maç, oran 1.228.571,17
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 06.12 14:15 Heerenveen – SC Cambuur · İY/MS 2/1 · @18.15
+- ⏳ 06.12 16:00 Beşiktaş – Samsunspor · İY/MS 2/1 · @20.35
+- ❌ 06.12 16:30 Go Ahead Eagles – Twente · İY/MS 1/2 · @18.80
+- ⏳ 06.12 20:30 S.Gijon – Granada · MS 2 · @3.26
+- ⏳ 06.12 22:45 AC Milan – Parma · İY/MS 2/1 · @22.90
+- ⏳ 07.12 20:30 Cordoba – Las Palmas · 2.5 Alt · @2.37
 
 ## 05.12 19:01 gönderilen kupon · 5 maç, oran 565.651,10
 
@@ -13,7 +24,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 - ❌ 05.12 20:30 FC Andorra – Real Oviedo · MS 2 · @3.49 · 1-0
 - ⏳ 06.12 14:15 Heerenveen – SC Cambuur · İY/MS 2/1 · @18.15
 - ⏳ 06.12 16:00 Beşiktaş – Samsunspor · İY/MS 2/1 · @20.55
-- ⏳ 06.12 16:30 Go Ahead Eagles – Twente · İY/MS 1/2 · @18.65
+- ❌ 06.12 16:30 Go Ahead Eagles – Twente · İY/MS 1/2 · @18.65
 - ⏳ 06.12 22:45 AC Milan – Parma · İY/MS 2/1 · @23.30
 
 ## 05.12 11:02 gönderilen kupon · 6 maç, oran 1.978.350,85

@@ -2,9 +2,39 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**181/1576 tuttu** (isabet %11, beklenen %11) · -251.71 birim · 106 tahmin sonuç bekliyor
+**185/1597 tuttu** (isabet %12, beklenen %11) · -244.15 birim · 98 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 07.12.2026 Pazartesi
+
+**20:00 · Paneitolikos – Atromitos**
+
+- ⏳ 1-1 · @4.61
+
+**20:00 · Kasımpaşa – Göztepe**
+
+- ⏳ 2-1 · @8.45
+
+**20:30 · Cordoba – Las Palmas**
+
+- ⏳ 2-1 · @7.44
+
+**20:30 · Venezia – Sassuolo**
+
+- ⏳ 2-1 · @7.86
+
+**22:45 · Fiorentina – Cagliari**
+
+- ⏳ 2-1 · @7.16
+
+**22:45 · Rodez AF – Reims**
+
+- ⏳ 1-2 · @8.15
+
+**23:00 · Sevilla – Malaga CF**
+
+- ⏳ 2-1 · @7.25
 
 ## 06.12.2026 Pazar
 
@@ -14,35 +44,37 @@
 
 **14:15 · Heerenveen – SC Cambuur**
 
-- ⏳ 2-1 · @7.66
+- ✅ 2-1 · @7.66 · 2-1
 
 **14:30 · Genoa – Torino**
 
-- ⏳ 1-1 · @4.94
+- ❌ 1-1 · @4.94 · 2-2
 
 **15:00 · Burnley – Preston**
 
-- ⏳ 2-1 · @7.14
+- ❌ 2-1 · @7.14 · 1-1
 
 **15:30 · Saint Pauli – Heidenheim**
 
-- ⏳ 2-1 · @7.87
+- ✅ 2-1 · @7.87 · 2-1
+- ❌ 1-2 · @10.40 · 2-1
 
 **15:30 · Darmstadt 98 – Braunschweig**
 
-- ⏳ 1-2 · @8.80
+- ❌ 1-2 · @8.80 · 1-0
+- ❌ 2-1 · @8.25 · 1-0
 
 **15:30 · Wolfsburg – Magdeburg**
 
-- ⏳ 2-1 · @7.49
+- ❌ 2-1 · @7.49 · 0-3
 
 **16:00 · Beşiktaş – Samsunspor**
 
-- ⏳ 2-1 · @7.78
+- ❌ 2-1 · @7.78 · 6-2
 
 **16:00 · Gençlerbirliği – Eyüpspor**
 
-- ⏳ 2-1 · @7.26
+- ❌ 2-1 · @7.26 · 0-0
 
 **16:00 · Celta Vigo B – Mallorca**
 
@@ -50,40 +82,41 @@
 
 **16:00 · Osasuna – Elche**
 
-- ⏳ 2-1 · @7.70
+- ❌ 2-1 · @7.70 · 2-0
+- ❌ 1-0 · @5.69 · 2-0
 
 **16:30 · Go Ahead Eagles – Twente**
 
-- ⏳ 1-2 · @7.62
+- ❌ 1-2 · @7.62 · 3-2
 
 **16:30 · Ajax – Utrecht**
 
-- ⏳ 2-1 · @7.82
+- ❌ 2-1 · @7.82 · 4-0
 
 **17:00 · AS Avellino 1912 – FC Sudtirol**
 
-- ⏳ 1-1 · @5.57
+- ✅ 1-1 · @5.57 · 1-1
 
 **17:00 · Cremonese – US Catanzaro 1929**
 
-- ⏳ 2-1 · @7.22
+- ❌ 2-1 · @7.22 · 1-1
 
 **17:00 · Newcastle United – Sunderland**
 
-- ⏳ 2-1 · @7.29
+- ❌ 2-1 · @7.29 · 0-1
 
 **17:00 · Everton – Fulham**
 
-- ⏳ 2-1 · @8.17
+- ❌ 2-1 · @8.17 · 2-2
 
 **17:00 · Troyes – Lyon**
 
-- ⏳ 1-2 · @7.46
+- ✅ 1-2 · @7.46 · 1-2
 
 **17:00 · Lazio – Atalanta**
 
-- ⏳ 1-2 · @10.45
-- ⏳ 2-1 · @7.77
+- ❌ 1-2 · @10.45 · 2-2
+- ❌ 2-1 · @7.77 · 2-2
 
 **17:30 · Schalke 04 – B. Dortmund**
 
@@ -128,6 +161,7 @@
 **19:15 · Rennes – Brest**
 
 - ⏳ 2-1 · @7.62
+- ⏳ 1-2 · @10.30
 
 **19:30 · Tottenham – Arsenal**
 
@@ -156,6 +190,7 @@
 **20:30 · AD Ceuta – Albacete**
 
 - ⏳ 2-1 · @9.15
+- ⏳ 1-2 · @8.45
 
 **21:00 · Estoril Praia – Vitoria Guimaraes**
 
@@ -172,6 +207,7 @@
 **22:45 · Marsilya – Nice**
 
 - ⏳ 1-2 · @10.30
+- ⏳ 2-1 · @7.57
 
 **23:00 · Atletico Madrid – Real Betis**
 

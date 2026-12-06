@@ -2,31 +2,51 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**318/1154 tuttu** (isabet %28, beklenen %27) · -142.07 birim · 95 tahmin sonuç bekliyor
+**320/1169 tuttu** (isabet %27, beklenen %27) · -150.06 birim · 89 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 07.12.2026 Pazartesi
+
+**20:00 · Kasımpaşa – Göztepe**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.56
+
+**20:30 · Venezia – Sassuolo**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.05
+
+**20:30 · Cordoba – Las Palmas**
+
+- ⏳ ↳ MS 1 & KG Var · @2.72
+
+**22:45 · Rodez AF – Reims**
+
+- ⏳ ↳ MS 2 & KG Var · @3.63
 
 ## 06.12.2026 Pazar
 
 **15:00 · Burnley – Preston**
 
-- ⏳ ↳ MS 1 & KG Var · @2.92
+- ❌ ↳ MS 1 & KG Var · @2.92 · 1-1
 
 **15:30 · Wolfsburg – Magdeburg**
 
-- ⏳ ↳ MS 1 & KG Var · @2.66
+- ❌ ↳ MS 1 & KG Var · @2.66 · 0-3
 
 **15:30 · Saint Pauli – Heidenheim**
 
-- ⏳ ↳ MS 1 & KG Var · @3.34
+- ✅ ↳ MS 1 & KG Var · @3.34 · 2-1
+- ❌ ↳ MS 2 & 2.5 Üst · @4.43 · 2-1
 
 **15:30 · Darmstadt 98 – Braunschweig**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.71
+- ❌ ↳ MS 2 & 2.5 Üst · @3.71 · 1-0
+- ❌ ↳ MS 1 & KG Var · @4.22 · 1-0
 
 **16:00 · Gençlerbirliği – Eyüpspor**
 
-- ⏳ ↳ MS 1 & KG Var · @3.18
+- ❌ ↳ MS 1 & KG Var · @3.18 · 0-0
 
 **16:00 · Celta Vigo B – Mallorca**
 
@@ -34,32 +54,33 @@
 
 **16:00 · PAE PS Kalamata – APO Levadeiakos FC**
 
-- ⏳ ↳ MS X & KG Var · @3.94
+- ❌ ↳ MS X & KG Var · @3.94 · 3-1
 
 **16:00 · Osasuna – Elche**
 
-- ⏳ ↳ MS 1 & KG Var · @4.28
+- ❌ ↳ MS 1 & KG Var · @4.28 · 2-0
+- ⏳ ↳ İY/MS 1/1 · @2.79
 
 **16:30 · Go Ahead Eagles – Twente**
 
-- ⏳ ↳ MS 2 & KG Var · @2.31
+- ❌ ↳ MS 2 & KG Var · @2.31 · 3-2
 
 **17:00 · Everton – Fulham**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.49
+- ❌ ↳ MS 1 & 2.5 Üst · @3.49 · 2-2
 
 **17:00 · Newcastle United – Sunderland**
 
-- ⏳ ↳ MS 1 & KG Var · @3.55
+- ❌ ↳ MS 1 & KG Var · @3.55 · 0-1
 
 **17:00 · Troyes – Lyon**
 
-- ⏳ ↳ MS 2 & KG Var · @3.67
+- ✅ ↳ MS 2 & KG Var · @3.67 · 1-2
 
 **17:00 · Lazio – Atalanta**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @4.21
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.38
+- ❌ ↳ MS 2 & 2.5 Üst · @4.21 · 2-2
+- ❌ ↳ MS 1 & 2.5 Üst · @2.38 · 2-2
 
 **17:30 · Schalke 04 – B. Dortmund**
 
@@ -112,6 +133,7 @@
 **20:30 · AD Ceuta – Albacete**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @4.13
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.58
 
 **20:30 · Getafe – Valencia**
 
@@ -128,6 +150,7 @@
 **22:45 · Marsilya – Nice**
 
 - ⏳ ↳ MS 2 & 2.5 Üst · @4.30
+- ⏳ ↳ MS 1 & KG Var · @3.33
 
 **23:00 · Atletico Madrid – Real Betis**
 

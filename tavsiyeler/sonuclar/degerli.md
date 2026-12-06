@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**49/137 tuttu** (isabet %36, beklenen %42) · -21.70 birim · 2 tahmin sonuç bekliyor
+**49/137 tuttu** (isabet %36, beklenen %42) · -21.70 birim · 5 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -11,6 +11,17 @@
 **20:30 · Cordoba – Las Palmas**
 
 - ⏳ 2.5 Alt · @2.29
+- ⏳ KG Yok · @2.32
+
+## 06.12.2026 Pazar
+
+**20:00 · Juventus – Udinese**
+
+- ⏳ MS 1 & KG Var · @3.57
+
+**20:30 · S.Gijon – Granada**
+
+- ⏳ MS 2 · @3.26
 
 ## 05.12.2026 Cumartesi
 

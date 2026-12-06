@@ -1,5 +1,5 @@
 {
- "son_ozet": "2026-12-06 08",
+ "son_ozet": "2026-12-06 18",
  "gonderilen": [
   "2026-10-04|Castellon – AD Ceuta|2.5 Alt",
   "2026-10-10|Ajax – NEC Nijmegen|2.5 Alt",
@@ -139,6 +139,8 @@
   "2026-12-05|Başakşehir – Fenerbahçe|MS 1",
   "2026-12-05|FC Andorra – Real Oviedo|MS 2",
   "2026-12-05|Ross County – East Fife|KG Var",
+  "2026-12-06|Estoril Praia – Vitoria Guimaraes|MS 2",
+  "2026-12-06|Estoril Praia – Vitoria Guimaraes|MS 2 & 2.5 Üst",
   "2026-12-06|Juventus – Udinese|MS 1 & KG Var",
   "2026-12-06|S.Gijon – Granada|MS 2",
   "2026-12-07|Cordoba – Las Palmas|2.5 Alt",
@@ -210,10 +212,6 @@
   "2026-12-05"
  ],
  "kuponlar": [
-  "🎲|Bosna Hersek – Romanya:İY/MS 2/1|Danimarka – Norveç:İY/MS 1/2|Galler – Portekiz:İY/MS 1/2|Polonya – İsveç:İY/MS 2/1",
-  "2️⃣|Cercle Brugge – Westerlo:MS 1 & 2.5 Üst|Hellas Verona – AC Cesena:MS 1 & 2.5 Üst",
-  "3️⃣|Athletic Bilbao – Espanyol:MS 1 & KG Var|Darmstadt 98 – Heidenheim:MS 2 & KG Var|Inverness – Ayr United:MS 1 & KG Var",
-  "🎲|Bayern Münih – Köln:İY/MS 2/1|Darmstadt 98 – Heidenheim:İY/MS 1/2|Inverness – Ayr United:İY/MS 2/1|Southend – Boreham Wood:İY/MS 1/2",
   "2️⃣|FC Andorra – Leganes:MS 1|Hellas Verona – AC Cesena:MS 1 & 2.5 Üst",
   "🎲|AS Nancy – Dijon:İY/MS 2/1|Darmstadt 98 – Heidenheim:İY/MS 1/2|Inverness – Ayr United:İY/MS 2/1|Southend – Boreham Wood:İY/MS 1/2",
   "2️⃣|Carrarese Calcio 1908 – Virtus Entella:En çok korner 1|US Catanzaro 1929 – US Palermo:En çok korner 1",
@@ -309,6 +307,10 @@
   "2️⃣|Everton – Fulham:En çok korner 2|Troyes – Lyon:En çok korner 1",
   "3️⃣|AS Avellino 1912 – FC Sudtirol:En çok korner 2|Athletic Bilbao – Real Madrid:En çok korner 1|Go Ahead Eagles – Twente:En çok korner 1",
   "4️⃣|Celta Vigo B – Mallorca:En çok korner 1|Gençlerbirliği – Eyüpspor:En çok korner 2|Girona – Real Valladolid:En çok korner 2|S.Gijon – Granada:MS 2",
-  "🎲|AC Milan – Parma:İY/MS 2/1|Beşiktaş – Samsunspor:İY/MS 2/1|Cordoba – Las Palmas:2.5 Alt|Go Ahead Eagles – Twente:İY/MS 1/2|Heerenveen – SC Cambuur:İY/MS 2/1|S.Gijon – Granada:MS 2"
+  "🎲|AC Milan – Parma:İY/MS 2/1|Beşiktaş – Samsunspor:İY/MS 2/1|Cordoba – Las Palmas:2.5 Alt|Go Ahead Eagles – Twente:İY/MS 1/2|Heerenveen – SC Cambuur:İY/MS 2/1|S.Gijon – Granada:MS 2",
+  "2️⃣|AD Ceuta – Albacete:En çok korner 1|Estoril Praia – Vitoria Guimaraes:MS 2",
+  "3️⃣|AC Milan – Parma:MS 1 & KG Var|Elversberg – Stuttgart:MS 2 & 2.5 Üst|Girona – Real Valladolid:En çok korner 2",
+  "4️⃣|Hellas Verona – US Palermo:MS 1 & 2.5 Üst|Juventus – Udinese:MS 1 & 2.5 Üst|S.Gijon – Granada:MS 2|Sevilla – Malaga CF:MS 1 & KG Var",
+  "🎲|AC Milan – Parma:İY/MS 2/1|Cordoba – Las Palmas:2.5 Alt|Elversberg – Stuttgart:İY/MS 1/2|Estoril Praia – Vitoria Guimaraes:İY/MS 1/2|Juventus – Udinese:İY/MS 2/1|S.Gijon – Granada:MS 2"
  ]
 }

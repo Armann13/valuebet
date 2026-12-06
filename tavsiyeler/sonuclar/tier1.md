@@ -2,57 +2,76 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**878/1253 tuttu** (isabet %70, beklenen %73) · -165.20 birim · 98 tahmin sonuç bekliyor
+**887/1267 tuttu** (isabet %70, beklenen %73) · -168.24 birim · 90 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 07.12.2026 Pazartesi
+
+**20:30 · Venezia – Sassuolo**
+
+- ⏳ ÇŞ 1-X · @1.21
+
+**22:45 · Fiorentina – Cagliari**
+
+- ⏳ Korner 11.5 Alt · @1.23
+
+**23:00 · Sevilla – Malaga CF**
+
+- ⏳ En çok korner 1 · @1.21
+
+**23:15 · Alverca FC – Moreirense**
+
+- ⏳ Korner 10.5 Alt · @1.28
 
 ## 06.12.2026 Pazar
 
 **14:15 · Heerenveen – SC Cambuur**
 
-- ⏳ 2.5 Üst · @1.21
-- ⏳ En çok korner 1 · @1.26
+- ✅ 2.5 Üst · @1.21 · 2-1
+- ❌ En çok korner 1 · @1.26 · korner 8-9
 
 **14:30 · Genoa – Torino**
 
-- ⏳ Korner 10.5 Alt · @1.20
+- ✅ Korner 10.5 Alt · @1.20 · korner 5-2
 
 **15:00 · Burnley – Preston**
 
-- ⏳ En çok korner 1 · @1.28
+- ❌ En çok korner 1 · @1.28 · korner 5-5
 
 **15:30 · Darmstadt 98 – Braunschweig**
 
-- ⏳ Korner 12.5 Alt · @1.21
+- ✅ Korner 12.5 Alt · @1.21 · korner 2-7
 
 **15:30 · Saint Pauli – Heidenheim**
 
-- ⏳ Korner 12.5 Alt · @1.20
+- ❌ Korner 12.5 Alt · @1.20 · korner 12-7
 
 **16:00 · Osasuna – Elche**
 
-- ⏳ Korner 10.5 Alt · @1.21
+- ❌ Korner 10.5 Alt · @1.21 · korner 1-11
+- ✅ ÇŞ 1-2 · @1.20 · 2-0
 
 **16:30 · Go Ahead Eagles – Twente**
 
-- ⏳ 2.5 Üst · @1.22
+- ✅ 2.5 Üst · @1.22 · 3-2
 
 **16:30 · Ajax – Utrecht**
 
-- ⏳ Korner 11.5 Alt · @1.38
+- ❌ Korner 11.5 Alt · @1.38 · korner 11-3
 
 **17:00 · Everton – Fulham**
 
-- ⏳ ÇŞ 1-X · @1.25
+- ✅ ÇŞ 1-X · @1.25 · 2-2
 
 **17:00 · Lazio – Atalanta**
 
-- ⏳ Korner 11.5 Alt · @1.20
-- ⏳ ÇŞ 1-X · @1.20
+- ✅ Korner 11.5 Alt · @1.20 · korner 8-3
+- ✅ ÇŞ 1-X · @1.20 · 2-2
 
 **17:00 · AS Avellino 1912 – FC Sudtirol**
 
-- ⏳ Korner 10.5 Alt · @1.27
+- ✅ Korner 10.5 Alt · @1.27 · korner 3-2
 
 **18:15 · Castellon – Almeria**
 
@@ -61,6 +80,7 @@
 **18:30 · Rio Ave – Casa Pia AC**
 
 - ⏳ ÇŞ 1-2 · @1.21
+- ⏳ ÇŞ 1-X · @1.24
 
 **18:30 · CF Estrela – Gil Vicente**
 

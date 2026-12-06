@@ -2,16 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**43/101 tuttu** (isabet %43, beklenen %51) · -13.44 birim · 3 tahmin sonuç bekliyor
+**45/104 tuttu** (isabet %43, beklenen %52) · -12.28 birim · 2 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
+## 06.12 10:47 gönderilen kupon · 2 maç, oran 4,26
+
+❌ 1/2 maç tuttu
+
+- ✅ 06.12 17:00 Troyes – Lyon · En çok korner 1 · @2.04 · korner 7-1
+- ❌ 06.12 17:00 Everton – Fulham · En çok korner 2 · @2.09 · korner 11-5
+
 ## 05.12 11:02 gönderilen kupon · 2 maç, oran 3,82
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+✅ TUTTU! 1 birim → 3,82 birim
 
 - ✅ 05.12 19:15 Padova – LR Vicenza Virtus · En çok korner 2 · @1.80 · korner 4-5
-- ⏳ 06.12 17:00 Troyes – Lyon · En çok korner 1 · @2.12
+- ✅ 06.12 17:00 Troyes – Lyon · En çok korner 1 · @2.12 · korner 7-1
 
 ## 04.12 18:02 gönderilen kupon · 2 maç, oran 3,40
 
