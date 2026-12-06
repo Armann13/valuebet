@@ -12843,3 +12843,8 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-06 20:52,2026-12-06,06.12,I2,Virtus Entella,Empoli,Virtus Entella – Empoli,I2,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.5308010871792324,1.63,-0.13479422789785134,korner,False,,,2026-12-06 21:30,,,,,,kadro
 2026-12-06 20:52,2026-12-06,06.12,I2,Virtus Entella,Empoli,Virtus Entella – Empoli,I2,🔴 Tier 3 — Yüksek risk,Korner 8.5 Alt,0.4227625970870026,2.07,-0.12488142402990465,korner,True,,,2026-12-06 21:30,,,,,,kadro
 2026-12-06 20:52,2026-12-06,06.12,I2,Virtus Entella,Empoli,Virtus Entella – Empoli,I2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.10573034022342366,7.77,-0.1784752564639982,piyasa,,,,2026-12-06 21:30,,,,,,kadro
+2026-12-06 21:55,2026-12-06,06.12,F1,Marseille,Nice,Marsilya – Nice,F1,🟡 Tier 2 — Orta risk,2.5 Üst,0.6277446227093274,1.48,-0.07093795839019545,piyasa,False,,,2026-12-06 22:45,,,,,,kadro
+2026-12-06 21:55,2026-12-06,06.12,F1,Marseille,Nice,Marsilya – Nice,F1,🔴 Tier 3 — Yüksek risk,MS 1 & 2.5 Üst,0.3510895245100284,2.63,-0.07663455053862533,piyasa,True,,,2026-12-06 22:45,,,,,,kadro
+2026-12-06 21:55,2026-12-06,06.12,F1,Marseille,Nice,Marsilya – Nice,F1,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.2685889793737105,3.34,-0.10291280889180687,piyasa,True,,,2026-12-06 22:45,,,,,,kadro
+2026-12-06 21:55,2026-12-06,06.12,F1,Marseille,Nice,Marsilya – Nice,F1,🟡 Tier 2 — Orta risk,En çok korner 1,0.6501629386719001,1.44,-0.06376536831246382,korner,False,,,2026-12-06 22:45,,,,,,kadro
+2026-12-06 21:55,2026-12-06,06.12,F1,Marseille,Nice,Marsilya – Nice,F1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.08383844245841895,7.64,-0.3594742996176792,piyasa,,,,2026-12-06 22:45,,,,,,kadro
