@@ -2,15 +2,21 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**23/138 tuttu** (isabet %17, beklenen %16) · -12.31 birim · 6 tahmin sonuç bekliyor
+**23/139 tuttu** (isabet %17, beklenen %16) · -13.31 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 08.12.2026 Salı
+
+**22:45 · Wrexham – Charlton**
+
+- ⏳ 1-0 · @5.64
 
 ## 07.12.2026 Pazartesi
 
 **18:15 · CF Burgos – Cadiz**
 
-- ⏳ 1-0 · @5.72
+- ❌ 1-0 · @5.72 · 4-3
 
 **23:15 · Alverca FC – Moreirense**
 

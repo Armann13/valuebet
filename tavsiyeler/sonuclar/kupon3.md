@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**64/165 tuttu** (isabet %39, beklenen %39) · +4.47 birim · 3 tahmin sonuç bekliyor
+**64/165 tuttu** (isabet %39, beklenen %39) · +4.47 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 07.12 16:46 gönderilen kupon · 3 maç, oran 13,35
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 08.12 21:30 Sampdoria – Modena FC · En çok korner 1 · @2.17
+- ⏳ 08.12 22:45 Swansea City – Bolton · En çok korner 2 · @2.81
+- ⏳ 08.12 22:45 Blackburn Rovers – Norwich City · En çok korner 1 · @2.19
 
 ## 06.12 19:02 gönderilen kupon · 3 maç, oran 17,53
 

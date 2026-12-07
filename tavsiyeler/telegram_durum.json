@@ -1,5 +1,5 @@
 {
- "son_ozet": "2026-12-07 08",
+ "son_ozet": "2026-12-07 18",
  "gonderilen": [
   "2026-10-04|Castellon – AD Ceuta|2.5 Alt",
   "2026-10-10|Ajax – NEC Nijmegen|2.5 Alt",
@@ -213,8 +213,6 @@
   "2026-12-06"
  ],
  "kuponlar": [
-  "4️⃣|Como 1907 – Cagliari:MS 1 & KG Var|Dunfermline – G. Morton:MS 1 & KG Var|Monchengladbach – B. Dortmund:En çok korner 1|Parma – AS Roma:MS 2 & KG Var",
-  "🎲|Dunfermline – G. Morton:İY/MS 2/1|Parma – AS Roma:İY/MS 1/2|Real Madrid – Celta Vigo:İY/MS 2/1|Union Berlin – Leipzig:İY/MS 1/2",
   "2️⃣|Coventry – Crystal Palace:En çok korner 2|US Catanzaro 1929 – US Palermo:En çok korner 1",
   "3️⃣|Monchengladbach – B. Dortmund:En çok korner 1|Real Madrid – Celta Vigo:MS 1 & KG Var|Ross County – Cove Rangers:MS 1 & KG Var",
   "4️⃣|Como 1907 – Cagliari:MS 1 & KG Var|Dunfermline – G. Morton:MS 1 & KG Var|Parma – AS Roma:MS 2 & KG Var|Southampton – Derby County:MS 1 & KG Var",
@@ -312,6 +310,8 @@
   "2️⃣|LR Vicenza Virtus – Mantova 1911:En çok korner 1|West Ham – Middlesbrough:En çok korner 1",
   "3️⃣|Blackburn Rovers – Norwich City:En çok korner 1|Sampdoria – Modena FC:En çok korner 1|Swansea City – Bolton:En çok korner 2",
   "4️⃣|Barcelona – Manchester City:MS 1 & KG Var|Benevento – Padova:MS 1 & KG Var|Boreham Wood – Sutton United:MS 1 & KG Var|Sevilla – Malaga CF:MS 1 & KG Var",
-  "🎲|Aston Villa – Paris Saint Germain:İY/MS 1/2|Boreham Wood – Sutton United:İY/MS 2/1|Cordoba – Las Palmas:2.5 Alt|Harrogate – Woking:İY/MS 2/1|Kidderminster Harriers – Carlisle:İY/MS 1/2"
+  "🎲|Aston Villa – Paris Saint Germain:İY/MS 1/2|Boreham Wood – Sutton United:İY/MS 2/1|Cordoba – Las Palmas:2.5 Alt|Harrogate – Woking:İY/MS 2/1|Kidderminster Harriers – Carlisle:İY/MS 1/2",
+  "4️⃣|Barcelona – Manchester City:MS 1 & KG Var|Benevento – Padova:MS 1 & KG Var|Boreham Wood – Sutton United:MS 1 & KG Var|Manchester United – Leipzig:MS 1 & KG Var",
+  "🎲|Aston Villa – Paris Saint Germain:İY/MS 1/2|Benevento – Padova:İY/MS 2/1|Boreham Wood – Sutton United:İY/MS 2/1|Kidderminster Harriers – Carlisle:İY/MS 1/2"
  ]
 }

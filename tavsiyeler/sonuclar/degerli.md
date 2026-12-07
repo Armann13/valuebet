@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**49/140 tuttu** (isabet %35, beklenen %42) · -24.70 birim · 4 tahmin sonuç bekliyor
+**49/142 tuttu** (isabet %35, beklenen %42) · -26.70 birim · 2 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,8 +10,8 @@
 
 **20:30 · Cordoba – Las Palmas**
 
-- ⏳ 2.5 Alt · @2.29
-- ⏳ KG Yok · @2.32
+- ❌ 2.5 Alt · @2.29 · 4-1
+- ❌ KG Yok · @2.32 · 4-1
 
 ## 06.12.2026 Pazar
 

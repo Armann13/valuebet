@@ -2,9 +2,19 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/236 tuttu** (isabet %11, beklenen %12) · +187.04 birim · 79 tahmin sonuç bekliyor
+**26/239 tuttu** (isabet %11, beklenen %12) · +184.04 birim · 81 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 07.12 16:46 gönderilen kupon · 5 maç, oran 434.095,20
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ❌ 07.12 20:30 Cordoba – Las Palmas · 2.5 Alt · @2.40 · 4-1
+- ⏳ 08.12 22:00 Boreham Wood – Sutton United · İY/MS 2/1 · @20.00
+- ⏳ 08.12 22:45 Kidderminster Harriers – Carlisle · İY/MS 1/2 · @22.00
+- ⏳ 08.12 22:45 Harrogate – Woking · İY/MS 2/1 · @20.25
+- ⏳ 08.12 23:00 Aston Villa – Paris Saint Germain · İY/MS 1/2 · @20.30
 
 ## 06.12 19:02 gönderilen kupon · 6 maç, oran 2.845.585,02
 
@@ -15,7 +25,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 - ⏳ 06.12 20:30 S.Gijon – Granada · MS 2 · @3.26
 - ❌ 06.12 21:00 Estoril Praia – Vitoria Guimaraes · İY/MS 1/2 · @27.50
 - ⏳ 06.12 22:45 AC Milan – Parma · İY/MS 2/1 · @22.90
-- ⏳ 07.12 20:30 Cordoba – Las Palmas · 2.5 Alt · @2.48
+- ❌ 07.12 20:30 Cordoba – Las Palmas · 2.5 Alt · @2.48 · 4-1
 
 ## 06.12 10:47 gönderilen kupon · 6 maç, oran 1.228.571,17
 
@@ -26,7 +36,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 - ❌ 06.12 16:30 Go Ahead Eagles – Twente · İY/MS 1/2 · @18.80
 - ⏳ 06.12 20:30 S.Gijon – Granada · MS 2 · @3.26
 - ⏳ 06.12 22:45 AC Milan – Parma · İY/MS 2/1 · @22.90
-- ⏳ 07.12 20:30 Cordoba – Las Palmas · 2.5 Alt · @2.37
+- ❌ 07.12 20:30 Cordoba – Las Palmas · 2.5 Alt · @2.37 · 4-1
 
 ## 05.12 19:01 gönderilen kupon · 5 maç, oran 565.651,10
 

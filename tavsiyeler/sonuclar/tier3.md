@@ -2,29 +2,143 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**715/1821 tuttu** (isabet %39, beklenen %40) · -221.21 birim · 100 tahmin sonuç bekliyor
+**719/1827 tuttu** (isabet %39, beklenen %40) · -218.81 birim · 130 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 08.12.2026 Salı
+
+**14:30 · Benevento – Padova**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.09
+
+**17:00 · Carrarese Calcio 1908 – AC Pisa**
+
+- ⏳ ↳ MS 2 · @2.24
+
+**19:15 · Ascoli – Juve Stabia**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.36
+- ⏳ ↳ Korner 8.5 Alt · @2.14
+
+**20:45 · Viking – Feyenoord**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.68
+
+**21:30 · Sampdoria – Modena FC**
+
+- ⏳ ↳ MS 2 · @2.15
+- ⏳ ↳ Korner 8.5 Alt · @1.86
+
+**22:00 · Boreham Wood – Sutton United**
+
+- ⏳ ↳ MS 1 & KG Var · @2.34
+
+**22:45 · Blackburn Rovers – Norwich City**
+
+- ⏳ ↳ MS 2 · @1.89
+- ⏳ ↳ Korner 9.5 Alt · @1.96
+
+**22:45 · West Bromwich – Cardiff City**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.02
+
+**22:45 · Queens Park Rangers – Wolverhampton**
+
+- ⏳ ↳ MS 2 · @2.00
+- ⏳ ↳ Korner 9.5 Alt · @1.80
+
+**22:45 · Swansea City – Bolton**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.16
+
+**22:45 · Millwall – Sheffield United**
+
+- ⏳ ↳ MS 1 · @2.23
+- ⏳ ↳ Korner 11.5 Üst · @2.10
+
+**22:45 · Southend – Boston United**
+
+- ⏳ ↳ MS 1 & KG Var · @2.28
+
+**22:45 · Kidderminster Harriers – Carlisle**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.27
+
+**22:45 · Harrogate – Woking**
+
+- ⏳ ↳ MS 1 & KG Var · @2.59
+
+**22:45 · Wrexham – Charlton**
+
+- ⏳ ↳ İY/MS 1/1 · @2.38
+
+**22:45 · Hartlepool – Forest Green**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.57
+
+**22:45 · Aldershot – Altrincham**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.95
+
+**22:45 · Solihull Moors – Worthing**
+
+- ⏳ MS 1 & KG Var · @3.26
+
+**23:00 · Birmingham – Watford**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.94
+- ⏳ ↳ Korner 9.5 Alt · @1.86
+
+**23:00 · Napoli – Club Brugge**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.02
+- ⏳ ↳ Korner 9.5 Alt · @1.69
+
+**23:00 · Manchester United – Leipzig**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.16
+
+**23:00 · Aston Villa – Paris Saint Germain**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.23
+
+**23:00 · AS Roma – Sporting Lizbon**
+
+- ⏳ ↳ MS 1 & KG Var · @2.39
+
+**23:00 · Barcelona – Manchester City**
+
+- ⏳ ↳ MS 1 & KG Var · @2.51
+
+**23:00 · West Ham – Middlesbrough**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.98
+
+**23:00 · AEK Athens – Galatasaray**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.15
 
 ## 07.12.2026 Pazartesi
 
 **18:15 · CF Burgos – Cadiz**
 
-- ⏳ ↳ Korner 8.5 Alt · @1.95
+- ❌ ↳ Korner 8.5 Alt · @1.95 · korner 7-3
+- ⏳ ↳ İY/MS 1/1 · @2.79
 
 **20:00 · Kasımpaşa – Göztepe**
 
-- ⏳ ↳ Korner 8.5 Alt · @1.88
+- ✅ ↳ Korner 8.5 Alt · @1.88 · korner 2-5
 
 **20:30 · Venezia – Sassuolo**
 
-- ⏳ ↳ MS 1 · @2.00
-- ⏳ ↳ Korner 8.5 Alt · @2.05
+- ✅ ↳ MS 1 · @2.00 · 2-1
+- ❌ ↳ Korner 8.5 Alt · @2.05 · korner 8-3
 
 **20:30 · Cordoba – Las Palmas**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.10
-- ⏳ ↳ Korner 8.5 Alt · @2.42
+- ✅ ↳ MS 1 & 2.5 Üst · @2.10 · 4-1
+- ✅ ↳ Korner 8.5 Alt · @2.42 · korner 3-3
 
 **22:45 · Rodez AF – Reims**
 
@@ -33,10 +147,12 @@
 **22:45 · Fiorentina – Cagliari**
 
 - ⏳ ↳ MS 1 & KG Var · @3.06
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.38
 
 **23:00 · Sevilla – Malaga CF**
 
 - ⏳ ↳ MS 1 & KG Var · @3.08
+- ⏳ ↳ Korner 8.5 Alt · @2.05
 
 **23:15 · Alverca FC – Moreirense**
 

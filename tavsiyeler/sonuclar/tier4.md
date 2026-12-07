@@ -2,23 +2,109 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**320/1187 tuttu** (isabet %27, beklenen %27) · -168.06 birim · 71 tahmin sonuç bekliyor
+**322/1190 tuttu** (isabet %27, beklenen %27) · -165.29 birim · 89 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 08.12.2026 Salı
+
+**14:30 · Benevento – Padova**
+
+- ⏳ ↳ MS 1 & KG Var · @3.10
+
+**17:00 · LR Vicenza Virtus – Mantova 1911**
+
+- ⏳ ↳ MS 2 & KG Var · @3.81
+
+**17:00 · Carrarese Calcio 1908 – AC Pisa**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.70
+
+**19:15 · Ascoli – Juve Stabia**
+
+- ⏳ ↳ MS 1 & KG Var · @3.24
+
+**20:45 · Viking – Feyenoord**
+
+- ⏳ ↳ MS 1 & KG Var · @3.17
+
+**21:30 · Sampdoria – Modena FC**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.57
+
+**22:45 · West Bromwich – Cardiff City**
+
+- ⏳ ↳ MS 1 & KG Var · @2.70
+
+**22:45 · Blackburn Rovers – Norwich City**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.82
+
+**22:45 · Swansea City – Bolton**
+
+- ⏳ ↳ MS 1 & KG Var · @2.91
+
+**22:45 · Kidderminster Harriers – Carlisle**
+
+- ⏳ ↳ MS 2 & KG Var · @3.04
+
+**22:45 · Queens Park Rangers – Wolverhampton**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.17
+
+**22:45 · Hartlepool – Forest Green**
+
+- ⏳ ↳ MS 2 & KG Var · @3.21
+
+**22:45 · Eastleigh – Hornchurch**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.39
+
+**22:45 · Aldershot – Altrincham**
+
+- ⏳ ↳ MS 2 & KG Var · @3.59
+
+**22:45 · Millwall – Sheffield United**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.63
+
+**23:00 · Napoli – Club Brugge**
+
+- ⏳ ↳ MS 1 & KG Var · @2.59
+
+**23:00 · Manchester United – Leipzig**
+
+- ⏳ ↳ MS 1 & KG Var · @2.61
+
+**23:00 · Aston Villa – Paris Saint Germain**
+
+- ⏳ ↳ MS 2 & KG Var · @2.79
+
+**23:00 · Birmingham – Watford**
+
+- ⏳ ↳ MS 1 & KG Var · @2.85
+
+**23:00 · West Ham – Middlesbrough**
+
+- ⏳ ↳ MS 1 & KG Var · @3.63
+
+**23:00 · AEK Athens – Galatasaray**
+
+- ⏳ ↳ MS 2 & KG Var · @3.77
 
 ## 07.12.2026 Pazartesi
 
 **20:00 · Kasımpaşa – Göztepe**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.56
+- ❌ ↳ MS 1 & 2.5 Üst · @3.56 · 1-1
 
 **20:30 · Venezia – Sassuolo**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.05
+- ✅ ↳ MS 1 & 2.5 Üst · @3.05 · 2-1
 
 **20:30 · Cordoba – Las Palmas**
 
-- ⏳ ↳ MS 1 & KG Var · @2.72
+- ✅ ↳ MS 1 & KG Var · @2.72 · 4-1
 
 **22:45 · Rodez AF – Reims**
 

@@ -2,27 +2,138 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**187/1621 tuttu** (isabet %12, beklenen %11) · -257.58 birim · 74 tahmin sonuç bekliyor
+**188/1626 tuttu** (isabet %12, beklenen %11) · -254.72 birim · 97 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 08.12.2026 Salı
+
+**14:30 · Benevento – Padova**
+
+- ⏳ 2-1 · @7.15
+
+**17:00 · LR Vicenza Virtus – Mantova 1911**
+
+- ⏳ 1-2 · @7.68
+
+**17:00 · Carrarese Calcio 1908 – AC Pisa**
+
+- ⏳ 1-2 · @8.41
+
+**19:15 · Ascoli – Juve Stabia**
+
+- ⏳ 2-1 · @7.23
+
+**20:45 · Viking – Feyenoord**
+
+- ⏳ 2-1 · @8.78
+
+**21:30 · Sampdoria – Modena FC**
+
+- ⏳ 1-2 · @8.18
+
+**22:00 · Boreham Wood – Sutton United**
+
+- ⏳ 2-1 · @6.48
+
+**22:45 · Harrogate – Woking**
+
+- ⏳ 2-1 · @6.28
+
+**22:45 · Kidderminster Harriers – Carlisle**
+
+- ⏳ 1-2 · @6.31
+
+**22:45 · Southend – Boston United**
+
+- ⏳ 2-1 · @6.48
+
+**22:45 · West Bromwich – Cardiff City**
+
+- ⏳ 2-1 · @7.24
+
+**22:45 · Hartlepool – Forest Green**
+
+- ⏳ 1-2 · @6.69
+
+**22:45 · Blackburn Rovers – Norwich City**
+
+- ⏳ 1-2 · @7.63
+
+**22:45 · Swansea City – Bolton**
+
+- ⏳ 2-1 · @7.11
+
+**22:45 · Aldershot – Altrincham**
+
+- ⏳ 1-2 · @7.11
+
+**22:45 · Solihull Moors – Worthing**
+
+- ⏳ 2-1 · @7.20
+
+**22:45 · Queens Park Rangers – Wolverhampton**
+
+- ⏳ 1-2 · @7.86
+
+**22:45 · Millwall – Sheffield United**
+
+- ⏳ 2-1 · @8.32
+
+**22:45 · Eastleigh – Hornchurch**
+
+- ⏳ 2-1 · @7.34
+
+**23:00 · Birmingham – Watford**
+
+- ⏳ 2-1 · @7.07
+
+**23:00 · AS Roma – Sporting Lizbon**
+
+- ⏳ 2-1 · @7.29
+
+**23:00 · Aston Villa – Paris Saint Germain**
+
+- ⏳ 1-2 · @7.67
+
+**23:00 · Napoli – Club Brugge**
+
+- ⏳ 2-1 · @7.55
+
+**23:00 · West Ham – Middlesbrough**
+
+- ⏳ 2-1 · @8.12
+
+**23:00 · AEK Athens – Galatasaray**
+
+- ⏳ 1-2 · @8.54
+
+**23:00 · Manchester United – Leipzig**
+
+- ⏳ 2-1 · @8.27
+
+**23:00 · Barcelona – Manchester City**
+
+- ⏳ 2-1 · @8.80
 
 ## 07.12.2026 Pazartesi
 
 **20:00 · Paneitolikos – Atromitos**
 
-- ⏳ 1-1 · @4.61
+- ❌ 1-1 · @4.61 · 2-1
+- ❌ 0-1 · @4.83 · 2-1
 
 **20:00 · Kasımpaşa – Göztepe**
 
-- ⏳ 2-1 · @8.45
+- ❌ 2-1 · @8.45 · 1-1
 
 **20:30 · Cordoba – Las Palmas**
 
-- ⏳ 2-1 · @7.44
+- ❌ 2-1 · @7.44 · 4-1
 
 **20:30 · Venezia – Sassuolo**
 
-- ⏳ 2-1 · @7.86
+- ✅ 2-1 · @7.86 · 2-1
 
 **22:45 · Fiorentina – Cagliari**
 

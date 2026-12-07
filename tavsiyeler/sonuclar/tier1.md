@@ -2,16 +2,100 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**898/1283 tuttu** (isabet %70, beklenen %73) · -170.76 birim · 76 tahmin sonuç bekliyor
+**901/1287 tuttu** (isabet %70, beklenen %73) · -171.15 birim · 97 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
+## 08.12.2026 Salı
+
+**14:30 · Benevento – Padova**
+
+- ⏳ En çok korner 1 · @1.23
+
+**17:00 · Carrarese Calcio 1908 – AC Pisa**
+
+- ⏳ ÇŞ 1-2 · @1.21
+- ⏳ Korner 11.5 Alt · @1.24
+
+**20:45 · Viking – Feyenoord**
+
+- ⏳ 2.5 Üst · @1.24
+- ⏳ Korner 11.5 Alt · @1.24
+
+**21:30 · Sampdoria – Modena FC**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**22:45 · Millwall – Sheffield United**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**22:45 · Blackburn Rovers – Norwich City**
+
+- ⏳ ÇŞ X-2 · @1.20
+
+**22:45 · Queens Park Rangers – Wolverhampton**
+
+- ⏳ ÇŞ X-2 · @1.21
+
+**22:45 · Southend – Boston United**
+
+- ⏳ MS 1 · @1.31
+
+**22:45 · West Bromwich – Cardiff City**
+
+- ⏳ Korner 12.5 Alt · @1.21
+
+**22:45 · Swansea City – Bolton**
+
+- ⏳ Korner 11.5 Alt · @1.27
+
+**22:45 · Wrexham – Charlton**
+
+- ⏳ Korner 11.5 Alt · @1.28
+
+**23:00 · Barcelona – Manchester City**
+
+- ⏳ KG Var · @1.20
+- ⏳ Korner 11.5 Alt · @1.25
+
+**23:00 · Manchester United – Leipzig**
+
+- ⏳ 2.5 Üst · @1.20
+
+**23:00 · Napoli – Club Brugge**
+
+- ⏳ 2.5 Üst · @1.28
+- ⏳ Korner 11.5 Alt · @1.20
+
+**23:00 · AS Roma – Sporting Lizbon**
+
+- ⏳ 2.5 Üst · @1.29
+- ⏳ En çok korner 1 · @1.27
+
+**23:00 · Aston Villa – Paris Saint Germain**
+
+- ⏳ 2.5 Üst · @1.30
+- ⏳ Korner 7.5 Üst · @1.20
+
+**23:00 · AEK Athens – Galatasaray**
+
+- ⏳ Korner 7.5 Üst · @1.24
+
 ## 07.12.2026 Pazartesi
+
+**18:15 · CF Burgos – Cadiz**
+
+- ✅ ÇŞ 1-2 · @1.20 · 4-3
 
 **20:30 · Venezia – Sassuolo**
 
-- ⏳ ÇŞ 1-X · @1.21
-- ⏳ ÇŞ 1-2 · @1.20
+- ✅ ÇŞ 1-X · @1.21 · 2-1
+- ✅ ÇŞ 1-2 · @1.20 · 2-1
+
+**20:30 · Cordoba – Las Palmas**
+
+- ❌ En çok korner 1 · @1.27 · korner 3-3
 
 **22:45 · Fiorentina – Cagliari**
 
