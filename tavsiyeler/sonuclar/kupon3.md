@@ -2,17 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**63/162 tuttu** (isabet %39, beklenen %39) · +4.85 birim · 6 tahmin sonuç bekliyor
+**64/165 tuttu** (isabet %39, beklenen %39) · +4.47 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 06.12 19:02 gönderilen kupon · 3 maç, oran 17,53
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/3 maç tuttu
 
-- ⏳ 06.12 19:30 Elversberg – Stuttgart · MS 2 & 2.5 Üst · @2.39
-- ⏳ 06.12 22:45 AC Milan – Parma · MS 1 & KG Var · @2.80
-- ⏳ 06.12 23:00 Girona – Real Valladolid · En çok korner 2 · @2.62
+- ❌ 06.12 19:30 Elversberg – Stuttgart · MS 2 & 2.5 Üst · @2.39 · 5-2
+- ❌ 06.12 22:45 AC Milan – Parma · MS 1 & KG Var · @2.80 · 1-0
+- ✅ 06.12 23:00 Girona – Real Valladolid · En çok korner 2 · @2.62 · korner 8-10
 
 ## 06.12 10:47 gönderilen kupon · 3 maç, oran 22,05
 

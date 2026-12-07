@@ -2,27 +2,27 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**69/212 tuttu** (isabet %33, beklenen %37) · -25.06 birim · 12 tahmin sonuç bekliyor
+**71/215 tuttu** (isabet %33, beklenen %37) · -23.16 birim · 9 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 06.12 19:02 gönderilen kupon · 4 maç, oran 76,44
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
-- ⏳ 06.12 19:15 Hellas Verona – US Palermo · MS 1 & 2.5 Üst · @3.35
-- ⏳ 06.12 20:00 Juventus – Udinese · MS 1 & 2.5 Üst · @2.28
+- ❌ 06.12 19:15 Hellas Verona – US Palermo · MS 1 & 2.5 Üst · @3.35 · 2-2
+- ✅ 06.12 20:00 Juventus – Udinese · MS 1 & 2.5 Üst · @2.28 · 4-0
 - ⏳ 06.12 20:30 S.Gijon – Granada · MS 2 · @3.26
 - ⏳ 07.12 23:00 Sevilla – Malaga CF · MS 1 & KG Var · @3.07
 
 ## 06.12 10:47 gönderilen kupon · 4 maç, oran 68,10
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
 - ⏳ 06.12 16:00 Celta Vigo B – Mallorca · En çok korner 1 · @2.38
 - ❌ 06.12 16:00 Gençlerbirliği – Eyüpspor · En çok korner 2 · @3.35 · korner 10-4
 - ⏳ 06.12 20:30 S.Gijon – Granada · MS 2 · @3.26
-- ⏳ 06.12 23:00 Girona – Real Valladolid · En çok korner 2 · @2.62
+- ✅ 06.12 23:00 Girona – Real Valladolid · En çok korner 2 · @2.62 · korner 8-10
 
 ## 05.12 19:01 gönderilen kupon · 4 maç, oran 90,54
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**185/1605 tuttu** (isabet %12, beklenen %11) · -252.15 birim · 90 tahmin sonuç bekliyor
+**187/1621 tuttu** (isabet %12, beklenen %11) · -257.58 birim · 74 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -156,7 +156,7 @@
 
 **19:15 · Hellas Verona – US Palermo**
 
-- ⏳ 2-1 · @7.86
+- ❌ 2-1 · @7.86 · 2-2
 
 **19:15 · Rennes – Brest**
 
@@ -165,23 +165,23 @@
 
 **19:30 · Tottenham – Arsenal**
 
-- ⏳ 1-1 · @5.47
+- ✅ 1-1 · @5.47 · 1-1
 
 **19:30 · Elversberg – Stuttgart**
 
-- ⏳ 1-2 · @7.98
+- ❌ 1-2 · @7.98 · 5-2
 
 **20:00 · Juventus – Udinese**
 
-- ⏳ 2-1 · @7.19
+- ❌ 2-1 · @7.19 · 4-0
 
 **20:30 · Getafe – Valencia**
 
-- ⏳ 1-0 · @5.24
+- ❌ 1-0 · @5.24 · 0-3
 
 **20:30 · PAOK – Volos**
 
-- ⏳ 2-0 · @5.10
+- ✅ 2-0 · @5.10 · 2-0
 
 **20:30 · S.Gijon – Granada**
 
@@ -189,37 +189,37 @@
 
 **20:30 · AD Ceuta – Albacete**
 
-- ⏳ 2-1 · @9.15
-- ⏳ 1-2 · @8.45
+- ❌ 2-1 · @9.15 · 0-0
+- ❌ 1-2 · @8.45 · 0-0
 
 **21:00 · Estoril Praia – Vitoria Guimaraes**
 
-- ⏳ 1-2 · @7.69
+- ❌ 1-2 · @7.69 · 0-0
 
 **21:30 · Virtus Entella – Empoli**
 
-- ⏳ 2-1 · @7.77
+- ❌ 2-1 · @7.77 · 1-1
 
 **22:45 · AC Milan – Parma**
 
-- ⏳ 2-1 · @8.00
+- ❌ 2-1 · @8.00 · 1-0
 
 **22:45 · Marsilya – Nice**
 
-- ⏳ 1-2 · @10.30
-- ⏳ 2-1 · @7.57
+- ❌ 1-2 · @10.30 · 1-0
+- ❌ 2-1 · @7.57 · 1-0
 
 **23:00 · Atletico Madrid – Real Betis**
 
-- ⏳ 2-1 · @7.20
+- ❌ 2-1 · @7.20 · 5-6
 
 **23:00 · Girona – Real Valladolid**
 
-- ⏳ 2-1 · @7.19
+- ❌ 2-1 · @7.19 · 2-0
 
 **23:30 · Famalicao – A. de Viseu **
 
-- ⏳ 1-0 · @6.31
+- ❌ 1-0 · @6.31 · 3-1
 
 ## 05.12.2026 Cumartesi
 

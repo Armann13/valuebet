@@ -2,16 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**45/104 tuttu** (isabet %43, beklenen %52) · -12.28 birim · 4 tahmin sonuç bekliyor
+**46/106 tuttu** (isabet %43, beklenen %52) · -12.41 birim · 2 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 06.12 19:02 gönderilen kupon · 2 maç, oran 4,30
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/2 maç tuttu
 
-- ⏳ 06.12 20:30 AD Ceuta – Albacete · En çok korner 1 · @1.87
-- ⏳ 06.12 21:00 Estoril Praia – Vitoria Guimaraes · MS 2 · @2.30
+- ✅ 06.12 20:30 AD Ceuta – Albacete · En çok korner 1 · @1.87 · korner 5-2
+- ❌ 06.12 21:00 Estoril Praia – Vitoria Guimaraes · MS 2 · @2.30 · 0-0
 
 ## 06.12 10:47 gönderilen kupon · 2 maç, oran 4,26
 

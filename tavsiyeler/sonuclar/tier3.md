@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**711/1801 tuttu** (isabet %39, beklenen %40) · -208.98 birim · 120 tahmin sonuç bekliyor
+**715/1821 tuttu** (isabet %39, beklenen %40) · -221.21 birim · 100 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -166,17 +166,17 @@
 
 **19:15 · Hellas Verona – US Palermo**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.98
+- ❌ ↳ MS 1 & 2.5 Üst · @2.98 · 2-2
 
 **19:30 · Elversberg – Stuttgart**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.09
+- ❌ ↳ MS 2 & 2.5 Üst · @2.09 · 5-2
 
 **20:00 · Juventus – Udinese**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.00
-- ⏳ ↳ Korner 9.5 Alt · @2.05
-- ⏳ ↳ Korner 10.5 Üst · @1.91
+- ✅ ↳ MS 1 & 2.5 Üst · @2.00 · 4-0
+- ❌ ↳ Korner 9.5 Alt · @2.05 · korner 10-0
+- ❌ ↳ Korner 10.5 Üst · @1.91 · korner 10-0
 
 **20:30 · S.Gijon – Granada**
 
@@ -185,45 +185,45 @@
 
 **20:30 · Getafe – Valencia**
 
-- ⏳ ↳ MS 1 · @2.37
-- ⏳ ↳ Korner 8.5 Alt · @1.88
+- ❌ ↳ MS 1 · @2.37 · 0-3
+- ✅ ↳ Korner 8.5 Alt · @1.88 · korner 6-1
 
 **20:30 · AD Ceuta – Albacete**
 
-- ⏳ ↳ MS 1 · @2.63
+- ❌ ↳ MS 1 · @2.63 · 0-0
 
 **21:00 · Estoril Praia – Vitoria Guimaraes**
 
-- ⏳ ↳ MS 2 · @1.90
-- ⏳ ↳ Korner 8.5 Alt · @1.89
+- ❌ ↳ MS 2 · @1.90 · 0-0
+- ❌ ↳ Korner 8.5 Alt · @1.89 · korner 5-7
 
 **21:30 · Virtus Entella – Empoli**
 
-- ⏳ ↳ MS 1 · @1.88
-- ⏳ ↳ Korner 8.5 Alt · @2.07
+- ❌ ↳ MS 1 · @1.88 · 1-1
+- ✅ ↳ Korner 8.5 Alt · @2.07 · korner 7-1
 
 **22:45 · AC Milan – Parma**
 
-- ⏳ ↳ MS 1 & KG Var · @2.70
-- ⏳ ↳ Korner 8.5 Alt · @2.04
+- ❌ ↳ MS 1 & KG Var · @2.70 · 1-0
+- ❌ ↳ Korner 8.5 Alt · @2.04 · korner 11-0
 
 **22:45 · Marsilya – Nice**
 
-- ⏳ ↳ MS 2 · @3.06
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.62
+- ❌ ↳ MS 2 · @3.06 · 1-0
+- ❌ ↳ MS 1 & 2.5 Üst · @2.62 · 1-0
 
 **23:00 · Atletico Madrid – Real Betis**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.93
+- ❌ ↳ MS 1 & 2.5 Üst · @1.93 · 5-6
 
 **23:00 · Girona – Real Valladolid**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.32
+- ❌ ↳ MS 1 & 2.5 Üst · @2.32 · 2-0
 
 **23:30 · Famalicao – A. de Viseu **
 
-- ⏳ ↳ MS 1 · @1.82
-- ⏳ ↳ Korner 10.5 Üst · @2.17
+- ✅ ↳ MS 1 · @1.82 · 3-1
+- ❌ ↳ Korner 10.5 Üst · @2.17 · korner 4-2
 
 ## 05.12.2026 Cumartesi
 

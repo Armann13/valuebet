@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**893/1274 tuttu** (isabet %70, beklenen %73) · -167.89 birim · 85 tahmin sonuç bekliyor
+**898/1283 tuttu** (isabet %70, beklenen %73) · -170.76 birim · 76 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -107,12 +107,12 @@
 
 **19:30 · Elversberg – Stuttgart**
 
-- ⏳ 2.5 Üst · @1.22
-- ⏳ Korner 12.5 Alt · @1.22
+- ✅ 2.5 Üst · @1.22 · 5-2
+- ❌ Korner 12.5 Alt · @1.22 · korner 6-7
 
 **19:30 · Tottenham – Arsenal**
 
-- ⏳ Korner 11.5 Alt · @1.27
+- ✅ Korner 11.5 Alt · @1.27 · korner 3-3
 
 **20:30 · S.Gijon – Granada**
 
@@ -120,27 +120,27 @@
 
 **20:30 · Getafe – Valencia**
 
-- ⏳ ÇŞ 1-X · @1.25
+- ❌ ÇŞ 1-X · @1.25 · 0-3
 
 **21:00 · Estoril Praia – Vitoria Guimaraes**
 
-- ⏳ ÇŞ X-2 · @1.20
+- ✅ ÇŞ X-2 · @1.20 · 0-0
 
 **21:30 · Virtus Entella – Empoli**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ❌ ÇŞ 1-2 · @1.20 · 1-1
 
 **23:00 · Atletico Madrid – Real Betis**
 
-- ⏳ En çok korner 1 · @1.24
+- ✅ En çok korner 1 · @1.24 · korner 8-3
 
 **23:00 · Girona – Real Valladolid**
 
-- ⏳ Korner 10.5 Alt · @1.28
+- ❌ Korner 10.5 Alt · @1.28 · korner 8-10
 
 **23:30 · Famalicao – A. de Viseu **
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ✅ ÇŞ 1-2 · @1.20 · 3-1
 
 ## 05.12.2026 Cumartesi
 

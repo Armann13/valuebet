@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**320/1175 tuttu** (isabet %27, beklenen %27) · -156.06 birim · 83 tahmin sonuç bekliyor
+**320/1187 tuttu** (isabet %27, beklenen %27) · -168.06 birim · 71 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -116,15 +116,15 @@
 
 **19:15 · Hellas Verona – US Palermo**
 
-- ⏳ ↳ MS 1 & KG Var · @3.74
+- ❌ ↳ MS 1 & KG Var · @3.74 · 2-2
 
 **19:30 · Elversberg – Stuttgart**
 
-- ⏳ ↳ MS 2 & KG Var · @2.58
+- ❌ ↳ MS 2 & KG Var · @2.58 · 5-2
 
 **20:00 · Juventus – Udinese**
 
-- ⏳ ↳ MS 1 & KG Var · @3.12
+- ❌ ↳ MS 1 & KG Var · @3.12 · 4-0
 
 **20:30 · S.Gijon – Granada**
 
@@ -132,33 +132,33 @@
 
 **20:30 · AD Ceuta – Albacete**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @4.13
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.58
+- ❌ ↳ MS 1 & 2.5 Üst · @4.13 · 0-0
+- ❌ ↳ MS 2 & 2.5 Üst · @3.58 · 0-0
 
 **20:30 · Getafe – Valencia**
 
-- ⏳ ↳ İY/MS 1/1 · @4.00
+- ❌ ↳ İY/MS 1/1 · @4.00
 
 **21:00 · Estoril Praia – Vitoria Guimaraes**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.82
+- ❌ ↳ MS 2 & 2.5 Üst · @2.82 · 0-0
 
 **21:30 · Virtus Entella – Empoli**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.19
+- ❌ ↳ MS 1 & 2.5 Üst · @3.19 · 1-1
 
 **22:45 · Marsilya – Nice**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @4.30
-- ⏳ ↳ MS 1 & KG Var · @3.33
+- ❌ ↳ MS 2 & 2.5 Üst · @4.30 · 1-0
+- ❌ ↳ MS 1 & KG Var · @3.33 · 1-0
 
 **23:00 · Atletico Madrid – Real Betis**
 
-- ⏳ ↳ MS 1 & KG Var · @2.61
+- ❌ ↳ MS 1 & KG Var · @2.61 · 5-6
 
 **23:00 · Girona – Real Valladolid**
 
-- ⏳ ↳ MS 1 & KG Var · @3.18
+- ❌ ↳ MS 1 & KG Var · @3.18 · 2-0
 
 **23:30 · Famalicao – A. de Viseu **
 

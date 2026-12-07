@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/234 tuttu** (isabet %11, beklenen %12) · +189.04 birim · 81 tahmin sonuç bekliyor
+**26/236 tuttu** (isabet %11, beklenen %12) · +187.04 birim · 79 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,10 +10,10 @@
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 06.12 19:30 Elversberg – Stuttgart · İY/MS 1/2 · @20.70
+- ❌ 06.12 19:30 Elversberg – Stuttgart · İY/MS 1/2 · @20.70
 - ⏳ 06.12 20:00 Juventus – Udinese · İY/MS 2/1 · @27.00
 - ⏳ 06.12 20:30 S.Gijon – Granada · MS 2 · @3.26
-- ⏳ 06.12 21:00 Estoril Praia – Vitoria Guimaraes · İY/MS 1/2 · @27.50
+- ❌ 06.12 21:00 Estoril Praia – Vitoria Guimaraes · İY/MS 1/2 · @27.50
 - ⏳ 06.12 22:45 AC Milan – Parma · İY/MS 2/1 · @22.90
 - ⏳ 07.12 20:30 Cordoba – Las Palmas · 2.5 Alt · @2.48
 

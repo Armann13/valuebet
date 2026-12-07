@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**49/137 tuttu** (isabet %36, beklenen %42) · -21.70 birim · 7 tahmin sonuç bekliyor
+**49/140 tuttu** (isabet %35, beklenen %42) · -24.70 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -17,7 +17,7 @@
 
 **20:00 · Juventus – Udinese**
 
-- ⏳ MS 1 & KG Var · @3.57
+- ❌ MS 1 & KG Var · @3.57 · 4-0
 
 **20:30 · S.Gijon – Granada**
 
@@ -25,8 +25,8 @@
 
 **21:00 · Estoril Praia – Vitoria Guimaraes**
 
-- ⏳ MS 2 · @2.30
-- ⏳ MS 2 & 2.5 Üst · @3.58
+- ❌ MS 2 · @2.30 · 0-0
+- ❌ MS 2 & 2.5 Üst · @3.58 · 0-0
 
 ## 05.12.2026 Cumartesi
 

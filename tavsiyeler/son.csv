@@ -1,299 +1,75 @@
 maç,lig,tarih,saat,baslama,gün,mbs,kaynak,hg,ag,div,home,away,tahmin,p,odd,değer,gerçek_değer,sıra,merdiven,seviye
-Ath Bilbao – Real Madrid,SP1,06.12,,,2026-12-06,,piyasa,,,SP1,Ath Bilbao,Real Madrid,ÇŞ X-2,0.8274478660214358,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Schalke 04 – Dortmund,D1,06.12,,,2026-12-06,,piyasa,,,D1,Schalke 04,Dortmund,ÇŞ X-2,0.8180283526796809,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Heerenveen – Cambuur,N1,06.12,,,2026-12-06,,piyasa,,,N1,Heerenveen,Cambuur,ÇŞ 1-X,0.8162585052667835,,,False,0.0,False,🟢 Tier 1 — Düşük risk
 Hibernian – Rangers,SC0,07.12,,,2026-12-07,,piyasa,,,SC0,Hibernian,Rangers,ÇŞ X-2,0.8148842235501546,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-PAOK – Volos NFC,G1,06.12,,,2026-12-06,,piyasa,,,G1,PAOK,Volos NFC,MS 1,0.8122018920518478,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Go Ahead Eagles – Twente,N1,06.12,,,2026-12-06,,piyasa,,,N1,Go Ahead Eagles,Twente,ÇŞ X-2,0.811309174907045,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Cremonese – Catanzaro,I2,06.12,,,2026-12-06,,piyasa,,,I2,Cremonese,Catanzaro,ÇŞ 1-X,0.8056450284903218,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Castellon – Almeria,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Castellon,Almeria,ÇŞ 1-X,0.8034491953601789,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Burnley – Preston,E1,06.12,,,2026-12-06,,piyasa,,,E1,Burnley,Preston,ÇŞ 1-X,0.7954177497014372,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Genclerbirligi – Eyupspor,T1,06.12,,,2026-12-06,,piyasa,,,T1,Genclerbirligi,Eyupspor,ÇŞ 1-2,0.7943715065165919,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Juventus – Udinese,I1,06.12,,,2026-12-06,,piyasa,,,I1,Juventus,Udinese,ÇŞ 1-2,0.793377136385218,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Newcastle – Sunderland,E0,06.12,,,2026-12-06,,piyasa,,,E0,Newcastle,Sunderland,ÇŞ 1-X,0.7932816691094924,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Avellino – Sudtirol,I2,06.12,,,2026-12-06,,piyasa,,,I2,Avellino,Sudtirol,ÇŞ 1-X,0.7872007296816059,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Besiktas – Samsunspor,T1,06.12,,,2026-12-06,,piyasa,,,T1,Besiktas,Samsunspor,MS 1,0.7867012900710391,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Celta B – Mallorca,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Celta B,Mallorca,ÇŞ X-2,0.7837439545222661,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Elversberg – Stuttgart,D1,06.12,,,2026-12-06,,piyasa,,,D1,Elversberg,Stuttgart,ÇŞ 1-2,0.7821023256005433,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Wolfsburg – Magdeburg,D2,06.12,,,2026-12-06,,piyasa,,,D2,Wolfsburg,Magdeburg,ÇŞ 1-2,0.776232804441613,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-OFI Crete – Iraklis,G1,06.12,,,2026-12-06,,piyasa,,,G1,OFI Crete,Iraklis,ÇŞ 1-X,0.7730745863235734,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Tottenham – Arsenal,E0,06.12,,,2026-12-06,,piyasa,,,E0,Tottenham,Arsenal,ÇŞ X-2,0.7638837375432395,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Osasuna – Elche,SP1,06.12,,,2026-12-06,,piyasa,,,SP1,Osasuna,Elche,ÇŞ 1-X,0.7559088507657273,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Lazio – Atalanta,I1,06.12,,,2026-12-06,,piyasa,,,I1,Lazio,Atalanta,ÇŞ 1-2,0.7534514072025171,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-St Pauli – Heidenheim,D2,06.12,,,2026-12-06,,piyasa,,,D2,St Pauli,Heidenheim,ÇŞ 1-2,0.7503418660198307,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Troyes – Lyon,F1,06.12,,,2026-12-06,,piyasa,,,F1,Troyes,Lyon,ÇŞ X-2,0.7468322036202001,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Ceuta – Albacete,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Ceuta,Albacete,ÇŞ 1-2,0.7430354757368216,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Den Haag – Excelsior,N1,06.12,,,2026-12-06,,piyasa,,,N1,Den Haag,Excelsior,ÇŞ 1-2,0.7424582911113151,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Ajax – Utrecht,N1,06.12,,,2026-12-06,,piyasa,,,N1,Ajax,Utrecht,2.5 Üst,0.7390482082563286,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Rennes – Brest,F1,06.12,,,2026-12-06,,piyasa,,,F1,Rennes,Brest,ÇŞ 1-2,0.7388400075085414,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Verona – Palermo,I2,06.12,,,2026-12-06,,piyasa,,,I2,Verona,Palermo,ÇŞ 1-2,0.7349670689210136,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Genoa – Torino,I1,06.12,,,2026-12-06,,piyasa,,,I1,Genoa,Torino,ÇŞ 1-X,0.7342782166370727,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Darmstadt – Braunschweig,D2,06.12,,,2026-12-06,,piyasa,,,D2,Darmstadt,Braunschweig,ÇŞ 1-2,0.733383287649182,,,False,0.0,False,🟢 Tier 1 — Düşük risk
 CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,piyasa,,,SP2,Burgos,Cadiz,ÇŞ 1-2,0.7326356544387503,1.2,-0.12083721467349962,False,0.0,False,🟢 Tier 1 — Düşük risk
-Estoril Praia – Vitoria Guimaraes,P1,06.12,21:00,2026-12-06 21:00,2026-12-06,1.0,piyasa,,,P1,Estoril,Guimaraes,ÇŞ X-2,0.7288161152503758,1.28,-0.06711537247951893,False,0.0,False,🟢 Tier 1 — Düşük risk
-Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,I1,Venezia,Sassuolo,ÇŞ 1-2,0.7216670309455302,1.2,-0.13399956286536374,False,0.0,False,🟢 Tier 1 — Düşük risk
-Sp Gijon – Granada,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Sp Gijon,Granada,ÇŞ 1-2,0.7178438800399456,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Virtus Entella – Empoli,I2,06.12,21:30,2026-12-06 21:30,2026-12-06,1.0,piyasa,,,I2,Virtus Entella,Empoli,ÇŞ 1-2,0.7176117267100075,1.2,-0.13886592794799102,False,0.0,False,🟢 Tier 1 — Düşük risk
-Asteras Tripolis – Kifisia,G1,06.12,,,2026-12-06,,piyasa,,,G1,Asteras Tripolis,Kifisia,ÇŞ 1-X,0.7174381892554508,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Famalicao – A. de Viseu ,P1,06.12,23:30,2026-12-06 23:30,2026-12-06,1.0,piyasa,,,P1,Famalicao,Academico Viseu,ÇŞ 1-2,0.7169873713708005,1.21,-0.13244528064133143,False,0.0,False,🟢 Tier 1 — Düşük risk
-Rio Ave – Casa Pia,P1,06.12,,,2026-12-06,,piyasa,,,P1,Rio Ave,Casa Pia,ÇŞ 1-2,0.7152821375464178,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Everton – Fulham,E0,06.12,,,2026-12-06,,piyasa,,,E0,Everton,Fulham,ÇŞ 1-2,0.7133015886454084,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Estrela – Gil Vicente,P1,06.12,,,2026-12-06,,piyasa,,,P1,Estrela,Gil Vicente,ÇŞ 1-2,0.7110008498469421,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Panathinaikos – Aris,G1,06.12,,,2026-12-06,,piyasa,,,G1,Panathinaikos,Aris,MS 1,0.7076128095172226,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Getafe – Valencia,SP1,06.12,,,2026-12-06,,piyasa,,,SP1,Getafe,Valencia,ÇŞ 1-X,0.7059463126962352,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Trabzonspor – Corum,T1,06.12,,,2026-12-06,,piyasa,,,T1,Trabzonspor,Corum,MS 1,0.7041639348127803,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Kalamata – Levadeiakos,G1,06.12,,,2026-12-06,,piyasa,,,G1,Kalamata,Levadeiakos,ÇŞ 1-2,0.7008681625032112,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,korner,,,I1,Fiorentina,Cagliari,Korner 11.5 Alt,0.7476737718623913,1.22,-0.08783799832788264,False,0.0,False,🟢 Tier 1 — Düşük risk
-Atletico Madrid – Real Betis,SP1,06.12,23:00,2026-12-06 23:00,2026-12-06,1.0,korner,,,SP1,Ath Madrid,Betis,En çok korner 1,0.7399477360348811,1.24,-0.08246480731674743,False,0.0,False,🟢 Tier 1 — Düşük risk
-Girona – Real Valladolid,SP2,06.12,23:00,2026-12-06 23:00,2026-12-06,1.0,korner,,,SP2,Girona,Valladolid,Korner 10.5 Alt,0.7321417428826773,1.28,-0.06285856911017307,False,0.0,False,🟢 Tier 1 — Düşük risk
-Sevilla – Malaga CF,SP1,07.12,23:00,2026-12-07 23:00,2026-12-07,1.0,korner,,,SP1,Sevilla,Malaga,En çok korner 1,0.7220838779571753,1.21,-0.12627850767181792,False,0.0,False,🟢 Tier 1 — Düşük risk
-Alverca FC – Moreirense,P1,07.12,23:15,2026-12-07 23:15,2026-12-07,1.0,korner,,,P1,Alverca,Moreirense,Korner 10.5 Alt,0.7211637689240051,1.28,-0.07691037577727344,False,0.0,False,🟢 Tier 1 — Düşük risk
-Erzurumspor – Kocaelispor,T1,06.12,,,2026-12-06,,piyasa,,,T1,Erzurumspor,Kocaelispor,ÇŞ 1-2,0.6966618380276175,,,False,0.0,False,🟡 Tier 2 — Orta risk
-Genclerbirligi – Eyupspor,T1,06.12,,,2026-12-06,,piyasa,,,T1,Genclerbirligi,Eyupspor,MS 1,0.682775468557463,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Juventus – Udinese,I1,06.12,,,2026-12-06,,piyasa,,,I1,Juventus,Udinese,MS 1,0.66973580857708,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Marsilya – Nice,F1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,piyasa,,,F1,Marseille,Nice,2.5 Üst,0.6277446227093274,1.48,-0.07093795839019545,False,0.0,False,🟡 Tier 2 — Orta risk
-Heerenveen – Cambuur,N1,06.12,,,2026-12-06,,piyasa,,,N1,Heerenveen,Cambuur,MS 1,0.6249600936968386,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Rodez AF – Reims,F2,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,oran,,,F2,Rodez,Reims,2.5 Üst,0.6240169446846864,1.43,-0.10765576910089847,False,0.0,False,🟡 Tier 2 — Orta risk
-Ath Bilbao – Real Madrid,SP1,06.12,,,2026-12-06,,piyasa,,,SP1,Ath Bilbao,Real Madrid,MS 2,0.6222062895249835,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Go Ahead Eagles – Twente,N1,06.12,,,2026-12-06,,piyasa,,,N1,Go Ahead Eagles,Twente,MS 2,0.6144658302388807,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Schalke 04 – Dortmund,D1,06.12,,,2026-12-06,,piyasa,,,D1,Schalke 04,Dortmund,MS 2,0.5992487129765688,,,False,0.0,True,🟡 Tier 2 — Orta risk
+Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,I1,Venezia,Sassuolo,ÇŞ 1-X,0.713521955645859,1.22,-0.12950321411205212,False,0.0,False,🟢 Tier 1 — Düşük risk
+Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,korner,,,I1,Fiorentina,Cagliari,Korner 11.5 Alt,0.7475894055077325,1.23,-0.08046503122548909,False,0.0,False,🟢 Tier 1 — Düşük risk
+Sevilla – Malaga CF,SP1,07.12,23:00,2026-12-07 23:00,2026-12-07,1.0,korner,,,SP1,Sevilla,Malaga,En çok korner 1,0.7221506146514195,1.21,-0.12619775627178242,False,0.0,False,🟢 Tier 1 — Düşük risk
+Alverca FC – Moreirense,P1,07.12,23:15,2026-12-07 23:15,2026-12-07,1.0,korner,,,P1,Alverca,Moreirense,Korner 10.5 Alt,0.7211105098603865,1.28,-0.07697854737870524,False,0.0,False,🟢 Tier 1 — Düşük risk
+Rodez AF – Reims,F2,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,oran,,,F2,Rodez,Reims,2.5 Üst,0.6240169446846863,1.43,-0.10765576910089869,False,0.0,False,🟡 Tier 2 — Orta risk
 Hibernian – Rangers,SC0,07.12,,,2026-12-07,,piyasa,,,SC0,Hibernian,Rangers,MS 2,0.5991966569640169,,,False,0.0,True,🟡 Tier 2 — Orta risk
-PAOK – Volos NFC,G1,06.12,,,2026-12-06,,piyasa,,,G1,PAOK,Volos NFC,MS 1 & 2.5 Üst,0.5914131193653354,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Atletico Madrid – Real Betis,SP1,06.12,23:00,2026-12-06 23:00,2026-12-06,1.0,piyasa,,,SP1,Ath Madrid,Betis,KG Var,0.585714728069174,1.58,-0.07457072965070499,False,0.0,False,🟡 Tier 2 — Orta risk
-Besiktas – Samsunspor,T1,06.12,,,2026-12-06,,piyasa,,,T1,Besiktas,Samsunspor,MS 1 & 2.5 Üst,0.5846879724641835,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Ajax – Utrecht,N1,06.12,,,2026-12-06,,piyasa,,,N1,Ajax,Utrecht,MS 1 & 2.5 Üst,0.583555015336573,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,piyasa,,,I1,Fiorentina,Cagliari,MS 1,0.5725897420436968,1.52,-0.1296635920935808,False,0.0,False,🟡 Tier 2 — Orta risk
-Girona – Real Valladolid,SP2,06.12,23:00,2026-12-06 23:00,2026-12-06,1.0,piyasa,,,SP2,Girona,Valladolid,MS 1,0.5712025210354962,1.53,-0.12606014281569078,False,0.0,False,🟡 Tier 2 — Orta risk
-Burnley – Preston,E1,06.12,,,2026-12-06,,piyasa,,,E1,Burnley,Preston,MS 1,0.5612475542075286,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Paneitolikos – Atromitos,G1,07.12,20:00,2026-12-07 20:00,2026-12-07,3.0,piyasa,,,G1,Panetolikos,Atromitos,2.5 Alt,0.5602632605613216,1.47,-0.1764130069748573,False,0.0,False,🟡 Tier 2 — Orta risk
-Alverca FC – Moreirense,P1,07.12,23:15,2026-12-07 23:15,2026-12-07,1.0,piyasa,,,P1,Alverca,Moreirense,2.5 Alt,0.558293915664076,1.58,-0.11789561325075981,False,0.0,False,🟡 Tier 2 — Orta risk
-Castellon – Almeria,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Castellon,Almeria,MS 1,0.5563847900918829,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Cremonese – Catanzaro,I2,06.12,,,2026-12-06,,piyasa,,,I2,Cremonese,Catanzaro,MS 1,0.5541366098405718,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,SP2,Cordoba,Las Palmas,MS 1,0.5517532703887487,1.6,-0.11719476737800205,False,0.0,False,🟡 Tier 2 — Orta risk
-Wolfsburg – Magdeburg,D2,06.12,,,2026-12-06,,piyasa,,,D2,Wolfsburg,Magdeburg,MS 1,0.5469953608993904,,,False,0.0,True,🟡 Tier 2 — Orta risk
-AC Milan – Parma,I1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,piyasa,,,I1,Milan,Parma,MS 1 & 2.5 Üst,0.5466705284632445,1.66,-0.09252692275101415,False,0.0,False,🟡 Tier 2 — Orta risk
-Kasımpaşa – Göztepe,T1,07.12,20:00,2026-12-07 20:00,2026-12-07,1.0,oran,,,T1,Kasimpasa,Goztep,2.5 Üst,0.5434559932710241,1.6,-0.13047041076636134,False,0.0,False,🟡 Tier 2 — Orta risk
-Newcastle – Sunderland,E0,06.12,,,2026-12-06,,piyasa,,,E0,Newcastle,Sunderland,MS 1,0.5418366321959334,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Celta B – Mallorca,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Celta B,Mallorca,MS 2,0.5354849306818603,,,False,0.0,True,🟡 Tier 2 — Orta risk
+Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,piyasa,,,I1,Fiorentina,Cagliari,MS 1,0.5725897420436968,1.51,-0.13538948951401775,False,0.0,False,🟡 Tier 2 — Orta risk
+Alverca FC – Moreirense,P1,07.12,23:15,2026-12-07 23:15,2026-12-07,1.0,piyasa,,,P1,Alverca,Moreirense,2.5 Alt,0.5582817503316824,1.58,-0.11791483447594187,False,0.0,False,🟡 Tier 2 — Orta risk
+Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,SP2,Cordoba,Las Palmas,MS 1,0.5517532703887488,1.6,-0.11719476737800194,False,0.0,False,🟡 Tier 2 — Orta risk
+Kasımpaşa – Göztepe,T1,07.12,20:00,2026-12-07 20:00,2026-12-07,1.0,oran,,,T1,Kasimpasa,Goztep,2.5 Üst,0.543455993271024,1.6,-0.13047041076636157,False,0.0,False,🟡 Tier 2 — Orta risk
 CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,piyasa,,,SP2,Burgos,Cadiz,MS 1,0.533011430730408,1.8,-0.04057942468526554,False,0.0,True,🟡 Tier 2 — Orta risk
-Sevilla – Malaga CF,SP1,07.12,23:00,2026-12-07 23:00,2026-12-07,1.0,piyasa,,,SP1,Sevilla,Malaga,KG Var,0.5215306642318532,1.8,-0.06124480438266411,False,0.0,False,🟡 Tier 2 — Orta risk
-Trabzonspor – Corum,T1,06.12,,,2026-12-06,,piyasa,,,T1,Trabzonspor,Corum,MS 1 & 2.5 Üst,0.5208062302753893,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Avellino – Sudtirol,I2,06.12,,,2026-12-06,,piyasa,,,I2,Avellino,Sudtirol,MS 1,0.5194862429668515,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Elversberg – Stuttgart,D1,06.12,,,2026-12-06,,piyasa,,,D1,Elversberg,Stuttgart,MS 2,0.516412980744867,,,False,0.0,True,🟡 Tier 2 — Orta risk
-OFI Crete – Iraklis,G1,06.12,,,2026-12-06,,piyasa,,,G1,OFI Crete,Iraklis,MS 1,0.5010043629434159,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,korner,,,I1,Fiorentina,Cagliari,Korner 10.5 Alt,0.6622524929338517,1.43,-0.05297893510459217,False,0.0,True,🟡 Tier 2 — Orta risk
-Marsilya – Nice,F1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,korner,,,F1,Marseille,Nice,En çok korner 1,0.6501629386719001,1.44,-0.06376536831246382,False,0.0,False,🟡 Tier 2 — Orta risk
-Girona – Real Valladolid,SP2,06.12,23:00,2026-12-06 23:00,2026-12-06,1.0,korner,,,SP2,Girona,Valladolid,Korner 9.5 Alt,0.6380161217437161,1.53,-0.023835333732114328,False,0.0,True,🟡 Tier 2 — Orta risk
-Alverca FC – Moreirense,P1,07.12,23:15,2026-12-07 23:15,2026-12-07,1.0,korner,,,P1,Alverca,Moreirense,Korner 9.5 Alt,0.6267840891993044,1.51,-0.05355602530905035,False,0.0,True,🟡 Tier 2 — Orta risk
-Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,korner,,,I1,Venezia,Sassuolo,Korner 9.5 Alt,0.5942069921350971,1.61,-0.04332674266249359,False,0.0,False,🟡 Tier 2 — Orta risk
-CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,korner,,,SP2,Burgos,Cadiz,Korner 9.5 Alt,0.5930493155131125,1.55,-0.0807735609546757,False,0.0,False,🟡 Tier 2 — Orta risk
-Estoril Praia – Vitoria Guimaraes,P1,06.12,21:00,2026-12-06 21:00,2026-12-06,1.0,korner,,,P1,Estoril,Guimaraes,Korner 9.5 Alt,0.5827921317079647,1.54,-0.10250011716973428,False,0.0,False,🟡 Tier 2 — Orta risk
-AC Milan – Parma,I1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,korner,,,I1,Milan,Parma,Korner 9.5 Alt,0.5727549508624181,1.57,-0.10077472714600355,False,0.0,False,🟡 Tier 2 — Orta risk
-Kasımpaşa – Göztepe,T1,07.12,20:00,2026-12-07 20:00,2026-12-07,1.0,korner,,,T1,Kasimpasa,Goztep,Korner 9.5 Alt,0.5544842684319793,1.5,-0.16827359735203107,False,0.0,False,🟡 Tier 2 — Orta risk
-Virtus Entella – Empoli,I2,06.12,21:30,2026-12-06 21:30,2026-12-06,1.0,korner,,,I2,Virtus Entella,Empoli,Korner 9.5 Alt,0.5308010871792324,1.63,-0.13479422789785134,False,0.0,False,🟡 Tier 2 — Orta risk
-Famalicao – A. de Viseu ,P1,06.12,23:30,2026-12-06 23:30,2026-12-06,1.0,korner,,,P1,Famalicao,Academico Viseu,Korner 9.5 Üst,0.5049499388324381,1.71,-0.1365356045965309,False,0.0,False,🟡 Tier 2 — Orta risk
-Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,korner,,,SP2,Cordoba,Las Palmas,Korner 9.5 Alt,0.5000291698922017,1.85,-0.07494603569942682,False,0.0,False,🟡 Tier 2 — Orta risk
-Estoril Praia – Vitoria Guimaraes,P1,06.12,21:00,2026-12-06 21:00,2026-12-06,1.0,piyasa,,,P1,Estoril,Guimaraes,MS 2,0.46509707840288594,2.19,0.01856260170232016,True,1.0,True,🔴 Tier 3 — Yüksek risk
-Heerenveen – Cambuur,N1,06.12,,,2026-12-06,,piyasa,,,N1,Heerenveen,Cambuur,MS 1 & 2.5 Üst,0.49536032733200075,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Tottenham – Arsenal,E0,06.12,,,2026-12-06,,piyasa,,,E0,Tottenham,Arsenal,MS 2,0.4881676854519355,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Troyes – Lyon,F1,06.12,,,2026-12-06,,piyasa,,,F1,Troyes,Lyon,MS 2,0.48693897854689056,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Lazio – Atalanta,I1,06.12,,,2026-12-06,,piyasa,,,I1,Lazio,Atalanta,MS 1,0.4867039259290638,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Osasuna – Elche,SP1,06.12,,,2026-12-06,,piyasa,,,SP1,Osasuna,Elche,MS 1,0.4842029783454957,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Go Ahead Eagles – Twente,N1,06.12,,,2026-12-06,,piyasa,,,N1,Go Ahead Eagles,Twente,MS 2 & 2.5 Üst,0.48015654196228985,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Famalicao – A. de Viseu ,P1,06.12,23:30,2026-12-06 23:30,2026-12-06,1.0,piyasa,,,P1,Famalicao,Academico Viseu,MS 1,0.4745276295080839,1.98,-0.06043529357399391,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Rennes – Brest,F1,06.12,,,2026-12-06,,piyasa,,,F1,Rennes,Brest,MS 1,0.47417787096601627,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Ath Bilbao – Real Madrid,SP1,06.12,,,2026-12-06,,piyasa,,,SP1,Ath Bilbao,Real Madrid,MS 2 & 2.5 Üst,0.45608347733595195,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Virtus Entella – Empoli,I2,06.12,21:30,2026-12-06 21:30,2026-12-06,1.0,piyasa,,,I2,Virtus Entella,Empoli,MS 1,0.4557007491945868,1.88,-0.14328259151417688,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Panathinaikos – Aris,G1,06.12,,,2026-12-06,,piyasa,,,G1,Panathinaikos,Aris,MS 1 & 2.5 Üst,0.44835977119687426,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-St Pauli – Heidenheim,D2,06.12,,,2026-12-06,,piyasa,,,D2,St Pauli,Heidenheim,MS 1,0.4483362620341428,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,I1,Venezia,Sassuolo,MS 1,0.43518898659138955,2.01,-0.12527013695130707,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Ajax – Utrecht,N1,06.12,,,2026-12-06,,piyasa,,,N1,Ajax,Utrecht,MS 1 & KG Var,0.4342064730374323,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Verona – Palermo,I2,06.12,,,2026-12-06,,piyasa,,,I2,Verona,Palermo,MS 1,0.43355029873087947,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Schalke 04 – Dortmund,D1,06.12,,,2026-12-06,,piyasa,,,D1,Schalke 04,Dortmund,MS 2 & 2.5 Üst,0.42905709280228854,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Genoa – Torino,I1,06.12,,,2026-12-06,,piyasa,,,I1,Genoa,Torino,MS 1,0.42275283972123007,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Juventus – Udinese,I1,06.12,,,2026-12-06,,piyasa,,,I1,Juventus,Udinese,MS 1 & 2.5 Üst,0.4164188706348421,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Rio Ave – Casa Pia,P1,06.12,,,2026-12-06,,piyasa,,,P1,Rio Ave,Casa Pia,MS 1,0.4162809529285766,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Wolfsburg – Magdeburg,D2,06.12,,,2026-12-06,,piyasa,,,D2,Wolfsburg,Magdeburg,MS 1 & 2.5 Üst,0.416044695982546,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Sevilla – Malaga CF,SP1,07.12,23:00,2026-12-07 23:00,2026-12-07,1.0,piyasa,,,SP1,Sevilla,Malaga,KG Var,0.5215329076888091,1.8,-0.06124076616014362,False,0.0,False,🟡 Tier 2 — Orta risk
+Paneitolikos – Atromitos,G1,07.12,20:00,2026-12-07 20:00,2026-12-07,3.0,piyasa,,,G1,Panetolikos,Atromitos,KG Yok,0.5077760514887973,1.64,-0.16724727555837238,False,0.0,False,🟡 Tier 2 — Orta risk
+Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,korner,,,I1,Fiorentina,Cagliari,Korner 10.5 Alt,0.6621579166102964,1.43,-0.05311417924727613,False,0.0,True,🟡 Tier 2 — Orta risk
+Alverca FC – Moreirense,P1,07.12,23:15,2026-12-07 23:15,2026-12-07,1.0,korner,,,P1,Alverca,Moreirense,Korner 9.5 Alt,0.6267251485649661,1.51,-0.053645025666901214,False,0.0,True,🟡 Tier 2 — Orta risk
+Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,korner,,,I1,Venezia,Sassuolo,Korner 9.5 Alt,0.5941540358745585,1.61,-0.043412002241960734,False,0.0,False,🟡 Tier 2 — Orta risk
+CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,korner,,,SP2,Burgos,Cadiz,Korner 9.5 Alt,0.5930420376759402,1.55,-0.0807848416022926,False,0.0,False,🟡 Tier 2 — Orta risk
+Kasımpaşa – Göztepe,T1,07.12,20:00,2026-12-07 20:00,2026-12-07,1.0,korner,,,T1,Kasimpasa,Goztep,Korner 9.5 Alt,0.554491630426997,1.5,-0.16826255435950443,False,0.0,False,🟡 Tier 2 — Orta risk
+Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,korner,,,SP2,Cordoba,Las Palmas,Korner 9.5 Alt,0.5000404836732573,1.85,-0.07492510520447404,False,0.0,False,🟡 Tier 2 — Orta risk
+Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,I1,Venezia,Sassuolo,MS 1,0.4351889865913895,2.03,-0.11656635721947939,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Hibernian – Rangers,SC0,07.12,,,2026-12-07,,piyasa,,,SC0,Hibernian,Rangers,MS 2 & 2.5 Üst,0.41598432993492207,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Everton – Fulham,E0,06.12,,,2026-12-06,,piyasa,,,E0,Everton,Fulham,MS 1,0.41345359597713316,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Besiktas – Samsunspor,T1,06.12,,,2026-12-06,,piyasa,,,T1,Besiktas,Samsunspor,MS 1 & KG Var,0.41188682533574594,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Asteras Tripolis – Kifisia,G1,06.12,,,2026-12-06,,piyasa,,,G1,Asteras Tripolis,Kifisia,MS 1,0.41030149982903685,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Den Haag – Excelsior,N1,06.12,,,2026-12-06,,piyasa,,,N1,Den Haag,Excelsior,MS 1,0.40716760319989737,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Elversberg – Stuttgart,D1,06.12,,,2026-12-06,,piyasa,,,D1,Elversberg,Stuttgart,MS 2 & 2.5 Üst,0.4065735084842013,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Genclerbirligi – Eyupspor,T1,06.12,,,2026-12-06,,piyasa,,,T1,Genclerbirligi,Eyupspor,MS 1 & 2.5 Üst,0.40180798629874687,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Sp Gijon – Granada,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Sp Gijon,Granada,MS 1,0.3989435073961829,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Estrela – Gil Vicente,P1,06.12,,,2026-12-06,,piyasa,,,P1,Estrela,Gil Vicente,MS 2,0.3875041897912648,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Kalamata – Levadeiakos,G1,06.12,,,2026-12-06,,piyasa,,,G1,Kalamata,Levadeiakos,MS 1,0.3864580653931683,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Darmstadt – Braunschweig,D2,06.12,,,2026-12-06,,piyasa,,,D2,Darmstadt,Braunschweig,MS 1,0.3852552312263297,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Ceuta – Albacete,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Ceuta,Albacete,MS 2,0.38416654192887467,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Burnley – Preston,E1,06.12,,,2026-12-06,,piyasa,,,E1,Burnley,Preston,MS 1 & 2.5 Üst,0.38294180928166693,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Getafe – Valencia,SP1,06.12,,,2026-12-06,,piyasa,,,SP1,Getafe,Valencia,MS 1,0.3771355097612157,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Girona – Real Valladolid,SP2,06.12,23:00,2026-12-06 23:00,2026-12-06,1.0,piyasa,,,SP2,Girona,Valladolid,MS 1 & 2.5 Üst,0.3730776069104071,2.33,-0.13072917589875144,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,piyasa,,,I1,Fiorentina,Cagliari,MS 1 & 2.5 Üst,0.36921465814163024,2.24,-0.17295916576274817,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Trabzonspor – Corum,T1,06.12,,,2026-12-06,,piyasa,,,T1,Trabzonspor,Corum,MS 1 & KG Var,0.36500875529946886,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Erzurumspor – Kocaelispor,T1,06.12,,,2026-12-06,,piyasa,,,T1,Erzurumspor,Kocaelispor,MS 1,0.35882764648954535,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-AC Milan – Parma,I1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,piyasa,,,I1,Milan,Parma,MS 1 & KG Var,0.35250134566606617,2.8,-0.012996232135014774,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Castellon – Almeria,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Castellon,Almeria,MS 1 & 2.5 Üst,0.3519724915535349,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Marsilya – Nice,F1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,piyasa,,,F1,Marseille,Nice,MS 1 & 2.5 Üst,0.3510895245100284,2.6,-0.0871672362739262,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Cremonese – Catanzaro,I2,06.12,,,2026-12-06,,piyasa,,,I2,Cremonese,Catanzaro,MS 1 & 2.5 Üst,0.3469612275343696,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,SP2,Cordoba,Las Palmas,MS 1 & 2.5 Üst,0.34614364990016333,2.1,-0.273098335209657,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Celta B – Mallorca,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Celta B,Mallorca,MS 2 & 2.5 Üst,0.33603503958720343,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Newcastle – Sunderland,E0,06.12,,,2026-12-06,,piyasa,,,E0,Newcastle,Sunderland,MS 1 & 2.5 Üst,0.33464790889961366,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-PAOK – Volos NFC,G1,06.12,,,2026-12-06,,piyasa,,,G1,PAOK,Volos NFC,MS 1 & KG Var,0.32445995242127945,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Atletico Madrid – Real Betis,SP1,06.12,23:00,2026-12-06 23:00,2026-12-06,1.0,piyasa,,,SP1,Ath Madrid,Betis,MS 1 & KG Var,0.3177735266161141,2.76,-0.1229450665395252,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Avellino – Sudtirol,I2,06.12,,,2026-12-06,,piyasa,,,I2,Avellino,Sudtirol,MS 1 & 2.5 Üst,0.3107180539968203,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,piyasa,,,SP2,Burgos,Cadiz,İY/MS 1/1,0.30950353184294666,2.77,-0.1426752167950378,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Sevilla – Malaga CF,SP1,07.12,23:00,2026-12-07 23:00,2026-12-07,1.0,piyasa,,,SP1,Sevilla,Malaga,MS 1 & KG Var,0.3088208733113641,3.07,-0.0519199189341123,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Rodez AF – Reims,F2,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,oran,,,F2,Rodez,Reims,MS 2 & 2.5 Üst,0.29919706041996735,2.97,-0.11138473055269693,False,0.0,True,🔴 Tier 3 — Yüksek risk
-OFI Crete – Iraklis,G1,06.12,,,2026-12-06,,piyasa,,,G1,OFI Crete,Iraklis,MS 1 & 2.5 Üst,0.2938896391596312,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,korner,,,I1,Venezia,Sassuolo,Korner 8.5 Alt,0.48500072977594355,2.05,-0.005748503959315809,False,0.0,True,🔴 Tier 3 — Yüksek risk
-CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,korner,,,SP2,Burgos,Cadiz,Korner 8.5 Alt,0.484126356354179,1.95,-0.05595360510935099,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Estoril Praia – Vitoria Guimaraes,P1,06.12,21:00,2026-12-06 21:00,2026-12-06,1.0,korner,,,P1,Estoril,Guimaraes,Korner 8.5 Alt,0.4736933561136042,1.94,-0.08103488913960788,False,0.0,True,🔴 Tier 3 — Yüksek risk
-AC Milan – Parma,I1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,korner,,,I1,Milan,Parma,Korner 8.5 Alt,0.464686394832018,1.99,-0.07527407428428412,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,korner,,,I1,Fiorentina,Cagliari,Korner 8.5 Alt,0.4550285444335319,2.27,0.032914795864117385,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Kasımpaşa – Göztepe,T1,07.12,20:00,2026-12-07 20:00,2026-12-07,1.0,korner,,,T1,Kasimpasa,Goztep,Korner 8.5 Alt,0.44563979005352206,1.88,-0.16219719469937854,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Virtus Entella – Empoli,I2,06.12,21:30,2026-12-06 21:30,2026-12-06,1.0,korner,,,I2,Virtus Entella,Empoli,Korner 8.5 Alt,0.4227625970870026,2.07,-0.12488142402990465,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Girona – Real Valladolid,SP2,06.12,23:00,2026-12-06 23:00,2026-12-06,1.0,korner,,,SP2,Girona,Valladolid,Korner 7.5 Alt,0.4133881612382613,2.59,0.07067533760709654,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Alverca FC – Moreirense,P1,07.12,23:15,2026-12-07 23:15,2026-12-07,1.0,korner,,,P1,Alverca,Moreirense,Korner 7.5 Alt,0.40419741802457043,2.55,0.030703415962654468,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Famalicao – A. de Viseu ,P1,06.12,23:30,2026-12-06 23:30,2026-12-06,1.0,korner,,,P1,Famalicao,Academico Viseu,Korner 10.5 Üst,0.4040571472066636,2.17,-0.12319599056154007,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,korner,,,SP2,Cordoba,Las Palmas,Korner 8.5 Alt,0.3947527668436607,2.42,-0.0446983042383412,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Estoril Praia – Vitoria Guimaraes,P1,06.12,21:00,2026-12-06 21:00,2026-12-06,1.0,piyasa,,,P1,Estoril,Guimaraes,MS 2 & 2.5 Üst,0.2943266952832165,3.41,0.003654030915768214,True,1.0,True,🟣 Tier 4 — Çok yüksek risk
-Go Ahead Eagles – Twente,N1,06.12,,,2026-12-06,,piyasa,,,N1,Go Ahead Eagles,Twente,MS 2 & KG Var,0.36992692140082994,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Lazio – Atalanta,I1,06.12,,,2026-12-06,,piyasa,,,I1,Lazio,Atalanta,MS 1 & 2.5 Üst,0.3602530868423943,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Ath Bilbao – Real Madrid,SP1,06.12,,,2026-12-06,,piyasa,,,SP1,Ath Bilbao,Real Madrid,MS 2 & KG Var,0.3408511907541037,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-St Pauli – Heidenheim,D2,06.12,,,2026-12-06,,piyasa,,,D2,St Pauli,Heidenheim,MS 1 & 2.5 Üst,0.32706075503009596,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Elversberg – Stuttgart,D1,06.12,,,2026-12-06,,piyasa,,,D1,Elversberg,Stuttgart,MS 2 & KG Var,0.32543459093418303,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Rennes – Brest,F1,06.12,,,2026-12-06,,piyasa,,,F1,Rennes,Brest,MS 1 & 2.5 Üst,0.3210821671770507,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,piyasa,,,I1,Fiorentina,Cagliari,MS 1 & 2.5 Üst,0.3692146714238905,2.23,-0.1766512827247243,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,SP2,Cordoba,Las Palmas,MS 1 & 2.5 Üst,0.3461200587928682,2.1,-0.27314787653497674,False,0.0,True,🔴 Tier 3 — Yüksek risk
+CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,piyasa,,,SP2,Burgos,Cadiz,İY/MS 1/1,0.30950957969353843,2.78,-0.13956336845196327,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Sevilla – Malaga CF,SP1,07.12,23:00,2026-12-07 23:00,2026-12-07,1.0,piyasa,,,SP1,Sevilla,Malaga,MS 1 & KG Var,0.30882431366269586,3.07,-0.0519093570555238,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Rodez AF – Reims,F2,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,oran,,,F2,Rodez,Reims,MS 2 & 2.5 Üst,0.29918500084805455,2.97,-0.11142054748127794,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,korner,,,I1,Venezia,Sassuolo,Korner 8.5 Alt,0.48494747386235515,2.05,-0.00585767858217201,False,0.0,True,🔴 Tier 3 — Yüksek risk
+CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,korner,,,SP2,Burgos,Cadiz,Korner 8.5 Alt,0.4841189583710861,1.95,-0.05596803117638216,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,korner,,,I1,Fiorentina,Cagliari,Korner 8.5 Alt,0.4549305372890121,2.29,0.04179093039183779,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Kasımpaşa – Göztepe,T1,07.12,20:00,2026-12-07 20:00,2026-12-07,1.0,korner,,,T1,Kasimpasa,Goztep,Korner 8.5 Alt,0.4456469950400965,1.88,-0.1621836493246186,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Alverca FC – Moreirense,P1,07.12,23:15,2026-12-07 23:15,2026-12-07,1.0,korner,,,P1,Alverca,Moreirense,Korner 7.5 Alt,0.4041395594200907,2.55,0.030555876521231262,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,korner,,,SP2,Cordoba,Las Palmas,Korner 8.5 Alt,0.39476313330843693,2.42,-0.044673217393582654,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Hibernian – Rangers,SC0,07.12,,,2026-12-07,,piyasa,,,SC0,Hibernian,Rangers,MS 2 & KG Var,0.31916155168614047,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Wolfsburg – Magdeburg,D2,06.12,,,2026-12-06,,piyasa,,,D2,Wolfsburg,Magdeburg,MS 1 & KG Var,0.310725102374663,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Troyes – Lyon,F1,06.12,,,2026-12-06,,piyasa,,,F1,Troyes,Lyon,MS 2 & 2.5 Üst,0.30077769617858324,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Tottenham – Arsenal,E0,06.12,,,2026-12-06,,piyasa,,,E0,Tottenham,Arsenal,MS 2 & 2.5 Üst,0.2999220805978738,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Panathinaikos – Aris,G1,06.12,,,2026-12-06,,piyasa,,,G1,Panathinaikos,Aris,MS 1 & KG Var,0.2961666442825251,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Schalke 04 – Dortmund,D1,06.12,,,2026-12-06,,piyasa,,,D1,Schalke 04,Dortmund,MS 2 & KG Var,0.29608239837590816,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Genclerbirligi – Eyupspor,T1,06.12,,,2026-12-06,,piyasa,,,T1,Genclerbirligi,Eyupspor,MS 1 & KG Var,0.2895622431810404,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Verona – Palermo,I2,06.12,,,2026-12-06,,piyasa,,,I2,Verona,Palermo,MS 1 & 2.5 Üst,0.2818602701201343,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Juventus – Udinese,I1,06.12,,,2026-12-06,,piyasa,,,I1,Juventus,Udinese,MS 1 & KG Var,0.2816711852420139,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,piyasa,,,I1,Fiorentina,Cagliari,MS 1 & KG Var,0.2798473244174308,3.09,-0.1352717675501388,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,I1,Venezia,Sassuolo,MS 1 & 2.5 Üst,0.27854743472974036,3.09,-0.13928842668510233,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,SP2,Cordoba,Las Palmas,MS 1 & KG Var,0.27845477639191907,2.69,-0.25095665150573776,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Burnley – Preston,E1,06.12,,,2026-12-06,,piyasa,,,E1,Burnley,Preston,MS 1 & KG Var,0.2736720174377807,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Castellon – Almeria,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Castellon,Almeria,MS 1 & KG Var,0.2719894454537715,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Den Haag – Excelsior,N1,06.12,,,2026-12-06,,piyasa,,,N1,Den Haag,Excelsior,MS 1 & 2.5 Üst,0.27120757064674794,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Famalicao – A. de Viseu ,P1,06.12,23:30,2026-12-06 23:30,2026-12-06,1.0,piyasa,,,P1,Famalicao,Academico Viseu,İY/MS 1/1,0.26891942039880024,3.16,-0.1502146315397912,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Marsilya – Nice,F1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,piyasa,,,F1,Marseille,Nice,MS 1 & KG Var,0.2685889793737105,3.31,-0.1109704782730182,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Osasuna – Elche,SP1,06.12,,,2026-12-06,,piyasa,,,SP1,Osasuna,Elche,MS 1 & 2.5 Üst,0.26400430216750376,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Darmstadt – Braunschweig,D2,06.12,,,2026-12-06,,piyasa,,,D2,Darmstadt,Braunschweig,MS 1 & 2.5 Üst,0.26121990367279446,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Cremonese – Catanzaro,I2,06.12,,,2026-12-06,,piyasa,,,I2,Cremonese,Catanzaro,MS 1 & KG Var,0.2605310032256859,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Virtus Entella – Empoli,I2,06.12,21:30,2026-12-06 21:30,2026-12-06,1.0,piyasa,,,I2,Virtus Entella,Empoli,MS 1 & 2.5 Üst,0.2590170618394377,3.19,-0.17373557273219387,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Celta B – Mallorca,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Celta B,Mallorca,MS 2 & KG Var,0.2508607193798892,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Girona – Real Valladolid,SP2,06.12,23:00,2026-12-06 23:00,2026-12-06,1.0,piyasa,,,SP2,Girona,Valladolid,MS 1 & KG Var,0.2475063840116766,3.26,-0.19312918812193436,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Everton – Fulham,E0,06.12,,,2026-12-06,,piyasa,,,E0,Everton,Fulham,MS 1 & 2.5 Üst,0.2458446671592368,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Ceuta – Albacete,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Ceuta,Albacete,MS 2 & 2.5 Üst,0.24429952400617883,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Kasımpaşa – Göztepe,T1,07.12,20:00,2026-12-07 20:00,2026-12-07,1.0,oran,,,T1,Kasimpasa,Goztep,MS 1 & 2.5 Üst,0.24133742833938795,3.56,-0.1408387551117789,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Newcastle – Sunderland,E0,06.12,,,2026-12-06,,piyasa,,,E0,Newcastle,Sunderland,MS 1 & KG Var,0.23861758848902342,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Rodez AF – Reims,F2,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,oran,,,F2,Rodez,Reims,MS 2 & KG Var,0.23848734646407124,3.63,-0.13429093233542144,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Rio Ave – Casa Pia,P1,06.12,,,2026-12-06,,piyasa,,,P1,Rio Ave,Casa Pia,MS 1 & 2.5 Üst,0.2351506069795497,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-OFI Crete – Iraklis,G1,06.12,,,2026-12-06,,piyasa,,,G1,OFI Crete,Iraklis,MS 1 & KG Var,0.22981531508613953,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Avellino – Sudtirol,I2,06.12,,,2026-12-06,,piyasa,,,I2,Avellino,Sudtirol,MS 1 & KG Var,0.22762457917389295,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Sp Gijon – Granada,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Sp Gijon,Granada,MS 1 & 2.5 Üst,0.2270902947775296,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Genoa – Torino,I1,06.12,,,2026-12-06,,piyasa,,,I1,Genoa,Torino,MS 1 & 2.5 Üst,0.22165393611411982,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Asteras Tripolis – Kifisia,G1,06.12,,,2026-12-06,,piyasa,,,G1,Asteras Tripolis,Kifisia,MS 1 & 2.5 Üst,0.21677997175288907,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Estrela – Gil Vicente,P1,06.12,,,2026-12-06,,piyasa,,,P1,Estrela,Gil Vicente,MS 2 & 2.5 Üst,0.21404487746531736,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Kalamata – Levadeiakos,G1,06.12,,,2026-12-06,,piyasa,,,G1,Kalamata,Levadeiakos,MS 1 & 2.5 Üst,0.2113600429593264,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,korner,,,I1,Venezia,Sassuolo,Korner 7.5 Alt,0.3714622481378457,2.79,0.036379672304589494,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,korner,,,SP2,Burgos,Cadiz,Korner 7.5 Alt,0.3709201437279728,2.63,-0.024480021995431644,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Estoril Praia – Vitoria Guimaraes,P1,06.12,21:00,2026-12-06 21:00,2026-12-06,1.0,korner,,,P1,Estoril,Guimaraes,Korner 7.5 Alt,0.36114960930115847,2.6,-0.06101101581698798,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-AC Milan – Parma,I1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,korner,,,I1,Milan,Parma,Korner 7.5 Alt,0.353790190946368,2.68,-0.051842288263733716,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,korner,,,I1,Fiorentina,Cagliari,Korner 7.5 Alt,0.3448002488851978,3.13,0.07922477901066904,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Kasımpaşa – Göztepe,T1,07.12,20:00,2026-12-07 20:00,2026-12-07,1.0,korner,,,T1,Kasimpasa,Goztep,Korner 7.5 Alt,0.33555090830519063,2.53,-0.15105620198786773,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Virtus Entella – Empoli,I2,06.12,21:30,2026-12-06 21:30,2026-12-06,1.0,korner,,,I2,Virtus Entella,Empoli,Korner 7.5 Alt,0.31520432138814813,2.82,-0.11112381368542235,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Famalicao – A. de Viseu ,P1,06.12,23:30,2026-12-06 23:30,2026-12-06,1.0,korner,,,P1,Famalicao,Academico Viseu,Korner 11.5 Üst,0.31302911368441244,2.86,-0.1047367348625805,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,korner,,,SP2,Cordoba,Las Palmas,Korner 7.5 Alt,0.29176347825660465,3.37,-0.01675707827524231,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,piyasa,,,SP2,Burgos,Cadiz,1-0,0.1565060379145707,5.81,-0.09069991971634428,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Besiktas – Samsunspor,T1,06.12,,,2026-12-06,,piyasa,,,T1,Besiktas,Samsunspor,2-1,0.14436576502976922,,,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Alverca FC – Moreirense,P1,07.12,23:15,2026-12-07 23:15,2026-12-07,1.0,piyasa,,,P1,Alverca,Moreirense,1-0,0.14231410208927034,5.81,-0.1731550668613394,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Ath Bilbao – Real Madrid,SP1,06.12,,,2026-12-06,,piyasa,,,SP1,Ath Bilbao,Real Madrid,1-2,0.13845617751421824,,,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Getafe – Valencia,SP1,06.12,,,2026-12-06,,piyasa,,,SP1,Getafe,Valencia,1-0,0.1344257389303086,,,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-AC Milan – Parma,I1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,piyasa,,,I1,Milan,Parma,2-1,0.1318059570243496,7.57,-0.002228905325673436,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,piyasa,,,SP2,Burgos,Cadiz,1-0,0.1565060379145707,5.81,-0.09069991971634428,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Besiktas – Samsunspor,T1,06.12,,,2026-12-06,,piyasa,,,T1,Besiktas,Samsunspor,2-1,0.14436576502976922,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Alverca FC – Moreirense,P1,07.12,23:15,2026-12-07 23:15,2026-12-07,1.0,piyasa,,,P1,Alverca,Moreirense,1-0,0.14231410208927034,5.81,-0.1731550668613394,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Ath Bilbao – Real Madrid,SP1,06.12,,,2026-12-06,,piyasa,,,SP1,Ath Bilbao,Real Madrid,1-2,0.13845617751421824,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Getafe – Valencia,SP1,06.12,,,2026-12-06,,piyasa,,,SP1,Getafe,Valencia,1-0,0.1344257389303086,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-AC Milan – Parma,I1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,piyasa,,,I1,Milan,Parma,2-1,0.1318059570243496,7.57,-0.002228905325673436,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Paneitolikos – Atromitos,G1,07.12,20:00,2026-12-07 20:00,2026-12-07,3.0,piyasa,,,G1,Panetolikos,Atromitos,1-1,0.13169790941314533,4.61,-0.39287263760540003,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Famalicao – A. de Viseu ,P1,06.12,23:30,2026-12-06 23:30,2026-12-06,1.0,piyasa,,,P1,Famalicao,Academico Viseu,1-0,0.1306752759885927,5.83,-0.2381631409865046,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Go Ahead Eagles – Twente,N1,06.12,,,2026-12-06,,piyasa,,,N1,Go Ahead Eagles,Twente,1-2,0.12762862467074768,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Ajax – Utrecht,N1,06.12,,,2026-12-06,,piyasa,,,N1,Ajax,Utrecht,2-1,0.1264240428261411,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Genclerbirligi – Eyupspor,T1,06.12,,,2026-12-06,,piyasa,,,T1,Genclerbirligi,Eyupspor,2-1,0.12609073638639232,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,piyasa,,,I1,Fiorentina,Cagliari,MS 1 & KG Var,0.2798458567623419,3.08,-0.13807476117198692,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,I1,Venezia,Sassuolo,MS 1 & 2.5 Üst,0.2785514014213735,3.15,-0.12256308552267348,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,SP2,Cordoba,Las Palmas,MS 1 & KG Var,0.27842883040862626,2.69,-0.2510264462007954,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Kasımpaşa – Göztepe,T1,07.12,20:00,2026-12-07 20:00,2026-12-07,1.0,oran,,,T1,Kasimpasa,Goztep,MS 1 & 2.5 Üst,0.2413379050121396,3.56,-0.14083705815678305,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Rodez AF – Reims,F2,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,oran,,,F2,Rodez,Reims,MS 2 & KG Var,0.2384764739731474,3.63,-0.13433039947747505,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,korner,,,I1,Venezia,Sassuolo,Korner 7.5 Alt,0.3714129374592017,2.79,0.036242095511172634,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,korner,,,SP2,Burgos,Cadiz,Korner 7.5 Alt,0.3709132180427519,2.63,-0.024498236547562557,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,korner,,,I1,Fiorentina,Cagliari,Korner 7.5 Alt,0.34471145841461026,3.16,0.0892882085901685,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Kasımpaşa – Göztepe,T1,07.12,20:00,2026-12-07 20:00,2026-12-07,1.0,korner,,,T1,Kasimpasa,Goztep,Korner 7.5 Alt,0.3355574001827163,2.53,-0.1510397775377278,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,korner,,,SP2,Cordoba,Las Palmas,Korner 7.5 Alt,0.29177222921261003,3.37,-0.01672758755350412,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,piyasa,,,SP2,Burgos,Cadiz,1-0,0.15647553713172602,5.68,-0.1112189490917963,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Alverca FC – Moreirense,P1,07.12,23:15,2026-12-07 23:15,2026-12-07,1.0,piyasa,,,P1,Alverca,Moreirense,1-0,0.14231326086595317,5.81,-0.17315995436881215,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Hibernian – Rangers,SC0,07.12,,,2026-12-07,,piyasa,,,SC0,Hibernian,Rangers,1-2,0.12549339352653352,,,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,piyasa,,,I1,Fiorentina,Cagliari,2-1,0.12462954037720761,7.17,-0.10640619549542141,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,SP2,Cordoba,Las Palmas,2-1,0.11859364964253355,7.5,-0.11054762768099835,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Paneitolikos – Atromitos,G1,07.12,20:00,2026-12-07 20:00,2026-12-07,3.0,piyasa,,,G1,Panetolikos,Atromitos,0-1,0.11841897406670342,5.3,-0.37237943744647195,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,piyasa,,,SP2,Burgos,Cadiz,1-0,0.15647553713172602,5.68,-0.1112189490917963,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Alverca FC – Moreirense,P1,07.12,23:15,2026-12-07 23:15,2026-12-07,1.0,piyasa,,,P1,Alverca,Moreirense,1-0,0.14231326086595317,5.81,-0.17315995436881215,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Hibernian – Rangers,SC0,07.12,,,2026-12-07,,piyasa,,,SC0,Hibernian,Rangers,1-2,0.12549339352653352,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Lazio – Atalanta,I1,06.12,,,2026-12-06,,piyasa,,,I1,Lazio,Atalanta,2-1,0.12468399209545805,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,piyasa,,,I1,Fiorentina,Cagliari,2-1,0.12464981430237741,7.17,-0.10626083145195397,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Panathinaikos – Aris,G1,06.12,,,2026-12-06,,piyasa,,,G1,Panathinaikos,Aris,2-1,0.1240393965566429,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Atletico Madrid – Real Betis,SP1,06.12,23:00,2026-12-06 23:00,2026-12-06,1.0,piyasa,,,SP1,Ath Madrid,Betis,2-1,0.11916387242441417,7.06,-0.15870306068363593,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,SP2,Cordoba,Las Palmas,2-1,0.11859715712838954,7.5,-0.11052132153707839,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-St Pauli – Heidenheim,D2,06.12,,,2026-12-06,,piyasa,,,D2,St Pauli,Heidenheim,2-1,0.11743375504479349,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Heerenveen – Cambuur,N1,06.12,,,2026-12-06,,piyasa,,,N1,Heerenveen,Cambuur,2-1,0.11737803012491037,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Erzurumspor – Kocaelispor,T1,06.12,,,2026-12-06,,piyasa,,,T1,Erzurumspor,Kocaelispor,1-0,0.11725070990018989,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Celta B – Mallorca,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Celta B,Mallorca,1-2,0.1141399870432406,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Sevilla – Malaga CF,SP1,07.12,23:00,2026-12-07 23:00,2026-12-07,1.0,piyasa,,,SP1,Sevilla,Malaga,2-1,0.11388602677256285,7.17,-0.1834371880407244,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Juventus – Udinese,I1,06.12,,,2026-12-06,,piyasa,,,I1,Juventus,Udinese,2-1,0.11377720066013977,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Estoril Praia – Vitoria Guimaraes,P1,06.12,21:00,2026-12-06 21:00,2026-12-06,1.0,piyasa,,,P1,Estoril,Guimaraes,1-2,0.11036420657331784,8.22,-0.09280622196732724,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Verona – Palermo,I2,06.12,,,2026-12-06,,piyasa,,,I2,Verona,Palermo,2-1,0.11013106922326626,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Burnley – Preston,E1,06.12,,,2026-12-06,,piyasa,,,E1,Burnley,Preston,2-1,0.10966044093860568,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Trabzonspor – Corum,T1,06.12,,,2026-12-06,,piyasa,,,T1,Trabzonspor,Corum,2-1,0.10866461153046983,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Cremonese – Catanzaro,I2,06.12,,,2026-12-06,,piyasa,,,I2,Cremonese,Catanzaro,2-1,0.10724915860352086,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Schalke 04 – Dortmund,D1,06.12,,,2026-12-06,,piyasa,,,D1,Schalke 04,Dortmund,1-2,0.10594869246825817,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Castellon – Almeria,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Castellon,Almeria,2-1,0.10579422886065536,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Virtus Entella – Empoli,I2,06.12,21:30,2026-12-06 21:30,2026-12-06,1.0,piyasa,,,I2,Virtus Entella,Empoli,2-1,0.10573034022342366,7.77,-0.1784752564639982,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Avellino – Sudtirol,I2,06.12,,,2026-12-06,,piyasa,,,I2,Avellino,Sudtirol,2-1,0.1045440693252243,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Rodez AF – Reims,F2,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,oran,,,F2,Rodez,Reims,1-2,0.10414494166159553,8.15,-0.15121872545799642,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Elversberg – Stuttgart,D1,06.12,,,2026-12-06,,piyasa,,,D1,Elversberg,Stuttgart,1-2,0.1016731616202951,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-OFI Crete – Iraklis,G1,06.12,,,2026-12-06,,piyasa,,,G1,OFI Crete,Iraklis,2-1,0.09701913800086935,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Newcastle – Sunderland,E0,06.12,,,2026-12-06,,piyasa,,,E0,Newcastle,Sunderland,2-1,0.0969059189676682,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,I1,Venezia,Sassuolo,2-1,0.09661172309744057,7.91,-0.23580127029924514,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Everton – Fulham,E0,06.12,,,2026-12-06,,piyasa,,,E0,Everton,Fulham,2-1,0.09378014700860338,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Girona – Real Valladolid,SP2,06.12,23:00,2026-12-06 23:00,2026-12-06,1.0,piyasa,,,SP2,Girona,Valladolid,2-1,0.09317590282591887,7.17,-0.3319287767381618,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Troyes – Lyon,F1,06.12,,,2026-12-06,,piyasa,,,F1,Troyes,Lyon,1-2,0.09203015345616584,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Tottenham – Arsenal,E0,06.12,,,2026-12-06,,piyasa,,,E0,Tottenham,Arsenal,1-2,0.09153816911073429,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Rennes – Brest,F1,06.12,,,2026-12-06,,piyasa,,,F1,Rennes,Brest,2-1,0.0909116417575208,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Rio Ave – Casa Pia,P1,06.12,,,2026-12-06,,piyasa,,,P1,Rio Ave,Casa Pia,2-1,0.09082392054275981,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Osasuna – Elche,SP1,06.12,,,2026-12-06,,piyasa,,,SP1,Osasuna,Elche,2-1,0.09064146572189379,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Kasımpaşa – Göztepe,T1,07.12,20:00,2026-12-07 20:00,2026-12-07,1.0,oran,,,T1,Kasimpasa,Goztep,2-1,0.08947481965120636,8.45,-0.2439377739473063,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Wolfsburg – Magdeburg,D2,06.12,,,2026-12-06,,piyasa,,,D2,Wolfsburg,Magdeburg,2-1,0.08939208058532348,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-PAOK – Volos NFC,G1,06.12,,,2026-12-06,,piyasa,,,G1,PAOK,Volos NFC,2-1,0.08593967847125865,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Ceuta – Albacete,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Ceuta,Albacete,1-2,0.08563522107482066,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Genoa – Torino,I1,06.12,,,2026-12-06,,piyasa,,,I1,Genoa,Torino,2-1,0.08551605053029407,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Marsilya – Nice,F1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,piyasa,,,F1,Marseille,Nice,2-1,0.08383844245841895,7.62,-0.3611510684668475,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Sp Gijon – Granada,SP2,06.12,,,2026-12-06,,piyasa,,,SP2,Sp Gijon,Granada,2-1,0.08275748673598468,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Asteras Tripolis – Kifisia,G1,06.12,,,2026-12-06,,piyasa,,,G1,Asteras Tripolis,Kifisia,2-1,0.08164266517969601,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Den Haag – Excelsior,N1,06.12,,,2026-12-06,,piyasa,,,N1,Den Haag,Excelsior,2-1,0.08053138868932946,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Estrela – Gil Vicente,P1,06.12,,,2026-12-06,,piyasa,,,P1,Estrela,Gil Vicente,1-2,0.07911683690502505,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Darmstadt – Braunschweig,D2,06.12,,,2026-12-06,,piyasa,,,D2,Darmstadt,Braunschweig,2-1,0.07594551839447278,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Kalamata – Levadeiakos,G1,06.12,,,2026-12-06,,piyasa,,,G1,Kalamata,Levadeiakos,2-1,0.07444654365765993,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Estoril Praia – Vitoria Guimaraes,P1,06.12,21:00,2026-12-06 21:00,2026-12-06,1.0,piyasa,,,P1,Estoril,Guimaraes,MS 2,0.46509707840288594,2.19,0.01856260170232016,True,,,2️⃣ 2'li kupon
+Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,piyasa,,,I1,Fiorentina,Cagliari,2-1,0.12462954037720761,7.17,-0.10640619549542141,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,SP2,Cordoba,Las Palmas,2-1,0.11859364964253355,7.5,-0.11054762768099835,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Paneitolikos – Atromitos,G1,07.12,20:00,2026-12-07 20:00,2026-12-07,3.0,piyasa,,,G1,Panetolikos,Atromitos,0-1,0.11841897406670342,5.3,-0.37237943744647195,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Sevilla – Malaga CF,SP1,07.12,23:00,2026-12-07 23:00,2026-12-07,1.0,piyasa,,,SP1,Sevilla,Malaga,2-1,0.11389539378450515,7.17,-0.18337002656509804,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Rodez AF – Reims,F2,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,oran,,,F2,Rodez,Reims,1-2,0.10415358398931694,8.15,-0.1511482904870669,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,I1,Venezia,Sassuolo,2-1,0.09659387621632172,7.96,-0.23111274531807913,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Kasımpaşa – Göztepe,T1,07.12,20:00,2026-12-07 20:00,2026-12-07,1.0,oran,,,T1,Kasimpasa,Goztep,2-1,0.08947332005305962,8.45,-0.24395044555164624,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,piyasa,,,SP2,Burgos,Cadiz,MS 1,0.533011430730408,1.8,-0.04057942468526554,False,,,2️⃣ 2'li kupon
-Girona – Real Valladolid,SP2,06.12,23:00,2026-12-06 23:00,2026-12-06,1.0,korner,,,SP2,Girona,Valladolid,En çok korner 2,0.38638137150081553,2.62,0.012319193332136713,False,,,3️⃣ 3'lü kupon
-AC Milan – Parma,I1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,piyasa,,,I1,Milan,Parma,MS 1 & KG Var,0.35250134566606617,2.8,-0.012996232135014774,False,,,3️⃣ 3'lü kupon
-Sevilla – Malaga CF,SP1,07.12,23:00,2026-12-07 23:00,2026-12-07,1.0,piyasa,,,SP1,Sevilla,Malaga,MS 1 & KG Var,0.3088208733113641,3.07,-0.0519199189341123,False,,,3️⃣ 3'lü kupon
-Estoril Praia – Vitoria Guimaraes,P1,06.12,21:00,2026-12-06 21:00,2026-12-06,1.0,piyasa,,,P1,Estoril,Guimaraes,MS 2,0.46509707840288594,2.19,0.01856260170232016,True,,,📌 Kupon adayları
-Estoril Praia – Vitoria Guimaraes,P1,06.12,21:00,2026-12-06 21:00,2026-12-06,1.0,piyasa,,,P1,Estoril,Guimaraes,MS 2 & 2.5 Üst,0.2943266952832165,3.41,0.003654030915768214,True,,,📌 Kupon adayları
-Girona – Real Valladolid,SP2,06.12,23:00,2026-12-06 23:00,2026-12-06,1.0,korner,,,SP2,Girona,Valladolid,En çok korner 2,0.38638137150081553,2.62,0.012319193332136713,False,,,📌 Kupon adayları
-AC Milan – Parma,I1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,piyasa,,,I1,Milan,Parma,MS 1 & KG Var,0.35250134566606617,2.8,-0.012996232135014774,False,,,📌 Kupon adayları
+Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,korner,,,I1,Venezia,Sassuolo,En çok korner 2,0.3835961284722112,2.35,-0.09854909809030366,False,,,2️⃣ 2'li kupon
 CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,piyasa,,,SP2,Burgos,Cadiz,MS 1,0.533011430730408,1.8,-0.04057942468526554,False,,,📌 Kupon adayları
-Sevilla – Malaga CF,SP1,07.12,23:00,2026-12-07 23:00,2026-12-07,1.0,piyasa,,,SP1,Sevilla,Malaga,MS 1 & KG Var,0.3088208733113641,3.07,-0.0519199189341123,False,,,📌 Kupon adayları
-Virtus Entella – Empoli,I2,06.12,21:30,2026-12-06 21:30,2026-12-06,1.0,korner,,,I2,Virtus Entella,Empoli,En çok korner 2,0.37081944384157506,2.54,-0.05811861264239937,False,,,📌 Kupon adayları
-Famalicao – A. de Viseu ,P1,06.12,23:30,2026-12-06 23:30,2026-12-06,1.0,piyasa,,,P1,Famalicao,Academico Viseu,MS 1,0.4745276295080839,1.98,-0.06043529357399391,False,,,📌 Kupon adayları
-CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,korner,,,SP2,Burgos,Cadiz,En çok korner 2,0.30532918833344236,3.05,-0.06874597558300088,False,,,📌 Kupon adayları
-Marsilya – Nice,F1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,piyasa,,,F1,Marseille,Nice,MS 1 & 2.5 Üst,0.3510895245100284,2.6,-0.0871672362739262,False,,,📌 Kupon adayları
-AC Milan – Parma,I1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,piyasa,,,I1,Milan,Parma,MS 1 & 2.5 Üst,0.5466705284632445,1.66,-0.09252692275101415,False,,,📌 Kupon adayları
-Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,korner,,,I1,Venezia,Sassuolo,En çok korner 2,0.3835457901662888,2.35,-0.09866739310922124,False,,,📌 Kupon adayları
-Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,SP2,Cordoba,Las Palmas,2.5 Alt,0.44869339035804157,2.44,0.09481187247362133,True,,,💎 Değeri pozitif olanlar
-Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,SP2,Cordoba,Las Palmas,KG Yok,0.43809864843896623,2.38,0.042674783284739615,True,,,💎 Değeri pozitif olanlar
-Estoril Praia – Vitoria Guimaraes,P1,06.12,21:00,2026-12-06 21:00,2026-12-06,1.0,piyasa,,,P1,Estoril,Guimaraes,MS 2,0.46509707840288594,2.19,0.01856260170232016,True,,,💎 Değeri pozitif olanlar
-Estoril Praia – Vitoria Guimaraes,P1,06.12,21:00,2026-12-06 21:00,2026-12-06,1.0,piyasa,,,P1,Estoril,Guimaraes,MS 2 & 2.5 Üst,0.2943266952832165,3.41,0.003654030915768214,True,,,💎 Değeri pozitif olanlar
-Estoril Praia – Vitoria Guimaraes,P1,06.12,21:00,2026-12-06 21:00,2026-12-06,1.0,piyasa,,,P1,Estoril,Guimaraes,İY/MS 1/2,0.04014220000519642,27.0,0.08383940014030333,True,,,🎲 Çılgın kupon
-AC Milan – Parma,I1,06.12,22:45,2026-12-06 22:45,2026-12-06,1.0,piyasa,,,I1,Milan,Parma,İY/MS 2/1,0.047089934127121244,22.9,0.07835949151107635,True,,,🎲 Çılgın kupon
-Sevilla – Malaga CF,SP1,07.12,23:00,2026-12-07 23:00,2026-12-07,1.0,piyasa,,,SP1,Sevilla,Malaga,İY/MS 2/1,0.043412119476096536,23.3,0.011502383793049242,True,,,🎲 Çılgın kupon
-Atletico Madrid – Real Betis,SP1,06.12,23:00,2026-12-06 23:00,2026-12-06,1.0,piyasa,,,SP1,Ath Madrid,Betis,İY/MS 2/1,0.044722314089633064,21.05,-0.05859528841322392,False,,,🎲 Çılgın kupon
-Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,SP2,Cordoba,Las Palmas,2.5 Alt,0.44869339035804157,2.44,0.09481187247362133,True,,,🎲 Çılgın kupon
+Sevilla – Malaga CF,SP1,07.12,23:00,2026-12-07 23:00,2026-12-07,1.0,piyasa,,,SP1,Sevilla,Malaga,MS 1 & KG Var,0.30882431366269586,3.07,-0.0519093570555238,False,,,📌 Kupon adayları
+CF Burgos – Cadiz,SP2,07.12,18:15,2026-12-07 18:15,2026-12-07,1.0,korner,,,SP2,Burgos,Cadiz,En çok korner 2,0.30534735471216307,3.05,-0.06869056812790275,False,,,📌 Kupon adayları
+Venezia – Sassuolo,I1,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,korner,,,I1,Venezia,Sassuolo,En çok korner 2,0.3835961284722112,2.35,-0.09854909809030366,False,,,📌 Kupon adayları
+Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,SP2,Cordoba,Las Palmas,2.5 Alt,0.44873872632341927,2.44,0.09492249222914295,True,,,💎 Değeri pozitif olanlar
+Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,SP2,Cordoba,Las Palmas,KG Yok,0.4381421203415247,2.38,0.04277824641282879,True,,,💎 Değeri pozitif olanlar
+Sevilla – Malaga CF,SP1,07.12,23:00,2026-12-07 23:00,2026-12-07,1.0,piyasa,,,SP1,Sevilla,Malaga,İY/MS 2/1,0.04341342452917458,23.3,0.011532791529767605,True,,,🎲 Çılgın kupon
+Rodez AF – Reims,F2,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,oran,,,F2,Rodez,Reims,İY/MS 1/2,0.03962977131473853,23.75,-0.05879293127495999,False,,,🎲 Çılgın kupon
+Paneitolikos – Atromitos,G1,07.12,20:00,2026-12-07 20:00,2026-12-07,3.0,piyasa,,,G1,Panetolikos,Atromitos,İY/MS 1/2,0.03293684224946572,28.5,-0.061299995890226944,False,,,🎲 Çılgın kupon
+Fiorentina – Cagliari,I1,07.12,22:45,2026-12-07 22:45,2026-12-07,1.0,piyasa,,,I1,Fiorentina,Cagliari,İY/MS 2/1,0.041152222771398246,22.45,-0.07613259878210943,False,,,🎲 Çılgın kupon
+Cordoba – Las Palmas,SP2,07.12,20:30,2026-12-07 20:30,2026-12-07,1.0,piyasa,,,SP2,Cordoba,Las Palmas,2.5 Alt,0.44873872632341927,2.44,0.09492249222914295,True,,,🎲 Çılgın kupon
