@@ -2,27 +2,36 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**71/215 tuttu** (isabet %33, beklenen %37) · -23.16 birim · 13 tahmin sonuç bekliyor
+**73/217 tuttu** (isabet %34, beklenen %37) · -19.02 birim · 15 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
-## 07.12 16:46 gönderilen kupon · 4 maç, oran 55,90
+## 07.12 23:18 gönderilen kupon · 4 maç, oran 49,14
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 07.12 23:00 Sevilla – Malaga CF · MS 1 & KG Var · @3.07
+- ⏳ 08.12 14:30 Benevento – Padova · MS 1 & KG Var · @3.13
+- ⏳ 08.12 22:00 Boreham Wood – Sutton United · MS 1 & KG Var · @2.35
+- ⏳ 08.12 23:00 Manchester United – Leipzig · MS 1 & KG Var · @2.63
+- ⏳ 08.12 23:00 Barcelona – Manchester City · MS 1 & KG Var · @2.54
+
+## 07.12 16:46 gönderilen kupon · 4 maç, oran 55,90
+
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+
+- ✅ 07.12 23:00 Sevilla – Malaga CF · MS 1 & KG Var · @3.07 · 6-1
 - ⏳ 08.12 14:30 Benevento – Padova · MS 1 & KG Var · @3.10
 - ⏳ 08.12 22:00 Boreham Wood – Sutton United · MS 1 & KG Var · @2.34
 - ⏳ 08.12 23:00 Barcelona – Manchester City · MS 1 & KG Var · @2.51
 
 ## 06.12 19:02 gönderilen kupon · 4 maç, oran 76,44
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (2 maç tuttu, diğerleri ⏳)
 
 - ❌ 06.12 19:15 Hellas Verona – US Palermo · MS 1 & 2.5 Üst · @3.35 · 2-2
 - ✅ 06.12 20:00 Juventus – Udinese · MS 1 & 2.5 Üst · @2.28 · 4-0
 - ⏳ 06.12 20:30 S.Gijon – Granada · MS 2 · @3.26
-- ⏳ 07.12 23:00 Sevilla – Malaga CF · MS 1 & KG Var · @3.07
+- ✅ 07.12 23:00 Sevilla – Malaga CF · MS 1 & KG Var · @3.07 · 6-1
 
 ## 06.12 10:47 gönderilen kupon · 4 maç, oran 68,10
 

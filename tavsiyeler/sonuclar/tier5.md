@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**23/139 tuttu** (isabet %17, beklenen %16) · -13.31 birim · 6 tahmin sonuç bekliyor
+**23/140 tuttu** (isabet %16, beklenen %16) · -14.31 birim · 5 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -20,7 +20,7 @@
 
 **23:15 · Alverca FC – Moreirense**
 
-- ⏳ 1-0 · @5.89
+- ❌ 1-0 · @5.89 · 4-2
 
 ## 06.12.2026 Pazar
 

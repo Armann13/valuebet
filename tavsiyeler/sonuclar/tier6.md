@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**188/1626 tuttu** (isabet %12, beklenen %11) · -254.72 birim · 97 tahmin sonuç bekliyor
+**188/1629 tuttu** (isabet %12, beklenen %11) · -257.72 birim · 94 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -137,15 +137,15 @@
 
 **22:45 · Fiorentina – Cagliari**
 
-- ⏳ 2-1 · @7.16
+- ❌ 2-1 · @7.16 · 3-1
 
 **22:45 · Rodez AF – Reims**
 
-- ⏳ 1-2 · @8.15
+- ❌ 1-2 · @8.15 · 0-1
 
 **23:00 · Sevilla – Malaga CF**
 
-- ⏳ 2-1 · @7.25
+- ❌ 2-1 · @7.25 · 6-1
 
 ## 06.12.2026 Pazar
 

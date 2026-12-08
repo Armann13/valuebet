@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1209/2303 tuttu** (isabet %52, beklenen %58) · -369.41 birim · 136 tahmin sonuç bekliyor
+**1214/2310 tuttu** (isabet %53, beklenen %58) · -369.57 birim · 129 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -133,19 +133,19 @@
 
 **22:45 · Fiorentina – Cagliari**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.23
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.44
+- ✅ 🟢 Korner 11.5 Alt · @1.23 · korner 8-3
+- ❌ 🟡 ↳ Korner 10.5 Alt · @1.44 · korner 8-3
 
 **23:00 · Sevilla – Malaga CF**
 
-- ⏳ 🟢 En çok korner 1 · @1.21
-- ⏳ 🟡 Korner 9.5 Alt · @1.61
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.05
+- ✅ 🟢 En çok korner 1 · @1.21 · korner 5-4
+- ✅ 🟡 Korner 9.5 Alt · @1.61 · korner 5-4
+- ❌ 🔴 ↳ Korner 8.5 Alt · @2.05 · korner 5-4
 
 **23:15 · Alverca FC – Moreirense**
 
-- ⏳ 🟢 Korner 10.5 Alt · @1.28
-- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.51
+- ✅ 🟢 Korner 10.5 Alt · @1.28 · korner 0-4
+- ✅ 🟡 ↳ Korner 9.5 Alt · @1.51 · korner 0-4
 
 ## 06.12.2026 Pazar
 

@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/239 tuttu** (isabet %11, beklenen %12) · +184.04 birim · 81 tahmin sonuç bekliyor
+**26/239 tuttu** (isabet %11, beklenen %12) · +184.04 birim · 85 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 07.12 23:18 gönderilen kupon · 4 maç, oran 215.315,72
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 08.12 14:30 Benevento – Padova · İY/MS 2/1 · @23.75
+- ⏳ 08.12 22:00 Boreham Wood – Sutton United · İY/MS 2/1 · @20.25
+- ⏳ 08.12 22:45 Kidderminster Harriers – Carlisle · İY/MS 1/2 · @22.00
+- ⏳ 08.12 23:00 Aston Villa – Paris Saint Germain · İY/MS 1/2 · @20.35
 
 ## 07.12 16:46 gönderilen kupon · 5 maç, oran 434.095,20
 

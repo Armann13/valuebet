@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**322/1190 tuttu** (isabet %27, beklenen %27) · -165.29 birim · 89 tahmin sonuç bekliyor
+**322/1191 tuttu** (isabet %27, beklenen %27) · -166.29 birim · 89 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -59,6 +59,7 @@
 **22:45 · Eastleigh – Hornchurch**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @3.39
+- ⏳ ↳ MS 1 & KG Var · @3.98
 
 **22:45 · Aldershot – Altrincham**
 
@@ -108,7 +109,7 @@
 
 **22:45 · Rodez AF – Reims**
 
-- ⏳ ↳ MS 2 & KG Var · @3.63
+- ❌ ↳ MS 2 & KG Var · @3.63 · 0-1
 
 ## 06.12.2026 Pazar
 

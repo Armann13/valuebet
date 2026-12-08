@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**719/1827 tuttu** (isabet %39, beklenen %40) · -218.81 birim · 130 tahmin sonuç bekliyor
+**722/1832 tuttu** (isabet %39, beklenen %40) · -215.29 birim · 125 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -142,17 +142,17 @@
 
 **22:45 · Rodez AF – Reims**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.97
+- ❌ ↳ MS 2 & 2.5 Üst · @2.97 · 0-1
 
 **22:45 · Fiorentina – Cagliari**
 
-- ⏳ ↳ MS 1 & KG Var · @3.06
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.38
+- ✅ ↳ MS 1 & KG Var · @3.06 · 3-1
+- ✅ ↳ MS 1 & 2.5 Üst · @2.38 · 3-1
 
 **23:00 · Sevilla – Malaga CF**
 
-- ⏳ ↳ MS 1 & KG Var · @3.08
-- ⏳ ↳ Korner 8.5 Alt · @2.05
+- ✅ ↳ MS 1 & KG Var · @3.08 · 6-1
+- ❌ ↳ Korner 8.5 Alt · @2.05 · korner 5-4
 
 **23:15 · Alverca FC – Moreirense**
 

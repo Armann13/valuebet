@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1274/2339 tuttu** (isabet %54, beklenen %58) · -346.51 birim · 133 tahmin sonuç bekliyor
+**1280/2348 tuttu** (isabet %55, beklenen %58) · -345.70 birim · 125 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -93,6 +93,7 @@
 
 - ⏳ 2.5 Üst · @1.40
 - ⏳ ↳ Korner 8.5 Üst · @1.49
+- ⏳ KG Var · @1.40
 
 **23:00 · West Ham – Middlesbrough**
 
@@ -149,24 +150,24 @@
 
 **22:45 · Rodez AF – Reims**
 
-- ⏳ 2.5 Üst · @1.43
+- ❌ 2.5 Üst · @1.43 · 0-1
 
 **22:45 · Fiorentina – Cagliari**
 
-- ⏳ KG Var · @1.56
-- ⏳ ↳ Korner 10.5 Alt · @1.44
-- ⏳ MS 1 · @1.57
+- ✅ KG Var · @1.56 · 3-1
+- ❌ ↳ Korner 10.5 Alt · @1.44 · korner 8-3
+- ✅ MS 1 · @1.57 · 3-1
 
 **23:00 · Sevilla – Malaga CF**
 
-- ⏳ KG Var · @1.82
-- ⏳ Korner 9.5 Alt · @1.61
+- ✅ KG Var · @1.82 · 6-1
+- ✅ Korner 9.5 Alt · @1.61 · korner 5-4
 
 **23:15 · Alverca FC – Moreirense**
 
-- ⏳ MS 1 · @1.74
-- ⏳ ↳ Korner 9.5 Alt · @1.51
-- ⏳ 2.5 Alt · @1.58
+- ✅ MS 1 · @1.74 · 4-2
+- ✅ ↳ Korner 9.5 Alt · @1.51 · korner 0-4
+- ❌ 2.5 Alt · @1.58 · 4-2
 
 ## 06.12.2026 Pazar
 

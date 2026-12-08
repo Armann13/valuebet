@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**901/1287 tuttu** (isabet %70, beklenen %73) · -171.15 birim · 97 tahmin sonuç bekliyor
+**904/1290 tuttu** (isabet %70, beklenen %73) · -170.43 birim · 98 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -11,6 +11,7 @@
 **14:30 · Benevento – Padova**
 
 - ⏳ En çok korner 1 · @1.23
+- ⏳ MS 1 · @1.31
 
 **17:00 · Carrarese Calcio 1908 – AC Pisa**
 
@@ -62,6 +63,7 @@
 **23:00 · Manchester United – Leipzig**
 
 - ⏳ 2.5 Üst · @1.20
+- ⏳ KG Var · @1.20
 
 **23:00 · Napoli – Club Brugge**
 
@@ -72,6 +74,7 @@
 
 - ⏳ 2.5 Üst · @1.29
 - ⏳ En çok korner 1 · @1.27
+- ⏳ MS 1 · @1.32
 
 **23:00 · Aston Villa – Paris Saint Germain**
 
@@ -81,6 +84,10 @@
 **23:00 · AEK Athens – Galatasaray**
 
 - ⏳ Korner 7.5 Üst · @1.24
+
+**23:00 · Birmingham – Watford**
+
+- ⏳ MS 1 · @1.32
 
 ## 07.12.2026 Pazartesi
 
@@ -99,15 +106,15 @@
 
 **22:45 · Fiorentina – Cagliari**
 
-- ⏳ Korner 11.5 Alt · @1.23
+- ✅ Korner 11.5 Alt · @1.23 · korner 8-3
 
 **23:00 · Sevilla – Malaga CF**
 
-- ⏳ En çok korner 1 · @1.21
+- ✅ En çok korner 1 · @1.21 · korner 5-4
 
 **23:15 · Alverca FC – Moreirense**
 
-- ⏳ Korner 10.5 Alt · @1.28
+- ✅ Korner 10.5 Alt · @1.28 · korner 0-4
 
 ## 06.12.2026 Pazar
 
