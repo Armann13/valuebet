@@ -2,25 +2,25 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**73/217 tuttu** (isabet %34, beklenen %37) · -19.02 birim · 15 tahmin sonuç bekliyor
+**75/219 tuttu** (isabet %34, beklenen %37) · -14.79 birim · 13 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 07.12 23:18 gönderilen kupon · 4 maç, oran 49,14
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
-- ⏳ 08.12 14:30 Benevento – Padova · MS 1 & KG Var · @3.13
+- ✅ 08.12 14:30 Benevento – Padova · MS 1 & KG Var · @3.13 · 3-1
 - ⏳ 08.12 22:00 Boreham Wood – Sutton United · MS 1 & KG Var · @2.35
 - ⏳ 08.12 23:00 Manchester United – Leipzig · MS 1 & KG Var · @2.63
 - ⏳ 08.12 23:00 Barcelona – Manchester City · MS 1 & KG Var · @2.54
 
 ## 07.12 16:46 gönderilen kupon · 4 maç, oran 55,90
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (2 maç tuttu, diğerleri ⏳)
 
 - ✅ 07.12 23:00 Sevilla – Malaga CF · MS 1 & KG Var · @3.07 · 6-1
-- ⏳ 08.12 14:30 Benevento – Padova · MS 1 & KG Var · @3.10
+- ✅ 08.12 14:30 Benevento – Padova · MS 1 & KG Var · @3.10 · 3-1
 - ⏳ 08.12 22:00 Boreham Wood – Sutton United · MS 1 & KG Var · @2.34
 - ⏳ 08.12 23:00 Barcelona – Manchester City · MS 1 & KG Var · @2.51
 

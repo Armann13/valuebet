@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**188/1629 tuttu** (isabet %12, beklenen %11) · -257.72 birim · 94 tahmin sonuç bekliyor
+**188/1633 tuttu** (isabet %12, beklenen %11) · -261.72 birim · 90 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,19 +10,19 @@
 
 **14:30 · Benevento – Padova**
 
-- ⏳ 2-1 · @7.15
+- ❌ 2-1 · @7.15 · 3-1
 
 **17:00 · LR Vicenza Virtus – Mantova 1911**
 
-- ⏳ 1-2 · @7.68
+- ❌ 1-2 · @7.68 · 1-4
 
 **17:00 · Carrarese Calcio 1908 – AC Pisa**
 
-- ⏳ 1-2 · @8.41
+- ❌ 1-2 · @8.41 · 2-0
 
 **19:15 · Ascoli – Juve Stabia**
 
-- ⏳ 2-1 · @7.23
+- ❌ 2-1 · @7.23 · 3-3
 
 **20:45 · Viking – Feyenoord**
 

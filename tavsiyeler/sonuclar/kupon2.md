@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**46/106 tuttu** (isabet %43, beklenen %52) · -12.41 birim · 4 tahmin sonuç bekliyor
+**46/107 tuttu** (isabet %43, beklenen %52) · -13.41 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,7 +10,7 @@
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 08.12 17:00 LR Vicenza Virtus – Mantova 1911 · En çok korner 1 · @1.78
+- ❌ 08.12 17:00 LR Vicenza Virtus – Mantova 1911 · En çok korner 1 · @1.78 · korner 4-6
 - ⏳ 08.12 23:00 West Ham – Middlesbrough · En çok korner 1 · @1.70
 
 ## 06.12 19:02 gönderilen kupon · 2 maç, oran 4,30
