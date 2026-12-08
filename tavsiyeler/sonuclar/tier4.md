@@ -2,9 +2,95 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**324/1195 tuttu** (isabet %27, beklenen %27) · -163.38 birim · 85 tahmin sonuç bekliyor
+**324/1195 tuttu** (isabet %27, beklenen %27) · -163.38 birim · 108 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 09.12.2026 Çarşamba
+
+**20:45 · Slovan Bratislava – Shakhtar Donetsk**
+
+- ⏳ ↳ MS 2 & KG Var · @2.88
+
+**20:45 · Real Betis – Como 1907**
+
+- ⏳ ↳ MS 2 & KG Var · @3.77
+
+**21:00 · Hellas Verona – AS Avellino 1912**
+
+- ⏳ ↳ MS 1 & KG Var · @3.32
+
+**22:00 · US Catanzaro 1929 – Virtus Entella**
+
+- ⏳ ↳ İY/MS 1/1 · @3.01
+
+**22:00 · US Palermo – Cremonese**
+
+- ⏳ ↳ MS 1 & KG Var · @3.29
+
+**22:00 · SS Arezzo – AC Cesena**
+
+- ⏳ ↳ İY/MS 2/2 · @3.55
+
+**22:00 · Empoli – FC Sudtirol**
+
+- ⏳ ↳ İY/MS 1/1 · @3.63
+
+**22:45 · Yeovil Town – Wealdstone**
+
+- ⏳ ↳ MS 1 & KG Var · @2.75
+
+**22:45 · Barrow – Tamworth**
+
+- ⏳ ↳ MS 1 & KG Var · @2.86
+
+**22:45 · Lincoln City – Stoke City**
+
+- ⏳ ↳ İY/MS 2/2 · @3.39
+
+**22:45 · Preston – Portsmouth**
+
+- ⏳ ↳ İY/MS 2/2 · @3.41
+
+**22:45 · Derby County – Bristol City**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.87
+
+**23:00 · Southampton – Burnley**
+
+- ⏳ ↳ MS 1 & KG Var · @2.74
+
+**23:00 · PSV – Atletico Madrid**
+
+- ⏳ ↳ MS 2 & KG Var · @2.90
+
+**23:00 · Stuttgart – Lille**
+
+- ⏳ ↳ MS 1 & KG Var · @2.95
+
+**23:00 · Castellon – Eibar**
+
+- ⏳ ↳ MS 1 & KG Var · @3.19
+
+**23:00 · RC Lens – Bodo Glimt**
+
+- ⏳ ↳ MS 1 & KG Var · @3.27
+
+**23:00 · Arsenal – Real Madrid**
+
+- ⏳ ↳ MS 1 & KG Var · @3.35
+
+**23:00 · B. Dortmund – Inter**
+
+- ⏳ ↳ MS 1 & KG Var · @3.42
+
+**23:00 · LASK – Fenerbahçe**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.38
+
+**23:00 · FC Andorra – Mallorca**
+
+- ⏳ ↳ İY/MS 1/1 · @3.70
 
 ## 08.12.2026 Salı
 
@@ -64,6 +150,7 @@
 **22:45 · Aldershot – Altrincham**
 
 - ⏳ ↳ MS 2 & KG Var · @3.59
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.53
 
 **22:45 · Millwall – Sheffield United**
 
@@ -92,6 +179,7 @@
 **23:00 · AEK Athens – Galatasaray**
 
 - ⏳ ↳ MS 2 & KG Var · @3.77
+- ⏳ ↳ MS 1 & KG Var · @4.00
 
 ## 07.12.2026 Pazartesi
 

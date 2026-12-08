@@ -2,9 +2,118 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**723/1836 tuttu** (isabet %39, beklenen %40) · -217.20 birim · 121 tahmin sonuç bekliyor
+**723/1836 tuttu** (isabet %39, beklenen %40) · -217.20 birim · 155 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 09.12.2026 Çarşamba
+
+**20:45 · Slovan Bratislava – Shakhtar Donetsk**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.09
+
+**20:45 · Real Betis – Como 1907**
+
+- ⏳ MS 2 & 2.5 Üst · @3.15
+
+**21:00 · Hellas Verona – AS Avellino 1912**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.42
+
+**22:00 · US Catanzaro 1929 – Virtus Entella**
+
+- ⏳ ↳ MS 1 · @1.94
+- ⏳ ↳ Korner 8.5 Alt · @1.91
+
+**22:00 · SS Arezzo – AC Cesena**
+
+- ⏳ ↳ MS 2 · @2.17
+- ⏳ ↳ Korner 9.5 Üst · @1.89
+
+**22:00 · Empoli – FC Sudtirol**
+
+- ⏳ ↳ MS 1 · @2.24
+
+**22:00 · US Palermo – Cremonese**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.50
+- ⏳ ↳ Korner 8.5 Alt · @1.93
+
+**22:45 · Lincoln City – Stoke City**
+
+- ⏳ ↳ MS 2 · @2.09
+
+**22:45 · Yeovil Town – Wealdstone**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.12
+
+**22:45 · Preston – Portsmouth**
+
+- ⏳ ↳ MS 2 · @2.12
+
+**22:45 · Barrow – Tamworth**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.18
+
+**22:45 · Derby County – Bristol City**
+
+- ⏳ ↳ MS 1 · @2.33
+
+**22:45 · Gateshead – Halifax Town**
+
+- ⏳ ↳ MS 2 & KG Var · @2.66
+
+**22:45 · Scunthorpe – AFC Fylde**
+
+- ⏳ MS 2 & KG Var · @2.90
+
+**23:00 · Southampton – Burnley**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.01
+- ⏳ ↳ Korner 9.5 Alt · @1.93
+
+**23:00 · Castellon – Eibar**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.24
+- ⏳ ↳ Korner 8.5 Alt · @2.21
+
+**23:00 · Stuttgart – Lille**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.33
+- ⏳ ↳ Korner 8.5 Alt · @2.10
+
+**23:00 · PSV – Atletico Madrid**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.34
+
+**23:00 · FC Andorra – Mallorca**
+
+- ⏳ ↳ MS 1 · @2.26
+
+**23:00 · Liverpool – Porto**
+
+- ⏳ ↳ MS 1 & KG Var · @2.52
+
+**23:00 · LASK – Fenerbahçe**
+
+- ⏳ ↳ MS 1 · @2.61
+
+**23:00 · RC Lens – Bodo Glimt**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.76
+
+**23:00 · Arsenal – Real Madrid**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.72
+- ⏳ ↳ Korner 9.5 Alt · @1.69
+
+**23:00 · B. Dortmund – Inter**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.90
+
+**23:00 · Granada – Tenerife**
+
+- ⏳ ↳ İY/MS 1/1 · @2.78
 
 ## 08.12.2026 Salı
 
@@ -80,6 +189,7 @@
 **22:45 · Aldershot – Altrincham**
 
 - ⏳ ↳ MS 2 & 2.5 Üst · @2.95
+- ⏳ ↳ MS 1 · @2.51
 
 **22:45 · Solihull Moors – Worthing**
 
@@ -98,6 +208,7 @@
 **23:00 · Manchester United – Leipzig**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @2.16
+- ⏳ ↳ MS 1 · @1.83
 
 **23:00 · Aston Villa – Paris Saint Germain**
 

@@ -2,9 +2,107 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**188/1633 tuttu** (isabet %12, beklenen %11) · -261.72 birim · 90 tahmin sonuç bekliyor
+**188/1633 tuttu** (isabet %12, beklenen %11) · -261.72 birim · 116 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 09.12.2026 Çarşamba
+
+**20:45 · Slovan Bratislava – Shakhtar Donetsk**
+
+- ⏳ 1-2 · @7.11
+
+**20:45 · Real Betis – Como 1907**
+
+- ⏳ 1-2 · @8.51
+
+**21:00 · Hellas Verona – AS Avellino 1912**
+
+- ⏳ 2-1 · @7.22
+
+**22:00 · US Palermo – Cremonese**
+
+- ⏳ 2-1 · @7.32
+
+**22:00 · SS Arezzo – AC Cesena**
+
+- ⏳ 0-1 · @6.38
+
+**22:00 · US Catanzaro 1929 – Virtus Entella**
+
+- ⏳ 1-0 · @6.47
+
+**22:00 · Empoli – FC Sudtirol**
+
+- ⏳ 1-0 · @6.83
+
+**22:45 · Scunthorpe – AFC Fylde**
+
+- ⏳ 1-2 · @7.82
+
+**22:45 · Preston – Portsmouth**
+
+- ⏳ 0-1 · @6.46
+
+**22:45 · Lincoln City – Stoke City**
+
+- ⏳ 0-1 · @6.38
+
+**22:45 · Yeovil Town – Wealdstone**
+
+- ⏳ 2-1 · @6.47
+
+**22:45 · Barrow – Tamworth**
+
+- ⏳ 2-1 · @6.39
+
+**22:45 · Derby County – Bristol City**
+
+- ⏳ 2-1 · @8.54
+
+**23:00 · Granada – Tenerife**
+
+- ⏳ 1-0 · @5.30
+
+**23:00 · Castellon – Eibar**
+
+- ⏳ 2-1 · @7.09
+
+**23:00 · Southampton – Burnley**
+
+- ⏳ 2-1 · @7.11
+
+**23:00 · FC Andorra – Mallorca**
+
+- ⏳ 1-0 · @6.75
+
+**23:00 · Liverpool – Porto**
+
+- ⏳ 2-1 · @7.18
+
+**23:00 · Stuttgart – Lille**
+
+- ⏳ 2-1 · @7.58
+
+**23:00 · Arsenal – Real Madrid**
+
+- ⏳ 2-1 · @7.81
+
+**23:00 · PSV – Atletico Madrid**
+
+- ⏳ 1-2 · @7.82
+
+**23:00 · RC Lens – Bodo Glimt**
+
+- ⏳ 2-1 · @8.69
+
+**23:00 · B. Dortmund – Inter**
+
+- ⏳ 2-1 · @8.80
+
+**23:00 · LASK – Fenerbahçe**
+
+- ⏳ 2-1 · @9.28
 
 ## 08.12.2026 Salı
 
@@ -67,6 +165,7 @@
 **22:45 · Aldershot – Altrincham**
 
 - ⏳ 1-2 · @7.11
+- ⏳ 2-1 · @8.09
 
 **22:45 · Solihull Moors – Worthing**
 
@@ -107,6 +206,7 @@
 **23:00 · AEK Athens – Galatasaray**
 
 - ⏳ 1-2 · @8.54
+- ⏳ 2-1 · @8.31
 
 **23:00 · Manchester United – Leipzig**
 

@@ -2,9 +2,80 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**908/1294 tuttu** (isabet %70, beklenen %73) · -169.44 birim · 94 tahmin sonuç bekliyor
+**908/1294 tuttu** (isabet %70, beklenen %73) · -169.44 birim · 119 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 09.12.2026 Çarşamba
+
+**20:45 · Real Betis – Como 1907**
+
+- ⏳ Korner 7.5 Üst · @1.25
+
+**21:00 · Hellas Verona – AS Avellino 1912**
+
+- ⏳ En çok korner 1 · @1.38
+
+**22:00 · US Catanzaro 1929 – Virtus Entella**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**22:00 · SS Arezzo – AC Cesena**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**22:00 · Empoli – FC Sudtirol**
+
+- ⏳ ÇŞ 1-2 · @1.22
+
+**22:45 · Derby County – Bristol City**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**22:45 · Lincoln City – Stoke City**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**22:45 · Preston – Portsmouth**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**23:00 · Granada – Tenerife**
+
+- ⏳ ÇŞ 1-2 · @1.20
+- ⏳ Korner 10.5 Alt · @1.23
+
+**23:00 · RC Lens – Bodo Glimt**
+
+- ⏳ 2.5 Üst · @1.27
+- ⏳ Korner 11.5 Alt · @1.22
+
+**23:00 · FC Andorra – Mallorca**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**23:00 · B. Dortmund – Inter**
+
+- ⏳ 2.5 Üst · @1.28
+- ⏳ Korner 7.5 Üst · @1.20
+
+**23:00 · Liverpool – Porto**
+
+- ⏳ MS 1 · @1.33
+- ⏳ En çok korner 1 · @1.25
+
+**23:00 · PSV – Atletico Madrid**
+
+- ⏳ 2.5 Üst · @1.30
+- ⏳ Korner 11.5 Alt · @1.26
+
+**23:00 · Arsenal – Real Madrid**
+
+- ⏳ Korner 11.5 Alt · @1.21
+
+**23:00 · LASK – Fenerbahçe**
+
+- ⏳ Korner 11.5 Alt · @1.23
 
 ## 08.12.2026 Salı
 
@@ -38,6 +109,7 @@
 **22:45 · Queens Park Rangers – Wolverhampton**
 
 - ⏳ ÇŞ X-2 · @1.21
+- ⏳ ÇŞ 1-2 · @1.20
 
 **22:45 · Southend – Boston United**
 
@@ -64,11 +136,13 @@
 
 - ⏳ 2.5 Üst · @1.20
 - ⏳ KG Var · @1.20
+- ⏳ ÇŞ 1-X · @1.22
 
 **23:00 · Napoli – Club Brugge**
 
 - ⏳ 2.5 Üst · @1.28
 - ⏳ Korner 11.5 Alt · @1.20
+- ⏳ KG Var · @1.20
 
 **23:00 · AS Roma – Sporting Lizbon**
 
@@ -88,6 +162,10 @@
 **23:00 · Birmingham – Watford**
 
 - ⏳ MS 1 · @1.32
+
+**23:00 · West Ham – Middlesbrough**
+
+- ⏳ Korner 8.5 Üst · @1.20
 
 ## 07.12.2026 Pazartesi
 

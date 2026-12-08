@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**64/165 tuttu** (isabet %39, beklenen %39) · +4.47 birim · 6 tahmin sonuç bekliyor
+**64/165 tuttu** (isabet %39, beklenen %39) · +4.47 birim · 9 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 08.12 21:44 gönderilen kupon · 3 maç, oran 21,76
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 08.12 22:45 Swansea City – Bolton · En çok korner 2 · @2.81
+- ⏳ 08.12 23:00 Birmingham – Watford · MS 1 & KG Var · @2.89
+- ⏳ 09.12 22:00 US Palermo – Cremonese · En çok korner 2 · @2.68
 
 ## 07.12 16:46 gönderilen kupon · 3 maç, oran 13,35
 

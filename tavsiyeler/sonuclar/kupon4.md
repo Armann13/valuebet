@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**75/219 tuttu** (isabet %34, beklenen %37) · -14.79 birim · 13 tahmin sonuç bekliyor
+**75/219 tuttu** (isabet %34, beklenen %37) · -14.79 birim · 17 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 08.12 21:44 gönderilen kupon · 4 maç, oran 53,32
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 08.12 22:00 Boreham Wood – Sutton United · MS 1 & KG Var · @2.38
+- ⏳ 08.12 22:45 West Bromwich – Cardiff City · MS 1 & KG Var · @2.60
+- ⏳ 08.12 23:00 Manchester United – Leipzig · MS 1 & KG Var · @2.58
+- ⏳ 09.12 23:00 Southampton – Burnley · En çok korner 2 · @3.34
 
 ## 07.12 23:18 gönderilen kupon · 4 maç, oran 49,14
 

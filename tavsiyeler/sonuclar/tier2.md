@@ -2,9 +2,114 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1283/2354 tuttu** (isabet %55, beklenen %58) · -347.12 birim · 119 tahmin sonuç bekliyor
+**1283/2354 tuttu** (isabet %55, beklenen %58) · -347.12 birim · 155 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 09.12.2026 Çarşamba
+
+**20:45 · Slovan Bratislava – Shakhtar Donetsk**
+
+- ⏳ MS 2 · @1.48
+- ⏳ En çok korner 2 · @1.42
+
+**20:45 · Real Betis – Como 1907**
+
+- ⏳ ↳ Korner 8.5 Üst · @1.50
+
+**21:00 · Hellas Verona – AS Avellino 1912**
+
+- ⏳ MS 1 · @1.58
+
+**22:00 · US Palermo – Cremonese**
+
+- ⏳ MS 1 · @1.68
+- ⏳ Korner 9.5 Alt · @1.53
+
+**22:00 · Empoli – FC Sudtirol**
+
+- ⏳ En çok korner 1 · @1.58
+
+**22:00 · US Catanzaro 1929 – Virtus Entella**
+
+- ⏳ Korner 9.5 Alt · @1.52
+
+**22:00 · SS Arezzo – AC Cesena**
+
+- ⏳ Korner 8.5 Üst · @1.50
+
+**22:45 · Gateshead – Halifax Town**
+
+- ⏳ KG Var · @1.46
+
+**22:45 · Barrow – Tamworth**
+
+- ⏳ MS 1 · @1.56
+
+**22:45 · Yeovil Town – Wealdstone**
+
+- ⏳ MS 1 · @1.57
+
+**22:45 · Preston – Portsmouth**
+
+- ⏳ En çok korner 2 · @1.58
+
+**22:45 · Lincoln City – Stoke City**
+
+- ⏳ En çok korner 2 · @1.78
+
+**22:45 · Derby County – Bristol City**
+
+- ⏳ En çok korner 1 · @1.80
+
+**23:00 · Southampton – Burnley**
+
+- ⏳ MS 1 · @1.45
+- ⏳ Korner 10.5 Alt · @1.55
+
+**23:00 · Castellon – Eibar**
+
+- ⏳ MS 1 · @1.46
+- ⏳ Korner 9.5 Alt · @1.72
+
+**23:00 · Arsenal – Real Madrid**
+
+- ⏳ 2.5 Üst · @1.47
+
+**23:00 · LASK – Fenerbahçe**
+
+- ⏳ ÇŞ 1-X · @1.43
+- ⏳ ↳ Korner 10.5 Alt · @1.44
+
+**23:00 · Liverpool – Porto**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.78
+
+**23:00 · Stuttgart – Lille**
+
+- ⏳ MS 1 · @1.73
+- ⏳ Korner 9.5 Alt · @1.65
+
+**23:00 · Granada – Tenerife**
+
+- ⏳ ↳ MS 1 · @1.78
+- ⏳ ↳ Korner 9.5 Alt · @1.45
+
+**23:00 · FC Andorra – Mallorca**
+
+- ⏳ En çok korner 1 · @1.59
+
+**23:00 · B. Dortmund – Inter**
+
+- ⏳ ↳ Korner 8.5 Üst · @1.42
+
+**23:00 · RC Lens – Bodo Glimt**
+
+- ⏳ ↳ Korner 10.5 Alt · @1.42
+
+**23:00 · PSV – Atletico Madrid**
+
+- ⏳ ↳ Korner 10.5 Alt · @1.48
 
 ## 08.12.2026 Salı
 
@@ -42,6 +147,7 @@
 
 - ⏳ MS 1 · @1.50
 - ⏳ ↳ Korner 11.5 Alt · @1.40
+- ⏳ ↳ Korner 10.5 Alt · @1.65
 
 **22:45 · Hartlepool – Forest Green**
 
@@ -55,6 +161,7 @@
 **22:45 · Aldershot – Altrincham**
 
 - ⏳ 2.5 Üst · @1.43
+- ⏳ ÇŞ 1-X · @1.40
 
 **22:45 · Harrogate – Woking**
 
@@ -99,6 +206,7 @@
 
 - ⏳ 2.5 Üst · @1.43
 - ⏳ En çok korner 1 · @1.70
+- ⏳ ↳ Korner 9.5 Üst · @1.40
 
 **23:00 · Birmingham – Watford**
 
@@ -112,6 +220,8 @@
 **23:00 · Aston Villa – Paris Saint Germain**
 
 - ⏳ ↳ Korner 8.5 Üst · @1.41
+- ⏳ MS 2 · @1.71
+- ⏳ En çok korner 2 · @1.58
 
 **23:00 · Barcelona – Manchester City**
 

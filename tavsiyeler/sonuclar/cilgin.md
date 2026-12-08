@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/239 tuttu** (isabet %11, beklenen %12) · +184.04 birim · 85 tahmin sonuç bekliyor
+**26/239 tuttu** (isabet %11, beklenen %12) · +184.04 birim · 89 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 08.12 21:44 gönderilen kupon · 4 maç, oran 189.524,84
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 08.12 22:45 Kidderminster Harriers – Carlisle · İY/MS 1/2 · @22.00
+- ⏳ 08.12 23:00 Aston Villa – Paris Saint Germain · İY/MS 1/2 · @20.55
+- ⏳ 09.12 22:45 Gateshead – Halifax Town · İY/MS 1/2 · @20.35
+- ⏳ 09.12 22:45 Scunthorpe – AFC Fylde · İY/MS 1/2 · @20.60
 
 ## 07.12 23:18 gönderilen kupon · 4 maç, oran 215.315,72
 
