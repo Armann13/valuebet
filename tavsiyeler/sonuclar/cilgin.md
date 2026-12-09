@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/239 tuttu** (isabet %11, beklenen %12) · +184.04 birim · 89 tahmin sonuç bekliyor
+**26/261 tuttu** (isabet %10, beklenen %12) · +162.04 birim · 67 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -11,7 +11,7 @@
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ⏳ 08.12 22:45 Kidderminster Harriers – Carlisle · İY/MS 1/2 · @22.00
-- ⏳ 08.12 23:00 Aston Villa – Paris Saint Germain · İY/MS 1/2 · @20.55
+- ❌ 08.12 23:00 Aston Villa – Paris Saint Germain · İY/MS 1/2 · @20.55
 - ⏳ 09.12 22:45 Gateshead – Halifax Town · İY/MS 1/2 · @20.35
 - ⏳ 09.12 22:45 Scunthorpe – AFC Fylde · İY/MS 1/2 · @20.60
 
@@ -20,80 +20,80 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ⏳ 08.12 14:30 Benevento – Padova · İY/MS 2/1 · @23.75
-- ⏳ 08.12 22:00 Boreham Wood – Sutton United · İY/MS 2/1 · @20.25
+- ❌ 08.12 22:00 Boreham Wood – Sutton United · İY/MS 2/1 · @20.25
 - ⏳ 08.12 22:45 Kidderminster Harriers – Carlisle · İY/MS 1/2 · @22.00
-- ⏳ 08.12 23:00 Aston Villa – Paris Saint Germain · İY/MS 1/2 · @20.35
+- ❌ 08.12 23:00 Aston Villa – Paris Saint Germain · İY/MS 1/2 · @20.35
 
 ## 07.12 16:46 gönderilen kupon · 5 maç, oran 434.095,20
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ❌ 07.12 20:30 Cordoba – Las Palmas · 2.5 Alt · @2.40 · 4-1
-- ⏳ 08.12 22:00 Boreham Wood – Sutton United · İY/MS 2/1 · @20.00
+- ❌ 08.12 22:00 Boreham Wood – Sutton United · İY/MS 2/1 · @20.00
 - ⏳ 08.12 22:45 Kidderminster Harriers – Carlisle · İY/MS 1/2 · @22.00
-- ⏳ 08.12 22:45 Harrogate – Woking · İY/MS 2/1 · @20.25
-- ⏳ 08.12 23:00 Aston Villa – Paris Saint Germain · İY/MS 1/2 · @20.30
+- ❌ 08.12 22:45 Harrogate – Woking · İY/MS 2/1 · @20.25
+- ❌ 08.12 23:00 Aston Villa – Paris Saint Germain · İY/MS 1/2 · @20.30
 
 ## 06.12 19:02 gönderilen kupon · 6 maç, oran 2.845.585,02
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/6 maç tuttu
 
-- ❌ 06.12 19:30 Elversberg – Stuttgart · İY/MS 1/2 · @20.70
-- ⏳ 06.12 20:00 Juventus – Udinese · İY/MS 2/1 · @27.00
-- ⏳ 06.12 20:30 S.Gijon – Granada · MS 2 · @3.26
-- ❌ 06.12 21:00 Estoril Praia – Vitoria Guimaraes · İY/MS 1/2 · @27.50
-- ⏳ 06.12 22:45 AC Milan – Parma · İY/MS 2/1 · @22.90
+- ❌ 06.12 19:30 Elversberg – Stuttgart · İY/MS 1/2 · @20.70 · İY 3-0, MS 5-2
+- ❌ 06.12 20:00 Juventus – Udinese · İY/MS 2/1 · @27.00 · İY 1-0, MS 4-0
+- ❌ 06.12 20:30 S.Gijon – Granada · MS 2 · @3.26 · 0-0
+- ❌ 06.12 21:00 Estoril Praia – Vitoria Guimaraes · İY/MS 1/2 · @27.50 · İY 0-0, MS 0-0
+- ❌ 06.12 22:45 AC Milan – Parma · İY/MS 2/1 · @22.90 · İY 0-0, MS 1-0
 - ❌ 07.12 20:30 Cordoba – Las Palmas · 2.5 Alt · @2.48 · 4-1
 
 ## 06.12 10:47 gönderilen kupon · 6 maç, oran 1.228.571,17
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/6 maç tuttu
 
-- ⏳ 06.12 14:15 Heerenveen – SC Cambuur · İY/MS 2/1 · @18.15
-- ⏳ 06.12 16:00 Beşiktaş – Samsunspor · İY/MS 2/1 · @20.35
-- ❌ 06.12 16:30 Go Ahead Eagles – Twente · İY/MS 1/2 · @18.80
-- ⏳ 06.12 20:30 S.Gijon – Granada · MS 2 · @3.26
-- ⏳ 06.12 22:45 AC Milan – Parma · İY/MS 2/1 · @22.90
+- ❌ 06.12 14:15 Heerenveen – SC Cambuur · İY/MS 2/1 · @18.15 · İY 0-0, MS 2-1
+- ❌ 06.12 16:00 Beşiktaş – Samsunspor · İY/MS 2/1 · @20.35 · İY 1-0, MS 6-2
+- ❌ 06.12 16:30 Go Ahead Eagles – Twente · İY/MS 1/2 · @18.80 · İY 1-0, MS 3-2
+- ❌ 06.12 20:30 S.Gijon – Granada · MS 2 · @3.26 · 0-0
+- ❌ 06.12 22:45 AC Milan – Parma · İY/MS 2/1 · @22.90 · İY 0-0, MS 1-0
 - ❌ 07.12 20:30 Cordoba – Las Palmas · 2.5 Alt · @2.37 · 4-1
 
 ## 05.12 19:01 gönderilen kupon · 5 maç, oran 565.651,10
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/5 maç tuttu
 
 - ❌ 05.12 20:30 FC Andorra – Real Oviedo · MS 2 · @3.49 · 1-0
-- ⏳ 06.12 14:15 Heerenveen – SC Cambuur · İY/MS 2/1 · @18.15
-- ⏳ 06.12 16:00 Beşiktaş – Samsunspor · İY/MS 2/1 · @20.55
-- ❌ 06.12 16:30 Go Ahead Eagles – Twente · İY/MS 1/2 · @18.65
-- ⏳ 06.12 22:45 AC Milan – Parma · İY/MS 2/1 · @23.30
+- ❌ 06.12 14:15 Heerenveen – SC Cambuur · İY/MS 2/1 · @18.15 · İY 0-0, MS 2-1
+- ❌ 06.12 16:00 Beşiktaş – Samsunspor · İY/MS 2/1 · @20.55 · İY 1-0, MS 6-2
+- ❌ 06.12 16:30 Go Ahead Eagles – Twente · İY/MS 1/2 · @18.65 · İY 1-0, MS 3-2
+- ❌ 06.12 22:45 AC Milan – Parma · İY/MS 2/1 · @23.30 · İY 0-0, MS 1-0
 
 ## 05.12 11:02 gönderilen kupon · 6 maç, oran 1.978.350,85
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ❌ 05.12 15:30 Middlesbrough – Derby County · İY/MS 2/1 · @22.00
-- ⏳ 05.12 18:00 G. Morton – Inverness · İY/MS 1/2 · @23.30
-- ⏳ 05.12 18:00 Ross County – East Fife · KG Var · @2.02
+- ❌ 05.12 15:30 Middlesbrough – Derby County · İY/MS 2/1 · @22.00 · İY 0-1, MS 1-1
+- ❌ 05.12 18:00 G. Morton – Inverness · İY/MS 1/2 · @23.30 · İY 0-0, MS 1-2
+- ❌ 05.12 18:00 Ross County – East Fife · KG Var · @2.02 · 2-0
 - ⏳ 05.12 18:30 N. Madeira – Benfica · İY/MS 1/2 · @22.90
 - ❌ 05.12 19:00 Başakşehir – Fenerbahçe · MS 1 · @4.06 · 2-2
-- ⏳ 06.12 16:00 Beşiktaş – Samsunspor · İY/MS 2/1 · @20.55
+- ❌ 06.12 16:00 Beşiktaş – Samsunspor · İY/MS 2/1 · @20.55 · İY 1-0, MS 6-2
 
 ## 04.12 11:51 gönderilen kupon · 4 maç, oran 188.348,72
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
-- ⏳ 04.12 22:45 Toulouse – Paris Saint Germain · İY/MS 1/2 · @18.70
-- ❌ 05.12 15:30 Middlesbrough – Derby County · İY/MS 2/1 · @21.40
-- ⏳ 05.12 18:00 G. Morton – Inverness · İY/MS 1/2 · @23.30
-- ❌ 05.12 18:30 Willem II – Feyenoord · İY/MS 1/2 · @20.20
+- ❌ 04.12 22:45 Toulouse – Paris Saint Germain · İY/MS 1/2 · @18.70 · İY 0-2, MS 0-2
+- ❌ 05.12 15:30 Middlesbrough – Derby County · İY/MS 2/1 · @21.40 · İY 0-1, MS 1-1
+- ❌ 05.12 18:00 G. Morton – Inverness · İY/MS 1/2 · @23.30 · İY 0-0, MS 1-2
+- ❌ 05.12 18:30 Willem II – Feyenoord · İY/MS 1/2 · @20.20 · İY 1-0, MS 1-0
 
 ## 03.12 11:23 gönderilen kupon · 4 maç, oran 221.100,40
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
 - ❌ 03.12 23:00 Tottenham – Fulham · İY/MS 2/1 · @24.20 · İY 0-1, MS 1-1
-- ❌ 04.12 22:00 Telstar – Groningen · İY/MS 1/2 · @22.00
-- ⏳ 04.12 22:45 Toulouse – Paris Saint Germain · İY/MS 1/2 · @19.05
-- ❌ 04.12 22:45 Bologna – AS Roma · İY/MS 1/2 · @21.80
+- ❌ 04.12 22:00 Telstar – Groningen · İY/MS 1/2 · @22.00 · İY 0-1, MS 1-1
+- ❌ 04.12 22:45 Toulouse – Paris Saint Germain · İY/MS 1/2 · @19.05 · İY 0-2, MS 0-2
+- ❌ 04.12 22:45 Bologna – AS Roma · İY/MS 1/2 · @21.80 · İY 1-0, MS 1-0
 
 ## 01.12 08:55 gönderilen kupon · 4 maç, oran 149.270,12
 

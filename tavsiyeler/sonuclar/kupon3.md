@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**64/165 tuttu** (isabet %39, beklenen %39) · +4.47 birim · 9 tahmin sonuç bekliyor
+**65/170 tuttu** (isabet %38, beklenen %39) · +1.66 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,17 +10,17 @@
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 08.12 22:45 Swansea City – Bolton · En çok korner 2 · @2.81
-- ⏳ 08.12 23:00 Birmingham – Watford · MS 1 & KG Var · @2.89
+- ❌ 08.12 22:45 Swansea City – Bolton · En çok korner 2 · @2.81 · korner 14-3
+- ❌ 08.12 23:00 Birmingham – Watford · MS 1 & KG Var · @2.89 · 3-3
 - ⏳ 09.12 22:00 US Palermo – Cremonese · En çok korner 2 · @2.68
 
 ## 07.12 16:46 gönderilen kupon · 3 maç, oran 13,35
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/3 maç tuttu
 
-- ⏳ 08.12 21:30 Sampdoria – Modena FC · En çok korner 1 · @2.17
-- ⏳ 08.12 22:45 Swansea City – Bolton · En çok korner 2 · @2.81
-- ⏳ 08.12 22:45 Blackburn Rovers – Norwich City · En çok korner 1 · @2.19
+- ❌ 08.12 21:30 Sampdoria – Modena FC · En çok korner 1 · @2.17 · korner 6-6
+- ❌ 08.12 22:45 Swansea City – Bolton · En çok korner 2 · @2.81 · korner 14-3
+- ✅ 08.12 22:45 Blackburn Rovers – Norwich City · En çok korner 1 · @2.19 · korner 6-1
 
 ## 06.12 19:02 gönderilen kupon · 3 maç, oran 17,53
 

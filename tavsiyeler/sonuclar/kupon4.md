@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**75/219 tuttu** (isabet %34, beklenen %37) · -14.79 birim · 17 tahmin sonuç bekliyor
+**77/232 tuttu** (isabet %33, beklenen %37) · -22.74 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,45 +10,45 @@
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 08.12 22:00 Boreham Wood – Sutton United · MS 1 & KG Var · @2.38
-- ⏳ 08.12 22:45 West Bromwich – Cardiff City · MS 1 & KG Var · @2.60
-- ⏳ 08.12 23:00 Manchester United – Leipzig · MS 1 & KG Var · @2.58
+- ❌ 08.12 22:00 Boreham Wood – Sutton United · MS 1 & KG Var · @2.38 · 2-2
+- ❌ 08.12 22:45 West Bromwich – Cardiff City · MS 1 & KG Var · @2.60 · 1-1
+- ❌ 08.12 23:00 Manchester United – Leipzig · MS 1 & KG Var · @2.58 · 1-1
 - ⏳ 09.12 23:00 Southampton – Burnley · En çok korner 2 · @3.34
 
 ## 07.12 23:18 gönderilen kupon · 4 maç, oran 49,14
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 2/4 maç tuttu
 
 - ✅ 08.12 14:30 Benevento – Padova · MS 1 & KG Var · @3.13 · 3-1
-- ⏳ 08.12 22:00 Boreham Wood – Sutton United · MS 1 & KG Var · @2.35
-- ⏳ 08.12 23:00 Manchester United – Leipzig · MS 1 & KG Var · @2.63
-- ⏳ 08.12 23:00 Barcelona – Manchester City · MS 1 & KG Var · @2.54
+- ❌ 08.12 22:00 Boreham Wood – Sutton United · MS 1 & KG Var · @2.35 · 2-2
+- ❌ 08.12 23:00 Manchester United – Leipzig · MS 1 & KG Var · @2.63 · 1-1
+- ✅ 08.12 23:00 Barcelona – Manchester City · MS 1 & KG Var · @2.54 · 2-1
 
 ## 07.12 16:46 gönderilen kupon · 4 maç, oran 55,90
 
-sonuç bekleniyor (2 maç tuttu, diğerleri ⏳)
+❌ 3/4 maç tuttu
 
 - ✅ 07.12 23:00 Sevilla – Malaga CF · MS 1 & KG Var · @3.07 · 6-1
 - ✅ 08.12 14:30 Benevento – Padova · MS 1 & KG Var · @3.10 · 3-1
-- ⏳ 08.12 22:00 Boreham Wood – Sutton United · MS 1 & KG Var · @2.34
-- ⏳ 08.12 23:00 Barcelona – Manchester City · MS 1 & KG Var · @2.51
+- ❌ 08.12 22:00 Boreham Wood – Sutton United · MS 1 & KG Var · @2.34 · 2-2
+- ✅ 08.12 23:00 Barcelona – Manchester City · MS 1 & KG Var · @2.51 · 2-1
 
 ## 06.12 19:02 gönderilen kupon · 4 maç, oran 76,44
 
-sonuç bekleniyor (2 maç tuttu, diğerleri ⏳)
+❌ 2/4 maç tuttu
 
 - ❌ 06.12 19:15 Hellas Verona – US Palermo · MS 1 & 2.5 Üst · @3.35 · 2-2
 - ✅ 06.12 20:00 Juventus – Udinese · MS 1 & 2.5 Üst · @2.28 · 4-0
-- ⏳ 06.12 20:30 S.Gijon – Granada · MS 2 · @3.26
+- ❌ 06.12 20:30 S.Gijon – Granada · MS 2 · @3.26 · 0-0
 - ✅ 07.12 23:00 Sevilla – Malaga CF · MS 1 & KG Var · @3.07 · 6-1
 
 ## 06.12 10:47 gönderilen kupon · 4 maç, oran 68,10
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
-- ⏳ 06.12 16:00 Celta Vigo B – Mallorca · En çok korner 1 · @2.38
+- ❌ 06.12 16:00 Celta Vigo B – Mallorca · En çok korner 1 · @2.38 · korner 2-7
 - ❌ 06.12 16:00 Gençlerbirliği – Eyüpspor · En çok korner 2 · @3.35 · korner 10-4
-- ⏳ 06.12 20:30 S.Gijon – Granada · MS 2 · @3.26
+- ❌ 06.12 20:30 S.Gijon – Granada · MS 2 · @3.26 · 0-0
 - ✅ 06.12 23:00 Girona – Real Valladolid · En çok korner 2 · @2.62 · korner 8-10
 
 ## 05.12 19:01 gönderilen kupon · 4 maç, oran 90,54
@@ -71,19 +71,19 @@ sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
 ## 04.12 18:02 gönderilen kupon · 4 maç, oran 43,22
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
 - ❌ 04.12 22:45 Bologna – AS Roma · En çok korner 1 · @2.25 · korner 3-10
-- ⏳ 05.12 18:00 Ross County – East Fife · MS 1 & KG Var · @2.29
+- ❌ 05.12 18:00 Ross County – East Fife · MS 1 & KG Var · @2.29 · 2-0
 - ❌ 05.12 20:30 Villarreal – Real Sociedad · En çok korner 2 · @2.46 · korner 8-6
 - ❌ 05.12 22:45 Paris – Le Mans · En çok korner 2 · @3.41 · korner 5-1
 
 ## 04.12 11:51 gönderilen kupon · 4 maç, oran 67,46
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
 - ❌ 04.12 22:45 Bologna – AS Roma · En çok korner 1 · @2.26 · korner 3-10
-- ⏳ 05.12 16:00 Amed Sportif Faaliyetler – Alanyaspor · En çok korner 2 · @3.46
+- ❌ 05.12 16:00 Amed Sportif Faaliyetler – Alanyaspor · En çok korner 2 · @3.46 · korner 9-2
 - ❌ 05.12 20:30 Villarreal – Real Sociedad · En çok korner 2 · @2.53 · korner 8-6
 - ❌ 05.12 22:45 Paris – Le Mans · En çok korner 2 · @3.41 · korner 5-1
 

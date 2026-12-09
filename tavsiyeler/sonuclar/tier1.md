@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**908/1294 tuttu** (isabet %70, beklenen %73) · -169.44 birim · 119 tahmin sonuç bekliyor
+**928/1326 tuttu** (isabet %70, beklenen %73) · -176.91 birim · 87 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -91,58 +91,58 @@
 
 **20:45 · Viking – Feyenoord**
 
-- ⏳ 2.5 Üst · @1.24
-- ⏳ Korner 11.5 Alt · @1.24
+- ✅ 2.5 Üst · @1.24 · 3-2
+- ✅ Korner 11.5 Alt · @1.24 · korner 4-5
 
 **21:30 · Sampdoria – Modena FC**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ✅ ÇŞ 1-2 · @1.20 · 1-0
 
 **22:45 · Millwall – Sheffield United**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ❌ ÇŞ 1-2 · @1.20 · 2-2
 
 **22:45 · Blackburn Rovers – Norwich City**
 
-- ⏳ ÇŞ X-2 · @1.20
+- ✅ ÇŞ X-2 · @1.20 · 2-2
 
 **22:45 · Queens Park Rangers – Wolverhampton**
 
-- ⏳ ÇŞ X-2 · @1.21
-- ⏳ ÇŞ 1-2 · @1.20
+- ✅ ÇŞ X-2 · @1.21 · 0-1
+- ✅ ÇŞ 1-2 · @1.20 · 0-1
 
 **22:45 · Southend – Boston United**
 
-- ⏳ MS 1 · @1.31
+- ✅ MS 1 · @1.31 · 3-2
 
 **22:45 · West Bromwich – Cardiff City**
 
-- ⏳ Korner 12.5 Alt · @1.21
+- ❌ Korner 12.5 Alt · @1.21 · korner 6-9
 
 **22:45 · Swansea City – Bolton**
 
-- ⏳ Korner 11.5 Alt · @1.27
+- ❌ Korner 11.5 Alt · @1.27 · korner 14-3
 
 **22:45 · Wrexham – Charlton**
 
-- ⏳ Korner 11.5 Alt · @1.28
+- ✅ Korner 11.5 Alt · @1.28 · korner 7-3
 
 **23:00 · Barcelona – Manchester City**
 
-- ⏳ KG Var · @1.20
-- ⏳ Korner 11.5 Alt · @1.25
+- ✅ KG Var · @1.20 · 2-1
+- ✅ Korner 11.5 Alt · @1.25 · korner 5-4
 
 **23:00 · Manchester United – Leipzig**
 
-- ⏳ 2.5 Üst · @1.20
-- ⏳ KG Var · @1.20
-- ⏳ ÇŞ 1-X · @1.22
+- ❌ 2.5 Üst · @1.20 · 1-1
+- ✅ KG Var · @1.20 · 1-1
+- ✅ ÇŞ 1-X · @1.22 · 1-1
 
 **23:00 · Napoli – Club Brugge**
 
-- ⏳ 2.5 Üst · @1.28
-- ⏳ Korner 11.5 Alt · @1.20
-- ⏳ KG Var · @1.20
+- ✅ 2.5 Üst · @1.28 · 2-1
+- ✅ Korner 11.5 Alt · @1.20 · korner 4-6
+- ✅ KG Var · @1.20 · 2-1
 
 **23:00 · AS Roma – Sporting Lizbon**
 
@@ -152,20 +152,20 @@
 
 **23:00 · Aston Villa – Paris Saint Germain**
 
-- ⏳ 2.5 Üst · @1.30
-- ⏳ Korner 7.5 Üst · @1.20
+- ❌ 2.5 Üst · @1.30 · 1-1
+- ✅ Korner 7.5 Üst · @1.20 · korner 7-5
 
 **23:00 · AEK Athens – Galatasaray**
 
-- ⏳ Korner 7.5 Üst · @1.24
+- ✅ Korner 7.5 Üst · @1.24 · korner 5-5
 
 **23:00 · Birmingham – Watford**
 
-- ⏳ MS 1 · @1.32
+- ❌ MS 1 · @1.32 · 3-3
 
 **23:00 · West Ham – Middlesbrough**
 
-- ⏳ Korner 8.5 Üst · @1.20
+- ❌ Korner 8.5 Üst · @1.20 · korner 6-2
 
 ## 07.12.2026 Pazartesi
 
@@ -271,8 +271,8 @@
 
 **19:15 · Rennes – Brest**
 
-- ⏳ ÇŞ 1-X · @1.20
-- ⏳ En çok korner 1 · @1.25
+- ✅ ÇŞ 1-X · @1.20 · 4-3
+- ✅ En çok korner 1 · @1.25 · korner 4-3
 
 **19:30 · Elversberg – Stuttgart**
 
@@ -285,7 +285,7 @@
 
 **20:30 · S.Gijon – Granada**
 
-- ⏳ ÇŞ 1-2 · @1.21
+- ❌ ÇŞ 1-2 · @1.21 · 0-0
 
 **20:30 · Getafe – Valencia**
 
@@ -340,7 +340,7 @@
 
 **16:00 · Amed Sportif Faaliyetler – Alanyaspor**
 
-- ⏳ Korner 10.5 Alt · @1.26
+- ❌ Korner 10.5 Alt · @1.26 · korner 9-2
 
 **17:00 · AC Monza – Como 1907**
 
@@ -363,7 +363,7 @@
 
 **17:30 · Augsburg – Köln**
 
-- ⏳ 2.5 Üst · @1.30
+- ❌ 2.5 Üst · @1.30 · 2-0
 
 **17:30 · Leipzig – Mainz**
 
@@ -384,7 +384,7 @@
 
 **18:00 · Ross County – East Fife**
 
-- ⏳ 2.5 Üst · @1.25
+- ❌ 2.5 Üst · @1.25 · 2-0
 
 **18:00 · Leeds United – Ipswich Town**
 
@@ -437,8 +437,8 @@
 
 **20:00 · Frosinone – Inter**
 
-- ⏳ MS 2 · @1.33
-- ⏳ Korner 12.5 Alt · @1.21
+- ❌ MS 2 · @1.33 · 4-4
+- ✅ Korner 12.5 Alt · @1.21 · korner 5-7
 
 **20:30 · Villarreal – Real Sociedad**
 

@@ -6,10 +6,10 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 2681 | 2666 | 1331 | -305.15 |
-| sonra | 2167 | 2155 | 1064 | -240.94 |
+| önce | 2681 | 2668 | 1333 | -302.27 |
+| sonra | 2167 | 2156 | 1065 | -238.83 |
 
-Değişen tahmin: 606 (599 sonuçlandı: eski 421, yeni 327 tuttu).
+Değişen tahmin: 606 (600 sonuçlandı: eski 422, yeni 327 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
 
@@ -20,7 +20,7 @@ Kadro mesajı: 06.12 22:51
 - 🟢 Tier 1: ✅ ÇŞ 1-2 @1.20 → ✅ ÇŞ 1-2 @1.22 (aynı)
 - 🟡 Tier 2: ❌ Korner 9.5 Üst @1.71 → ❌ Korner 9.5 Üst @1.71 (aynı)
 - 🔴 Tier 3: ✅ MS 1 @1.82, ❌ Korner 10.5 Üst @2.17 → ✅ MS 1 @1.96, ❌ Korner 10.5 Üst @2.17 (aynı)
-- 🟣 Tier 4: ⏳ İY/MS 1/1 @2.80 → ⏳ İY/MS 1/1 @3.11 (aynı)
+- 🟣 Tier 4: ✅ İY/MS 1/1 @2.80 → ✅ İY/MS 1/1 @3.11 (aynı)
 
 ## 06.12 · Girona – Real Valladolid
 
@@ -101,7 +101,7 @@ Kadro mesajı: 06.12 19:58
 Kadro mesajı: 05.12 22:33
 
 - 🟡 Tier 2: ✅ MS 1 @1.43, ❌ Korner 9.5 Alt @1.50, ❌ 2.5 Alt @1.69 → ❌ 2.5 Alt @1.72, ❌ Korner 9.5 Alt @1.55 (değişti)
-- 🔴 Tier 3: ⏳ İY/MS 1/1 @2.08, ❌ Korner 8.5 Alt @1.89 → ❌ Korner 8.5 Alt @1.95 (değişti)
+- 🔴 Tier 3: ✅ İY/MS 1/1 @2.08, ❌ Korner 8.5 Alt @1.89 → ❌ Korner 8.5 Alt @1.95 (değişti)
 
 ## 05.12 · Monaco – Angers
 

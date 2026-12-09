@@ -2,23 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**46/107 tuttu** (isabet %43, beklenen %52) · -13.41 birim · 5 tahmin sonuç bekliyor
+**48/109 tuttu** (isabet %44, beklenen %52) · -11.46 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 08.12 21:44 gönderilen kupon · 2 maç, oran 5,20
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
-- ⏳ 08.12 22:45 Blackburn Rovers – Norwich City · En çok korner 1 · @2.25
+- ✅ 08.12 22:45 Blackburn Rovers – Norwich City · En çok korner 1 · @2.25 · korner 6-1
 - ⏳ 09.12 22:00 SS Arezzo – AC Cesena · En çok korner 2 · @2.31
 
 ## 07.12 16:46 gönderilen kupon · 2 maç, oran 3,03
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/2 maç tuttu
 
 - ❌ 08.12 17:00 LR Vicenza Virtus – Mantova 1911 · En çok korner 1 · @1.78 · korner 4-6
-- ⏳ 08.12 23:00 West Ham – Middlesbrough · En çok korner 1 · @1.70
+- ✅ 08.12 23:00 West Ham – Middlesbrough · En çok korner 1 · @1.70 · korner 6-2
 
 ## 06.12 19:02 gönderilen kupon · 2 maç, oran 4,30
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**49/142 tuttu** (isabet %35, beklenen %42) · -26.70 birim · 2 tahmin sonuç bekliyor
+**49/144 tuttu** (isabet %34, beklenen %42) · -28.70 birim
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -21,7 +21,7 @@
 
 **20:30 · S.Gijon – Granada**
 
-- ⏳ MS 2 · @3.26
+- ❌ MS 2 · @3.26 · 0-0
 
 **21:00 · Estoril Praia – Vitoria Guimaraes**
 
@@ -32,7 +32,7 @@
 
 **18:00 · Ross County – East Fife**
 
-- ⏳ KG Var · @2.02
+- ❌ KG Var · @2.02 · 2-0
 
 **19:00 · Başakşehir – Fenerbahçe**
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**23/140 tuttu** (isabet %16, beklenen %16) · -14.31 birim · 6 tahmin sonuç bekliyor
+**23/141 tuttu** (isabet %16, beklenen %16) · -15.31 birim · 5 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -16,7 +16,7 @@
 
 **22:45 · Wrexham – Charlton**
 
-- ⏳ 1-0 · @5.64
+- ❌ 1-0 · @5.64 · 2-0
 
 ## 07.12.2026 Pazartesi
 
