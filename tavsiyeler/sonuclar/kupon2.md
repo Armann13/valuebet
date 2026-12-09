@@ -2,16 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**48/109 tuttu** (isabet %44, beklenen %52) · -11.46 birim · 3 tahmin sonuç bekliyor
+**48/111 tuttu** (isabet %43, beklenen %52) · -13.46 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
+## 09.12 08:56 gönderilen kupon · 2 maç, oran 4,09
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ❌ 09.12 22:00 SS Arezzo – AC Cesena · En çok korner 2 · @2.31 · korner 9-4
+- ⏳ 09.12 23:00 Liverpool – Porto · MS 1 & 2.5 Üst · @1.77
+
 ## 08.12 21:44 gönderilen kupon · 2 maç, oran 5,20
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 1/2 maç tuttu
 
 - ✅ 08.12 22:45 Blackburn Rovers – Norwich City · En çok korner 1 · @2.25 · korner 6-1
-- ⏳ 09.12 22:00 SS Arezzo – AC Cesena · En çok korner 2 · @2.31
+- ❌ 09.12 22:00 SS Arezzo – AC Cesena · En çok korner 2 · @2.31 · korner 9-4
 
 ## 07.12 16:46 gönderilen kupon · 2 maç, oran 3,03
 

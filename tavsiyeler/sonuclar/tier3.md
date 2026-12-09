@@ -2,42 +2,190 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**741/1895 tuttu** (isabet %39, beklenen %40) · -235.63 birim · 96 tahmin sonuç bekliyor
+**746/1907 tuttu** (isabet %39, beklenen %40) · -237.87 birim · 131 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 10.12.2026 Perşembe
+
+**18:30 · K Almaty – Un. Craiova**
+
+- ⏳ ↳ MS 2 · @2.16
+
+**20:45 · FC Iberia 1999 – Kızıl Yıldız**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @1.88
+
+**20:45 · Riga FC – Atalanta**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @1.97
+
+**20:45 · NK Celje – Olympiacos**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.00
+
+**20:45 · Jagiellonia Bialystok – Crystal Palace**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.06
+
+**20:45 · Ararat – NEC Nijmegen**
+
+- ⏳ ↳ MS 2 & KG Var · @2.29
+- ⏳ ↳ Korner 8.5 Alt · @2.06
+
+**20:45 · Rennes – Dinamo Zagreb**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.28
+
+**20:45 · Lincoln Red – Midtjylland**
+
+- ⏳ ↳ MS 2 & KG Var · @2.38
+- ⏳ ↳ Korner 8.5 Alt · @2.09
+
+**20:45 · Kuopion – CSKA Sofya**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.45
+- ⏳ ↳ Korner 9.5 Alt · @1.69
+
+**20:45 · Kopenhag – Lugano**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.48
+
+**20:45 · Brann – Braga**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.50
+- ⏳ ↳ Korner 9.5 Alt · @1.68
+
+**20:45 · AZ Alkmaar – Sturm Graz**
+
+- ⏳ ↳ MS 1 & KG Var · @2.47
+
+**20:45 · Freiburg – Panathinaikos**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.54
+
+**20:45 · Hapoel Beer Sheva – Juventus**
+
+- ⏳ ↳ MS 2 & KG Var · @2.34
+- ⏳ ↳ Korner 8.5 Alt · @2.09
+
+**20:45 · Trabzonspor – Jablonec**
+
+- ⏳ ↳ MS 1 & KG Var · @2.56
+
+**20:45 · Omonia – Celtic**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.79
+
+**20:45 · Anderlecht – Hoffenheim**
+
+- ⏳ MS 2 & 2.5 Üst · @3.06
+
+**20:45 · Marsilya – Celta Vigo**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.08
+
+**23:00 · Lyon – Union Saint Gilloise**
+
+- ⏳ ↳ MS 1 · @2.02
+
+**23:00 · Leicester City – Sheffield Wednesday**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.01
+
+**23:00 · B. Leverkusen – Beşiktaş**
+
+- ⏳ ↳ MS 1 & KG Var · @2.35
+
+**23:00 · Levski Sofya – Lillestrom**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.45
+
+**23:00 · AC Milan – Sunderland**
+
+- ⏳ ↳ İY/MS 1/1 · @2.36
+
+**23:00 · Bournemouth – Viktoria Plzen**
+
+- ⏳ ↳ MS 1 & KG Var · @2.23
+
+**23:00 · Hearts – Banja Luka**
+
+- ⏳ ↳ MS 1 & KG Var · @2.51
+
+**23:00 · KF Egnatia Rrogozhine – Zalgiris Kaunas**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.51
+- ⏳ ↳ Korner 8.5 Alt · @2.09
+
+**23:00 · St. Truidense – Ajax**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.56
+
+**23:00 · Thun – KAA Gent**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.59
+- ⏳ ↳ Korner 9.5 Alt · @1.69
+
+**23:00 · AGF Aarhus – Twente**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.64
+
+**23:00 · Brighton – Monaco**
+
+- ⏳ ↳ MS 1 & KG Var · @2.68
+
+**23:00 · Hajduk Split – Nordsjælland**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.02
+
+**23:00 · Salzburg – Sparta Prag**
+
+- ⏳ ↳ MS 2 · @3.07
+
+**23:00 · Lech Poznan – Ferencvaros**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.33
+- ⏳ ↳ Korner 8.5 Alt · @2.06
+
+**23:00 · Mjallby – Pafos FC**
+
+- ⏳ ↳ Korner 9.5 Üst · @1.72
 
 ## 09.12.2026 Çarşamba
 
 **20:45 · Slovan Bratislava – Shakhtar Donetsk**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.09
+- ✅ ↳ MS 2 & 2.5 Üst · @2.09 · 0-3
 
 **20:45 · Real Betis – Como 1907**
 
-- ⏳ MS 2 & 2.5 Üst · @3.15
+- ❌ MS 2 & 2.5 Üst · @3.15 · 0-0
+- ❌ MS 1 & 2.5 Üst · @3.07 · 0-0
 
 **21:00 · Hellas Verona – AS Avellino 1912**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.42
+- ❌ ↳ MS 1 & 2.5 Üst · @2.42 · 1-0
 
 **22:00 · US Catanzaro 1929 – Virtus Entella**
 
-- ⏳ ↳ MS 1 · @1.94
-- ⏳ ↳ Korner 8.5 Alt · @1.91
+- ✅ ↳ MS 1 · @1.94 · 3-1
+- ✅ ↳ Korner 8.5 Alt · @1.91 · korner 3-1
 
 **22:00 · SS Arezzo – AC Cesena**
 
-- ⏳ ↳ MS 2 · @2.17
-- ⏳ ↳ Korner 9.5 Üst · @1.89
+- ❌ ↳ MS 2 · @2.17 · 2-1
+- ✅ ↳ Korner 9.5 Üst · @1.89 · korner 9-4
+- ❌ ↳ Korner 8.5 Alt · @1.90 · korner 9-4
 
 **22:00 · Empoli – FC Sudtirol**
 
-- ⏳ ↳ MS 1 · @2.24
+- ❌ ↳ MS 1 · @2.24 · 0-2
 
 **22:00 · US Palermo – Cremonese**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.50
-- ⏳ ↳ Korner 8.5 Alt · @1.93
+- ❌ ↳ MS 1 & 2.5 Üst · @2.50 · 2-2
+- ✅ ↳ Korner 8.5 Alt · @1.93 · korner 2-4
 
 **22:45 · Lincoln City – Stoke City**
 
@@ -66,6 +214,7 @@
 **22:45 · Scunthorpe – AFC Fylde**
 
 - ⏳ MS 2 & KG Var · @2.90
+- ⏳ MS 1 & 2.5 Üst · @2.86
 
 **23:00 · Southampton – Burnley**
 
@@ -76,6 +225,7 @@
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @2.24
 - ⏳ ↳ Korner 8.5 Alt · @2.21
+- ⏳ ↳ Korner 10.5 Üst · @2.09
 
 **23:00 · Stuttgart – Lille**
 
@@ -97,6 +247,7 @@
 **23:00 · LASK – Fenerbahçe**
 
 - ⏳ ↳ MS 1 · @2.61
+- ⏳ ↳ MS 2 & KG Var · @3.29
 
 **23:00 · RC Lens – Bodo Glimt**
 

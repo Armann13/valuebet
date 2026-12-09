@@ -2,11 +2,29 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**23/141 tuttu** (isabet %16, beklenen %16) · -15.31 birim · 5 tahmin sonuç bekliyor
+**23/143 tuttu** (isabet %16, beklenen %16) · -17.31 birim · 7 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
+## 10.12.2026 Perşembe
+
+**20:45 · Getafe – Inter Club De Escaldes**
+
+- ⏳ 2-0 · @4.58
+
+**23:00 · Mjallby – Pafos FC**
+
+- ⏳ 1-1 · @5.33
+
 ## 09.12.2026 Çarşamba
+
+**22:00 · SS Arezzo – AC Cesena**
+
+- ❌ 1-1 · @5.12 · 2-1
+
+**22:00 · Empoli – FC Sudtirol**
+
+- ❌ 1-1 · @4.92 · 0-2
 
 **22:45 · Gateshead – Halifax Town**
 

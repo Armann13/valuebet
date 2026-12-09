@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**77/232 tuttu** (isabet %33, beklenen %37) · -22.74 birim · 4 tahmin sonuç bekliyor
+**77/232 tuttu** (isabet %33, beklenen %37) · -22.74 birim · 8 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 09.12 08:56 gönderilen kupon · 4 maç, oran 56,96
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 09.12 23:00 Southampton – Burnley · En çok korner 2 · @3.34
+- ⏳ 09.12 23:00 Granada – Tenerife · MS 1 & 2.5 Üst · @3.24
+- ⏳ 09.12 23:00 PSV – Atletico Madrid · MS 2 & 2.5 Üst · @2.24
+- ⏳ 10.12 23:00 B. Leverkusen – Beşiktaş · MS 1 & KG Var · @2.35
 
 ## 08.12 21:44 gönderilen kupon · 4 maç, oran 53,32
 

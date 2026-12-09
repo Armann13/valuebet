@@ -2,17 +2,25 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**65/170 tuttu** (isabet %38, beklenen %39) · +1.66 birim · 4 tahmin sonuç bekliyor
+**67/172 tuttu** (isabet %39, beklenen %39) · +5.02 birim · 5 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
+## 09.12 08:56 gönderilen kupon · 3 maç, oran 19,52
+
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+
+- ✅ 09.12 22:00 US Palermo – Cremonese · En çok korner 2 · @2.68 · korner 2-4
+- ⏳ 09.12 23:00 Castellon – Eibar · MS 1 & KG Var · @3.18
+- ⏳ 10.12 20:45 Ararat – NEC Nijmegen · MS 2 & KG Var · @2.29
+
 ## 08.12 21:44 gönderilen kupon · 3 maç, oran 21,76
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/3 maç tuttu
 
 - ❌ 08.12 22:45 Swansea City – Bolton · En çok korner 2 · @2.81 · korner 14-3
 - ❌ 08.12 23:00 Birmingham – Watford · MS 1 & KG Var · @2.89 · 3-3
-- ⏳ 09.12 22:00 US Palermo – Cremonese · En çok korner 2 · @2.68
+- ✅ 09.12 22:00 US Palermo – Cremonese · En çok korner 2 · @2.68 · korner 2-4
 
 ## 07.12 16:46 gönderilen kupon · 3 maç, oran 13,35
 
