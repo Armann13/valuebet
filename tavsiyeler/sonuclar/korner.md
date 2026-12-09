@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1255/2388 tuttu** (isabet %53, beklenen %58) · -381.83 birim · 158 tahmin sonuç bekliyor
+**1257/2391 tuttu** (isabet %53, beklenen %58) · -381.25 birim · 155 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -209,15 +209,15 @@
 
 **22:45 · Preston – Portsmouth**
 
-- ⏳ 🟡 En çok korner 2 · @1.58
+- ❌ 🟡 En çok korner 2 · @1.58 · korner 8-5
 
 **22:45 · Lincoln City – Stoke City**
 
-- ⏳ 🟡 En çok korner 2 · @1.78
+- ✅ 🟡 En çok korner 2 · @1.78 · korner 2-9
 
 **22:45 · Derby County – Bristol City**
 
-- ⏳ 🟡 En çok korner 1 · @1.80
+- ✅ 🟡 En çok korner 1 · @1.80 · korner 8-3
 
 **23:00 · B. Dortmund – Inter**
 

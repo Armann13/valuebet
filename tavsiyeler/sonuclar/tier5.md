@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**23/143 tuttu** (isabet %16, beklenen %16) · -17.31 birim · 7 tahmin sonuç bekliyor
+**23/144 tuttu** (isabet %16, beklenen %16) · -18.31 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -28,7 +28,7 @@
 
 **22:45 · Gateshead – Halifax Town**
 
-- ⏳ 1-2 · @6.21
+- ❌ 1-2 · @6.21 · 1-1
 
 ## 08.12.2026 Salı
 

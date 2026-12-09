@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1320/2423 tuttu** (isabet %54, beklenen %58) · -359.32 birim · 150 tahmin sonuç bekliyor
+**1324/2429 tuttu** (isabet %55, beklenen %58) · -358.72 birim · 144 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -207,27 +207,27 @@
 
 **22:45 · Gateshead – Halifax Town**
 
-- ⏳ KG Var · @1.46
+- ✅ KG Var · @1.46 · 1-1
 
 **22:45 · Barrow – Tamworth**
 
-- ⏳ MS 1 · @1.56
+- ✅ MS 1 · @1.56 · 3-0
 
 **22:45 · Yeovil Town – Wealdstone**
 
-- ⏳ MS 1 · @1.57
+- ❌ MS 1 · @1.57 · 1-1
 
 **22:45 · Preston – Portsmouth**
 
-- ⏳ En çok korner 2 · @1.58
+- ❌ En çok korner 2 · @1.58 · korner 8-5
 
 **22:45 · Lincoln City – Stoke City**
 
-- ⏳ En çok korner 2 · @1.78
+- ✅ En çok korner 2 · @1.78 · korner 2-9
 
 **22:45 · Derby County – Bristol City**
 
-- ⏳ En çok korner 1 · @1.80
+- ✅ En çok korner 1 · @1.80 · korner 8-3
 
 **23:00 · Southampton – Burnley**
 

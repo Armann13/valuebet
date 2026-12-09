@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**933/1331 tuttu** (isabet %70, beklenen %73) · -175.64 birim · 118 tahmin sonuç bekliyor
+**936/1335 tuttu** (isabet %70, beklenen %73) · -176.03 birim · 114 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -147,16 +147,16 @@
 
 **22:45 · Derby County – Bristol City**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ✅ ÇŞ 1-2 · @1.20 · 3-0
 
 **22:45 · Lincoln City – Stoke City**
 
-- ⏳ ÇŞ 1-2 · @1.20
-- ⏳ ÇŞ X-2 · @1.22
+- ✅ ÇŞ 1-2 · @1.20 · 2-0
+- ❌ ÇŞ X-2 · @1.22 · 2-0
 
 **22:45 · Preston – Portsmouth**
 
-- ⏳ ÇŞ 1-2 · @1.21
+- ✅ ÇŞ 1-2 · @1.21 · 0-1
 
 **23:00 · Granada – Tenerife**
 

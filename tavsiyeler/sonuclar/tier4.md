@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**334/1246 tuttu** (isabet %27, beklenen %27) · -184.44 birim · 84 tahmin sonuç bekliyor
+**335/1251 tuttu** (isabet %27, beklenen %27) · -185.57 birim · 79 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -135,15 +135,15 @@
 
 **22:45 · Yeovil Town – Wealdstone**
 
-- ⏳ ↳ MS 1 & KG Var · @2.75
+- ❌ ↳ MS 1 & KG Var · @2.75 · 1-1
 
 **22:45 · Barrow – Tamworth**
 
-- ⏳ ↳ MS 1 & KG Var · @2.86
+- ❌ ↳ MS 1 & KG Var · @2.86 · 3-0
 
 **22:45 · Lincoln City – Stoke City**
 
-- ⏳ ↳ İY/MS 2/2 · @3.39
+- ❌ ↳ İY/MS 2/2 · @3.39
 
 **22:45 · Preston – Portsmouth**
 
@@ -151,11 +151,11 @@
 
 **22:45 · Derby County – Bristol City**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.87
+- ✅ ↳ MS 1 & 2.5 Üst · @3.87 · 3-0
 
 **22:45 · Scunthorpe – AFC Fylde**
 
-- ⏳ ↳ MS 1 & KG Var · @3.29
+- ❌ ↳ MS 1 & KG Var · @3.29 · 4-5
 
 **23:00 · Southampton – Burnley**
 
