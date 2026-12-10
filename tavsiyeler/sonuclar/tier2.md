@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1324/2429 tuttu** (isabet %55, beklenen %58) · -358.72 birim · 144 tahmin sonuç bekliyor
+**1332/2448 tuttu** (isabet %54, beklenen %58) · -365.71 birim · 125 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -231,43 +231,43 @@
 
 **23:00 · Southampton – Burnley**
 
-- ⏳ MS 1 · @1.45
-- ⏳ Korner 10.5 Alt · @1.55
-- ⏳ 2.5 Üst · @1.41
+- ❌ MS 1 · @1.45 · 1-1
+- ❌ Korner 10.5 Alt · @1.55 · korner 8-3
+- ❌ 2.5 Üst · @1.41 · 1-1
 
 **23:00 · Castellon – Eibar**
 
-- ⏳ MS 1 · @1.46
-- ⏳ Korner 9.5 Alt · @1.72
-- ⏳ 2.5 Üst · @1.62
-- ⏳ Korner 9.5 Üst · @1.65
+- ✅ MS 1 · @1.46 · 2-0
+- ✅ Korner 9.5 Alt · @1.72 · korner 4-2
+- ❌ 2.5 Üst · @1.62 · 2-0
+- ❌ Korner 9.5 Üst · @1.65 · korner 4-2
 
 **23:00 · Arsenal – Real Madrid**
 
-- ⏳ 2.5 Üst · @1.47
+- ✅ 2.5 Üst · @1.47 · 2-4
 
 **23:00 · LASK – Fenerbahçe**
 
-- ⏳ ÇŞ 1-X · @1.43
-- ⏳ ↳ Korner 10.5 Alt · @1.44
+- ✅ ÇŞ 1-X · @1.43 · 2-2
+- ✅ ↳ Korner 10.5 Alt · @1.44 · korner 2-6
 
 **23:00 · Liverpool – Porto**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.78
+- ❌ ↳ MS 1 & 2.5 Üst · @1.78 · 1-2
 
 **23:00 · Stuttgart – Lille**
 
-- ⏳ MS 1 · @1.73
-- ⏳ Korner 9.5 Alt · @1.65
+- ❌ MS 1 · @1.73 · 0-1
+- ❌ Korner 9.5 Alt · @1.65 · korner 9-3
 
 **23:00 · Granada – Tenerife**
 
-- ⏳ ↳ MS 1 · @1.78
-- ⏳ ↳ Korner 9.5 Alt · @1.45
+- ❌ ↳ MS 1 · @1.78 · 0-2
+- ❌ ↳ Korner 9.5 Alt · @1.45 · korner 5-6
 
 **23:00 · FC Andorra – Mallorca**
 
-- ⏳ En çok korner 1 · @1.59
+- ✅ En çok korner 1 · @1.59 · korner 5-4
 
 **23:00 · B. Dortmund – Inter**
 
@@ -275,12 +275,12 @@
 
 **23:00 · RC Lens – Bodo Glimt**
 
-- ⏳ ↳ Korner 10.5 Alt · @1.42
+- ✅ ↳ Korner 10.5 Alt · @1.42 · korner 3-6
 
 **23:00 · PSV – Atletico Madrid**
 
-- ⏳ ↳ Korner 10.5 Alt · @1.48
-- ⏳ MS 2 · @1.71
+- ✅ ↳ Korner 10.5 Alt · @1.48 · korner 3-4
+- ❌ MS 2 · @1.71 · 1-1
 
 ## 08.12.2026 Salı
 

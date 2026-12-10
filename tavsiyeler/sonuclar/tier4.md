@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**335/1251 tuttu** (isabet %27, beklenen %27) · -185.57 birim · 79 tahmin sonuç bekliyor
+**335/1258 tuttu** (isabet %27, beklenen %27) · -192.57 birim · 72 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -159,27 +159,27 @@
 
 **23:00 · Southampton – Burnley**
 
-- ⏳ ↳ MS 1 & KG Var · @2.74
+- ❌ ↳ MS 1 & KG Var · @2.74 · 1-1
 
 **23:00 · PSV – Atletico Madrid**
 
-- ⏳ ↳ MS 2 & KG Var · @2.90
+- ❌ ↳ MS 2 & KG Var · @2.90 · 1-1
 
 **23:00 · Stuttgart – Lille**
 
-- ⏳ ↳ MS 1 & KG Var · @2.95
+- ❌ ↳ MS 1 & KG Var · @2.95 · 0-1
 
 **23:00 · Castellon – Eibar**
 
-- ⏳ ↳ MS 1 & KG Var · @3.19
+- ❌ ↳ MS 1 & KG Var · @3.19 · 2-0
 
 **23:00 · RC Lens – Bodo Glimt**
 
-- ⏳ ↳ MS 1 & KG Var · @3.27
+- ❌ ↳ MS 1 & KG Var · @3.27 · 4-0
 
 **23:00 · Arsenal – Real Madrid**
 
-- ⏳ ↳ MS 1 & KG Var · @3.35
+- ❌ ↳ MS 1 & KG Var · @3.35 · 2-4
 
 **23:00 · B. Dortmund – Inter**
 
@@ -187,7 +187,7 @@
 
 **23:00 · LASK – Fenerbahçe**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.38
+- ❌ ↳ MS 1 & 2.5 Üst · @3.38 · 2-2
 
 **23:00 · FC Andorra – Mallorca**
 

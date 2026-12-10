@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**191/1682 tuttu** (isabet %11, beklenen %11) · -287.91 birim · 103 tahmin sonuç bekliyor
+**192/1693 tuttu** (isabet %11, beklenen %11) · -292.16 birim · 92 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -198,39 +198,39 @@
 
 **23:00 · Granada – Tenerife**
 
-- ⏳ 1-0 · @5.30
+- ❌ 1-0 · @5.30 · 0-2
 
 **23:00 · Castellon – Eibar**
 
-- ⏳ 2-1 · @7.09
+- ❌ 2-1 · @7.09 · 2-0
 
 **23:00 · Southampton – Burnley**
 
-- ⏳ 2-1 · @7.11
+- ❌ 2-1 · @7.11 · 1-1
 
 **23:00 · FC Andorra – Mallorca**
 
-- ⏳ 1-0 · @6.75
+- ✅ 1-0 · @6.75 · 1-0
 
 **23:00 · Liverpool – Porto**
 
-- ⏳ 2-1 · @7.18
+- ❌ 2-1 · @7.18 · 1-2
 
 **23:00 · Stuttgart – Lille**
 
-- ⏳ 2-1 · @7.58
+- ❌ 2-1 · @7.58 · 0-1
 
 **23:00 · Arsenal – Real Madrid**
 
-- ⏳ 2-1 · @7.81
+- ❌ 2-1 · @7.81 · 2-4
 
 **23:00 · PSV – Atletico Madrid**
 
-- ⏳ 1-2 · @7.82
+- ❌ 1-2 · @7.82 · 1-1
 
 **23:00 · RC Lens – Bodo Glimt**
 
-- ⏳ 2-1 · @8.69
+- ❌ 2-1 · @8.69 · 4-0
 
 **23:00 · B. Dortmund – Inter**
 
@@ -238,8 +238,8 @@
 
 **23:00 · LASK – Fenerbahçe**
 
-- ⏳ 2-1 · @9.28
-- ⏳ 1-2 · @8.40
+- ❌ 2-1 · @9.28 · 2-2
+- ❌ 1-2 · @8.40 · 2-2
 
 ## 08.12.2026 Salı
 

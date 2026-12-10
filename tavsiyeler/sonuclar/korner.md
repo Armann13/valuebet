@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1257/2391 tuttu** (isabet %53, beklenen %58) · -381.25 birim · 155 tahmin sonuç bekliyor
+**1267/2413 tuttu** (isabet %53, beklenen %58) · -388.43 birim · 133 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -226,55 +226,55 @@
 
 **23:00 · Arsenal – Real Madrid**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.21
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.69
+- ❌ 🟢 Korner 11.5 Alt · @1.21 · korner 9-4
+- ❌ 🔴 ↳ Korner 9.5 Alt · @1.69 · korner 9-4
 
 **23:00 · RC Lens – Bodo Glimt**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.22
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.42
+- ✅ 🟢 Korner 11.5 Alt · @1.22 · korner 3-6
+- ✅ 🟡 ↳ Korner 10.5 Alt · @1.42 · korner 3-6
 
 **23:00 · Liverpool – Porto**
 
-- ⏳ 🟢 En çok korner 1 · @1.25
+- ✅ 🟢 En çok korner 1 · @1.25 · korner 8-3
 
 **23:00 · LASK – Fenerbahçe**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.23
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.44
+- ✅ 🟢 Korner 11.5 Alt · @1.23 · korner 2-6
+- ✅ 🟡 ↳ Korner 10.5 Alt · @1.44 · korner 2-6
 
 **23:00 · PSV – Atletico Madrid**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.26
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.48
+- ✅ 🟢 Korner 11.5 Alt · @1.26 · korner 3-4
+- ✅ 🟡 ↳ Korner 10.5 Alt · @1.48 · korner 3-4
 
 **23:00 · Granada – Tenerife**
 
-- ⏳ 🟢 Korner 10.5 Alt · @1.23
-- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.45
+- ❌ 🟢 Korner 10.5 Alt · @1.23 · korner 5-6
+- ❌ 🟡 ↳ Korner 9.5 Alt · @1.45 · korner 5-6
 
 **23:00 · FC Andorra – Mallorca**
 
-- ⏳ 🟡 En çok korner 1 · @1.59
+- ✅ 🟡 En çok korner 1 · @1.59 · korner 5-4
 
 **23:00 · Southampton – Burnley**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.55
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.93
-- ⏳ 4 En çok korner 2 · @3.34
-- ⏳ 4 En çok korner 2 · @3.34
+- ❌ 🟡 Korner 10.5 Alt · @1.55 · korner 8-3
+- ❌ 🔴 ↳ Korner 9.5 Alt · @1.93 · korner 8-3
+- ❌ 4 En çok korner 2 · @3.34 · korner 8-3
+- ❌ 4 En çok korner 2 · @3.34 · korner 8-3
 
 **23:00 · Stuttgart – Lille**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.65
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.10
+- ❌ 🟡 Korner 9.5 Alt · @1.65 · korner 9-3
+- ❌ 🔴 ↳ Korner 8.5 Alt · @2.10 · korner 9-3
 
 **23:00 · Castellon – Eibar**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.72
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.21
-- ⏳ 🟡 Korner 9.5 Üst · @1.65
-- ⏳ 🔴 ↳ Korner 10.5 Üst · @2.09
+- ✅ 🟡 Korner 9.5 Alt · @1.72 · korner 4-2
+- ✅ 🔴 ↳ Korner 8.5 Alt · @2.21 · korner 4-2
+- ❌ 🟡 Korner 9.5 Üst · @1.65 · korner 4-2
+- ❌ 🔴 ↳ Korner 10.5 Üst · @2.09 · korner 4-2
 
 ## 08.12.2026 Salı
 

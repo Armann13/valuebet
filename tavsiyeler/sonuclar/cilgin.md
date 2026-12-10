@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/263 tuttu** (isabet %10, beklenen %12) · +160.04 birim · 69 tahmin sonuç bekliyor
+**26/264 tuttu** (isabet %10, beklenen %12) · +159.04 birim · 68 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -11,7 +11,7 @@
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ❌ 09.12 22:45 Gateshead – Halifax Town · İY/MS 1/2 · @20.35
-- ⏳ 09.12 23:00 PSV – Atletico Madrid · İY/MS 1/2 · @20.40
+- ❌ 09.12 23:00 PSV – Atletico Madrid · İY/MS 1/2 · @20.40
 - ⏳ 09.12 23:00 Castellon – Eibar · İY/MS 2/1 · @22.90
 - ⏳ 10.12 20:45 Ararat – NEC Nijmegen · İY/MS 1/2 · @18.85
 

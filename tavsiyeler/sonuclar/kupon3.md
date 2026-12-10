@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**67/172 tuttu** (isabet %39, beklenen %39) · +5.02 birim · 5 tahmin sonuç bekliyor
+**67/173 tuttu** (isabet %39, beklenen %39) · +4.02 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -11,7 +11,7 @@
 sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
 - ✅ 09.12 22:00 US Palermo – Cremonese · En çok korner 2 · @2.68 · korner 2-4
-- ⏳ 09.12 23:00 Castellon – Eibar · MS 1 & KG Var · @3.18
+- ❌ 09.12 23:00 Castellon – Eibar · MS 1 & KG Var · @3.18 · 2-0
 - ⏳ 10.12 20:45 Ararat – NEC Nijmegen · MS 2 & KG Var · @2.29
 
 ## 08.12 21:44 gönderilen kupon · 3 maç, oran 21,76

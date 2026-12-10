@@ -1,5 +1,5 @@
 {
- "son_ozet": "2026-12-09 08",
+ "son_ozet": "2026-12-10 08",
  "gonderilen": [
   "2026-10-04|Castellon – AD Ceuta|2.5 Alt",
   "2026-10-10|Ajax – NEC Nijmegen|2.5 Alt",
@@ -212,13 +212,10 @@
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
  "kuponlar": [
-  "3️⃣|Getafe – Atletico Madrid:En çok korner 1|Kasımpaşa – Alanyaspor:En çok korner 2|Konyaspor – Beşiktaş:En çok korner 1",
-  "4️⃣|Feyenoord – Excelsior:MS 1 & KG Var|Monaco – AJ Auxerre:MS 1 & KG Var|Panathinaikos – Ofi Crete:MS 1 & KG Var|S.Gijon – Las Palmas:En çok korner 2",
-  "🎲|Ajax – ADO Den Haag:İY/MS 2/1|Lommel SK – Standard Liege:2.5 Alt|Olympiacos – POT Iraklis:2.5 Alt|Panathinaikos – Ofi Crete:İY/MS 2/1|Parma – AS Roma:İY/MS 1/2|US Catanzaro 1929 – US Palermo:İY/MS 1/2",
-  "2️⃣|AD Ceuta – Almeria:En çok korner 1|Kasımpaşa – Alanyaspor:En çok korner 2",
   "3️⃣|Konyaspor – Beşiktaş:En çok korner 1|Levante – Elche:En çok korner 2|S.Gijon – Las Palmas:En çok korner 2",
   "4️⃣|Getafe – Atletico Madrid:En çok korner 1|Go Ahead Eagles – Fortuna Sittard:MS 1 & KG Var|Hull City – Brighton:MS 2 & KG Var|Panathinaikos – Ofi Crete:MS 1 & KG Var",
   "🎲|Ajax – ADO Den Haag:İY/MS 2/1|E. Cottbus – Hertha Berlin:2.5 Alt|Getafe – Atletico Madrid:İY/MS 1/2|Lommel SK – Standard Liege:2.5 Alt|Panathinaikos – Ofi Crete:İY/MS 2/1|Trabzonspor – Eyüpspor:İY/MS 2/1",
@@ -314,6 +311,10 @@
   "2️⃣|Liverpool – Porto:MS 1 & 2.5 Üst|SS Arezzo – AC Cesena:En çok korner 2",
   "3️⃣|Ararat – NEC Nijmegen:MS 2 & KG Var|Castellon – Eibar:MS 1 & KG Var|US Palermo – Cremonese:En çok korner 2",
   "4️⃣|B. Leverkusen – Beşiktaş:MS 1 & KG Var|Granada – Tenerife:MS 1 & 2.5 Üst|PSV – Atletico Madrid:MS 2 & 2.5 Üst|Southampton – Burnley:En çok korner 2",
-  "🎲|Ararat – NEC Nijmegen:İY/MS 1/2|Castellon – Eibar:İY/MS 2/1|Gateshead – Halifax Town:İY/MS 1/2|PSV – Atletico Madrid:İY/MS 1/2"
+  "🎲|Ararat – NEC Nijmegen:İY/MS 1/2|Castellon – Eibar:İY/MS 2/1|Gateshead – Halifax Town:İY/MS 1/2|PSV – Atletico Madrid:İY/MS 1/2",
+  "2️⃣|Bolton – Wrexham:En çok korner 1|Çorum FK – Amed Sportif Faaliyetler:En çok korner 2",
+  "3️⃣|AJ Auxerre – Toulouse:En çok korner 1|Almeria – Albacete:En çok korner 2|Nantes – Annecy FC:MS 1 & KG Var",
+  "4️⃣|AS Nancy – Clermont:MS 1 & KG Var|Magdeburg – Nürnberg:MS 1 & 2.5 Üst|Rennes – Dinamo Zagreb:MS 1 & KG Var|Udinese – Frosinone:MS 2 & KG Var",
+  "🎲|AJ Auxerre – Toulouse:İY/MS 1/2|Arbroath – P. Thistle:İY/MS 1/2|Elche – Sevilla:İY/MS 1/2|Udinese – Frosinone:İY/MS 1/2"
  ]
 }
