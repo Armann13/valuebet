@@ -2,9 +2,79 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**192/1693 tuttu** (isabet %11, beklenen %11) · -292.16 birim · 92 tahmin sonuç bekliyor
+**193/1724 tuttu** (isabet %11, beklenen %11) · -315.90 birim · 83 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 11.12.2026 Cuma
+
+**20:00 · Çorum FK – Amed Sportif Faaliyetler**
+
+- ⏳ 1-1 · @5.52
+
+**20:30 · Magdeburg – Nürnberg**
+
+- ⏳ 2-1 · @7.61
+
+**20:30 · Arminia Bielefeld – Kaiserslautern**
+
+- ⏳ 2-1 · @7.48
+
+**22:00 · Nantes – Annecy FC**
+
+- ⏳ 2-1 · @7.13
+
+**22:00 · AS Nancy – Clermont**
+
+- ⏳ 2-1 · @7.18
+
+**22:00 · Stade Laval – Dunkerque**
+
+- ⏳ 2-1 · @8.02
+
+**22:00 · Guingamp – Dijon**
+
+- ⏳ 2-1 · @7.86
+
+**22:00 · US Boulogne – Rodez AF**
+
+- ⏳ 2-1 · @7.98
+
+**22:30 · Arbroath – P. Thistle**
+
+- ⏳ 1-2 · @6.27
+
+**22:30 · Almeria – Albacete**
+
+- ⏳ 2-1 · @7.19
+
+**22:30 · Hamburg – Schalke 04**
+
+- ⏳ 2-1 · @8.02
+
+**22:45 · KRC Genk – O.H. Leuven**
+
+- ⏳ 2-1 · @7.17
+
+**22:45 · Udinese – Frosinone**
+
+- ⏳ 1-2 · @7.96
+
+**22:45 · AJ Auxerre – Toulouse**
+
+- ⏳ 1-2 · @7.31
+
+**23:00 · Elche – Sevilla**
+
+- ⏳ 1-2 · @7.48
+
+**23:00 · Bolton – Wrexham**
+
+- ⏳ 1-2 · @8.55
+
+**23:15 · A. de Viseu  – FC Arouca**
+
+- ⏳ 0-1 · @7.37
 
 ## 10.12.2026 Perşembe
 
@@ -14,7 +84,7 @@
 
 **20:45 · Riga FC – Atalanta**
 
-- ⏳ 1-2 · @7.12
+- ❌ 1-2 · @7.12 · 1-6
 
 **20:45 · Kuopion – CSKA Sofya**
 
@@ -30,7 +100,7 @@
 
 **20:45 · Brann – Braga**
 
-- ⏳ 1-2 · @7.33
+- ❌ 1-2 · @7.33 · 1-0
 
 **20:45 · FC Iberia 1999 – Kızıl Yıldız**
 
@@ -38,19 +108,19 @@
 
 **20:45 · Jagiellonia Bialystok – Crystal Palace**
 
-- ⏳ 1-2 · @7.17
+- ❌ 1-2 · @7.17 · 2-2
 
 **20:45 · NK Celje – Olympiacos**
 
-- ⏳ 1-2 · @7.07
+- ❌ 1-2 · @7.07 · 1-1
 
 **20:45 · Freiburg – Panathinaikos**
 
-- ⏳ 2-1 · @7.26
+- ✅ 2-1 · @7.26 · 2-1
 
 **20:45 · Trabzonspor – Jablonec**
 
-- ⏳ 2-1 · @7.16
+- ❌ 2-1 · @7.16 · 2-0
 
 **20:45 · Marsilya – Celta Vigo**
 
@@ -58,39 +128,42 @@
 
 **20:45 · Omonia – Celtic**
 
-- ⏳ 1-2 · @7.93
+- ❌ 1-2 · @7.93 · 2-3
 
 **20:45 · AZ Alkmaar – Sturm Graz**
 
-- ⏳ 2-1 · @7.22
+- ❌ 2-1 · @7.22 · 1-0
 
 **20:45 · Ararat – NEC Nijmegen**
 
-- ⏳ 1-2 · @7.37
+- ❌ 1-2 · @7.37 · 2-3
 
 **20:45 · Lincoln Red – Midtjylland**
 
-- ⏳ 1-2 · @7.57
+- ❌ 1-2 · @7.57 · 0-4
+- ❌ 1-3 · @8.76 · 0-4
 
 **20:45 · Anderlecht – Hoffenheim**
 
-- ⏳ 1-2 · @8.57
+- ❌ 1-2 · @8.57 · 1-4
+- ❌ 2-1 · @8.57 · 1-4
 
 **20:45 · Hapoel Beer Sheva – Juventus**
 
-- ⏳ 1-3 · @8.71
+- ❌ 1-3 · @8.71 · 1-5
 
 **23:00 · Leicester City – Sheffield Wednesday**
 
-- ⏳ 2-1 · @6.43
+- ❌ 2-1 · @6.43 · 2-0
 
 **23:00 · AC Milan – Sunderland**
 
-- ⏳ 1-0 · @6.18
+- ❌ 1-0 · @6.18 · 3-0
 
 **23:00 · Levski Sofya – Lillestrom**
 
-- ⏳ 2-1 · @7.21
+- ❌ 2-1 · @7.21 · 3-3
+- ❌ 1-0 · @6.02 · 3-3
 
 **23:00 · KF Egnatia Rrogozhine – Zalgiris Kaunas**
 
@@ -98,23 +171,23 @@
 
 **23:00 · Thun – KAA Gent**
 
-- ⏳ 1-2 · @7.41
+- ❌ 1-2 · @7.41 · 2-3
 
 **23:00 · Brighton – Monaco**
 
-- ⏳ 2-1 · @7.08
+- ❌ 2-1 · @7.08 · 2-2
 
 **23:00 · St. Truidense – Ajax**
 
-- ⏳ 1-2 · @7.67
+- ❌ 1-2 · @7.67 · 2-0
 
 **23:00 · AGF Aarhus – Twente**
 
-- ⏳ 1-2 · @7.63
+- ❌ 1-2 · @7.63 · 1-0
 
 **23:00 · Lyon – Union Saint Gilloise**
 
-- ⏳ 2-1 · @7.88
+- ❌ 2-1 · @7.88 · 2-2
 
 **23:00 · Hearts – Banja Luka**
 
@@ -122,23 +195,28 @@
 
 **23:00 · Hajduk Split – Nordsjælland**
 
-- ⏳ 2-1 · @7.89
+- ❌ 2-1 · @7.89 · 0-4
 
 **23:00 · B. Leverkusen – Beşiktaş**
 
-- ⏳ 2-1 · @7.32
+- ❌ 2-1 · @7.32 · 4-0
 
 **23:00 · Lech Poznan – Ferencvaros**
 
-- ⏳ 1-2 · @8.26
+- ❌ 1-2 · @8.26 · 2-1
 
 **23:00 · Bournemouth – Viktoria Plzen**
 
-- ⏳ 3-1 · @8.57
+- ❌ 3-1 · @8.57 · 2-3
 
 **23:00 · Salzburg – Sparta Prag**
 
-- ⏳ 1-2 · @10.30
+- ❌ 1-2 · @10.30 · 1-0
+- ❌ 2-1 · @7.66 · 1-0
+
+**23:00 · Mjallby – Pafos FC**
+
+- ❌ 2-1 · @8.10 · 0-1
 
 ## 09.12.2026 Çarşamba
 
@@ -6120,7 +6198,7 @@
 
 **15:00 · Vallecano – Athletic Bilbao**
 
-- ⏳ 0-1 · @8.04
+- ❌ 0-1 · @8.04 · 0-5
 
 **15:00 · Clermont – Red Star FC**
 

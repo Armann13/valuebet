@@ -2,18 +2,27 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**77/236 tuttu** (isabet %33, beklenen %37) · -26.74 birim · 4 tahmin sonuç bekliyor
+**77/237 tuttu** (isabet %32, beklenen %37) · -27.74 birim · 7 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
-## 09.12 08:56 gönderilen kupon · 4 maç, oran 56,96
+## 10.12 12:52 gönderilen kupon · 4 maç, oran 65,21
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 10.12 20:45 Rennes – Dinamo Zagreb · MS 1 & KG Var · @2.77
+- ⏳ 11.12 20:30 Magdeburg – Nürnberg · MS 1 & 2.5 Üst · @2.23
+- ⏳ 11.12 22:00 AS Nancy – Clermont · MS 1 & KG Var · @3.33
+- ⏳ 11.12 22:45 Udinese – Frosinone · MS 2 & KG Var · @3.17
+
+## 09.12 08:56 gönderilen kupon · 4 maç, oran 56,96
+
+❌ 0/4 maç tuttu
 
 - ❌ 09.12 23:00 Southampton – Burnley · En çok korner 2 · @3.34 · korner 8-3
 - ❌ 09.12 23:00 Granada – Tenerife · MS 1 & 2.5 Üst · @3.24 · 0-2
 - ❌ 09.12 23:00 PSV – Atletico Madrid · MS 2 & 2.5 Üst · @2.24 · 1-1
-- ⏳ 10.12 23:00 B. Leverkusen – Beşiktaş · MS 1 & KG Var · @2.35
+- ❌ 10.12 23:00 B. Leverkusen – Beşiktaş · MS 1 & KG Var · @2.35 · 4-0
 
 ## 08.12 21:44 gönderilen kupon · 4 maç, oran 53,32
 

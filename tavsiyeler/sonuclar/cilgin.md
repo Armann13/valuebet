@@ -2,45 +2,54 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/264 tuttu** (isabet %10, beklenen %12) · +159.04 birim · 68 tahmin sonuç bekliyor
+**29/270 tuttu** (isabet %11, beklenen %12) · +219.04 birim · 66 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 10.12 12:52 gönderilen kupon · 4 maç, oran 309.032,27
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 11.12 22:30 Arbroath – P. Thistle · İY/MS 1/2 · @23.30
+- ⏳ 11.12 22:45 Udinese – Frosinone · İY/MS 1/2 · @21.90
+- ⏳ 11.12 22:45 AJ Auxerre – Toulouse · İY/MS 1/2 · @23.75
+- ⏳ 11.12 23:00 Elche – Sevilla · İY/MS 1/2 · @25.50
 
 ## 09.12 08:56 gönderilen kupon · 4 maç, oran 179.201,41
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ❌ 09.12 22:45 Gateshead – Halifax Town · İY/MS 1/2 · @20.35
+- ❌ 09.12 22:45 Gateshead – Halifax Town · İY/MS 1/2 · @20.35 · İY 1-0, MS 1-1
 - ❌ 09.12 23:00 PSV – Atletico Madrid · İY/MS 1/2 · @20.40
-- ⏳ 09.12 23:00 Castellon – Eibar · İY/MS 2/1 · @22.90
+- ❌ 09.12 23:00 Castellon – Eibar · İY/MS 2/1 · @22.90 · İY 2-0, MS 2-0
 - ⏳ 10.12 20:45 Ararat – NEC Nijmegen · İY/MS 1/2 · @18.85
 
 ## 08.12 21:44 gönderilen kupon · 4 maç, oran 189.524,84
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
-- ⏳ 08.12 22:45 Kidderminster Harriers – Carlisle · İY/MS 1/2 · @22.00
+- ✅ 08.12 22:45 Kidderminster Harriers – Carlisle · İY/MS 1/2 · @22.00 · İY 1-0, MS 1-3
 - ❌ 08.12 23:00 Aston Villa – Paris Saint Germain · İY/MS 1/2 · @20.55
-- ❌ 09.12 22:45 Gateshead – Halifax Town · İY/MS 1/2 · @20.35
-- ⏳ 09.12 22:45 Scunthorpe – AFC Fylde · İY/MS 1/2 · @20.60
+- ❌ 09.12 22:45 Gateshead – Halifax Town · İY/MS 1/2 · @20.35 · İY 1-0, MS 1-1
+- ❌ 09.12 22:45 Scunthorpe – AFC Fylde · İY/MS 1/2 · @20.60 · İY 1-1, MS 4-5
 
 ## 07.12 23:18 gönderilen kupon · 4 maç, oran 215.315,72
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
-- ⏳ 08.12 14:30 Benevento – Padova · İY/MS 2/1 · @23.75
-- ❌ 08.12 22:00 Boreham Wood – Sutton United · İY/MS 2/1 · @20.25
-- ⏳ 08.12 22:45 Kidderminster Harriers – Carlisle · İY/MS 1/2 · @22.00
+- ❌ 08.12 14:30 Benevento – Padova · İY/MS 2/1 · @23.75 · İY 1-1, MS 3-1
+- ❌ 08.12 22:00 Boreham Wood – Sutton United · İY/MS 2/1 · @20.25 · İY 1-0, MS 2-2
+- ✅ 08.12 22:45 Kidderminster Harriers – Carlisle · İY/MS 1/2 · @22.00 · İY 1-0, MS 1-3
 - ❌ 08.12 23:00 Aston Villa – Paris Saint Germain · İY/MS 1/2 · @20.35
 
 ## 07.12 16:46 gönderilen kupon · 5 maç, oran 434.095,20
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/5 maç tuttu
 
 - ❌ 07.12 20:30 Cordoba – Las Palmas · 2.5 Alt · @2.40 · 4-1
-- ❌ 08.12 22:00 Boreham Wood – Sutton United · İY/MS 2/1 · @20.00
-- ⏳ 08.12 22:45 Kidderminster Harriers – Carlisle · İY/MS 1/2 · @22.00
-- ❌ 08.12 22:45 Harrogate – Woking · İY/MS 2/1 · @20.25
+- ❌ 08.12 22:00 Boreham Wood – Sutton United · İY/MS 2/1 · @20.00 · İY 1-0, MS 2-2
+- ✅ 08.12 22:45 Kidderminster Harriers – Carlisle · İY/MS 1/2 · @22.00 · İY 1-0, MS 1-3
+- ❌ 08.12 22:45 Harrogate – Woking · İY/MS 2/1 · @20.25 · İY 1-0, MS 1-2
 - ❌ 08.12 23:00 Aston Villa – Paris Saint Germain · İY/MS 1/2 · @20.30
 
 ## 06.12 19:02 gönderilen kupon · 6 maç, oran 2.845.585,02

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**23/144 tuttu** (isabet %16, beklenen %16) · -18.31 birim · 6 tahmin sonuç bekliyor
+**23/146 tuttu** (isabet %16, beklenen %16) · -20.31 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,11 +10,11 @@
 
 **20:45 · Getafe – Inter Club De Escaldes**
 
-- ⏳ 2-0 · @4.58
+- ❌ 2-0 · @4.58 · 4-1
 
 **23:00 · Mjallby – Pafos FC**
 
-- ⏳ 1-1 · @5.33
+- ❌ 1-1 · @5.33 · 0-1
 
 ## 09.12.2026 Çarşamba
 
