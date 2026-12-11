@@ -2,33 +2,238 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**973/1385 tuttu** (isabet %70, beklenen %73) · -179.87 birim · 86 tahmin sonuç bekliyor
+**979/1394 tuttu** (isabet %70, beklenen %73) · -181.59 birim · 133 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 12.12.2026 Cumartesi
+
+**13:30 · Erzurumspor FK – Kasımpaşa**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**15:00 · Hertha Berlin – Darmstadt 98**
+
+- ⏳ MS 1 · @1.20
+
+**15:30 · Preston – Middlesbrough**
+
+- ⏳ MS 2 · @1.29
+
+**15:30 · Stoke City – West Bromwich**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**16:00 · Levante – Alaves**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**16:00 · Leganes – AD Ceuta**
+
+- ⏳ Korner 11.5 Alt · @1.29
+
+**17:00 · Mantova 1911 – Benevento**
+
+- ⏳ ÇŞ 1-X · @1.20
+
+**17:00 · Cagliari – Venezia**
+
+- ⏳ ÇŞ 1-2 · @1.22
+
+**17:00 · Juve Stabia – Padova**
+
+- ⏳ Korner 11.5 Alt · @1.26
+
+**17:30 · Stuttgart – Union Berlin**
+
+- ⏳ MS 1 · @1.25
+- ⏳ Korner 12.5 Alt · @1.21
+
+**17:30 · Köln – Leipzig**
+
+- ⏳ 2.5 Üst · @1.24
+
+**17:30 · B. Dortmund – Augsburg**
+
+- ⏳ 2.5 Üst · @1.25
+
+**18:00 · Alloa – Ross County**
+
+- ⏳ MS 2 · @1.21
+
+**18:00 · Dunfermline – Stenhousemuir**
+
+- ⏳ MS 1 · @1.23
+
+**18:00 · Cardiff City – Southampton**
+
+- ⏳ 2.5 Üst · @1.24
+
+**18:00 · Stranraer – Forfar**
+
+- ⏳ MS 1 · @1.26
+
+**18:00 · West Ham – Bristol City**
+
+- ⏳ MS 1 · @1.29
+
+**18:00 · Bradford – Wimbledon**
+
+- ⏳ MS 1 · @1.28
+
+**18:00 · Portsmouth – Birmingham**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**18:00 · Huddersfield – Leyton Orient**
+
+- ⏳ MS 1 · @1.29
+
+**18:00 · Spartans Edinburgh FC – Stirling Alb**
+
+- ⏳ 2.5 Üst · @1.26
+
+**18:00 · Luton Town – Wigan Athletic**
+
+- ⏳ MS 1 · @1.30
+
+**18:00 · Wolverhampton – Millwall**
+
+- ⏳ MS 1 · @1.32
+- ⏳ En çok korner 1 · @1.21
+
+**18:00 · Charlton – Swansea City**
+
+- ⏳ ÇŞ X-2 · @1.22
+- ⏳ Korner 11.5 Alt · @1.20
+
+**18:00 · Raith Rovers – G. Morton**
+
+- ⏳ MS 1 · @1.31
+
+**18:00 · Blackburn Rovers – Derby County**
+
+- ⏳ ÇŞ 1-X · @1.23
+- ⏳ Korner 12.5 Alt · @1.21
+
+**18:00 · Liverpool – Leeds United**
+
+- ⏳ En çok korner 1 · @1.28
+
+**18:15 · Villarreal – Vallecano**
+
+- ⏳ Korner 12.5 Alt · @1.21
+
+**18:30 · Estoril Praia – Santa Clara**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**18:30 · Utrecht – Fortuna Sittard**
+
+- ⏳ En çok korner 1 · @1.26
+
+**19:00 · Eyüpspor – Galatasaray**
+
+- ⏳ 2.5 Üst · @1.21
+
+**19:15 · Paris Saint Germain – Paris**
+
+- ⏳ MS 1 · @1.27
+
+**19:15 · AC Cesena – US Palermo**
+
+- ⏳ Korner 11.5 Alt · @1.21
+
+**20:15 · RAAL La Louviere – Antwerp**
+
+- ⏳ Korner 11.5 Alt · @1.20
+
+**20:30 · East Kilbri – East Fife**
+
+- ⏳ MS 1 · @1.22
+
+**20:30 · Monchengladbach – Eintracht Frankfurt**
+
+- ⏳ 2.5 Üst · @1.25
+- ⏳ Korner 11.5 Alt · @1.29
+
+**20:30 · Manchester City – Chelsea**
+
+- ⏳ 2.5 Üst · @1.28
+
+**20:30 · Real Oviedo – Real Sociedad B**
+
+- ⏳ Korner 11.5 Alt · @1.28
+
+**20:45 · Heerenveen – Go Ahead Eagles**
+
+- ⏳ 2.5 Üst · @1.25
+- ⏳ Korner 12.5 Alt · @1.20
+
+**21:00 · Maritimo – Rio Ave**
+
+- ⏳ ÇŞ 1-2 · @1.20
+- ⏳ En çok korner 1 · @1.43
+
+**22:45 · Brest – Troyes**
+
+- ⏳ Korner 10.5 Alt · @1.21
+
+**22:45 · Como 1907 – Bologna**
+
+- ⏳ Korner 10.5 Alt · @1.32
+
+**22:45 · Angers – Strasbourg**
+
+- ⏳ Korner 10.5 Alt · @1.25
+
+**23:00 · Real Betis – Santander**
+
+- ⏳ MS 1 · @1.25
+
+**23:00 · Las Palmas – Celta Vigo B**
+
+- ⏳ En çok korner 1 · @1.35
+
+**23:00 · Zwolle – Excelsior**
+
+- ⏳ Korner 11.5 Alt · @1.20
+
+**23:30 · Gil Vicente – Sporting Lizbon**
+
+- ⏳ Korner 10.5 Alt · @1.24
 
 ## 11.12.2026 Cuma
 
 **22:00 · US Boulogne – Rodez AF**
 
-- ⏳ ÇŞ 1-2 · @1.21
+- ✅ ÇŞ 1-2 · @1.21 · 3-2
 
 **22:00 · Guingamp – Dijon**
 
-- ⏳ ÇŞ 1-X · @1.23
+- ❌ ÇŞ 1-X · @1.23 · 0-1
+
+**22:30 · Hamburg – Schalke 04**
+
+- ✅ Korner 11.5 Alt · @1.21 · korner 7-1
 
 **22:45 · Udinese – Frosinone**
 
-- ⏳ ÇŞ X-2 · @1.23
-- ⏳ Korner 12.5 Alt · @1.20
+- ✅ ÇŞ X-2 · @1.23 · 2-3
+- ✅ Korner 12.5 Alt · @1.20 · korner 6-6
 
 **23:00 · Elche – Sevilla**
 
-- ⏳ Korner 10.5 Alt · @1.23
+- ✅ Korner 10.5 Alt · @1.23 · korner 6-1
+
+**23:00 · Bolton – Wrexham**
+
+- ✅ ÇŞ 1-2 · @1.20 · 1-0
 
 **23:15 · A. de Viseu  – FC Arouca**
 
-- ⏳ ÇŞ 1-2 · @1.21
-- ⏳ Korner 10.5 Alt · @1.23
+- ❌ ÇŞ 1-2 · @1.21 · 1-1
+- ❌ Korner 10.5 Alt · @1.23 · korner 11-3
 
 ## 10.12.2026 Perşembe
 

@@ -2,18 +2,27 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**77/237 tuttu** (isabet %32, beklenen %37) · -27.74 birim · 7 tahmin sonuç bekliyor
+**78/240 tuttu** (isabet %32, beklenen %37) · -27.57 birim · 8 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
-## 10.12 12:52 gönderilen kupon · 4 maç, oran 65,21
+## 11.12 09:02 gönderilen kupon · 4 maç, oran 35,88
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
+- ⏳ 12.12 15:00 Hertha Berlin – Darmstadt 98 · MS 1 & KG Var · @2.25
+- ⏳ 12.12 15:00 Braunschweig – Karlsruhe · En çok korner 2 · @2.21
+- ⏳ 12.12 18:00 Charlton – Swansea City · En çok korner 1 · @2.20
+- ⏳ 12.12 18:00 Raith Rovers – G. Morton · MS 1 & KG Var · @3.28
+
+## 10.12 12:52 gönderilen kupon · 4 maç, oran 65,21
+
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+
 - ⏳ 10.12 20:45 Rennes – Dinamo Zagreb · MS 1 & KG Var · @2.77
-- ⏳ 11.12 20:30 Magdeburg – Nürnberg · MS 1 & 2.5 Üst · @2.23
-- ⏳ 11.12 22:00 AS Nancy – Clermont · MS 1 & KG Var · @3.33
-- ⏳ 11.12 22:45 Udinese – Frosinone · MS 2 & KG Var · @3.17
+- ❌ 11.12 20:30 Magdeburg – Nürnberg · MS 1 & 2.5 Üst · @2.23 · 1-1
+- ❌ 11.12 22:00 AS Nancy – Clermont · MS 1 & KG Var · @3.33 · 1-1
+- ✅ 11.12 22:45 Udinese – Frosinone · MS 2 & KG Var · @3.17 · 2-3
 
 ## 09.12 08:56 gönderilen kupon · 4 maç, oran 56,96
 

@@ -2,9 +2,29 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**23/146 tuttu** (isabet %16, beklenen %16) · -20.31 birim · 4 tahmin sonuç bekliyor
+**23/147 tuttu** (isabet %16, beklenen %16) · -21.31 birim · 7 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 12.12.2026 Cumartesi
+
+**15:30 · Preston – Middlesbrough**
+
+- ⏳ 1-2 · @7.12
+
+**18:00 · Raith Rovers – G. Morton**
+
+- ⏳ 1-0 · @4.54
+
+**18:00 · Inverness – Queen's Park**
+
+- ⏳ 2-1 · @6.64
+
+## 11.12.2026 Cuma
+
+**22:00 · AS Nancy – Clermont**
+
+- ❌ 1-0 · @5.01 · 1-1
 
 ## 10.12.2026 Perşembe
 

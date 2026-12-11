@@ -2,16 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**48/112 tuttu** (isabet %43, beklenen %52) · -14.46 birim · 4 tahmin sonuç bekliyor
+**48/113 tuttu** (isabet %42, beklenen %52) · -15.46 birim · 5 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 11.12 09:02 gönderilen kupon · 2 maç, oran 4,77
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 12.12 19:15 AC Cesena – US Palermo · En çok korner 1 · @2.25
+- ⏳ 12.12 22:45 Brest – Troyes · En çok korner 2 · @2.12
 
 ## 10.12 12:52 gönderilen kupon · 2 maç, oran 3,53
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ⏳ 11.12 20:00 Çorum FK – Amed Sportif Faaliyetler · En çok korner 2 · @1.97
-- ⏳ 11.12 23:00 Bolton – Wrexham · En çok korner 1 · @1.79
+- ❌ 11.12 23:00 Bolton – Wrexham · En çok korner 1 · @1.79 · korner 2-5
 
 ## 09.12 08:56 gönderilen kupon · 2 maç, oran 4,09
 

@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**29/270 tuttu** (isabet %11, beklenen %12) · +219.04 birim · 66 tahmin sonuç bekliyor
+**29/272 tuttu** (isabet %11, beklenen %12) · +217.04 birim · 68 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 11.12 09:02 gönderilen kupon · 4 maç, oran 222.947,02
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 12.12 15:30 Preston – Middlesbrough · İY/MS 1/2 · @20.70
+- ⏳ 12.12 18:00 Inverness – Queen's Park · İY/MS 2/1 · @23.75
+- ⏳ 12.12 19:00 Eyüpspor – Galatasaray · İY/MS 1/2 · @22.45
+- ⏳ 12.12 20:30 Malaga CF – Barcelona · İY/MS 1/2 · @20.20
 
 ## 10.12 12:52 gönderilen kupon · 4 maç, oran 309.032,27
 
@@ -12,8 +21,8 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ⏳ 11.12 22:30 Arbroath – P. Thistle · İY/MS 1/2 · @23.30
 - ⏳ 11.12 22:45 Udinese – Frosinone · İY/MS 1/2 · @21.90
-- ⏳ 11.12 22:45 AJ Auxerre – Toulouse · İY/MS 1/2 · @23.75
-- ⏳ 11.12 23:00 Elche – Sevilla · İY/MS 1/2 · @25.50
+- ❌ 11.12 22:45 AJ Auxerre – Toulouse · İY/MS 1/2 · @23.75
+- ❌ 11.12 23:00 Elche – Sevilla · İY/MS 1/2 · @25.50
 
 ## 09.12 08:56 gönderilen kupon · 4 maç, oran 179.201,41
 

@@ -2,9 +2,303 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**342/1281 tuttu** (isabet %27, beklenen %27) · -192.95 birim · 68 tahmin sonuç bekliyor
+**346/1298 tuttu** (isabet %27, beklenen %27) · -197.57 birim · 126 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 12.12.2026 Cumartesi
+
+**13:30 · Erzurumspor FK – Kasımpaşa**
+
+- ⏳ ↳ İY/MS 1/1 · @3.63
+
+**15:00 · Braunschweig – Karlsruhe**
+
+- ⏳ ↳ MS 1 & KG Var · @3.24
+
+**15:00 · Holstein Kiel – Hannover 96**
+
+- ⏳ ↳ MS 1 & KG Var · @3.95
+
+**15:30 · Burton Albion – Reading**
+
+- ⏳ ↳ MS 2 & KG Var · @2.81
+
+**15:30 · Queens Park Rangers – Watford**
+
+- ⏳ ↳ MS 1 & KG Var · @2.87
+
+**15:30 · Chesterfield – Grimsby Town**
+
+- ⏳ ↳ MS 1 & KG Var · @2.97
+
+**15:30 · Stevenage – Stockport**
+
+- ⏳ ↳ MS 2 & KG Var · @3.34
+
+**15:30 · Stoke City – West Bromwich**
+
+- ⏳ ↳ İY/MS 2/2 · @3.51
+
+**15:30 · Tranmere – York City**
+
+- ⏳ ↳ MS 2 & KG Var · @3.82
+
+**16:00 · Red Star FC – Grenoble**
+
+- ⏳ ↳ MS 1 & KG Var · @3.37
+
+**16:00 · Pau – St Etienne**
+
+- ⏳ ↳ MS 2 & KG Var · @3.44
+
+**16:00 · Leganes – AD Ceuta**
+
+- ⏳ ↳ MS 1 & KG Var · @3.42
+
+**16:00 · Levante – Alaves**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.85
+
+**16:00 · Alanyaspor – Samsunspor**
+
+- ⏳ ↳ MS 1 & KG Var · @4.24
+
+**17:00 · Mantova 1911 – Benevento**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.97
+
+**17:00 · AC Pisa – Ascoli**
+
+- ⏳ ↳ MS 1 & KG Var · @3.37
+
+**17:00 · Juve Stabia – Padova**
+
+- ⏳ ↳ MS 1 & KG Var · @3.85
+
+**17:00 · Cagliari – Venezia**
+
+- ⏳ ↳ İY/MS 1/1 · @3.81
+
+**17:30 · Köln – Leipzig**
+
+- ⏳ ↳ MS 2 & KG Var · @2.62
+
+**17:30 · Paderborn – Elversberg**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.45
+
+**18:00 · Wolverhampton – Millwall**
+
+- ⏳ ↳ MS 1 & KG Var · @2.80
+
+**18:00 · Peterhead – Hamilton**
+
+- ⏳ ↳ MS 2 & KG Var · @2.83
+
+**18:00 · Doncaster – Bromley**
+
+- ⏳ ↳ MS 1 & KG Var · @2.75
+
+**18:00 · Bradford – Wimbledon**
+
+- ⏳ ↳ MS 1 & KG Var · @2.85
+
+**18:00 · Clyde Bank – Elgin City**
+
+- ⏳ ↳ MS 1 & KG Var · @2.82
+
+**18:00 · Fleetwood – Swindon Town**
+
+- ⏳ ↳ MS 1 & KG Var · @2.94
+
+**18:00 · Salford City – Colchester**
+
+- ⏳ ↳ MS 1 & KG Var · @2.96
+
+**18:00 · Cardiff City – Southampton**
+
+- ⏳ ↳ MS 2 & KG Var · @3.01
+
+**18:00 · Dunfermline – Stenhousemuir**
+
+- ⏳ ↳ MS 1 & KG Var · @2.79
+
+**18:00 · Liverpool – Leeds United**
+
+- ⏳ ↳ MS 1 & KG Var · @3.21
+
+**18:00 · Sheffield United – Burnley**
+
+- ⏳ ↳ MS 1 & KG Var · @3.29
+
+**18:00 · Ipswich Town – Newcastle United**
+
+- ⏳ ↳ MS 2 & KG Var · @3.31
+
+**18:00 · Barnet – Northampton**
+
+- ⏳ ↳ MS 1 & KG Var · @3.19
+
+**18:00 · Kortrijk – Lommel SK**
+
+- ⏳ ↳ MS 1 & KG Var · @3.45
+
+**18:00 · MK Dons – Cambridge**
+
+- ⏳ ↳ MS 1 & KG Var · @3.29
+
+**18:00 · Charlton – Swansea City**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.27
+
+**18:00 · Cove Rangers – Queen of The South**
+
+- ⏳ ↳ MS 1 & KG Var · @3.24
+
+**18:00 · Blackburn Rovers – Derby County**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.33
+
+**18:00 · Bristol Rovers – Accrington**
+
+- ⏳ ↳ MS 1 & KG Var · @3.40
+
+**18:00 · Oldham – Gillingham**
+
+- ⏳ ↳ MS 1 & KG Var · @3.47
+
+**18:00 · Dumbarton – Kelty Hearts**
+
+- ⏳ ↳ MS 1 & KG Var · @3.54
+
+**18:00 · Ayr United – Livingston**
+
+- ⏳ ↳ MS 2 & KG Var · @3.55
+
+**18:00 · Montrose – Airdrieonian**
+
+- ⏳ ↳ MS 2 & KG Var · @3.46
+
+**18:00 · Mansfield – Wycombe**
+
+- ⏳ ↳ MS 1 & KG Var · @3.59
+
+**18:00 · Portsmouth – Birmingham**
+
+- ⏳ ↳ İY/MS 2/2 · @3.50
+
+**18:00 · Crawley Town – Newport**
+
+- ⏳ ↳ MS 2 & KG Var · @3.74
+
+**18:00 · Fulham – Brentford**
+
+- ⏳ ↳ MS 2 & KG Var · @3.85
+
+**18:00 · Annan Athletic – Edinburgh**
+
+- ⏳ ↳ MS 2 & KG Var · @3.98
+
+**18:00 · Peterborough – Barnsley**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.85
+
+**18:00 · Cheltenham – Crewe Alexandra**
+
+- ⏳ ↳ MS 1 & KG Var · @3.99
+
+**18:00 · Notts County – Plymouth**
+
+- ⏳ ↳ MS 1 & KG Var · @3.99
+
+**18:00 · Rotherham – Walsall**
+
+- ⏳ ↳ MS 1 & KG Var · @3.92
+
+**18:15 · Villarreal – Vallecano**
+
+- ⏳ ↳ MS 1 & KG Var · @2.75
+
+**18:30 · Utrecht – Fortuna Sittard**
+
+- ⏳ ↳ MS 1 & KG Var · @2.77
+
+**18:30 · Estoril Praia – Santa Clara**
+
+- ⏳ ↳ İY/MS 2/2 · @3.61
+
+**19:15 · AC Cesena – US Palermo**
+
+- ⏳ ↳ MS 2 & KG Var · @3.52
+
+**20:00 · Lecce – Sassuolo**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.64
+
+**20:15 · RAAL La Louviere – Antwerp**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.39
+
+**20:30 · Monchengladbach – Eintracht Frankfurt**
+
+- ⏳ ↳ MS 2 & KG Var · @3.04
+
+**20:30 · Real Oviedo – Real Sociedad B**
+
+- ⏳ ↳ MS 1 & KG Var · @3.61
+
+**21:00 · Maritimo – Rio Ave**
+
+- ⏳ ↳ İY/MS 1/1 · @2.99
+
+**22:00 · Metz – Reims**
+
+- ⏳ ↳ MS 1 & KG Var · @4.09
+
+**22:30 · Dynamo Dresden – E. Cottbus**
+
+- ⏳ ↳ MS 1 & KG Var · @2.72
+
+**22:45 · Como 1907 – Bologna**
+
+- ⏳ ↳ MS 1 & KG Var · @3.14
+
+**22:45 · Angers – Strasbourg**
+
+- ⏳ ↳ MS 2 & KG Var · @3.20
+
+**22:45 · Brest – Troyes**
+
+- ⏳ ↳ MS 1 & KG Var · @3.32
+
+**22:45 · Zulte Waregem – Standard Liege**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.48
+
+**22:45 · Nice – RC Lens**
+
+- ⏳ ↳ MS 1 & KG Var · @3.63
+
+**22:45 · Le Havre – Le Mans**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.55
+
+**22:45 · SK Beveren – Cercle Brugge**
+
+- ⏳ ↳ MS 1 & KG Var · @3.78
+
+**23:00 · Las Palmas – Celta Vigo B**
+
+- ⏳ ↳ MS 1 & KG Var · @2.82
+
+**23:00 · Zwolle – Excelsior**
+
+- ⏳ ↳ MS 1 & KG Var · @3.86
+
+**23:30 · Gil Vicente – Sporting Lizbon**
+
+- ⏳ ↳ MS 2 & KG Var · @3.15
 
 ## 11.12.2026 Cuma
 
@@ -14,63 +308,65 @@
 
 **20:30 · Magdeburg – Nürnberg**
 
-- ⏳ ↳ MS 1 & KG Var · @2.81
+- ❌ ↳ MS 1 & KG Var · @2.81 · 1-1
 
 **20:30 · Arminia Bielefeld – Kaiserslautern**
 
-- ⏳ ↳ MS 1 & KG Var · @3.79
+- ❌ ↳ MS 1 & KG Var · @3.79 · 2-2
 
 **22:00 · Nantes – Annecy FC**
 
-- ⏳ ↳ MS 1 & KG Var · @3.12
+- ❌ ↳ MS 1 & KG Var · @3.12 · 2-2
 
 **22:00 · Guingamp – Dijon**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.97
+- ❌ ↳ MS 1 & 2.5 Üst · @2.97 · 0-1
+- ❌ ↳ MS 1 & KG Var · @3.79 · 0-1
 
 **22:00 · AS Nancy – Clermont**
 
-- ⏳ ↳ MS 1 & KG Var · @3.33
+- ❌ ↳ MS 1 & KG Var · @3.33 · 1-1
 
 **22:00 · US Boulogne – Rodez AF**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.26
+- ✅ ↳ MS 1 & 2.5 Üst · @3.26 · 3-2
 
 **22:00 · Stade Laval – Dunkerque**
 
-- ⏳ ↳ MS 1 & KG Var · @3.85
+- ❌ ↳ MS 1 & KG Var · @3.85 · 2-4
 
 **22:30 · Arbroath – P. Thistle**
 
-- ⏳ ↳ MS 2 & KG Var · @3.12
+- ✅ ↳ MS 2 & KG Var · @3.12 · 1-4
 
 **22:30 · Almeria – Albacete**
 
-- ⏳ ↳ MS 1 & KG Var · @3.09
+- ❌ ↳ MS 1 & KG Var · @3.09 · 3-3
 
 **22:30 · Hamburg – Schalke 04**
 
-- ⏳ ↳ MS 1 & KG Var · @3.95
+- ❌ ↳ MS 1 & KG Var · @3.95 · 1-3
 
 **22:45 · Udinese – Frosinone**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.59
+- ✅ ↳ MS 2 & 2.5 Üst · @2.59 · 2-3
+- ✅ ↳ MS 2 & KG Var · @3.41 · 2-3
 
 **22:45 · AJ Auxerre – Toulouse**
 
-- ⏳ ↳ MS 2 & KG Var · @3.40
+- ❌ ↳ MS 2 & KG Var · @3.40 · 1-1
 
 **23:00 · Elche – Sevilla**
 
-- ⏳ ↳ MS 2 & KG Var · @3.81
+- ❌ ↳ MS 2 & KG Var · @3.81 · 0-0
 
 **23:00 · Bolton – Wrexham**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.82
+- ❌ ↳ MS 2 & 2.5 Üst · @3.82 · 1-0
 
 **23:15 · A. de Viseu  – FC Arouca**
 
-- ⏳ ↳ İY/MS 2/2 · @3.90
+- ❌ ↳ İY/MS 2/2 · @3.90
 
 ## 10.12.2026 Perşembe
 

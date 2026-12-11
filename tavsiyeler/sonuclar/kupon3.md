@@ -2,17 +2,25 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**68/174 tuttu** (isabet %39, beklenen %39) · +5.31 birim · 6 tahmin sonuç bekliyor
+**69/177 tuttu** (isabet %39, beklenen %39) · +5.00 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
-## 10.12 12:52 gönderilen kupon · 3 maç, oran 17,46
+## 11.12 09:02 gönderilen kupon · 3 maç, oran 17,12
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 11.12 22:00 Nantes – Annecy FC · MS 1 & KG Var · @3.12
-- ⏳ 11.12 22:30 Almeria – Albacete · En çok korner 2 · @2.69
-- ⏳ 11.12 22:45 AJ Auxerre – Toulouse · En çok korner 1 · @2.08
+- ⏳ 12.12 15:30 Preston – Middlesbrough · MS 2 & KG Var · @2.63
+- ⏳ 12.12 17:30 Köln – Leipzig · En çok korner 1 · @2.30
+- ⏳ 12.12 18:00 Inverness – Queen's Park · MS 1 & KG Var · @2.83
+
+## 10.12 12:52 gönderilen kupon · 3 maç, oran 17,46
+
+❌ 1/3 maç tuttu
+
+- ❌ 11.12 22:00 Nantes – Annecy FC · MS 1 & KG Var · @3.12 · 2-2
+- ✅ 11.12 22:30 Almeria – Albacete · En çok korner 2 · @2.69 · korner 3-8
+- ❌ 11.12 22:45 AJ Auxerre – Toulouse · En çok korner 1 · @2.08 · korner 4-8
 
 ## 09.12 08:56 gönderilen kupon · 3 maç, oran 19,52
 
