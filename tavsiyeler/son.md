@@ -1,6 +1,6 @@
 # Tavsiyeler — 11.12.2026
 
-İddaa oranlarının son kaydı: 12.12 02:40 (TR saati)
+İddaa oranlarının son kaydı: 12.12 02:56 (TR saati)
 
 Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değer** (İddaa oranı adil oranın üstündeyse +). Risk seviyesi tahminin tutma olasılığına göredir; **değer ayrı bir şeydir**: düşük riskli bir tahmin değeri negatifse uzun vadede kaybettirir. Olasılıklar: keskin piyasa (Pinnacle / Betfair) varsa ona ayarlanmış model; yoksa İddaa oranının marjı arındırılmış haline ayarlı _(İddaa oranına ayarlı)_ — bu durumda değer ölçülemez, fiyat kendisiyle kıyaslanır; oran da yoksa _sadece model_ (en az isabetli). Kombinasyon ve kesin skor olasılıkları modelin skor tablosundan gelir. İddaa'da listelenen maçlarda oranı olmayan (kapalı) bahisler listelenmez.
 
@@ -106,7 +106,7 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 
 ## 🟡 Tier 2 — Orta risk
 
-• ↳ Inter – Torino (I1, 13.12 17:00): **MS 1 & 2.5 Üst** — olasılık %68, adil oran 1.48, İddaa 1.42 (değer -4%) _(İddaa oranına ayarlı)_
+• ↳ Inter – Torino (I1, 13.12 17:00): **MS 1 & 2.5 Üst** — olasılık %68, adil oran 1.47, İddaa 1.42 (değer -3%) _(İddaa oranına ayarlı)_
 • ↳ Ajax – SC Cambuur (N1, 13.12 22:00): **MS 1 & 2.5 Üst** — olasılık %67, adil oran 1.49, İddaa 1.46 (değer -2%) _(İddaa oranına ayarlı)_
 • Parma – Fiorentina (I1, 13.12 20:00): **MS 2** — olasılık %66, adil oran 1.53, İddaa 1.42 (değer -7%) _(İddaa oranına ayarlı)_
 • Como 1907 – Bologna (I1, 12.12 22:45): **MS 1** — olasılık %65, adil oran 1.54, İddaa 1.43 (değer -7%) _(İddaa oranına ayarlı)_
@@ -358,11 +358,11 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 • ↳ Hertha Berlin – Darmstadt 98 (D2, 12.12 15:00): **MS 1 & KG Var** — olasılık %44, adil oran 2.25, İddaa 2.25 (değer +0%) _(İddaa oranına ayarlı)_
 • ↳ Köln – Leipzig (D1, 12.12 17:30): **MS 2 & 2.5 Üst** — olasılık %44, adil oran 2.26, İddaa 2.10 (değer -7%) _(İddaa oranına ayarlı)_
 • ↳ Utrecht – Fortuna Sittard (N1, 12.12 18:30): **MS 1 & 2.5 Üst** — olasılık %44, adil oran 2.26, İddaa 2.07 (değer -9%) _(İddaa oranına ayarlı)_
+• ↳ Inter – Torino (I1, 13.12 17:00): **MS 1 & KG Var** — olasılık %44, adil oran 2.27, İddaa 2.27 (değer +0%) _(İddaa oranına ayarlı)_
 • ↳ Doncaster – Bromley (E2, 12.12 18:00): **MS 1 & 2.5 Üst** — olasılık %44, adil oran 2.27, İddaa 2.01 (değer -12%), MBS 2 _(İddaa oranına ayarlı)_
 • ↳ Fulham – Brentford (E0, 12.12 18:00): **MS 2** — olasılık %44, adil oran 2.28, İddaa 2.02 (değer -11%) _(İddaa oranına ayarlı)_
 • ↳ Charlton – Swansea City (E1, 12.12 18:00): **MS 2** — olasılık %44, adil oran 2.28, İddaa 2.02 (değer -11%) _(İddaa oranına ayarlı)_
 • ↳ Blackburn Rovers – Derby County (E1, 12.12 18:00): **MS 1** — olasılık %44, adil oran 2.28, İddaa 2.02 (değer -11%) _(İddaa oranına ayarlı)_
-• ↳ Inter – Torino (I1, 13.12 17:00): **MS 1 & KG Var** — olasılık %44, adil oran 2.28, İddaa 2.27 (değer -1%) _(İddaa oranına ayarlı)_
 • ↳ Casa Pia AC – N. Madeira (P1, 13.12 18:30): **MS 1** — olasılık %44, adil oran 2.29, İddaa 2.03 (değer -11%) _(İddaa oranına ayarlı)_
 • ↳ Dynamo Dresden – E. Cottbus (D2, 12.12 22:30): **MS 1 & 2.5 Üst** — olasılık %43, adil oran 2.33, İddaa 2.18 (değer -6%) _(İddaa oranına ayarlı)_
 • ↳ Burton Albion – Reading (E2, 12.12 15:30): **MS 2 & 2.5 Üst** — olasılık %43, adil oran 2.34, İddaa 2.05 (değer -12%), MBS 2 _(İddaa oranına ayarlı)_
@@ -821,11 +821,11 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 • B. Dortmund – Augsburg (D1, 12.12 17:30): **2-1** — olasılık %12, adil oran 8.53, İddaa 7.58 (değer -11%) _(İddaa oranına ayarlı)_
 • Las Palmas – Celta Vigo B (SP2, 12.12 23:00): **2-1** — olasılık %12, adil oran 8.55, İddaa 7.10 (değer -17%) _(İddaa oranına ayarlı)_
 • AS Avellino 1912 – Empoli (I2, 13.12 19:15): **2-1** — olasılık %12, adil oran 8.55, İddaa 7.31 (değer -14%) _(İddaa oranına ayarlı)_
+• Inter – Torino (I1, 13.12 17:00): **2-1** — olasılık %12, adil oran 8.56, İddaa 7.92 (değer -7%) _(İddaa oranına ayarlı)_
 • Cadiz – CE Sabadell FC (SP2, 12.12 18:15): **1-0** — olasılık %12, adil oran 8.56, İddaa 6.32 (değer -26%) _(İddaa oranına ayarlı)_
 • Juventus – AC Monza (I1, 14.12 22:45): **2-1** — olasılık %12, adil oran 8.57, İddaa 7.26 (değer -15%) _(İddaa oranına ayarlı)_
 • Fenerbahçe – Trabzonspor (T1, 13.12 19:00): **2-1** — olasılık %12, adil oran 8.58, İddaa 7.54 (değer -12%) _(İddaa oranına ayarlı)_
 • Chesterfield – Grimsby Town (E3, 12.12 15:30): **2-1** — olasılık %12, adil oran 8.60, İddaa 6.58 (değer -24%), MBS 2 _(İddaa oranına ayarlı)_
-• Inter – Torino (I1, 13.12 17:00): **2-1** — olasılık %12, adil oran 8.62, İddaa 7.90 (değer -8%) _(İddaa oranına ayarlı)_
 • Eyüpspor – Galatasaray (T1, 12.12 19:00): **1-2** — olasılık %12, adil oran 8.63, İddaa 9.06 (değer +5%) _(sadece model)_
 • MK Dons – Cambridge (E2, 12.12 18:00): **2-1** — olasılık %12, adil oran 8.65, İddaa 6.52 (değer -25%), MBS 2 _(İddaa oranına ayarlı)_
 • Villarreal – Vallecano (SP1, 12.12 18:15): **2-1** — olasılık %12, adil oran 8.68, İddaa 7.17 (değer -17%) _(İddaa oranına ayarlı)_
@@ -925,9 +925,9 @@ Ayak oranı 2.00-3.20, hepsi farklı maçlar; toplam oran **17,90**, tutma olas�
 • Mechelen – Union Saint Gilloise (B1, 13.12 20:30): **En çok korner 1** — olasılık %32, adil oran 3.13, İddaa 3.22 (değer +3%) _(korner modeli)_
 • Preston – Middlesbrough (E1, 12.12 15:30): **MS 2 & KG Var** — olasılık %38, adil oran 2.64, İddaa 2.66 (değer +1%) _(İddaa oranına ayarlı)_
 • Atletico Madrid – Valencia (SP1, 13.12 16:00): **MS 1 & KG Var** — olasılık %35, adil oran 2.86, İddaa 2.87 (değer +0%) _(İddaa oranına ayarlı)_
-• Hertha Berlin – Darmstadt 98 (D2, 12.12 15:00): **MS 1 & KG Var** — olasılık %44, adil oran 2.25, İddaa 2.25 (değer +0%) _(İddaa oranına ayarlı)_
+• Inter – Torino (I1, 13.12 17:00): **MS 1 & KG Var** — olasılık %44, adil oran 2.27, İddaa 2.27 (değer +0%) _(İddaa oranına ayarlı)_
 
-Ayak oranı 2.20-3.50, hepsi farklı maçlar; toplam oran **55,31**, tutma olasılığı yaklaşık 1/53.
+Ayak oranı 2.20-3.50, hepsi farklı maçlar; toplam oran **55,80**, tutma olasılığı yaklaşık 1/54.
 
 ## 📌 Kupon adayları
 
@@ -949,11 +949,11 @@ Kuponlara girebilecek tüm ayaklar (oran 1.60+; MS, MS & 2.5 Üst, MS & KG Var, 
 • SK Beveren – Cercle Brugge (B1, 12.12 22:45): **En çok korner 1** — olasılık %61, adil oran 1.64, İddaa 1.66 (değer +1%) _(korner modeli)_
 • Preston – Middlesbrough (E1, 12.12 15:30): **MS 2 & KG Var** — olasılık %38, adil oran 2.64, İddaa 2.66 (değer +1%) _(İddaa oranına ayarlı)_
 • Atletico Madrid – Valencia (SP1, 13.12 16:00): **MS 1 & KG Var** — olasılık %35, adil oran 2.86, İddaa 2.87 (değer +0%) _(İddaa oranına ayarlı)_
+• Inter – Torino (I1, 13.12 17:00): **MS 1 & KG Var** — olasılık %44, adil oran 2.27, İddaa 2.27 (değer +0%) _(İddaa oranına ayarlı)_
 • Hertha Berlin – Darmstadt 98 (D2, 12.12 15:00): **MS 1 & KG Var** — olasılık %44, adil oran 2.25, İddaa 2.25 (değer +0%) _(İddaa oranına ayarlı)_
 • Braunschweig – Karlsruhe (D2, 12.12 15:00): **En çok korner 2** — olasılık %45, adil oran 2.21, İddaa 2.21 (değer -0%) _(korner modeli)_
 • Portsmouth – Birmingham (E1, 12.12 18:00): **En çok korner 1** — olasılık %53, adil oran 1.88, İddaa 1.87 (değer -0%) _(korner modeli)_
 • Ajax – SC Cambuur (N1, 13.12 22:00): **MS 1 & KG Var** — olasılık %50, adil oran 2.02, İddaa 2.01 (değer -0%) _(İddaa oranına ayarlı)_
-• Inter – Torino (I1, 13.12 17:00): **MS 1 & KG Var** — olasılık %44, adil oran 2.28, İddaa 2.27 (değer -1%) _(İddaa oranına ayarlı)_
 • Parma – Fiorentina (I1, 13.12 20:00): **MS 2 & KG Var** — olasılık %33, adil oran 3.04, İddaa 3.01 (değer -1%) _(İddaa oranına ayarlı)_
 • Eibar – S.Gijon (SP2, 13.12 16:00): **En çok korner 2** — olasılık %39, adil oran 2.60, İddaa 2.57 (değer -1%) _(korner modeli)_
 • Modena FC – US Catanzaro 1929 (I2, 13.12 21:30): **MS 1 & KG Var** — olasılık %35, adil oran 2.87, İddaa 2.84 (değer -1%) _(İddaa oranına ayarlı)_
