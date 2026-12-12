@@ -2,9 +2,38 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**49/144 tuttu** (isabet %34, beklenen %42) · -28.70 birim
+**51/149 tuttu** (isabet %34, beklenen %42) · -29.69 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 12.12.2026 Cumartesi
+
+**18:00 · Peterhead – Hamilton**
+
+- ⏳ MS 2 & KG Var · @3.66
+- ⏳ MS 2 & 2.5 Üst · @2.77
+- ⏳ MS 2 · @1.72
+
+**18:00 · Montrose – Airdrieonian**
+
+- ⏳ MS 1 · @3.25
+
+**18:30 · POT Iraklis – Aris**
+
+- ✅ MS 2 · @2.17 · 1-2
+
+**19:00 · Eyüpspor – Galatasaray**
+
+- ❌ KG Var · @2.07 · 0-4
+- ❌ MS 2 & KG Var · @2.48 · 0-4
+
+**22:00 · Metz – Reims**
+
+- ❌ MS 1 & 2.5 Üst · @3.93 · 1-2
+
+**22:45 · Zulte Waregem – Standard Liege**
+
+- ✅ 2.5 Üst · @1.84 · 4-2
 
 ## 07.12.2026 Pazartesi
 

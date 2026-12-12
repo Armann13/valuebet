@@ -2,16 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**48/113 tuttu** (isabet %42, beklenen %52) · -15.46 birim · 5 tahmin sonuç bekliyor
+**49/117 tuttu** (isabet %42, beklenen %52) · -17.34 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
+## 12.12 17:58 gönderilen kupon · 2 maç, oran 5,58
+
+❌ 0/2 maç tuttu
+
+- ❌ 12.12 19:00 Eyüpspor – Galatasaray · MS 2 & KG Var · @2.48 · 0-4
+- ❌ 12.12 19:15 AC Cesena – US Palermo · En çok korner 1 · @2.25 · korner 6-6
+
 ## 11.12 09:02 gönderilen kupon · 2 maç, oran 4,77
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/2 maç tuttu
 
-- ⏳ 12.12 19:15 AC Cesena – US Palermo · En çok korner 1 · @2.25
-- ⏳ 12.12 22:45 Brest – Troyes · En çok korner 2 · @2.12
+- ❌ 12.12 19:15 AC Cesena – US Palermo · En çok korner 1 · @2.25 · korner 6-6
+- ✅ 12.12 22:45 Brest – Troyes · En çok korner 2 · @2.12 · korner 2-5
 
 ## 10.12 12:52 gönderilen kupon · 2 maç, oran 3,53
 

@@ -2,18 +2,27 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**78/242 tuttu** (isabet %32, beklenen %37) · -29.57 birim · 6 tahmin sonuç bekliyor
+**78/244 tuttu** (isabet %32, beklenen %37) · -31.57 birim · 8 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
-## 11.12 09:02 gönderilen kupon · 4 maç, oran 35,88
+## 12.12 17:58 gönderilen kupon · 4 maç, oran 73,20
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
+- ⏳ 12.12 18:00 Montrose – Airdrieonian · MS 1 · @3.25
+- ⏳ 12.12 23:30 Gil Vicente – Sporting Lizbon · MS 2 & 2.5 Üst · @2.61
+- ⏳ 13.12 19:15 AS Avellino 1912 – Empoli · En çok korner 2 · @2.68
+- ⏳ 13.12 20:30 Mechelen – Union Saint Gilloise · En çok korner 1 · @3.22
+
+## 11.12 09:02 gönderilen kupon · 4 maç, oran 35,88
+
+❌ 0/4 maç tuttu
+
 - ❌ 12.12 15:00 Hertha Berlin – Darmstadt 98 · MS 1 & KG Var · @2.25 · 1-1
 - ❌ 12.12 15:00 Braunschweig – Karlsruhe · En çok korner 2 · @2.21 · korner 5-4
-- ⏳ 12.12 18:00 Charlton – Swansea City · En çok korner 1 · @2.20
-- ⏳ 12.12 18:00 Raith Rovers – G. Morton · MS 1 & KG Var · @3.28
+- ❌ 12.12 18:00 Charlton – Swansea City · En çok korner 1 · @2.20 · korner 4-7
+- ❌ 12.12 18:00 Raith Rovers – G. Morton · MS 1 & KG Var · @3.28 · 2-3
 
 ## 10.12 12:52 gönderilen kupon · 4 maç, oran 65,21
 
