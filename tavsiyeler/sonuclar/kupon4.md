@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**78/240 tuttu** (isabet %32, beklenen %37) · -27.57 birim · 8 tahmin sonuç bekliyor
+**78/242 tuttu** (isabet %32, beklenen %37) · -29.57 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,8 +10,8 @@
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 12.12 15:00 Hertha Berlin – Darmstadt 98 · MS 1 & KG Var · @2.25
-- ⏳ 12.12 15:00 Braunschweig – Karlsruhe · En çok korner 2 · @2.21
+- ❌ 12.12 15:00 Hertha Berlin – Darmstadt 98 · MS 1 & KG Var · @2.25 · 1-1
+- ❌ 12.12 15:00 Braunschweig – Karlsruhe · En çok korner 2 · @2.21 · korner 5-4
 - ⏳ 12.12 18:00 Charlton – Swansea City · En çok korner 1 · @2.20
 - ⏳ 12.12 18:00 Raith Rovers – G. Morton · MS 1 & KG Var · @3.28
 

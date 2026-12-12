@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**23/147 tuttu** (isabet %16, beklenen %16) · -21.31 birim · 7 tahmin sonuç bekliyor
+**23/148 tuttu** (isabet %16, beklenen %16) · -22.31 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,7 +10,7 @@
 
 **15:30 · Preston – Middlesbrough**
 
-- ⏳ 1-2 · @7.12
+- ❌ 1-2 · @7.12 · 1-3
 
 **18:00 · Raith Rovers – G. Morton**
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**193/1740 tuttu** (isabet %11, beklenen %11) · -331.90 birim · 154 tahmin sonuç bekliyor
+**193/1751 tuttu** (isabet %11, beklenen %11) · -342.90 birim · 143 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -14,39 +14,39 @@
 
 **15:00 · Hertha Berlin – Darmstadt 98**
 
-- ⏳ 2-1 · @7.55
+- ❌ 2-1 · @7.55 · 1-1
 
 **15:00 · Braunschweig – Karlsruhe**
 
-- ⏳ 2-1 · @7.59
+- ❌ 2-1 · @7.59 · 4-2
 
 **15:00 · Holstein Kiel – Hannover 96**
 
-- ⏳ 2-1 · @8.38
+- ❌ 2-1 · @8.38 · 4-0
 
 **15:30 · Burton Albion – Reading**
 
-- ⏳ 1-2 · @6.25
+- ❌ 1-2 · @6.25 · 2-5
 
 **15:30 · Queens Park Rangers – Watford**
 
-- ⏳ 2-1 · @7.10
+- ❌ 2-1 · @7.10 · 3-2
 
 **15:30 · Stevenage – Stockport**
 
-- ⏳ 1-2 · @6.40
+- ❌ 1-2 · @6.40 · 1-1
 
 **15:30 · Stoke City – West Bromwich**
 
-- ⏳ 0-1 · @6.49
+- ❌ 0-1 · @6.49 · 1-0
 
 **15:30 · Chesterfield – Grimsby Town**
 
-- ⏳ 2-1 · @6.55
+- ❌ 2-1 · @6.55 · 1-0
 
 **15:30 · Tranmere – York City**
 
-- ⏳ 1-2 · @7.34
+- ❌ 1-2 · @7.34 · 3-1
 
 **16:00 · Red Star FC – Grenoble**
 
@@ -54,7 +54,7 @@
 
 **16:00 · Leganes – AD Ceuta**
 
-- ⏳ 2-1 · @7.32
+- ❌ 2-1 · @7.32 · 3-3
 
 **16:00 · Pau – St Etienne**
 
@@ -62,7 +62,7 @@
 
 **16:00 · Alanyaspor – Samsunspor**
 
-- ⏳ 2-1 · @8.14
+- ❌ 2-1 · @8.14 · 1-2
 
 **16:00 · Levante – Alaves**
 

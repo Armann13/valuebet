@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**769/1991 tuttu** (isabet %39, beklenen %40) · -270.54 birim · 188 tahmin sonuç bekliyor
+**776/2010 tuttu** (isabet %39, beklenen %40) · -273.34 birim · 169 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -15,49 +15,49 @@
 
 **15:00 · Hertha Berlin – Darmstadt 98**
 
-- ⏳ ↳ MS 1 & KG Var · @2.25
-- ⏳ ↳ Korner 9.5 Alt · @2.24
+- ❌ ↳ MS 1 & KG Var · @2.25 · 1-1
+- ❌ ↳ Korner 9.5 Alt · @2.24 · korner 10-3
 
 **15:00 · Braunschweig – Karlsruhe**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.57
-- ⏳ ↳ Korner 9.5 Alt · @1.87
+- ✅ ↳ MS 1 & 2.5 Üst · @2.57 · 4-2
+- ✅ ↳ Korner 9.5 Alt · @1.87 · korner 5-4
 
 **15:00 · Holstein Kiel – Hannover 96**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.27
-- ⏳ ↳ Korner 9.5 Alt · @2.21
+- ✅ ↳ MS 1 & 2.5 Üst · @3.27 · 4-0
+- ❌ ↳ Korner 9.5 Alt · @2.21 · korner 9-6
 
 **15:30 · Queens Park Rangers – Watford**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.97
-- ⏳ ↳ Korner 9.5 Alt · @1.84
+- ✅ ↳ MS 1 & 2.5 Üst · @1.97 · 3-2
+- ✅ ↳ Korner 9.5 Alt · @1.84 · korner 4-5
 
 **15:30 · Burton Albion – Reading**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.05
+- ✅ ↳ MS 2 & 2.5 Üst · @2.05 · 2-5
 
 **15:30 · Stoke City – West Bromwich**
 
-- ⏳ ↳ MS 2 · @2.16
-- ⏳ ↳ Korner 9.5 Alt · @2.00
+- ❌ ↳ MS 2 · @2.16 · 1-0
+- ❌ ↳ Korner 9.5 Alt · @2.00 · korner 2-12
 
 **15:30 · Preston – Middlesbrough**
 
-- ⏳ ↳ MS 2 & KG Var · @2.63
-- ⏳ ↳ Korner 9.5 Alt · @2.30
+- ✅ ↳ MS 2 & KG Var · @2.63 · 1-3
+- ❌ ↳ Korner 9.5 Alt · @2.30 · korner 10-4
 
 **15:30 · Chesterfield – Grimsby Town**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.31
+- ❌ ↳ MS 1 & 2.5 Üst · @2.31 · 1-0
 
 **15:30 · Stevenage – Stockport**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.44
+- ❌ ↳ MS 2 & 2.5 Üst · @2.44 · 1-1
 
 **15:30 · Tranmere – York City**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.17
+- ❌ ↳ MS 2 & 2.5 Üst · @3.17 · 3-1
 
 **16:00 · Red Star FC – Grenoble**
 
@@ -70,7 +70,7 @@
 
 **16:00 · Leganes – AD Ceuta**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.57
+- ❌ ↳ MS 1 & 2.5 Üst · @2.57 · 3-3
 
 **16:00 · Pau – St Etienne**
 
@@ -78,8 +78,8 @@
 
 **16:00 · Alanyaspor – Samsunspor**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.41
-- ⏳ ↳ Korner 8.5 Alt · @1.93
+- ❌ ↳ MS 1 & 2.5 Üst · @3.41 · 1-2
+- ❌ ↳ Korner 8.5 Alt · @1.93 · korner 7-2
 
 **17:00 · Mantova 1911 – Benevento**
 

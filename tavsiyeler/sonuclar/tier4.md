@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**346/1298 tuttu** (isabet %27, beklenen %27) · -197.57 birim · 126 tahmin sonuç bekliyor
+**349/1308 tuttu** (isabet %27, beklenen %27) · -198.65 birim · 116 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -14,35 +14,35 @@
 
 **15:00 · Braunschweig – Karlsruhe**
 
-- ⏳ ↳ MS 1 & KG Var · @3.24
+- ✅ ↳ MS 1 & KG Var · @3.24 · 4-2
 
 **15:00 · Holstein Kiel – Hannover 96**
 
-- ⏳ ↳ MS 1 & KG Var · @3.95
+- ❌ ↳ MS 1 & KG Var · @3.95 · 4-0
 
 **15:30 · Burton Albion – Reading**
 
-- ⏳ ↳ MS 2 & KG Var · @2.81
+- ✅ ↳ MS 2 & KG Var · @2.81 · 2-5
 
 **15:30 · Queens Park Rangers – Watford**
 
-- ⏳ ↳ MS 1 & KG Var · @2.87
+- ✅ ↳ MS 1 & KG Var · @2.87 · 3-2
 
 **15:30 · Chesterfield – Grimsby Town**
 
-- ⏳ ↳ MS 1 & KG Var · @2.97
+- ❌ ↳ MS 1 & KG Var · @2.97 · 1-0
 
 **15:30 · Stevenage – Stockport**
 
-- ⏳ ↳ MS 2 & KG Var · @3.34
+- ❌ ↳ MS 2 & KG Var · @3.34 · 1-1
 
 **15:30 · Stoke City – West Bromwich**
 
-- ⏳ ↳ İY/MS 2/2 · @3.51
+- ❌ ↳ İY/MS 2/2 · @3.51
 
 **15:30 · Tranmere – York City**
 
-- ⏳ ↳ MS 2 & KG Var · @3.82
+- ❌ ↳ MS 2 & KG Var · @3.82 · 3-1
 
 **16:00 · Red Star FC – Grenoble**
 
@@ -54,7 +54,7 @@
 
 **16:00 · Leganes – AD Ceuta**
 
-- ⏳ ↳ MS 1 & KG Var · @3.42
+- ❌ ↳ MS 1 & KG Var · @3.42 · 3-3
 
 **16:00 · Levante – Alaves**
 
@@ -62,7 +62,7 @@
 
 **16:00 · Alanyaspor – Samsunspor**
 
-- ⏳ ↳ MS 1 & KG Var · @4.24
+- ❌ ↳ MS 1 & KG Var · @4.24 · 1-2
 
 **17:00 · Mantova 1911 – Benevento**
 

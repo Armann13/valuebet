@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1315/2498 tuttu** (isabet %53, beklenen %58) · -404.31 birim · 197 tahmin sonuç bekliyor
+**1321/2515 tuttu** (isabet %53, beklenen %58) · -411.79 birim · 180 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -15,44 +15,44 @@
 
 **15:00 · Braunschweig – Karlsruhe**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.50
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.87
-- ⏳ 4 En çok korner 2 · @2.21
+- ✅ 🟡 Korner 10.5 Alt · @1.50 · korner 5-4
+- ✅ 🔴 ↳ Korner 9.5 Alt · @1.87 · korner 5-4
+- ❌ 4 En çok korner 2 · @2.21 · korner 5-4
 
 **15:00 · Holstein Kiel – Hannover 96**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.73
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.21
+- ❌ 🟡 Korner 10.5 Alt · @1.73 · korner 9-6
+- ❌ 🔴 ↳ Korner 9.5 Alt · @2.21 · korner 9-6
 
 **15:00 · Hertha Berlin – Darmstadt 98**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.74
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.24
+- ❌ 🟡 Korner 10.5 Alt · @1.74 · korner 10-3
+- ❌ 🔴 ↳ Korner 9.5 Alt · @2.24 · korner 10-3
 
 **15:30 · Queens Park Rangers – Watford**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.49
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.84
+- ✅ 🟡 Korner 10.5 Alt · @1.49 · korner 4-5
+- ✅ 🔴 ↳ Korner 9.5 Alt · @1.84 · korner 4-5
 
 **15:30 · Stoke City – West Bromwich**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.59
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.00
+- ❌ 🟡 Korner 10.5 Alt · @1.59 · korner 2-12
+- ❌ 🔴 ↳ Korner 9.5 Alt · @2.00 · korner 2-12
 
 **15:30 · Preston – Middlesbrough**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.79
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.30
+- ❌ 🟡 Korner 10.5 Alt · @1.79 · korner 10-4
+- ❌ 🔴 ↳ Korner 9.5 Alt · @2.30 · korner 10-4
 
 **16:00 · Leganes – AD Ceuta**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.29
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.53
+- ✅ 🟢 Korner 11.5 Alt · @1.29 · korner 6-5
+- ❌ 🟡 ↳ Korner 10.5 Alt · @1.53 · korner 6-5
 
 **16:00 · Alanyaspor – Samsunspor**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.53
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @1.93
+- ✅ 🟡 Korner 9.5 Alt · @1.53 · korner 7-2
+- ❌ 🔴 ↳ Korner 8.5 Alt · @1.93 · korner 7-2
 
 **16:00 · Levante – Alaves**
 

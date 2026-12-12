@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**979/1394 tuttu** (isabet %70, beklenen %73) · -181.59 birim · 133 tahmin sonuç bekliyor
+**982/1398 tuttu** (isabet %70, beklenen %73) · -181.80 birim · 129 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -14,15 +14,15 @@
 
 **15:00 · Hertha Berlin – Darmstadt 98**
 
-- ⏳ MS 1 · @1.20
+- ❌ MS 1 · @1.20 · 1-1
 
 **15:30 · Preston – Middlesbrough**
 
-- ⏳ MS 2 · @1.29
+- ✅ MS 2 · @1.29 · 1-3
 
 **15:30 · Stoke City – West Bromwich**
 
-- ⏳ ÇŞ 1-2 · @1.21
+- ✅ ÇŞ 1-2 · @1.21 · 1-0
 
 **16:00 · Levante – Alaves**
 
@@ -30,7 +30,7 @@
 
 **16:00 · Leganes – AD Ceuta**
 
-- ⏳ Korner 11.5 Alt · @1.29
+- ✅ Korner 11.5 Alt · @1.29 · korner 6-5
 
 **17:00 · Mantova 1911 – Benevento**
 

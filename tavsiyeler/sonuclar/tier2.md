@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1374/2532 tuttu** (isabet %54, beklenen %58) · -384.92 birim · 219 tahmin sonuç bekliyor
+**1385/2551 tuttu** (isabet %54, beklenen %58) · -386.98 birim · 200 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -14,48 +14,48 @@
 
 **15:00 · Hertha Berlin – Darmstadt 98**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.53
-- ⏳ Korner 10.5 Alt · @1.74
+- ❌ ↳ MS 1 & 2.5 Üst · @1.53 · 1-1
+- ❌ Korner 10.5 Alt · @1.74 · korner 10-3
 
 **15:00 · Braunschweig – Karlsruhe**
 
-- ⏳ 2.5 Üst · @1.44
-- ⏳ Korner 10.5 Alt · @1.50
+- ✅ 2.5 Üst · @1.44 · 4-2
+- ✅ Korner 10.5 Alt · @1.50 · korner 5-4
 
 **15:00 · Holstein Kiel – Hannover 96**
 
-- ⏳ 2.5 Üst · @1.48
-- ⏳ Korner 10.5 Alt · @1.73
+- ✅ 2.5 Üst · @1.48 · 4-0
+- ❌ Korner 10.5 Alt · @1.73 · korner 9-6
 
 **15:30 · Burton Albion – Reading**
 
-- ⏳ MS 2 · @1.43
+- ✅ MS 2 · @1.43 · 2-5
 
 **15:30 · Tranmere – York City**
 
-- ⏳ 2.5 Üst · @1.44
+- ✅ 2.5 Üst · @1.44 · 3-1
 
 **15:30 · Queens Park Rangers – Watford**
 
-- ⏳ 2.5 Üst · @1.50
-- ⏳ Korner 10.5 Alt · @1.49
+- ✅ 2.5 Üst · @1.50 · 3-2
+- ✅ Korner 10.5 Alt · @1.49 · korner 4-5
 
 **15:30 · Stevenage – Stockport**
 
-- ⏳ MS 2 · @1.56
+- ❌ MS 2 · @1.56 · 1-1
 
 **15:30 · Chesterfield – Grimsby Town**
 
-- ⏳ MS 1 · @1.66
+- ✅ MS 1 · @1.66 · 1-0
 
 **15:30 · Preston – Middlesbrough**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @1.80
-- ⏳ Korner 10.5 Alt · @1.79
+- ✅ ↳ MS 2 & 2.5 Üst · @1.80 · 1-3
+- ❌ Korner 10.5 Alt · @1.79 · korner 10-4
 
 **15:30 · Stoke City – West Bromwich**
 
-- ⏳ Korner 10.5 Alt · @1.59
+- ❌ Korner 10.5 Alt · @1.59 · korner 2-12
 
 **16:00 · Red Star FC – Grenoble**
 
@@ -67,13 +67,13 @@
 
 **16:00 · Leganes – AD Ceuta**
 
-- ⏳ MS 1 · @1.68
-- ⏳ ↳ Korner 10.5 Alt · @1.53
+- ❌ MS 1 · @1.68 · 3-3
+- ❌ ↳ Korner 10.5 Alt · @1.53 · korner 6-5
 
 **16:00 · Alanyaspor – Samsunspor**
 
-- ⏳ 2.5 Üst · @1.67
-- ⏳ Korner 9.5 Alt · @1.53
+- ✅ 2.5 Üst · @1.67 · 1-2
+- ✅ Korner 9.5 Alt · @1.53 · korner 7-2
 
 **16:00 · Levante – Alaves**
 
