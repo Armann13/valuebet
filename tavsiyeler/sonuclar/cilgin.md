@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**29/272 tuttu** (isabet %11, beklenen %12) · +217.04 birim · 74 tahmin sonuç bekliyor
+**29/274 tuttu** (isabet %11, beklenen %12) · +215.04 birim · 76 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 13.12 09:02 gönderilen kupon · 4 maç, oran 247.582,69
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 13.12 18:00 Atromitos – Olympiacos · İY/MS 1/2 · @24.20
+- ❌ 13.12 20:00 Parma – Fiorentina · İY/MS 1/2 · @22.90
+- ⏳ 13.12 23:00 Real Madrid – Osasuna · İY/MS 2/1 · @22.45
+- ⏳ 14.12 20:00 Gaziantep FK – Beşiktaş · İY/MS 1/2 · @19.90
 
 ## 12.12 17:58 gönderilen kupon · 6 maç, oran 4.920.262,67
 
@@ -14,7 +23,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 - ⏳ 12.12 18:00 Montrose – Airdrieonian · MS 1 · @3.25
 - ⏳ 12.12 18:30 POT Iraklis – Aris · İY/MS 1/2 · @33.50
 - ⏳ 12.12 19:00 Eyüpspor – Galatasaray · İY/MS 1/2 · @25.00
-- ⏳ 13.12 20:00 Parma – Fiorentina · İY/MS 1/2 · @22.45
+- ❌ 13.12 20:00 Parma – Fiorentina · İY/MS 1/2 · @22.45
 - ⏳ 13.12 23:00 Real Madrid – Osasuna · İY/MS 2/1 · @22.00
 
 ## 11.12 09:02 gönderilen kupon · 4 maç, oran 222.947,02

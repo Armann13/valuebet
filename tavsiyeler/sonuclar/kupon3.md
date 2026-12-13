@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**72/181 tuttu** (isabet %40, beklenen %39) · +7.92 birim · 5 tahmin sonuç bekliyor
+**73/183 tuttu** (isabet %40, beklenen %39) · +8.60 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 13.12 09:02 gönderilen kupon · 3 maç, oran 16,50
+
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+
+- ❌ 13.12 15:30 Bochum – Heidenheim · En çok korner 2 · @2.16 · korner 10-6
+- ✅ 13.12 19:15 AS Avellino 1912 – Empoli · En çok korner 2 · @2.68 · korner 4-7
+- ⏳ 14.12 20:00 Gaziantep FK – Beşiktaş · En çok korner 1 · @2.85
 
 ## 12.12 17:58 gönderilen kupon · 3 maç, oran 12,74
 

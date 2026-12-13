@@ -2,18 +2,27 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**78/244 tuttu** (isabet %32, beklenen %37) · -31.57 birim · 8 tahmin sonuç bekliyor
+**80/249 tuttu** (isabet %32, beklenen %37) · -30.66 birim · 7 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
+## 13.12 09:02 gönderilen kupon · 4 maç, oran 80,46
+
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+
+- ⏳ 13.12 16:00 Eibar – S.Gijon · En çok korner 2 · @2.57
+- ❌ 13.12 16:00 Atletico Madrid – Valencia · MS 1 & KG Var · @3.01 · 2-2
+- ✅ 13.12 19:30 Hoffenheim – Bayern Münih · En çok korner 1 · @3.23 · korner 4-3
+- ❌ 13.12 20:30 Mechelen – Union Saint Gilloise · En çok korner 1 · @3.22 · korner 3-4
+
 ## 12.12 17:58 gönderilen kupon · 4 maç, oran 73,20
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
 - ⏳ 12.12 18:00 Montrose – Airdrieonian · MS 1 · @3.25
 - ⏳ 12.12 23:30 Gil Vicente – Sporting Lizbon · MS 2 & 2.5 Üst · @2.61
-- ⏳ 13.12 19:15 AS Avellino 1912 – Empoli · En çok korner 2 · @2.68
-- ⏳ 13.12 20:30 Mechelen – Union Saint Gilloise · En çok korner 1 · @3.22
+- ✅ 13.12 19:15 AS Avellino 1912 – Empoli · En çok korner 2 · @2.68 · korner 4-7
+- ❌ 13.12 20:30 Mechelen – Union Saint Gilloise · En çok korner 1 · @3.22 · korner 3-4
 
 ## 11.12 09:02 gönderilen kupon · 4 maç, oran 35,88
 

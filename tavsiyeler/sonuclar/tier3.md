@@ -2,74 +2,110 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**803/2100 tuttu** (isabet %38, beklenen %40) · -301.24 birim · 162 tahmin sonuç bekliyor
+**828/2163 tuttu** (isabet %38, beklenen %40) · -310.64 birim · 116 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 14.12.2026 Pazartesi
+
+**20:00 · Gaziantep FK – Beşiktaş**
+
+- ⏳ ↳ MS 2 & KG Var · @2.52
+- ⏳ ↳ Korner 8.5 Alt · @2.12
+
+**20:30 · Atalanta – Genoa**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.36
+- ⏳ ↳ Korner 8.5 Alt · @2.14
+
+**22:30 · Club Deportivo Eldense – FC Andorra**
+
+- ⏳ ↳ MS 1 · @2.25
+
+**22:45 · Juventus – AC Monza**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.87
+- ⏳ ↳ Korner 8.5 Alt · @2.55
+
+**23:00 · Hull City – Tottenham**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.63
+
+**23:00 · Espanyol – Celta Vigo**
+
+- ⏳ ↳ Korner 7.5 Alt · @2.24
+
+**23:15 · Benfica – Braga**
+
+- ⏳ ↳ MS 1 & KG Var · @2.66
+- ⏳ ↳ Korner 8.5 Alt · @2.12
 
 ## 13.12.2026 Pazar
 
 **13:30 · Kocaelispor – Gençlerbirliği**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.53
+- ✅ ↳ MS 1 & 2.5 Üst · @2.53 · 2-1
+- ✅ ↳ Korner 8.5 Alt · @1.86 · korner 5-3
 
 **14:15 · PSV – Telstar**
 
-- ⏳ ↳ MS 1 & KG Var · @1.88
-- ⏳ ↳ Korner 12.5 Üst · @2.16
+- ✅ ↳ MS 1 & KG Var · @1.88 · 4-1
+- ❌ ↳ Korner 12.5 Üst · @2.16 · korner 7-2
 
 **14:30 · Lazio – AS Roma**
 
-- ⏳ ↳ MS 2 & KG Var · @3.24
+- ❌ ↳ MS 2 & KG Var · @3.24 · 2-1
 
 **15:30 · Greuther Furth – Wolfsburg**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.28
-- ⏳ ↳ Korner 11.5 Üst · @1.85
+- ❌ ↳ MS 2 & 2.5 Üst · @2.28 · 0-2
+- ❌ ↳ Korner 11.5 Üst · @1.85 · korner 5-3
 
 **15:30 · Anderlecht – Charleroi**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.43
-- ⏳ ↳ Korner 9.5 Alt · @1.83
+- ✅ ↳ MS 1 & 2.5 Üst · @2.43 · 3-0
+- ✅ ↳ Korner 9.5 Alt · @1.83 · korner 6-3
 
 **15:30 · Bochum – Heidenheim**
 
-- ⏳ ↳ MS 2 · @2.66
-- ⏳ ↳ Korner 9.5 Alt · @2.12
+- ❌ ↳ MS 2 · @2.66 · 4-2
+- ❌ ↳ Korner 9.5 Alt · @2.12 · korner 10-6
 
 **15:30 · Osnabruck – Saint Pauli**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.86
+- ❌ ↳ MS 2 & 2.5 Üst · @2.86 · 0-0
 
 **16:00 · Atletico Madrid – Valencia**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.77
-- ⏳ ↳ Korner 9.5 Alt · @1.78
+- ❌ ↳ MS 1 & 2.5 Üst · @1.77 · 2-2
+- ✅ ↳ Korner 9.5 Alt · @1.78 · korner 3-2
 
 **16:00 · Rizespor – Başakşehir**
 
-- ⏳ ↳ MS 2 · @2.65
+- ❌ ↳ MS 2 · @2.65 · 2-0
 
 **16:00 · Göztepe – Konyaspor**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.83
-- ⏳ ↳ Korner 8.5 Alt · @1.94
+- ✅ ↳ MS 1 & 2.5 Üst · @2.83 · 3-1
+- ✅ ↳ Korner 8.5 Alt · @1.94 · korner 3-1
 
 **16:30 · Groningen – Feyenoord**
 
-- ⏳ ↳ MS 2 · @1.81
+- ❌ ↳ MS 2 · @1.81 · 6-5
 
 **16:30 · Willem II – ADO Den Haag**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.24
+- ❌ ↳ MS 2 & 2.5 Üst · @3.24 · 0-0
+- ❌ ↳ MS 1 · @2.75 · 0-0
 
 **17:00 · Virtus Entella – SS Arezzo**
 
-- ⏳ ↳ MS 1 · @1.79
-- ⏳ ↳ Korner 9.5 Üst · @2.10
+- ❌ ↳ MS 1 · @1.79 · 0-1
+- ❌ ↳ Korner 9.5 Üst · @2.10 · korner 4-5
 
 **17:00 · Arsenal – Bournemouth**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.18
+- ✅ ↳ MS 1 & 2.5 Üst · @2.18 · 4-1
 
 **17:00 · Inter – Torino**
 
@@ -78,25 +114,30 @@
 
 **17:00 · Brighton – Everton**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.24
-- ⏳ ↳ Korner 9.5 Alt · @1.90
+- ✅ ↳ MS 1 & 2.5 Üst · @2.24 · 2-1
+- ✅ ↳ Korner 9.5 Alt · @1.90 · korner 1-6
 
 **17:00 · Sunderland – Nottingham Forest**
 
-- ⏳ ↳ Korner 8.5 Alt · @1.94
+- ✅ ↳ Korner 8.5 Alt · @1.94 · korner 3-2
 
 **17:00 · Cremonese – Carrarese Calcio 1908**
 
-- ⏳ ↳ Korner 8.5 Alt · @2.00
+- ✅ ↳ Korner 8.5 Alt · @2.00 · korner 2-2
+
+**17:00 · Lincoln City – Norwich City**
+
+- ❌ ↳ MS 2 · @1.91 · 2-2
 
 **17:30 · Mainz – Freiburg**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.25
+- ❌ ↳ MS 1 & 2.5 Üst · @3.25 · 1-4
+- ❌ ↳ MS 1 · @2.27 · 1-4
 
 **18:00 · Club Brugge – Westerlo**
 
-- ⏳ ↳ MS 1 & KG Var · @1.81
-- ⏳ ↳ Korner 11.5 Üst · @2.01
+- ✅ ↳ MS 1 & KG Var · @1.81 · 2-1
+- ✅ ↳ Korner 11.5 Üst · @2.01 · korner 9-4
 
 **18:00 · Atromitos – Olympiacos**
 
@@ -104,11 +145,11 @@
 
 **18:15 · Deportivo La Coruna – Athletic Bilbao**
 
-- ⏳ ↳ MS 2 · @1.98
+- ❌ ↳ MS 2 · @1.98 · 1-1
 
 **18:15 · Granada – Girona**
 
-- ⏳ ↳ MS 2 · @2.22
+- ❌ ↳ MS 2 · @2.22 · 0-0
 
 **18:30 · Casa Pia AC – N. Madeira**
 
@@ -116,22 +157,22 @@
 
 **18:30 · Moreirense – Famalicao**
 
-- ⏳ ↳ MS 2 · @2.10
-- ⏳ ↳ Korner 8.5 Alt · @1.79
+- ❌ ↳ MS 2 · @2.10 · 2-2
+- ❌ ↳ Korner 8.5 Alt · @1.79 · korner 5-6
 
 **18:45 · AZ Alkmaar – NEC Nijmegen**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.90
-- ⏳ ↳ Korner 9.5 Alt · @1.88
+- ❌ ↳ MS 1 & 2.5 Üst · @1.90 · 0-1
+- ❌ ↳ Korner 9.5 Alt · @1.88 · korner 4-9
 
 **19:00 · Fenerbahçe – Trabzonspor**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.07
+- ✅ ↳ MS 1 & 2.5 Üst · @2.07 · 3-1
 
 **19:15 · AS Avellino 1912 – Empoli**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.52
-- ⏳ ↳ Korner 8.5 Alt · @2.07
+- ✅ ↳ MS 1 & 2.5 Üst · @2.52 · 4-3
+- ❌ ↳ Korner 8.5 Alt · @2.07 · korner 4-7
 
 **19:15 · Rennes – Monaco**
 
@@ -139,70 +180,71 @@
 
 **19:30 · Hoffenheim – Bayern Münih**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @1.99
+- ❌ ↳ MS 2 & 2.5 Üst · @1.99 · 3-1
 
 **19:30 · Coventry – Aston Villa**
 
-- ⏳ ↳ MS 2 & KG Var · @3.20
+- ❌ ↳ MS 2 & KG Var · @3.20 · 0-6
 
 **20:00 · AEK Athens – Volos**
 
-- ⏳ ↳ MS 1 & KG Var · @2.41
+- ❌ ↳ MS 1 & KG Var · @2.41 · 4-0
 
 **20:00 · Parma – Fiorentina**
 
-- ⏳ ↳ MS 2 & KG Var · @3.01
-- ⏳ ↳ Korner 8.5 Alt · @2.13
+- ❌ ↳ MS 2 & KG Var · @3.01 · 1-0
+- ✅ ↳ Korner 8.5 Alt · @2.13 · korner 4-3
 
 **20:30 · Mechelen – Union Saint Gilloise**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @1.82
+- ✅ ↳ MS 2 & 2.5 Üst · @1.82 · 0-4
 
 **20:30 · Cordoba – Castellon**
 
-- ⏳ MS 1 · @2.37
+- ❌ MS 1 · @2.37 · 1-4
+- ✅ MS 2 & 2.5 Üst · @3.07 · 1-4
 
 **20:30 · Mallorca – CF Burgos**
 
 - ⏳ ↳ İY/MS 1/1 · @2.38
-- ⏳ ↳ Korner 8.5 Alt · @2.08
+- ❌ ↳ Korner 8.5 Alt · @2.08 · korner 5-5
 
 **20:30 · Real Sociedad – Getafe**
 
-- ⏳ ↳ MS 1 & KG Var · @3.12
+- ❌ ↳ MS 1 & KG Var · @3.12 · 2-0
 
 **21:15 · KAA Gent – St. Truidense**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.97
-- ⏳ ↳ Korner 9.5 Alt · @1.80
+- ❌ ↳ MS 1 & 2.5 Üst · @2.97 · 2-2
+- ❌ ↳ Korner 9.5 Alt · @1.80 · korner 4-6
 
 **21:30 · Werder Bremen – B. Leverkusen**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.11
+- ✅ ↳ MS 2 & 2.5 Üst · @2.11 · 0-3
 
 **21:30 · Modena FC – US Catanzaro 1929**
 
-- ⏳ ↳ MS 1 & KG Var · @2.88
-- ⏳ ↳ Korner 8.5 Alt · @2.00
+- ❌ ↳ MS 1 & KG Var · @2.88 · 1-0
+- ✅ ↳ Korner 8.5 Alt · @2.00 · korner 2-5
 
 **22:00 · Ajax – SC Cambuur**
 
-- ⏳ ↳ MS 1 & KG Var · @2.03
-- ⏳ ↳ Korner 9.5 Alt · @1.92
+- ✅ ↳ MS 1 & KG Var · @2.03 · 2-1
+- ✅ ↳ Korner 9.5 Alt · @1.92 · korner 3-4
 
 **22:00 · Crystal Palace – Manchester United**
 
-- ⏳ ↳ MS 1 · @2.77
-- ⏳ ↳ Korner 9.5 Alt · @1.85
+- ✅ ↳ MS 1 · @2.77 · 2-1
+- ❌ ↳ Korner 9.5 Alt · @1.85 · korner 0-10
 
 **22:45 · Lyon – Marsilya**
 
-- ⏳ ↳ MS 1 · @1.98
-- ⏳ ↳ Korner 8.5 Alt · @2.07
+- ❌ ↳ MS 1 · @1.98 · 1-2
+- ❌ ↳ Korner 8.5 Alt · @2.07 · korner 11-2
 
 **22:45 · Napoli – AC Milan**
 
-- ⏳ ↳ MS 1 · @2.09
+- ❌ ↳ MS 1 · @2.09 · 1-1
 
 **23:00 · Real Madrid – Osasuna**
 
@@ -220,6 +262,7 @@
 
 - ⏳ ↳ MS 1 & KG Var · @2.89
 - ⏳ ↳ Korner 10.5 Üst · @1.93
+- ⏳ ↳ Korner 9.5 Alt · @1.84
 
 ## 12.12.2026 Cumartesi
 

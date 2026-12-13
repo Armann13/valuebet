@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**49/117 tuttu** (isabet %42, beklenen %52) · -17.34 birim · 3 tahmin sonuç bekliyor
+**50/119 tuttu** (isabet %42, beklenen %52) · -17.51 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 13.12 09:02 gönderilen kupon · 2 maç, oran 3,88
+
+❌ 1/2 maç tuttu
+
+- ❌ 13.12 16:30 Willem II – ADO Den Haag · En çok korner 1 · @2.12 · korner 0-5
+- ✅ 13.12 20:30 Cordoba – Castellon · En çok korner 1 · @1.83 · korner 7-2
 
 ## 12.12 17:58 gönderilen kupon · 2 maç, oran 5,58
 

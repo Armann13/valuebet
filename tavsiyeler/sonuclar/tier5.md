@@ -2,27 +2,33 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**23/150 tuttu** (isabet %15, beklenen %16) · -24.31 birim · 8 tahmin sonuç bekliyor
+**24/154 tuttu** (isabet %16, beklenen %16) · -23.51 birim · 5 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 14.12.2026 Pazartesi
+
+**20:00 · Gaziantep FK – Beşiktaş**
+
+- ⏳ 1-2 · @7.18
 
 ## 13.12.2026 Pazar
 
 **17:00 · Lorient – Lille**
 
-- ⏳ 1-1 · @4.98
+- ❌ 1-1 · @4.98 · 2-0
 
 **18:00 · Atromitos – Olympiacos**
 
-- ⏳ 0-1 · @4.73
+- ❌ 0-1 · @4.73 · 1-2
 
 **20:00 · Parma – Fiorentina**
 
-- ⏳ 1-2 · @7.10
+- ❌ 1-2 · @7.10 · 1-0
 
 **20:30 · Mallorca – CF Burgos**
 
-- ⏳ 1-0 · @4.80
+- ✅ 1-0 · @4.80 · 1-0
 
 ## 12.12.2026 Cumartesi
 
