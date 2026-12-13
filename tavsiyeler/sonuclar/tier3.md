@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**828/2163 tuttu** (isabet %38, beklenen %40) · -310.64 birim · 116 tahmin sonuç bekliyor
+**829/2165 tuttu** (isabet %38, beklenen %40) · -309.73 birim · 114 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -248,11 +248,11 @@
 
 **23:00 · Real Madrid – Osasuna**
 
-- ⏳ ↳ MS 1 & KG Var · @2.21
+- ❌ ↳ MS 1 & KG Var · @2.21 · 5-0
 
 **23:00 · Real Valladolid – Tenerife**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.91
+- ✅ ↳ MS 1 & 2.5 Üst · @2.91 · 2-1
 
 **23:30 · ABD – Jamaika**
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1045/1482 tuttu** (isabet %71, beklenen %73) · -187.99 birim · 96 tahmin sonuç bekliyor
+**1046/1483 tuttu** (isabet %71, beklenen %73) · -187.79 birim · 95 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -145,7 +145,7 @@
 
 **23:00 · Real Madrid – Osasuna**
 
-- ⏳ Korner 12.5 Alt · @1.20
+- ✅ Korner 12.5 Alt · @1.20 · korner 10-0
 
 **23:30 · ABD – Jamaika**
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**369/1399 tuttu** (isabet %26, beklenen %27) · -220.78 birim · 74 tahmin sonuç bekliyor
+**370/1400 tuttu** (isabet %26, beklenen %27) · -217.78 birim · 73 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -163,7 +163,7 @@
 
 **23:00 · Real Valladolid – Tenerife**
 
-- ⏳ ↳ MS 1 & KG Var · @4.00
+- ✅ ↳ MS 1 & KG Var · @4.00 · 2-1
 
 ## 12.12.2026 Cumartesi
 

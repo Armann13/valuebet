@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**205/1876 tuttu** (isabet %11, beklenen %11) · -378.53 birim · 86 tahmin sonuç bekliyor
+**206/1878 tuttu** (isabet %11, beklenen %11) · -372.96 birim · 84 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -230,11 +230,11 @@
 
 **23:00 · Real Madrid – Osasuna**
 
-- ⏳ 2-1 · @9.64
+- ❌ 2-1 · @9.64 · 5-0
 
 **23:00 · Real Valladolid – Tenerife**
 
-- ⏳ 2-1 · @7.57
+- ✅ 2-1 · @7.57 · 2-1
 
 **23:30 · Porto – CF Estrela**
 

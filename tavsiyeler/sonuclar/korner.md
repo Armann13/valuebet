@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1421/2696 tuttu** (isabet %53, beklenen %58) · -434.39 birim · 133 tahmin sonuç bekliyor
+**1424/2699 tuttu** (isabet %53, beklenen %58) · -433.01 birim · 130 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -283,12 +283,12 @@
 
 **23:00 · Real Madrid – Osasuna**
 
-- ⏳ 🟢 Korner 12.5 Alt · @1.20
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.65
+- ✅ 🟢 Korner 12.5 Alt · @1.20 · korner 10-0
+- ✅ 🟡 ↳ Korner 10.5 Alt · @1.65 · korner 10-0
 
 **23:00 · Real Valladolid – Tenerife**
 
-- ⏳ 🟡 En çok korner 1 · @1.53
+- ✅ 🟡 En çok korner 1 · @1.53 · korner 3-2
 
 **23:30 · Porto – CF Estrela**
 
