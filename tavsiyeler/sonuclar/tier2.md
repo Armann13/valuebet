@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1504/2767 tuttu** (isabet %54, beklenen %58) · -416.63 birim · 131 tahmin sonuç bekliyor
+**1506/2770 tuttu** (isabet %54, beklenen %58) · -416.73 birim · 128 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -290,9 +290,9 @@
 
 **23:30 · Porto – CF Estrela**
 
-- ⏳ MS 1 & 2.5 Üst · @1.41
-- ⏳ Korner 9.5 Üst · @1.54
-- ⏳ Korner 10.5 Alt · @1.49
+- ✅ MS 1 & 2.5 Üst · @1.41 · 3-2
+- ❌ Korner 9.5 Üst · @1.54 · korner 7-2
+- ✅ Korner 10.5 Alt · @1.49 · korner 7-2
 
 ## 12.12.2026 Cumartesi
 

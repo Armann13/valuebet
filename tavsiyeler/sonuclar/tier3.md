@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**829/2165 tuttu** (isabet %38, beklenen %40) · -309.73 birim · 114 tahmin sonuç bekliyor
+**831/2169 tuttu** (isabet %38, beklenen %40) · -309.00 birim · 110 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -256,13 +256,13 @@
 
 **23:30 · ABD – Jamaika**
 
-- ⏳ ↳ MS 1 & KG Var · @2.17
+- ❌ ↳ MS 1 & KG Var · @2.17 · 4-0
 
 **23:30 · Porto – CF Estrela**
 
-- ⏳ ↳ MS 1 & KG Var · @2.89
-- ⏳ ↳ Korner 10.5 Üst · @1.93
-- ⏳ ↳ Korner 9.5 Alt · @1.84
+- ✅ ↳ MS 1 & KG Var · @2.89 · 3-2
+- ❌ ↳ Korner 10.5 Üst · @1.93 · korner 7-2
+- ✅ ↳ Korner 9.5 Alt · @1.84 · korner 7-2
 
 ## 12.12.2026 Cumartesi
 

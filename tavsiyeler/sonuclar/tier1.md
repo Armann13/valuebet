@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1046/1483 tuttu** (isabet %71, beklenen %73) · -187.79 birim · 95 tahmin sonuç bekliyor
+**1047/1484 tuttu** (isabet %71, beklenen %73) · -187.57 birim · 94 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -149,7 +149,7 @@
 
 **23:30 · ABD – Jamaika**
 
-- ⏳ 2.5 Üst · @1.22
+- ✅ 2.5 Üst · @1.22 · 4-0
 
 ## 12.12.2026 Cumartesi
 
