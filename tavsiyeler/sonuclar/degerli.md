@@ -2,21 +2,27 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**51/149 tuttu** (isabet %34, beklenen %42) · -29.69 birim · 4 tahmin sonuç bekliyor
+**51/154 tuttu** (isabet %33, beklenen %42) · -34.69 birim
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 14.12.2026 Pazartesi
+
+**23:15 · Benfica – Braga**
+
+- ❌ 2.5 Alt · @2.41 · 3-2
 
 ## 12.12.2026 Cumartesi
 
 **18:00 · Peterhead – Hamilton**
 
-- ⏳ MS 2 & KG Var · @3.66
-- ⏳ MS 2 & 2.5 Üst · @2.77
-- ⏳ MS 2 · @1.72
+- ❌ MS 2 & KG Var · @3.66 · 0-0
+- ❌ MS 2 & 2.5 Üst · @2.77 · 0-0
+- ❌ MS 2 · @1.72 · 0-0
 
 **18:00 · Montrose – Airdrieonian**
 
-- ⏳ MS 1 · @3.25
+- ❌ MS 1 · @3.25 · 0-1
 
 **18:30 · POT Iraklis – Aris**
 

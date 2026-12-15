@@ -2,47 +2,57 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**29/274 tuttu** (isabet %11, beklenen %12) · +215.04 birim · 76 tahmin sonuç bekliyor
+**30/291 tuttu** (isabet %10, beklenen %12) · +231.54 birim · 64 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
-## 13.12 09:02 gönderilen kupon · 4 maç, oran 247.582,69
+## 14.12 17:27 gönderilen kupon · 5 maç, oran 630.317,43
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 13.12 18:00 Atromitos – Olympiacos · İY/MS 1/2 · @24.20
-- ❌ 13.12 20:00 Parma – Fiorentina · İY/MS 1/2 · @22.90
-- ⏳ 13.12 23:00 Real Madrid – Osasuna · İY/MS 2/1 · @22.45
-- ⏳ 14.12 20:00 Gaziantep FK – Beşiktaş · İY/MS 1/2 · @19.90
+- ❌ 14.12 20:00 Gaziantep FK – Beşiktaş · İY/MS 1/2 · @20.00 · İY 0-0, MS 1-3
+- ❌ 14.12 23:00 Hull City – Tottenham · İY/MS 1/2 · @25.00 · İY 2-0, MS 2-0
+- ❌ 14.12 23:15 Benfica – Braga · 2.5 Alt · @2.41 · 3-2
+- ⏳ 15.12 22:45 Dunfermline – G. Morton · İY/MS 2/1 · @23.30
+- ⏳ 15.12 22:45 Barnsley – MK Dons · İY/MS 1/2 · @22.45
+
+## 13.12 09:02 gönderilen kupon · 4 maç, oran 247.582,69
+
+❌ 0/4 maç tuttu
+
+- ❌ 13.12 18:00 Atromitos – Olympiacos · İY/MS 1/2 · @24.20 · İY 1-1, MS 1-2
+- ❌ 13.12 20:00 Parma – Fiorentina · İY/MS 1/2 · @22.90 · İY 1-0, MS 1-0
+- ❌ 13.12 23:00 Real Madrid – Osasuna · İY/MS 2/1 · @22.45 · İY 1-0, MS 5-0
+- ❌ 14.12 20:00 Gaziantep FK – Beşiktaş · İY/MS 1/2 · @19.90 · İY 0-0, MS 1-3
 
 ## 12.12 17:58 gönderilen kupon · 6 maç, oran 4.920.262,67
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/6 maç tuttu
 
-- ⏳ 12.12 18:00 Peterhead – Hamilton · MS 2 & KG Var · @3.66
-- ⏳ 12.12 18:00 Montrose – Airdrieonian · MS 1 · @3.25
-- ⏳ 12.12 18:30 POT Iraklis – Aris · İY/MS 1/2 · @33.50
-- ⏳ 12.12 19:00 Eyüpspor – Galatasaray · İY/MS 1/2 · @25.00
-- ❌ 13.12 20:00 Parma – Fiorentina · İY/MS 1/2 · @22.45
-- ⏳ 13.12 23:00 Real Madrid – Osasuna · İY/MS 2/1 · @22.00
+- ❌ 12.12 18:00 Peterhead – Hamilton · MS 2 & KG Var · @3.66 · 0-0
+- ❌ 12.12 18:00 Montrose – Airdrieonian · MS 1 · @3.25 · 0-1
+- ✅ 12.12 18:30 POT Iraklis – Aris · İY/MS 1/2 · @33.50 · İY 1-0, MS 1-2
+- ❌ 12.12 19:00 Eyüpspor – Galatasaray · İY/MS 1/2 · @25.00 · İY 0-3, MS 0-4
+- ❌ 13.12 20:00 Parma – Fiorentina · İY/MS 1/2 · @22.45 · İY 1-0, MS 1-0
+- ❌ 13.12 23:00 Real Madrid – Osasuna · İY/MS 2/1 · @22.00 · İY 1-0, MS 5-0
 
 ## 11.12 09:02 gönderilen kupon · 4 maç, oran 222.947,02
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
-- ⏳ 12.12 15:30 Preston – Middlesbrough · İY/MS 1/2 · @20.70
-- ⏳ 12.12 18:00 Inverness – Queen's Park · İY/MS 2/1 · @23.75
-- ⏳ 12.12 19:00 Eyüpspor – Galatasaray · İY/MS 1/2 · @22.45
-- ⏳ 12.12 20:30 Malaga CF – Barcelona · İY/MS 1/2 · @20.20
+- ❌ 12.12 15:30 Preston – Middlesbrough · İY/MS 1/2 · @20.70 · İY 0-1, MS 1-3
+- ❌ 12.12 18:00 Inverness – Queen's Park · İY/MS 2/1 · @23.75 · İY 1-0, MS 3-0
+- ❌ 12.12 19:00 Eyüpspor – Galatasaray · İY/MS 1/2 · @22.45 · İY 0-3, MS 0-4
+- ❌ 12.12 20:30 Malaga CF – Barcelona · İY/MS 1/2 · @20.20 · İY 0-3, MS 0-6
 
 ## 10.12 12:52 gönderilen kupon · 4 maç, oran 309.032,27
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
-- ⏳ 11.12 22:30 Arbroath – P. Thistle · İY/MS 1/2 · @23.30
-- ⏳ 11.12 22:45 Udinese – Frosinone · İY/MS 1/2 · @21.90
-- ❌ 11.12 22:45 AJ Auxerre – Toulouse · İY/MS 1/2 · @23.75
-- ❌ 11.12 23:00 Elche – Sevilla · İY/MS 1/2 · @25.50
+- ❌ 11.12 22:30 Arbroath – P. Thistle · İY/MS 1/2 · @23.30 · İY 1-3, MS 1-4
+- ❌ 11.12 22:45 Udinese – Frosinone · İY/MS 1/2 · @21.90 · İY 1-2, MS 2-3
+- ❌ 11.12 22:45 AJ Auxerre – Toulouse · İY/MS 1/2 · @23.75 · İY 0-0, MS 1-1
+- ❌ 11.12 23:00 Elche – Sevilla · İY/MS 1/2 · @25.50 · İY 0-0, MS 0-0
 
 ## 09.12 08:56 gönderilen kupon · 4 maç, oran 179.201,41
 

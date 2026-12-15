@@ -2,43 +2,79 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**831/2169 tuttu** (isabet %38, beklenen %40) · -309.00 birim · 110 tahmin sonuç bekliyor
+**844/2205 tuttu** (isabet %38, beklenen %40) · -314.36 birim · 84 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 15.12.2026 Salı
+
+**22:45 · Spartans Edinburgh FC – Dumbarton**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.87
+
+**22:45 · Cove Rangers – East Kilbri**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.34
+
+**22:45 · Dunfermline – G. Morton**
+
+- ⏳ ↳ MS 1 & KG Var · @2.81
+
+**22:45 · Barrow – Forest Green**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.44
+
+**22:45 · Barnsley – MK Dons**
+
+- ⏳ MS 2 & 2.5 Üst · @2.68
+
+**22:45 · Doncaster – Oxford**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.81
+
+**22:45 · Peterborough – Notts County**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.02
 
 ## 14.12.2026 Pazartesi
 
 **20:00 · Gaziantep FK – Beşiktaş**
 
-- ⏳ ↳ MS 2 & KG Var · @2.52
-- ⏳ ↳ Korner 8.5 Alt · @2.12
+- ✅ ↳ MS 2 & KG Var · @2.52 · 1-3
+- ✅ ↳ Korner 8.5 Alt · @2.12 · korner 1-6
+- ✅ ↳ MS 2 & 2.5 Üst · @1.83 · 1-3
 
 **20:30 · Atalanta – Genoa**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.36
-- ⏳ ↳ Korner 8.5 Alt · @2.14
+- ✅ ↳ MS 1 & 2.5 Üst · @2.36 · 3-0
+- ✅ ↳ Korner 8.5 Alt · @2.14 · korner 5-3
 
 **22:30 · Club Deportivo Eldense – FC Andorra**
 
-- ⏳ ↳ MS 1 · @2.25
+- ❌ ↳ MS 1 · @2.25 · 1-2
+- ❌ ↳ Korner 8.5 Alt · @2.09 · korner 14-2
 
 **22:45 · Juventus – AC Monza**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.87
-- ⏳ ↳ Korner 8.5 Alt · @2.55
+- ❌ ↳ MS 1 & 2.5 Üst · @1.87 · 1-2
+- ✅ ↳ Korner 8.5 Alt · @2.55 · korner 3-2
+
+**22:45 · Sochaux – Montpellier**
+
+- ❌ ↳ İY/MS 2/2 · @2.75 · İY 0-0, MS 0-0
 
 **23:00 · Hull City – Tottenham**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.63
+- ❌ ↳ MS 2 & 2.5 Üst · @2.63 · 2-0
 
 **23:00 · Espanyol – Celta Vigo**
 
-- ⏳ ↳ Korner 7.5 Alt · @2.24
+- ❌ ↳ Korner 7.5 Alt · @2.24 · korner 11-7
 
 **23:15 · Benfica – Braga**
 
-- ⏳ ↳ MS 1 & KG Var · @2.66
-- ⏳ ↳ Korner 8.5 Alt · @2.12
+- ✅ ↳ MS 1 & KG Var · @2.66 · 3-2
+- ❌ ↳ Korner 8.5 Alt · @2.12 · korner 8-4
 
 ## 13.12.2026 Pazar
 
@@ -109,8 +145,8 @@
 
 **17:00 · Inter – Torino**
 
-- ⏳ ↳ MS 1 & KG Var · @2.26
-- ⏳ ↳ Korner 8.5 Alt · @2.38
+- ❌ ↳ MS 1 & KG Var · @2.26 · 3-3
+- ❌ ↳ Korner 8.5 Alt · @2.38 · korner 9-6
 
 **17:00 · Brighton – Everton**
 
@@ -141,7 +177,7 @@
 
 **18:00 · Atromitos – Olympiacos**
 
-- ⏳ ↳ İY/MS 2/2 · @1.81
+- ❌ ↳ İY/MS 2/2 · @1.81 · İY 1-1, MS 1-2
 
 **18:15 · Deportivo La Coruna – Athletic Bilbao**
 
@@ -176,7 +212,7 @@
 
 **19:15 · Rennes – Monaco**
 
-- ⏳ ↳ MS 2 · @2.58
+- ❌ ↳ MS 2 · @2.58 · 4-2
 
 **19:30 · Hoffenheim – Bayern Münih**
 
@@ -206,7 +242,7 @@
 
 **20:30 · Mallorca – CF Burgos**
 
-- ⏳ ↳ İY/MS 1/1 · @2.38
+- ✅ ↳ İY/MS 1/1 · @2.38 · İY 1-0, MS 1-0
 - ❌ ↳ Korner 8.5 Alt · @2.08 · korner 5-5
 
 **20:30 · Real Sociedad – Getafe**
@@ -268,8 +304,8 @@
 
 **13:30 · Erzurumspor FK – Kasımpaşa**
 
-- ⏳ ↳ MS 1 · @2.24
-- ⏳ ↳ Korner 9.5 Üst · @2.14
+- ❌ ↳ MS 1 · @2.24 · 0-1
+- ❌ ↳ Korner 9.5 Üst · @2.14 · korner 5-1
 
 **15:00 · Hertha Berlin – Darmstadt 98**
 
@@ -358,8 +394,8 @@
 
 **17:30 · Köln – Leipzig**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.12
-- ⏳ ↳ Korner 9.5 Alt · @1.94
+- ❌ ↳ MS 2 & 2.5 Üst · @2.12 · 4-1
+- ❌ ↳ Korner 9.5 Alt · @1.94 · korner 4-13
 
 **17:30 · Stuttgart – Union Berlin**
 
@@ -401,11 +437,11 @@
 
 **18:00 · Peterhead – Hamilton**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.04
+- ❌ ↳ MS 2 & 2.5 Üst · @2.04 · 0-0
 
 **18:00 · Clyde Bank – Elgin City**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.20
+- ❌ ↳ MS 1 & 2.5 Üst · @2.20 · 2-2
 
 **18:00 · Salford City – Colchester**
 
@@ -425,12 +461,12 @@
 
 **18:00 · Raith Rovers – G. Morton**
 
-- ❌ ↳ İY/MS 1/1 · @1.94
+- ❌ ↳ İY/MS 1/1 · @1.94 · İY 0-1, MS 2-3
 - ❌ ↳ MS 1 & KG Var · @3.44 · 2-3
 
 **18:00 · Alloa – Ross County**
 
-- ⏳ ↳ MS 2 & KG Var · @2.36
+- ✅ ↳ MS 2 & KG Var · @2.36 · 2-4
 
 **18:00 · Barnet – Northampton**
 
@@ -469,7 +505,7 @@
 
 **18:00 · Spartans Edinburgh FC – Stirling Alb**
 
-- ⏳ ↳ MS 1 & KG Var · @2.38
+- ✅ ↳ MS 1 & KG Var · @2.38 · 4-1
 
 **18:00 · Ipswich Town – Newcastle United**
 
@@ -477,7 +513,7 @@
 
 **18:00 · Cove Rangers – Queen of The South**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.55
+- ❌ ↳ MS 1 & 2.5 Üst · @2.55 · 1-1
 
 **18:00 · Oxford – Blackpool**
 
@@ -497,7 +533,7 @@
 
 **18:00 · PAE PS Kalamata – Paneitolikos**
 
-- ⏳ ↳ İY/MS 1/1 · @2.61
+- ✅ ↳ İY/MS 1/1 · @2.61 · İY 2-0, MS 2-1
 
 **18:00 · Ayr United – Livingston**
 
@@ -509,12 +545,12 @@
 
 **18:00 · Montrose – Airdrieonian**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.82
-- ⏳ ↳ MS 1 · @3.25
+- ❌ ↳ MS 2 & 2.5 Üst · @2.82 · 0-1
+- ❌ ↳ MS 1 · @3.25 · 0-1
 
 **18:00 · Dumbarton – Kelty Hearts**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.87
+- ❌ ↳ MS 1 & 2.5 Üst · @2.87 · 2-2
 
 **18:00 · Mansfield – Wycombe**
 
@@ -600,7 +636,7 @@
 
 **20:30 · East Kilbri – East Fife**
 
-- ⏳ ↳ MS 1 & KG Var · @2.42
+- ❌ ↳ MS 1 & KG Var · @2.42 · 3-0
 
 **20:30 · Real Oviedo – Real Sociedad B**
 
@@ -616,7 +652,7 @@
 
 **21:30 · Sampdoria – LR Vicenza Virtus**
 
-- ⏳ ↳ İY/MS 1/1 · @2.48
+- ✅ ↳ İY/MS 1/1 · @2.48 · İY 1-0, MS 2-1
 - ✅ ↳ Korner 8.5 Alt · @1.98 · korner 5-3
 
 **22:00 · Metz – Reims**
@@ -667,7 +703,7 @@
 
 **23:00 · Las Palmas – Celta Vigo B**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.04
+- ❌ ↳ MS 1 & 2.5 Üst · @2.04 · 1-1
 
 **23:00 · Zwolle – Excelsior**
 
@@ -676,7 +712,7 @@
 
 **23:30 · Gil Vicente – Sporting Lizbon**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.25
+- ✅ ↳ MS 2 & 2.5 Üst · @2.25 · 0-4
 
 ## 11.12.2026 Cuma
 

@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**50/119 tuttu** (isabet %42, beklenen %52) · -17.51 birim · 3 tahmin sonuç bekliyor
+**52/122 tuttu** (isabet %43, beklenen %52) · -16.93 birim · 2 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 14.12 17:27 gönderilen kupon · 2 maç, oran 3,20
+
+✅ TUTTU! 1 birim → 3,20 birim
+
+- ✅ 14.12 20:00 Gaziantep FK – Beşiktaş · MS 2 & 2.5 Üst · @1.83 · 1-3
+- ✅ 14.12 22:30 Club Deportivo Eldense – FC Andorra · En çok korner 1 · @1.75 · korner 14-2
 
 ## 13.12 09:02 gönderilen kupon · 2 maç, oran 3,88
 
@@ -29,9 +36,9 @@
 
 ## 10.12 12:52 gönderilen kupon · 2 maç, oran 3,53
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/2 maç tuttu
 
-- ⏳ 11.12 20:00 Çorum FK – Amed Sportif Faaliyetler · En çok korner 2 · @1.97
+- ❌ 11.12 20:00 Çorum FK – Amed Sportif Faaliyetler · En çok korner 2 · @1.97 · korner 7-3
 - ❌ 11.12 23:00 Bolton – Wrexham · En çok korner 1 · @1.79 · korner 2-5
 
 ## 09.12 08:56 gönderilen kupon · 2 maç, oran 4,09

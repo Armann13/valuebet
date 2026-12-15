@@ -2,43 +2,67 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**206/1879 tuttu** (isabet %11, beklenen %11) · -373.96 birim · 83 tahmin sonuç bekliyor
+**207/1897 tuttu** (isabet %11, beklenen %11) · -386.95 birim · 72 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 15.12.2026 Salı
+
+**22:45 · Colchester – Port Vale**
+
+- ⏳ 0-1 · @5.91
+
+**22:45 · Barrow – Forest Green**
+
+- ⏳ 2-1 · @6.53
+
+**22:45 · Barnsley – MK Dons**
+
+- ⏳ 1-2 · @7.23
+
+**22:45 · Doncaster – Oxford**
+
+- ⏳ 1-2 · @6.93
+
+**22:45 · Peterborough – Notts County**
+
+- ⏳ 2-1 · @6.88
 
 ## 14.12.2026 Pazartesi
 
 **20:00 · AE Kifisia FC – Ofi Crete**
 
-- ⏳ 1-1 · @4.62
+- ❌ 1-1 · @4.62 · 2-2
 
 **20:30 · Atalanta – Genoa**
 
-- ⏳ 2-1 · @7.27
+- ❌ 2-1 · @7.27 · 3-0
 
 **22:30 · Club Deportivo Eldense – FC Andorra**
 
-- ⏳ 2-1 · @8.40
+- ❌ 2-1 · @8.40 · 1-2
+- ❌ 1-0 · @7.11 · 1-2
 
 **22:45 · Sochaux – Montpellier**
 
-- ⏳ 0-1 · @6.37
+- ❌ 0-1 · @6.37 · 0-0
 
 **22:45 · Juventus – AC Monza**
 
-- ⏳ 2-1 · @7.18
+- ❌ 2-1 · @7.18 · 1-2
+- ❌ 2-0 · @5.82 · 1-2
 
 **23:00 · Espanyol – Celta Vigo**
 
-- ⏳ 1-1 · @5.01
+- ✅ 1-1 · @5.01 · 1-1
 
 **23:00 · Hull City – Tottenham**
 
-- ⏳ 1-2 · @7.34
+- ❌ 1-2 · @7.34 · 2-0
 
 **23:15 · Benfica – Braga**
 
-- ⏳ 2-1 · @7.14
+- ❌ 2-1 · @7.14 · 3-2
 
 ## 13.12.2026 Pazar
 
@@ -72,7 +96,7 @@
 
 **16:00 · Eibar – S.Gijon**
 
-- ⏳ 1-0 · @6.05
+- ❌ 1-0 · @6.05 · 0-0
 
 **16:00 · Atletico Madrid – Valencia**
 
@@ -121,7 +145,7 @@
 
 **17:00 · Inter – Torino**
 
-- ⏳ 2-1 · @7.85
+- ❌ 2-1 · @7.85 · 3-3
 
 **17:00 · Lincoln City – Norwich City**
 
@@ -165,7 +189,7 @@
 
 **19:15 · Rennes – Monaco**
 
-- ⏳ 1-2 · @9.11
+- ❌ 1-2 · @9.11 · 4-2
 
 **19:30 · Coventry – Aston Villa**
 
@@ -244,7 +268,7 @@
 
 **13:30 · Erzurumspor FK – Kasımpaşa**
 
-- ⏳ 1-0 · @6.91
+- ❌ 1-0 · @6.91 · 0-1
 
 **15:00 · Hertha Berlin – Darmstadt 98**
 
@@ -320,7 +344,7 @@
 
 **17:30 · Köln – Leipzig**
 
-- ⏳ 1-2 · @7.91
+- ❌ 1-2 · @7.91 · 4-1
 
 **17:30 · Stuttgart – Union Berlin**
 
@@ -588,7 +612,7 @@
 
 **23:00 · Las Palmas – Celta Vigo B**
 
-- ⏳ 2-1 · @7.12
+- ❌ 2-1 · @7.12 · 1-1
 
 **23:00 · Real Betis – Santander**
 
@@ -600,13 +624,13 @@
 
 **23:30 · Gil Vicente – Sporting Lizbon**
 
-- ⏳ 1-2 · @7.13
+- ❌ 1-2 · @7.13 · 0-4
 
 ## 11.12.2026 Cuma
 
 **20:00 · Çorum FK – Amed Sportif Faaliyetler**
 
-- ⏳ 1-1 · @5.52
+- ❌ 1-1 · @5.52 · 0-4
 
 **20:30 · Magdeburg – Nürnberg**
 

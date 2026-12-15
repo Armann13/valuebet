@@ -2,15 +2,21 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**24/154 tuttu** (isabet %16, beklenen %16) · -23.51 birim · 5 tahmin sonuç bekliyor
+**24/155 tuttu** (isabet %15, beklenen %16) · -24.51 birim · 5 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 15.12.2026 Salı
+
+**22:45 · Dunfermline – G. Morton**
+
+- ⏳ 2-1 · @6.61
 
 ## 14.12.2026 Pazartesi
 
 **20:00 · Gaziantep FK – Beşiktaş**
 
-- ⏳ 1-2 · @7.18
+- ❌ 1-2 · @7.18 · 1-3
 
 ## 13.12.2026 Pazar
 

@@ -2,32 +2,40 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**73/183 tuttu** (isabet %40, beklenen %39) · +8.60 birim · 6 tahmin sonuç bekliyor
+**73/186 tuttu** (isabet %39, beklenen %39) · +5.60 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
+## 14.12 17:27 gönderilen kupon · 3 maç, oran 21,46
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 15.12 22:45 Dunfermline – G. Morton · MS 1 & KG Var · @2.81
+- ⏳ 15.12 22:45 Cove Rangers – East Kilbri · MS 2 & KG Var · @3.03
+- ⏳ 15.12 22:45 Spartans Edinburgh FC – Dumbarton · MS 1 & KG Var · @2.52
+
 ## 13.12 09:02 gönderilen kupon · 3 maç, oran 16,50
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 1/3 maç tuttu
 
 - ❌ 13.12 15:30 Bochum – Heidenheim · En çok korner 2 · @2.16 · korner 10-6
 - ✅ 13.12 19:15 AS Avellino 1912 – Empoli · En çok korner 2 · @2.68 · korner 4-7
-- ⏳ 14.12 20:00 Gaziantep FK – Beşiktaş · En çok korner 1 · @2.85
+- ❌ 14.12 20:00 Gaziantep FK – Beşiktaş · En çok korner 1 · @2.85 · korner 1-6
 
 ## 12.12 17:58 gönderilen kupon · 3 maç, oran 12,74
 
-sonuç bekleniyor (2 maç tuttu, diğerleri ⏳)
+❌ 2/3 maç tuttu
 
-- ⏳ 12.12 18:00 Peterhead – Hamilton · MS 2 & 2.5 Üst · @2.77
+- ❌ 12.12 18:00 Peterhead – Hamilton · MS 2 & 2.5 Üst · @2.77 · 0-0
 - ✅ 12.12 18:30 POT Iraklis – Aris · MS 2 · @2.17 · 1-2
 - ✅ 12.12 22:45 Brest – Troyes · En çok korner 2 · @2.12 · korner 2-5
 
 ## 11.12 09:02 gönderilen kupon · 3 maç, oran 17,12
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 1/3 maç tuttu
 
 - ✅ 12.12 15:30 Preston – Middlesbrough · MS 2 & KG Var · @2.63 · 1-3
-- ⏳ 12.12 17:30 Köln – Leipzig · En çok korner 1 · @2.30
+- ❌ 12.12 17:30 Köln – Leipzig · En çok korner 1 · @2.30 · korner 4-13
 - ❌ 12.12 18:00 Inverness – Queen's Park · MS 1 & KG Var · @2.83 · 3-0
 
 ## 10.12 12:52 gönderilen kupon · 3 maç, oran 17,46

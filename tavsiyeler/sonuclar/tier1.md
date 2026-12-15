@@ -2,19 +2,31 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1047/1484 tuttu** (isabet %71, beklenen %73) · -187.57 birim · 94 tahmin sonuç bekliyor
+**1057/1498 tuttu** (isabet %71, beklenen %73) · -189.18 birim · 83 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 14.12.2026 Pazartesi
 
+**20:30 · Atalanta – Genoa**
+
+- ✅ Korner 11.5 Alt · @1.21 · korner 5-3
+
 **22:30 · Club Deportivo Eldense – FC Andorra**
 
-- ⏳ ÇŞ 1-2 · @1.21
+- ✅ ÇŞ 1-2 · @1.21 · 1-2
 
 **23:00 · Hull City – Tottenham**
 
-- ⏳ En çok korner 2 · @1.38
+- ✅ En çok korner 2 · @1.38 · korner 5-12
+
+**23:00 · Espanyol – Celta Vigo**
+
+- ❌ Korner 10.5 Alt · @1.20 · korner 11-7
+
+**23:15 · Benfica – Braga**
+
+- ❌ Korner 11.5 Alt · @1.21 · korner 8-4
 
 ## 13.12.2026 Pazar
 
@@ -28,7 +40,7 @@
 
 **16:00 · Eibar – S.Gijon**
 
-- ⏳ Korner 11.5 Alt · @1.21
+- ✅ Korner 11.5 Alt · @1.21 · korner 6-5
 
 **16:30 · Groningen – Feyenoord**
 
@@ -94,7 +106,7 @@
 
 **19:15 · Rennes – Monaco**
 
-- ⏳ Korner 11.5 Alt · @1.22
+- ❌ Korner 11.5 Alt · @1.22 · korner 14-3
 
 **19:15 · AS Avellino 1912 – Empoli**
 
@@ -155,7 +167,7 @@
 
 **13:30 · Erzurumspor FK – Kasımpaşa**
 
-- ⏳ ÇŞ 1-2 · @1.21
+- ✅ ÇŞ 1-2 · @1.21 · 0-1
 
 **15:00 · Hertha Berlin – Darmstadt 98**
 
@@ -196,7 +208,7 @@
 
 **17:30 · Köln – Leipzig**
 
-- ⏳ 2.5 Üst · @1.24
+- ✅ 2.5 Üst · @1.24 · 4-1
 
 **17:30 · B. Dortmund – Augsburg**
 
@@ -204,7 +216,7 @@
 
 **18:00 · Alloa – Ross County**
 
-- ⏳ MS 2 · @1.21
+- ✅ MS 2 · @1.21 · 2-4
 
 **18:00 · Dunfermline – Stenhousemuir**
 
@@ -236,7 +248,7 @@
 
 **18:00 · Spartans Edinburgh FC – Stirling Alb**
 
-- ⏳ 2.5 Üst · @1.26
+- ✅ 2.5 Üst · @1.26 · 4-1
 
 **18:00 · Luton Town – Wigan Athletic**
 
@@ -304,7 +316,7 @@
 
 **20:30 · East Kilbri – East Fife**
 
-- ⏳ MS 1 · @1.22
+- ✅ MS 1 · @1.22 · 3-0
 
 **20:30 · Monchengladbach – Eintracht Frankfurt**
 
@@ -364,7 +376,7 @@
 
 **23:00 · Las Palmas – Celta Vigo B**
 
-- ⏳ En çok korner 1 · @1.35
+- ❌ En çok korner 1 · @1.35 · korner 6-6
 
 **23:00 · Zwolle – Excelsior**
 
@@ -373,7 +385,7 @@
 
 **23:30 · Gil Vicente – Sporting Lizbon**
 
-- ⏳ Korner 10.5 Alt · @1.24
+- ✅ Korner 10.5 Alt · @1.24 · korner 1-6
 
 ## 11.12.2026 Cuma
 
