@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**30/294 tuttu** (isabet %10, beklenen %12) · +228.54 birim · 65 tahmin sonuç bekliyor
+**30/294 tuttu** (isabet %10, beklenen %12) · +228.54 birim · 69 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 16.12 09:02 gönderilen kupon · 4 maç, oran 249.242,16
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 16.12 20:00 Atromitos – AEK Athens · İY/MS 1/2 · @22.45
+- ⏳ 17.12 23:00 Crewe Alexandra – Salford City · İY/MS 1/2 · @23.30
+- ⏳ 17.12 23:00 Inter Club De Escaldes – AGF Aarhus · İY/MS 1/2 · @20.45
+- ⏳ 17.12 23:00 Panathinaikos – Brighton · İY/MS 1/2 · @23.30
 
 ## 15.12 15:07 gönderilen kupon · 4 maç, oran 288.900,96
 

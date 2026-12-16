@@ -2,9 +2,51 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**371/1425 tuttu** (isabet %26, beklenen %27) · -238.80 birim · 57 tahmin sonuç bekliyor
+**371/1425 tuttu** (isabet %26, beklenen %27) · -238.80 birim · 67 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 17.12.2026 Perşembe
+
+**23:00 · Lugano – St. Truidense**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.63
+
+**23:00 · KAA Gent – Brann**
+
+- ⏳ ↳ MS 1 & KG Var · @2.69
+
+**23:00 · Inter Club De Escaldes – AGF Aarhus**
+
+- ⏳ ↳ MS 2 & KG Var · @2.70
+
+**23:00 · CSKA Sofya – Thun**
+
+- ⏳ ↳ MS 1 & KG Var · @2.82
+
+**23:00 · Midtjylland – Hajduk Split**
+
+- ⏳ ↳ MS 1 & KG Var · @2.88
+
+**23:00 · Banja Luka – Riga FC**
+
+- ⏳ ↳ MS 1 & KG Var · @3.27
+
+**23:00 · Panathinaikos – Brighton**
+
+- ⏳ ↳ MS 2 & KG Var · @3.41
+
+**23:00 · Crewe Alexandra – Salford City**
+
+- ⏳ ↳ MS 2 & KG Var · @3.42
+
+**23:00 · Pafos FC – Hearts**
+
+- ⏳ ↳ MS 1 & KG Var · @3.56
+
+**23:00 · Kızıl Yıldız – Trabzonspor**
+
+- ⏳ ↳ MS 1 & KG Var · @3.71
 
 ## 16.12.2026 Çarşamba
 

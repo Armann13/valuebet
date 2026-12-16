@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**52/122 tuttu** (isabet %43, beklenen %52) · -16.93 birim · 2 tahmin sonuç bekliyor
+**52/122 tuttu** (isabet %43, beklenen %52) · -16.93 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 16.12 09:02 gönderilen kupon · 2 maç, oran 3,64
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 17.12 23:00 Ajax – Getafe · MS 1 & 2.5 Üst · @1.80
+- ⏳ 17.12 23:00 KAA Gent – Brann · MS 1 & 2.5 Üst · @2.02
 
 ## 14.12 17:27 gönderilen kupon · 2 maç, oran 3,20
 

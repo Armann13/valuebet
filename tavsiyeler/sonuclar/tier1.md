@@ -2,9 +2,70 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1057/1498 tuttu** (isabet %71, beklenen %73) · -189.18 birim · 83 tahmin sonuç bekliyor
+**1057/1498 tuttu** (isabet %71, beklenen %73) · -189.18 birim · 101 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 17.12.2026 Perşembe
+
+**23:00 · Jablonec – FC Iberia 1999**
+
+- ⏳ MS 1 · @1.26
+- ⏳ Korner 7.5 Üst · @1.25
+
+**23:00 · Atalanta – Mjallby**
+
+- ⏳ MS 1 & 2.5 Üst · @1.35
+- ⏳ Korner 11.5 Alt · @1.21
+
+**23:00 · Twente – K Almaty**
+
+- ⏳ MS 1 & 2.5 Üst · @1.34
+- ⏳ Korner 7.5 Üst · @1.23
+
+**23:00 · Ajax – Getafe**
+
+- ⏳ MS 1 · @1.30
+- ⏳ Korner 7.5 Üst · @1.21
+
+**23:00 · Zalgiris Kaunas – Freiburg**
+
+- ⏳ KG Yok · @1.50
+- ⏳ Korner 10.5 Alt · @1.21
+
+**23:00 · Lugano – St. Truidense**
+
+- ⏳ ÇŞ 1-X · @1.23
+
+**23:00 · KAA Gent – Brann**
+
+- ⏳ Korner 8.5 Üst · @1.21
+
+**23:00 · Banja Luka – Riga FC**
+
+- ⏳ Korner 7.5 Üst · @1.21
+
+**23:00 · Un. Craiova – Kopenhag**
+
+- ⏳ Korner 7.5 Üst · @1.22
+
+**23:00 · Inter Club De Escaldes – AGF Aarhus**
+
+- ⏳ Korner 7.5 Üst · @1.22
+
+**23:00 · Braga – KF Egnatia Rrogozhine**
+
+- ⏳ Korner 7.5 Üst · @1.25
+
+**23:00 · Midtjylland – Hajduk Split**
+
+- ⏳ En çok korner 1 · @1.29
+
+## 16.12.2026 Çarşamba
+
+**20:00 · Atromitos – AEK Athens**
+
+- ⏳ MS 2 · @1.29
 
 ## 14.12.2026 Pazartesi
 
