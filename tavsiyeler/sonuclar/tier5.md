@@ -2,15 +2,21 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**24/155 tuttu** (isabet %15, beklenen %16) · -24.51 birim · 5 tahmin sonuç bekliyor
+**24/156 tuttu** (isabet %15, beklenen %16) · -25.51 birim · 5 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 16.12.2026 Çarşamba
+
+**20:00 · Atromitos – AEK Athens**
+
+- ⏳ 1-2 · @6.24
 
 ## 15.12.2026 Salı
 
 **22:45 · Dunfermline – G. Morton**
 
-- ⏳ 2-1 · @6.61
+- ❌ 2-1 · @6.61 · 1-0
 
 ## 14.12.2026 Pazartesi
 

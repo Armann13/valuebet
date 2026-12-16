@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**207/1897 tuttu** (isabet %11, beklenen %11) · -386.95 birim · 72 tahmin sonuç bekliyor
+**207/1902 tuttu** (isabet %11, beklenen %11) · -391.95 birim · 68 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,7 +10,7 @@
 
 **22:45 · Colchester – Port Vale**
 
-- ⏳ 0-1 · @5.91
+- ❌ 0-1 · @5.91 · 2-1
 
 **22:45 · Barrow – Forest Green**
 
@@ -18,15 +18,16 @@
 
 **22:45 · Barnsley – MK Dons**
 
-- ⏳ 1-2 · @7.23
+- ❌ 1-2 · @7.23 · 1-1
+- ❌ 2-1 · @8.84 · 1-1
 
 **22:45 · Doncaster – Oxford**
 
-- ⏳ 1-2 · @6.93
+- ❌ 1-2 · @6.93 · 1-0
 
 **22:45 · Peterborough – Notts County**
 
-- ⏳ 2-1 · @6.88
+- ❌ 2-1 · @6.88 · 1-4
 
 ## 14.12.2026 Pazartesi
 

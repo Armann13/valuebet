@@ -2,15 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**73/186 tuttu** (isabet %39, beklenen %39) · +5.60 birim · 6 tahmin sonuç bekliyor
+**73/189 tuttu** (isabet %39, beklenen %39) · +2.60 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 15.12 15:07 gönderilen kupon · 3 maç, oran 23,63
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ❌ 15.12 22:45 Dunfermline – G. Morton · MS 1 & KG Var · @2.68 · 1-0
+- ⏳ 15.12 22:45 Cove Rangers – East Kilbri · MS 2 & KG Var · @3.04
+- ❌ 15.12 22:45 Barnsley – MK Dons · MS 2 & KG Var · @2.90 · 1-1
 
 ## 14.12 17:27 gönderilen kupon · 3 maç, oran 21,46
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 15.12 22:45 Dunfermline – G. Morton · MS 1 & KG Var · @2.81
+- ❌ 15.12 22:45 Dunfermline – G. Morton · MS 1 & KG Var · @2.81 · 1-0
 - ⏳ 15.12 22:45 Cove Rangers – East Kilbri · MS 2 & KG Var · @3.03
 - ⏳ 15.12 22:45 Spartans Edinburgh FC – Dumbarton · MS 1 & KG Var · @2.52
 

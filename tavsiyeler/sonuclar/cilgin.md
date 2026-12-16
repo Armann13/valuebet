@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**30/291 tuttu** (isabet %10, beklenen %12) · +231.54 birim · 64 tahmin sonuç bekliyor
+**30/294 tuttu** (isabet %10, beklenen %12) · +228.54 birim · 65 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 15.12 15:07 gönderilen kupon · 4 maç, oran 288.900,96
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 15.12 22:45 Dunfermline – G. Morton · İY/MS 2/1 · @22.90
+- ❌ 15.12 22:45 Barnsley – MK Dons · İY/MS 1/2 · @20.90
+- ❌ 15.12 22:45 Colchester – Port Vale · İY/MS 1/2 · @27.50
+- ⏳ 16.12 20:00 Atromitos – AEK Athens · İY/MS 1/2 · @21.95
 
 ## 14.12 17:27 gönderilen kupon · 5 maç, oran 630.317,43
 
@@ -14,7 +23,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 - ❌ 14.12 23:00 Hull City – Tottenham · İY/MS 1/2 · @25.00 · İY 2-0, MS 2-0
 - ❌ 14.12 23:15 Benfica – Braga · 2.5 Alt · @2.41 · 3-2
 - ⏳ 15.12 22:45 Dunfermline – G. Morton · İY/MS 2/1 · @23.30
-- ⏳ 15.12 22:45 Barnsley – MK Dons · İY/MS 1/2 · @22.45
+- ❌ 15.12 22:45 Barnsley – MK Dons · İY/MS 1/2 · @22.45
 
 ## 13.12 09:02 gönderilen kupon · 4 maç, oran 247.582,69
 

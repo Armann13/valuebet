@@ -2,9 +2,15 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1527/2817 tuttu** (isabet %54, beklenen %58) · -429.83 birim · 94 tahmin sonuç bekliyor
+**1529/2823 tuttu** (isabet %54, beklenen %58) · -432.73 birim · 91 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 16.12.2026 Çarşamba
+
+**20:00 · Atromitos – AEK Athens**
+
+- ⏳ 2.5 Üst · @1.49
 
 ## 15.12.2026 Salı
 
@@ -14,7 +20,7 @@
 
 **22:45 · Doncaster – Oxford**
 
-- ⏳ 2.5 Üst · @1.43
+- ❌ 2.5 Üst · @1.43 · 1-0
 
 **22:45 · Cove Rangers – East Kilbri**
 
@@ -22,11 +28,12 @@
 
 **22:45 · Dunfermline – G. Morton**
 
-- ⏳ MS 1 & 2.5 Üst · @1.68
+- ❌ MS 1 & 2.5 Üst · @1.68 · 1-0
+- ❌ KG Var · @1.83 · 1-0
 
 **22:45 · Peterborough – Notts County**
 
-- ⏳ 2.5 Üst · @1.60
+- ✅ 2.5 Üst · @1.60 · 1-4
 
 **22:45 · Barrow – Forest Green**
 
@@ -34,7 +41,11 @@
 
 **22:45 · Colchester – Port Vale**
 
-- ⏳ KG Yok · @1.72
+- ❌ KG Yok · @1.72 · 2-1
+
+**22:45 · Barnsley – MK Dons**
+
+- ✅ ÇŞ 1-X · @1.50 · 1-1
 
 ## 14.12.2026 Pazartesi
 
