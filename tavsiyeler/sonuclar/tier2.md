@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1529/2823 tuttu** (isabet %54, beklenen %58) · -432.73 birim · 119 tahmin sonuç bekliyor
+**1529/2823 tuttu** (isabet %54, beklenen %58) · -432.73 birim · 122 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -17,6 +17,7 @@
 
 - ⏳ MS 2 · @1.41
 - ⏳ ↳ Korner 8.5 Üst · @1.46
+- ⏳ 2.5 Üst · @1.41
 
 **23:00 · Midtjylland – Hajduk Split**
 
@@ -41,6 +42,7 @@
 
 - ⏳ 2.5 Üst · @1.46
 - ⏳ ↳ Korner 8.5 Üst · @1.45
+- ⏳ MS 1 · @1.73
 
 **23:00 · CSKA Sofya – Thun**
 
@@ -74,6 +76,7 @@
 **23:00 · Atalanta – Mjallby**
 
 - ⏳ ↳ Korner 10.5 Alt · @1.40
+- ⏳ Korner 9.5 Alt · @1.65
 
 **23:00 · Zalgiris Kaunas – Freiburg**
 

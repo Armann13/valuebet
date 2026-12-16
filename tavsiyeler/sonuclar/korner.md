@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1439/2741 tuttu** (isabet %52, beklenen %58) · -449.60 birim · 125 tahmin sonuç bekliyor
+**1439/2741 tuttu** (isabet %52, beklenen %58) · -449.60 birim · 131 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -12,6 +12,8 @@
 
 - ⏳ 🟢 Korner 11.5 Alt · @1.21
 - ⏳ 🟡 ↳ Korner 10.5 Alt · @1.40
+- ⏳ 🟡 Korner 9.5 Alt · @1.65
+- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.10
 
 **23:00 · KAA Gent – Brann**
 
@@ -22,6 +24,7 @@
 
 - ⏳ 🟢 Korner 7.5 Üst · @1.21
 - ⏳ 🟡 ↳ Korner 8.5 Üst · @1.43
+- ⏳ 🟢 En çok korner 1 · @1.28
 
 **23:00 · Zalgiris Kaunas – Freiburg**
 
@@ -52,11 +55,13 @@
 
 - ⏳ 🟢 Korner 7.5 Üst · @1.25
 - ⏳ 🟡 ↳ Korner 8.5 Üst · @1.50
+- ⏳ 🟢 En çok korner 1 · @1.29
 
 **23:00 · Jablonec – FC Iberia 1999**
 
 - ⏳ 🟢 Korner 7.5 Üst · @1.25
 - ⏳ 🟡 ↳ Korner 8.5 Üst · @1.50
+- ⏳ 🟢 En çok korner 1 · @1.20
 
 **23:00 · Midtjylland – Hajduk Split**
 
@@ -84,6 +89,7 @@
 
 - ⏳ 🟡 Korner 9.5 Alt · @1.65
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @2.10
+- ⏳ 🟢 Korner 11.5 Alt · @1.20
 
 ## 14.12.2026 Pazartesi
 

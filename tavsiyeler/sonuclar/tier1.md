@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1057/1498 tuttu** (isabet %71, beklenen %73) · -189.18 birim · 101 tahmin sonuç bekliyor
+**1057/1498 tuttu** (isabet %71, beklenen %73) · -189.18 birim · 105 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -12,6 +12,7 @@
 
 - ⏳ MS 1 · @1.26
 - ⏳ Korner 7.5 Üst · @1.25
+- ⏳ En çok korner 1 · @1.20
 
 **23:00 · Atalanta – Mjallby**
 
@@ -27,6 +28,7 @@
 
 - ⏳ MS 1 · @1.30
 - ⏳ Korner 7.5 Üst · @1.21
+- ⏳ En çok korner 1 · @1.28
 
 **23:00 · Zalgiris Kaunas – Freiburg**
 
@@ -36,6 +38,7 @@
 **23:00 · Lugano – St. Truidense**
 
 - ⏳ ÇŞ 1-X · @1.23
+- ⏳ Korner 11.5 Alt · @1.20
 
 **23:00 · KAA Gent – Brann**
 
@@ -56,6 +59,7 @@
 **23:00 · Braga – KF Egnatia Rrogozhine**
 
 - ⏳ Korner 7.5 Üst · @1.25
+- ⏳ En çok korner 1 · @1.29
 
 **23:00 · Midtjylland – Hajduk Split**
 

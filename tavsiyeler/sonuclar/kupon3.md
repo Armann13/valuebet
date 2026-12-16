@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**73/189 tuttu** (isabet %39, beklenen %39) · +2.60 birim · 9 tahmin sonuç bekliyor
+**73/189 tuttu** (isabet %39, beklenen %39) · +2.60 birim · 12 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 16.12 20:24 gönderilen kupon · 3 maç, oran 10,70
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 17.12 23:00 Midtjylland – Hajduk Split · MS 1 & 2.5 Üst · @2.08
+- ⏳ 17.12 23:00 CSKA Sofya – Thun · MS 1 & 2.5 Üst · @2.10
+- ⏳ 17.12 23:00 Banja Luka – Riga FC · MS 1 & 2.5 Üst · @2.45
 
 ## 16.12 09:02 gönderilen kupon · 3 maç, oran 12,08
 

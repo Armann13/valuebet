@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**844/2210 tuttu** (isabet %38, beklenen %40) · -319.36 birim · 98 tahmin sonuç bekliyor
+**844/2210 tuttu** (isabet %38, beklenen %40) · -319.36 birim · 99 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -45,6 +45,7 @@
 **23:00 · Atalanta – Mjallby**
 
 - ⏳ ↳ MS 1 & KG Var · @2.19
+- ⏳ ↳ Korner 8.5 Alt · @2.10
 
 **23:00 · Crewe Alexandra – Salford City**
 
