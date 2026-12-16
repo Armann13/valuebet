@@ -46,7 +46,7 @@ Pafos FC – Hearts,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,
 CSKA Sofya – Thun,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,CSKA Sofya,Thun,Korner 9.5 Alt,0.5143027052103686,1.63,-0.16168659050709921,False,0.0,False,🟡 Tier 2 — Orta risk
 Lugano – St. Truidense,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Lugano,St. Truidense,Korner 9.5 Alt,0.5041197221812719,1.65,-0.16820245840090142,False,0.0,False,🟡 Tier 2 — Orta risk
 Inter Club De Escaldes – AGF Aarhus,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Inter Club De Escaldes,AGF Aarhus,MS 2 & 2.5 Üst,0.4776173609518673,1.95,-0.06864614614385878,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Atromitos – AEK Athens,G1,16.12,20:00,2026-12-16 20:00,2026-12-16,3,oran,,,G1,Atromitos,AEK,MS 2 & 2.5 Üst,0.47201403305721634,1.89,-0.10789347752186118,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Atromitos – AEK Athens,G1,16.12,20:00,2026-12-16 20:00,2026-12-16,3,oran,,,G1,Atromitos,AEK,MS 2 & 2.5 Üst,0.4654974190552664,1.9,-0.11555490379499378,False,0.0,True,🔴 Tier 3 — Yüksek risk
 KAA Gent – Brann,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,KAA Gent,Brann,MS 1 & 2.5 Üst,0.46109513591128043,2.02,-0.06858782545921349,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Lugano – St. Truidense,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Lugano,St. Truidense,MS 1,0.45997119287200466,1.94,-0.10765588582831098,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Midtjylland – Hajduk Split,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Midtjylland,Hajduk Split,MS 1 & 2.5 Üst,0.4484906263280586,2.04,-0.08507912229076042,False,0.0,True,🔴 Tier 3 — Yüksek risk
@@ -76,8 +76,8 @@ Lugano – St. Truidense,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-1
 Lugano – St. Truidense,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Lugano,St. Truidense,MS 1 & 2.5 Üst,0.33881805636073153,2.63,-0.10890851177127614,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 KAA Gent – Brann,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,KAA Gent,Brann,MS 1 & KG Var,0.3376788710070647,2.69,-0.0916438369909961,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Inter Club De Escaldes – AGF Aarhus,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Inter Club De Escaldes,AGF Aarhus,MS 2 & KG Var,0.33059372490841527,2.7,-0.10739694274727873,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Atromitos – AEK Athens,G1,16.12,20:00,2026-12-16 20:00,2026-12-16,3,oran,,,G1,Atromitos,AEK,MS 2 & KG Var,0.3254682710485534,2.8,-0.0886888410640505,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 CSKA Sofya – Thun,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,CSKA Sofya,Thun,MS 1 & KG Var,0.3215673921627628,2.82,-0.09317995410100888,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Atromitos – AEK Athens,G1,16.12,20:00,2026-12-16 20:00,2026-12-16,3,oran,,,G1,Atromitos,AEK,MS 2 & KG Var,0.32097486419247295,2.82,-0.09485088297722633,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Midtjylland – Hajduk Split,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Midtjylland,Hajduk Split,MS 1 & KG Var,0.3073678662073981,2.88,-0.11478054532269355,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Banja Luka – Riga FC,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Banja Luka,Riga FC,MS 1 & KG Var,0.2716009746101334,3.27,-0.11186481302486384,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Panathinaikos – Brighton,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Panathinaikos,Brighton,MS 2 & KG Var,0.253872655154873,3.41,-0.134294245921883,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
@@ -99,13 +99,13 @@ Atalanta – Mjallby,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17
 Ajax – Getafe,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Ajax,Getafe,Korner 11.5 Üst,0.18193982898103075,3.04,-0.4469029198976665,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Zalgiris Kaunas – Freiburg,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Zalgiris Kaunas,Freiburg,0-2,0.1611771286112911,5.11,-0.17638487279630244,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
 Braga – KF Egnatia Rrogozhine,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Braga,KF Egnatia Rrogozhine,3-0,0.1490718246685556,6.22,-0.07277325056158424,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Atromitos – AEK Athens,G1,16.12,20:00,2026-12-16 20:00,2026-12-16,3,oran,,,G1,Atromitos,AEK,1-2,0.13804562135271006,6.28,-0.1330734979049808,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Atromitos – AEK Athens,G1,16.12,20:00,2026-12-16 20:00,2026-12-16,3,oran,,,G1,Atromitos,AEK,1-2,0.13613976693734797,6.28,-0.14504226363345474,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
 Un. Craiova – Kopenhag,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Un. Craiova,Kopenhag,1-1,0.12849987988111364,5.32,-0.3163806390324754,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
 Crewe Alexandra – Salford City,E3,17.12,23:00,2026-12-17 23:00,2026-12-17,2,oran,,,E3,Crewe,Salford,1-2,0.12480733729011428,6.73,-0.16004662003753078,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
 Midtjylland – Hajduk Split,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Midtjylland,Hajduk Split,2-1,0.09920423193416632,7.06,-0.2996181225447858,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
 Zalgiris Kaunas – Freiburg,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Zalgiris Kaunas,Freiburg,0-2,0.1611771286112911,5.11,-0.17638487279630244,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Braga – KF Egnatia Rrogozhine,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Braga,KF Egnatia Rrogozhine,3-0,0.1490718246685556,6.22,-0.07277325056158424,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Atromitos – AEK Athens,G1,16.12,20:00,2026-12-16 20:00,2026-12-16,3,oran,,,G1,Atromitos,AEK,1-2,0.13804562135271006,6.28,-0.1330734979049808,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Atromitos – AEK Athens,G1,16.12,20:00,2026-12-16 20:00,2026-12-16,3,oran,,,G1,Atromitos,AEK,1-2,0.13613976693734797,6.28,-0.14504226363345474,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Un. Craiova – Kopenhag,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Un. Craiova,Kopenhag,1-1,0.12849987988111364,5.32,-0.3163806390324754,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Crewe Alexandra – Salford City,E3,17.12,23:00,2026-12-17 23:00,2026-12-17,2,oran,,,E3,Crewe,Salford,1-2,0.12480733729011428,6.73,-0.16004662003753078,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Midtjylland – Hajduk Split,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Midtjylland,Hajduk Split,2-1,0.09920423193416632,7.06,-0.2996181225447858,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
@@ -125,20 +125,20 @@ Ajax – Getafe,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,or
 KAA Gent – Brann,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,KAA Gent,Brann,MS 1 & 2.5 Üst,0.46109513591128043,2.02,-0.06858782545921349,False,,,2️⃣ 2'li kupon
 CSKA Sofya – Thun,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,CSKA Sofya,Thun,MS 1 & 2.5 Üst,0.4365844947774508,2.1,-0.08317256096735326,False,,,3️⃣ 3'lü kupon
 Midtjylland – Hajduk Split,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Midtjylland,Hajduk Split,MS 1 & 2.5 Üst,0.4484906263280586,2.04,-0.08507912229076042,False,,,3️⃣ 3'lü kupon
-Atromitos – AEK Athens,G1,16.12,20:00,2026-12-16 20:00,2026-12-16,3,oran,,,G1,Atromitos,AEK,MS 2 & KG Var,0.3254682710485534,2.8,-0.0886888410640505,False,,,3️⃣ 3'lü kupon
+Atromitos – AEK Athens,G1,16.12,20:00,2026-12-16 20:00,2026-12-16,3,oran,,,G1,Atromitos,AEK,MS 2 & KG Var,0.32097486419247295,2.82,-0.09485088297722633,False,,,3️⃣ 3'lü kupon
 Ajax – Getafe,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Ajax,Getafe,MS 1 & 2.5 Üst,0.5196936269488246,1.8,-0.06455147149211571,False,,,📌 Kupon adayları
 KAA Gent – Brann,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,KAA Gent,Brann,MS 1 & 2.5 Üst,0.46109513591128043,2.02,-0.06858782545921349,False,,,📌 Kupon adayları
 Inter Club De Escaldes – AGF Aarhus,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Inter Club De Escaldes,AGF Aarhus,MS 2 & 2.5 Üst,0.4776173609518673,1.95,-0.06864614614385878,False,,,📌 Kupon adayları
 Jablonec – FC Iberia 1999,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Jablonec,FC Iberia 1999,MS 1 & 2.5 Üst,0.50919716147356,1.82,-0.07326116611812084,False,,,📌 Kupon adayları
 CSKA Sofya – Thun,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,CSKA Sofya,Thun,MS 1 & 2.5 Üst,0.4365844947774508,2.1,-0.08317256096735326,False,,,📌 Kupon adayları
 Midtjylland – Hajduk Split,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Midtjylland,Hajduk Split,MS 1 & 2.5 Üst,0.4484906263280586,2.04,-0.08507912229076042,False,,,📌 Kupon adayları
-Atromitos – AEK Athens,G1,16.12,20:00,2026-12-16 20:00,2026-12-16,3,oran,,,G1,Atromitos,AEK,MS 2 & KG Var,0.3254682710485534,2.8,-0.0886888410640505,False,,,📌 Kupon adayları
 Panathinaikos – Brighton,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Panathinaikos,Brighton,MS 2,0.5413678592674669,1.68,-0.0905019964306557,False,,,📌 Kupon adayları
 KAA Gent – Brann,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,KAA Gent,Brann,MS 1 & KG Var,0.3376788710070647,2.69,-0.0916438369909961,False,,,📌 Kupon adayları
 CSKA Sofya – Thun,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,CSKA Sofya,Thun,MS 1 & KG Var,0.3215673921627628,2.82,-0.09317995410100888,False,,,📌 Kupon adayları
+Atromitos – AEK Athens,G1,16.12,20:00,2026-12-16 20:00,2026-12-16,3,oran,,,G1,Atromitos,AEK,MS 2 & KG Var,0.32097486419247295,2.82,-0.09485088297722633,False,,,📌 Kupon adayları
 Banja Luka – Riga FC,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Banja Luka,Riga FC,MS 1 & 2.5 Üst,0.34807660706676713,2.59,-0.09848158769707316,False,,,📌 Kupon adayları
 Banja Luka – Riga FC,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Banja Luka,Riga FC,MS 1,0.4973703033223259,1.81,-0.09975975098659007,False,,,📌 Kupon adayları
-Atromitos – AEK Athens,G1,16.12,20:00,2026-12-16 20:00,2026-12-16,3,oran,,,G1,Atromitos,AEK,İY/MS 1/2,0.05053811263337458,22.0,0.11183847793424073,False,,,🎲 Çılgın kupon
+Atromitos – AEK Athens,G1,16.12,20:00,2026-12-16 20:00,2026-12-16,3,oran,,,G1,Atromitos,AEK,İY/MS 1/2,0.04985396986975524,22.45,0.11922162357600508,False,,,🎲 Çılgın kupon
 Crewe Alexandra – Salford City,E3,17.12,23:00,2026-12-17 23:00,2026-12-17,2,oran,,,E3,Crewe,Salford,İY/MS 1/2,0.04309715636513257,23.3,0.004163743307588952,False,,,🎲 Çılgın kupon
 Inter Club De Escaldes – AGF Aarhus,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Inter Club De Escaldes,AGF Aarhus,İY/MS 1/2,0.0479048520864579,20.45,-0.020345774831936003,False,,,🎲 Çılgın kupon
 Panathinaikos – Brighton,UEFA Konferans Ligi,17.12,23:00,2026-12-17 23:00,2026-12-17,1,oran,,,AVRUPA,Panathinaikos,Brighton,İY/MS 1/2,0.03978625723019106,23.3,-0.07298020653654824,False,,,🎲 Çılgın kupon

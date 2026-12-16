@@ -1,6 +1,6 @@
 # Tavsiyeler — 16.12.2026
 
-İddaa oranlarının son kaydı: 16.12 05:40 (TR saati)
+İddaa oranlarının son kaydı: 16.12 08:59 (TR saati)
 
 Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değer** (İddaa oranı adil oranın üstündeyse +). Risk seviyesi tahminin tutma olasılığına göredir; **değer ayrı bir şeydir**: düşük riskli bir tahmin değeri negatifse uzun vadede kaybettirir. Olasılıklar: keskin piyasa (Pinnacle / Betfair) varsa ona ayarlanmış model; yoksa İddaa oranının marjı arındırılmış haline ayarlı _(İddaa oranına ayarlı)_ — bu durumda değer ölçülemez, fiyat kendisiyle kıyaslanır; oran da yoksa _sadece model_ (en az isabetli). Kombinasyon ve kesin skor olasılıkları modelin skor tablosundan gelir. İddaa'da listelenen maçlarda oranı olmayan (kapalı) bahisler listelenmez.
 
@@ -63,7 +63,7 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 ## 🔴 Tier 3 — Yüksek risk
 
 • ↳ Inter Club De Escaldes – AGF Aarhus (UEFA Konferans Ligi, 17.12 23:00): **MS 2 & 2.5 Üst** — olasılık %48, adil oran 2.09, İddaa 1.95 (değer -7%) _(İddaa oranına ayarlı)_
-• ↳ Atromitos – AEK Athens (G1, 16.12 20:00): **MS 2 & 2.5 Üst** — olasılık %47, adil oran 2.12, İddaa 1.89 (değer -11%), MBS 3 _(İddaa oranına ayarlı)_
+• ↳ Atromitos – AEK Athens (G1, 16.12 20:00): **MS 2 & 2.5 Üst** — olasılık %47, adil oran 2.15, İddaa 1.90 (değer -12%), MBS 3 _(İddaa oranına ayarlı)_
 • ↳ KAA Gent – Brann (UEFA Konferans Ligi, 17.12 23:00): **MS 1 & 2.5 Üst** — olasılık %46, adil oran 2.17, İddaa 2.02 (değer -7%) _(İddaa oranına ayarlı)_
 • ↳ Lugano – St. Truidense (UEFA Konferans Ligi, 17.12 23:00): **MS 1** — olasılık %46, adil oran 2.17, İddaa 1.94 (değer -11%) _(İddaa oranına ayarlı)_
 • ↳ Midtjylland – Hajduk Split (UEFA Konferans Ligi, 17.12 23:00): **MS 1 & 2.5 Üst** — olasılık %45, adil oran 2.23, İddaa 2.04 (değer -9%) _(İddaa oranına ayarlı)_
@@ -96,8 +96,8 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 • ↳ Lugano – St. Truidense (UEFA Konferans Ligi, 17.12 23:00): **MS 1 & 2.5 Üst** — olasılık %34, adil oran 2.95, İddaa 2.63 (değer -11%) _(İddaa oranına ayarlı)_
 • ↳ KAA Gent – Brann (UEFA Konferans Ligi, 17.12 23:00): **MS 1 & KG Var** — olasılık %34, adil oran 2.96, İddaa 2.69 (değer -9%) _(İddaa oranına ayarlı)_
 • ↳ Inter Club De Escaldes – AGF Aarhus (UEFA Konferans Ligi, 17.12 23:00): **MS 2 & KG Var** — olasılık %33, adil oran 3.02, İddaa 2.70 (değer -11%) _(İddaa oranına ayarlı)_
-• ↳ Atromitos – AEK Athens (G1, 16.12 20:00): **MS 2 & KG Var** — olasılık %33, adil oran 3.07, İddaa 2.80 (değer -9%), MBS 3 _(İddaa oranına ayarlı)_
 • ↳ CSKA Sofya – Thun (UEFA Konferans Ligi, 17.12 23:00): **MS 1 & KG Var** — olasılık %32, adil oran 3.11, İddaa 2.82 (değer -9%) _(İddaa oranına ayarlı)_
+• ↳ Atromitos – AEK Athens (G1, 16.12 20:00): **MS 2 & KG Var** — olasılık %32, adil oran 3.12, İddaa 2.82 (değer -9%), MBS 3 _(İddaa oranına ayarlı)_
 • ↳ Midtjylland – Hajduk Split (UEFA Konferans Ligi, 17.12 23:00): **MS 1 & KG Var** — olasılık %31, adil oran 3.25, İddaa 2.88 (değer -11%) _(İddaa oranına ayarlı)_
 • ↳ Banja Luka – Riga FC (UEFA Konferans Ligi, 17.12 23:00): **MS 1 & KG Var** — olasılık %27, adil oran 3.68, İddaa 3.27 (değer -11%) _(İddaa oranına ayarlı)_
 • ↳ Panathinaikos – Brighton (UEFA Konferans Ligi, 17.12 23:00): **MS 2 & KG Var** — olasılık %25, adil oran 3.94, İddaa 3.41 (değer -13%) _(İddaa oranına ayarlı)_
@@ -122,7 +122,7 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 
 • Zalgiris Kaunas – Freiburg (UEFA Konferans Ligi, 17.12 23:00): **0-2** — olasılık %16, adil oran 6.20, İddaa 5.11 (değer -18%) _(İddaa oranına ayarlı)_
 • Braga – KF Egnatia Rrogozhine (UEFA Konferans Ligi, 17.12 23:00): **3-0** — olasılık %15, adil oran 6.71, İddaa 6.22 (değer -7%) _(İddaa oranına ayarlı)_
-• Atromitos – AEK Athens (G1, 16.12 20:00): **1-2** — olasılık %14, adil oran 7.24, İddaa 6.28 (değer -13%), MBS 3 _(İddaa oranına ayarlı)_
+• Atromitos – AEK Athens (G1, 16.12 20:00): **1-2** — olasılık %14, adil oran 7.35, İddaa 6.28 (değer -15%), MBS 3 _(İddaa oranına ayarlı)_
 • Un. Craiova – Kopenhag (UEFA Konferans Ligi, 17.12 23:00): **1-1** — olasılık %13, adil oran 7.78, İddaa 5.32 (değer -32%) _(İddaa oranına ayarlı)_
 • Crewe Alexandra – Salford City (E3, 17.12 23:00): **1-2** — olasılık %12, adil oran 8.01, İddaa 6.73 (değer -16%), MBS 2 _(İddaa oranına ayarlı)_
 • Midtjylland – Hajduk Split (UEFA Konferans Ligi, 17.12 23:00): **2-1** — olasılık %10, adil oran 10.08, İddaa 7.06 (değer -30%) _(İddaa oranına ayarlı)_
@@ -131,7 +131,7 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 
 • Zalgiris Kaunas – Freiburg (UEFA Konferans Ligi, 17.12 23:00): **0-2** — olasılık %16, adil oran 6.20, İddaa 5.11 (değer -18%) _(İddaa oranına ayarlı)_
 • Braga – KF Egnatia Rrogozhine (UEFA Konferans Ligi, 17.12 23:00): **3-0** — olasılık %15, adil oran 6.71, İddaa 6.22 (değer -7%) _(İddaa oranına ayarlı)_
-• Atromitos – AEK Athens (G1, 16.12 20:00): **1-2** — olasılık %14, adil oran 7.24, İddaa 6.28 (değer -13%), MBS 3 _(İddaa oranına ayarlı)_
+• Atromitos – AEK Athens (G1, 16.12 20:00): **1-2** — olasılık %14, adil oran 7.35, İddaa 6.28 (değer -15%), MBS 3 _(İddaa oranına ayarlı)_
 • Un. Craiova – Kopenhag (UEFA Konferans Ligi, 17.12 23:00): **1-1** — olasılık %13, adil oran 7.78, İddaa 5.32 (değer -32%) _(İddaa oranına ayarlı)_
 • Crewe Alexandra – Salford City (E3, 17.12 23:00): **1-2** — olasılık %12, adil oran 8.01, İddaa 6.73 (değer -16%), MBS 2 _(İddaa oranına ayarlı)_
 • Midtjylland – Hajduk Split (UEFA Konferans Ligi, 17.12 23:00): **2-1** — olasılık %10, adil oran 10.08, İddaa 7.06 (değer -30%) _(İddaa oranına ayarlı)_
@@ -159,9 +159,9 @@ Ayak oranı 1.70-2.50, hepsi farklı maçlar; toplam oran **3,64**, tutma olası
 
 • CSKA Sofya – Thun (UEFA Konferans Ligi, 17.12 23:00): **MS 1 & 2.5 Üst** — olasılık %44, adil oran 2.29, İddaa 2.10 (değer -8%) _(İddaa oranına ayarlı)_
 • Midtjylland – Hajduk Split (UEFA Konferans Ligi, 17.12 23:00): **MS 1 & 2.5 Üst** — olasılık %45, adil oran 2.23, İddaa 2.04 (değer -9%) _(İddaa oranına ayarlı)_
-• Atromitos – AEK Athens (G1, 16.12 20:00): **MS 2 & KG Var** — olasılık %33, adil oran 3.07, İddaa 2.80 (değer -9%), MBS 3 _(İddaa oranına ayarlı)_
+• Atromitos – AEK Athens (G1, 16.12 20:00): **MS 2 & KG Var** — olasılık %32, adil oran 3.12, İddaa 2.82 (değer -9%), MBS 3 _(İddaa oranına ayarlı)_
 
-Ayak oranı 2.00-3.20, hepsi farklı maçlar; toplam oran **12,00**, tutma olasılığı yaklaşık 1/16.
+Ayak oranı 2.00-3.20, hepsi farklı maçlar; toplam oran **12,08**, tutma olasılığı yaklaşık 1/16.
 
 ## 4️⃣ 4'lü kupon
 
@@ -177,10 +177,10 @@ Kuponlara girebilecek tüm ayaklar (oran 1.60+; MS, MS & 2.5 Üst, MS & KG Var, 
 • Jablonec – FC Iberia 1999 (UEFA Konferans Ligi, 17.12 23:00): **MS 1 & 2.5 Üst** — olasılık %51, adil oran 1.96, İddaa 1.82 (değer -7%) _(İddaa oranına ayarlı)_
 • CSKA Sofya – Thun (UEFA Konferans Ligi, 17.12 23:00): **MS 1 & 2.5 Üst** — olasılık %44, adil oran 2.29, İddaa 2.10 (değer -8%) _(İddaa oranına ayarlı)_
 • Midtjylland – Hajduk Split (UEFA Konferans Ligi, 17.12 23:00): **MS 1 & 2.5 Üst** — olasılık %45, adil oran 2.23, İddaa 2.04 (değer -9%) _(İddaa oranına ayarlı)_
-• Atromitos – AEK Athens (G1, 16.12 20:00): **MS 2 & KG Var** — olasılık %33, adil oran 3.07, İddaa 2.80 (değer -9%), MBS 3 _(İddaa oranına ayarlı)_
 • Panathinaikos – Brighton (UEFA Konferans Ligi, 17.12 23:00): **MS 2** — olasılık %54, adil oran 1.85, İddaa 1.68 (değer -9%) _(İddaa oranına ayarlı)_
 • KAA Gent – Brann (UEFA Konferans Ligi, 17.12 23:00): **MS 1 & KG Var** — olasılık %34, adil oran 2.96, İddaa 2.69 (değer -9%) _(İddaa oranına ayarlı)_
 • CSKA Sofya – Thun (UEFA Konferans Ligi, 17.12 23:00): **MS 1 & KG Var** — olasılık %32, adil oran 3.11, İddaa 2.82 (değer -9%) _(İddaa oranına ayarlı)_
+• Atromitos – AEK Athens (G1, 16.12 20:00): **MS 2 & KG Var** — olasılık %32, adil oran 3.12, İddaa 2.82 (değer -9%), MBS 3 _(İddaa oranına ayarlı)_
 • Banja Luka – Riga FC (UEFA Konferans Ligi, 17.12 23:00): **MS 1 & 2.5 Üst** — olasılık %35, adil oran 2.87, İddaa 2.59 (değer -10%) _(İddaa oranına ayarlı)_
 • Banja Luka – Riga FC (UEFA Konferans Ligi, 17.12 23:00): **MS 1** — olasılık %50, adil oran 2.01, İddaa 1.81 (değer -10%) _(İddaa oranına ayarlı)_
 
@@ -192,9 +192,9 @@ Uzun vadede kâr beklentisi olan tek grup bu: oran, keskin piyasanın (Pinnacle 
 
 ## 🎲 Çılgın kupon
 
-• Atromitos – AEK Athens (G1, 16.12 20:00): **İY/MS 1/2** — olasılık %5, adil oran 19.79, İddaa 22.00 (değer +11%), MBS 3 _(İddaa oranına ayarlı)_
+• Atromitos – AEK Athens (G1, 16.12 20:00): **İY/MS 1/2** — olasılık %5, adil oran 20.06, İddaa 22.45 (değer +12%), MBS 3 _(İddaa oranına ayarlı)_
 • Crewe Alexandra – Salford City (E3, 17.12 23:00): **İY/MS 1/2** — olasılık %4, adil oran 23.20, İddaa 23.30 (değer +0%), MBS 2 _(İddaa oranına ayarlı)_
 • Inter Club De Escaldes – AGF Aarhus (UEFA Konferans Ligi, 17.12 23:00): **İY/MS 1/2** — olasılık %5, adil oran 20.87, İddaa 20.45 (değer -2%) _(İddaa oranına ayarlı)_
 • Panathinaikos – Brighton (UEFA Konferans Ligi, 17.12 23:00): **İY/MS 1/2** — olasılık %4, adil oran 25.13, İddaa 23.30 (değer -7%) _(İddaa oranına ayarlı)_
 
-Toplam oran **244.246,21**, tutma olasılığı yaklaşık 1/240.891. Piyango gibidir; ayaklar İddaa oranına göre en değerli dönüşlerden (dönüş olasılıkları geçmiş maçlara göre düzeltilmiş) seçildi.
+Toplam oran **249.242,16**, tutma olasılığı yaklaşık 1/244.196. Piyango gibidir; ayaklar İddaa oranına göre en değerli dönüşlerden (dönüş olasılıkları geçmiş maçlara göre düzeltilmiş) seçildi.
