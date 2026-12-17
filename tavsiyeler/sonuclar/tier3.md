@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**844/2210 tuttu** (isabet %38, beklenen %40) · -319.36 birim · 99 tahmin sonuç bekliyor
+**845/2211 tuttu** (isabet %38, beklenen %40) · -318.42 birim · 98 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -72,7 +72,7 @@
 
 **20:00 · Atromitos – AEK Athens**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @1.94
+- ✅ ↳ MS 2 & 2.5 Üst · @1.94 · 0-3
 
 ## 15.12.2026 Salı
 

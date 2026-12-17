@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**73/189 tuttu** (isabet %39, beklenen %39) · +2.60 birim · 12 tahmin sonuç bekliyor
+**73/190 tuttu** (isabet %38, beklenen %39) · +1.60 birim · 11 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -18,7 +18,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 16.12 20:00 Atromitos – AEK Athens · MS 2 & KG Var · @2.82
+- ❌ 16.12 20:00 Atromitos – AEK Athens · MS 2 & KG Var · @2.82 · 0-3
 - ⏳ 17.12 23:00 CSKA Sofya – Thun · MS 1 & 2.5 Üst · @2.10
 - ⏳ 17.12 23:00 Midtjylland – Hajduk Split · MS 1 & 2.5 Üst · @2.04
 
