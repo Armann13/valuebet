@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**81/252 tuttu** (isabet %32, beklenen %37) · -31.05 birim · 4 tahmin sonuç bekliyor
+**81/252 tuttu** (isabet %32, beklenen %37) · -31.05 birim · 8 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 17.12 22:52 gönderilen kupon · 4 maç, oran 37,67
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 17.12 23:00 KAA Gent – Brann · MS 1 & 2.5 Üst · @2.33
+- ⏳ 18.12 20:30 E. Cottbus – Holstein Kiel · MS 2 & KG Var · @3.03
+- ⏳ 18.12 20:30 Nürnberg – Osnabruck · MS 1 & 2.5 Üst · @2.34
+- ⏳ 18.12 22:00 Telstar – Willem II · MS 1 & 2.5 Üst · @2.28
 
 ## 13.12 09:02 gönderilen kupon · 4 maç, oran 80,46
 

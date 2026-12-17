@@ -2,9 +2,43 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**373/1428 tuttu** (isabet %26, beklenen %27) · -236.25 birim · 65 tahmin sonuç bekliyor
+**373/1428 tuttu** (isabet %26, beklenen %27) · -236.25 birim · 74 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 18.12.2026 Cuma
+
+**20:00 · Amed Sportif Faaliyetler – Göztepe**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.04
+
+**20:30 · Frosinone – Lazio**
+
+- ⏳ ↳ MS 2 & KG Var · @2.75
+
+**20:30 · E. Cottbus – Holstein Kiel**
+
+- ⏳ ↳ MS 2 & KG Var · @3.03
+
+**20:30 · Nürnberg – Osnabruck**
+
+- ⏳ ↳ MS 1 & KG Var · @3.05
+
+**22:00 · Telstar – Willem II**
+
+- ⏳ ↳ MS 1 & KG Var · @3.02
+
+**22:30 · Hellas Verona – Cremonese**
+
+- ⏳ ↳ MS 1 & KG Var · @3.66
+
+**22:45 · AFC Fylde – Southend**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.16
+
+**22:45 · Antwerp – O.H. Leuven**
+
+- ⏳ ↳ MS 1 & KG Var · @4.00
 
 ## 17.12.2026 Perşembe
 
@@ -48,6 +82,10 @@
 **23:00 · Kızıl Yıldız – Trabzonspor**
 
 - ⏳ ↳ MS 1 & KG Var · @3.71
+
+**23:00 · Un. Craiova – Kopenhag**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.77
 
 ## 16.12.2026 Çarşamba
 

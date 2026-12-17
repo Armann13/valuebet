@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**52/122 tuttu** (isabet %43, beklenen %52) · -16.93 birim · 6 tahmin sonuç bekliyor
+**52/122 tuttu** (isabet %43, beklenen %52) · -16.93 birim · 8 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 17.12 22:52 gönderilen kupon · 2 maç, oran 3,88
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 17.12 23:00 CSKA Sofya – Thun · MS 1 & KG Var · @2.23
+- ⏳ 17.12 23:00 Ajax – Getafe · MS 1 & 2.5 Üst · @1.74
 
 ## 17.12 09:11 gönderilen kupon · 2 maç, oran 3,55
 

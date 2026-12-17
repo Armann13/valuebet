@@ -2,9 +2,59 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**207/1902 tuttu** (isabet %11, beklenen %11) · -391.95 birim · 81 tahmin sonuç bekliyor
+**207/1902 tuttu** (isabet %11, beklenen %11) · -391.95 birim · 96 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 18.12.2026 Cuma
+
+**20:00 · Kasımpaşa – Fenerbahçe**
+
+- ⏳ 1-2 · @7.14
+
+**20:00 · Amed Sportif Faaliyetler – Göztepe**
+
+- ⏳ 2-1 · @7.74
+
+**20:30 · E. Cottbus – Holstein Kiel**
+
+- ⏳ 1-2 · @7.64
+
+**20:30 · Frosinone – Lazio**
+
+- ⏳ 1-2 · @8.58
+
+**20:30 · Nürnberg – Osnabruck**
+
+- ⏳ 2-1 · @7.33
+
+**22:00 · Telstar – Willem II**
+
+- ⏳ 2-1 · @7.25
+
+**22:30 · Hellas Verona – Cremonese**
+
+- ⏳ 2-1 · @7.50
+
+**22:30 · Bayern Münih – Werder Bremen**
+
+- ⏳ 3-1 · @8.62
+
+**22:45 · Lecce – Inter**
+
+- ⏳ 1-2 · @7.57
+
+**22:45 · AFC Fylde – Southend**
+
+- ⏳ 2-1 · @8.93
+
+**22:45 · Antwerp – O.H. Leuven**
+
+- ⏳ 2-1 · @8.21
+
+**23:00 · West Bromwich – Sheffield United**
+
+- ⏳ 1-0 · @5.88
 
 ## 17.12.2026 Perşembe
 
@@ -40,6 +90,7 @@
 **23:00 · Jablonec – FC Iberia 1999**
 
 - ⏳ 2-1 · @7.17
+- ⏳ 2-0 · @5.35
 
 **23:00 · Kızıl Yıldız – Trabzonspor**
 
@@ -56,6 +107,14 @@
 **23:00 · Twente – K Almaty**
 
 - ⏳ 3-1 · @8.73
+
+**23:00 · Un. Craiova – Kopenhag**
+
+- ⏳ 2-1 · @8.50
+
+**23:00 · Braga – KF Egnatia Rrogozhine**
+
+- ⏳ 3-1 · @8.74
 
 ## 15.12.2026 Salı
 

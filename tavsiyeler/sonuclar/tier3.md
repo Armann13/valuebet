@@ -2,15 +2,74 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**847/2213 tuttu** (isabet %38, beklenen %40) · -316.21 birim · 97 tahmin sonuç bekliyor
+**847/2213 tuttu** (isabet %38, beklenen %40) · -316.21 birim · 120 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 18.12.2026 Cuma
+
+**20:00 · Amed Sportif Faaliyetler – Göztepe**
+
+- ⏳ ↳ MS 1 · @1.98
+
+**20:00 · Kasımpaşa – Fenerbahçe**
+
+- ⏳ ↳ MS 2 & KG Var · @2.56
+- ⏳ ↳ Korner 9.5 Alt · @1.87
+
+**20:30 · Frosinone – Lazio**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.29
+
+**20:30 · Nürnberg – Osnabruck**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.34
+- ⏳ ↳ Korner 10.5 Üst · @1.80
+
+**20:30 · E. Cottbus – Holstein Kiel**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.41
+- ⏳ ↳ Korner 11.5 Üst · @1.96
+
+**22:00 · Telstar – Willem II**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.28
+- ⏳ ↳ Korner 9.5 Alt · @2.03
+
+**22:30 · Bayern Münih – Werder Bremen**
+
+- ⏳ ↳ MS 1 & KG Var · @2.02
+
+**22:30 · Queen's Park – Raith Rovers**
+
+- ⏳ ↳ İY/MS 2/2 · @2.28
+
+**22:30 · Hellas Verona – Cremonese**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.75
+
+**22:45 · Lecce – Inter**
+
+- ⏳ ↳ MS 2 & KG Var · @2.27
+
+**22:45 · AFC Fylde – Southend**
+
+- ⏳ ↳ MS 1 · @2.54
+
+**22:45 · Antwerp – O.H. Leuven**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.28
+
+**23:00 · West Bromwich – Sheffield United**
+
+- ⏳ ↳ İY/MS 1/1 · @2.72
 
 ## 17.12.2026 Perşembe
 
 **23:00 · Inter Club De Escaldes – AGF Aarhus**
 
 - ⏳ ↳ MS 2 & 2.5 Üst · @1.95
+- ⏳ ↳ Korner 9.5 Üst · @1.73
 
 **23:00 · KAA Gent – Brann**
 
@@ -56,10 +115,12 @@
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @2.90
 - ⏳ ↳ Korner 8.5 Alt · @2.05
+- ⏳ ↳ MS 1 · @2.66
 
 **23:00 · Twente – K Almaty**
 
 - ⏳ ↳ MS 1 & KG Var · @2.28
+- ⏳ ↳ Korner 10.5 Üst · @2.09
 
 **23:00 · Jablonec – FC Iberia 1999**
 
@@ -68,6 +129,15 @@
 **23:00 · Kızıl Yıldız – Trabzonspor**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @3.05
+
+**23:00 · Un. Craiova – Kopenhag**
+
+- ⏳ ↳ MS 1 · @2.32
+- ⏳ ↳ Korner 9.5 Üst · @2.08
+
+**23:00 · Braga – KF Egnatia Rrogozhine**
+
+- ⏳ ↳ MS 1 & KG Var · @2.33
 
 ## 16.12.2026 Çarşamba
 

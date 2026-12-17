@@ -2,9 +2,38 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1058/1499 tuttu** (isabet %71, beklenen %73) · -188.89 birim · 105 tahmin sonuç bekliyor
+**1058/1499 tuttu** (isabet %71, beklenen %73) · -188.89 birim · 119 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 18.12.2026 Cuma
+
+**20:00 · Kasımpaşa – Fenerbahçe**
+
+- ⏳ MS 2 · @1.33
+
+**20:00 · Amed Sportif Faaliyetler – Göztepe**
+
+- ⏳ ÇŞ 1-X · @1.23
+
+**20:30 · Frosinone – Lazio**
+
+- ⏳ 2.5 Üst · @1.20
+- ⏳ Korner 12.5 Alt · @1.29
+
+**22:30 · Bayern Münih – Werder Bremen**
+
+- ⏳ MS 1 · @1.22
+- ⏳ Korner 12.5 Alt · @1.23
+
+**22:45 · Lecce – Inter**
+
+- ⏳ 2.5 Üst · @1.27
+- ⏳ Korner 11.5 Alt · @1.21
+
+**22:45 · Antwerp – O.H. Leuven**
+
+- ⏳ En çok korner 1 · @1.43
 
 ## 17.12.2026 Perşembe
 
@@ -52,6 +81,7 @@
 **23:00 · Un. Craiova – Kopenhag**
 
 - ⏳ Korner 7.5 Üst · @1.22
+- ⏳ ÇŞ 1-2 · @1.20
 
 **23:00 · Inter Club De Escaldes – AGF Aarhus**
 
@@ -61,10 +91,20 @@
 
 - ⏳ Korner 7.5 Üst · @1.25
 - ⏳ En çok korner 1 · @1.29
+- ⏳ 2.5 Üst · @1.26
 
 **23:00 · Midtjylland – Hajduk Split**
 
 - ⏳ En çok korner 1 · @1.29
+
+**23:00 · CSKA Sofya – Thun**
+
+- ⏳ 2.5 Üst · @1.21
+- ⏳ Korner 11.5 Alt · @1.21
+
+**23:00 · Pafos FC – Hearts**
+
+- ⏳ Korner 11.5 Alt · @1.22
 
 ## 16.12.2026 Çarşamba
 

@@ -2,9 +2,62 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1439/2741 tuttu** (isabet %52, beklenen %58) · -449.60 birim · 133 tahmin sonuç bekliyor
+**1439/2741 tuttu** (isabet %52, beklenen %58) · -449.60 birim · 161 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 18.12.2026 Cuma
+
+**20:00 · Amed Sportif Faaliyetler – Göztepe**
+
+- ⏳ 🟡 En çok korner 1 · @1.52
+
+**20:00 · Kasımpaşa – Fenerbahçe**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.51
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.87
+
+**20:30 · Frosinone – Lazio**
+
+- ⏳ 🟢 Korner 12.5 Alt · @1.29
+- ⏳ 🟡 ↳ Korner 11.5 Alt · @1.51
+
+**20:30 · Nürnberg – Osnabruck**
+
+- ⏳ 🟡 Korner 9.5 Üst · @1.46
+- ⏳ 🔴 ↳ Korner 10.5 Üst · @1.80
+
+**20:30 · E. Cottbus – Holstein Kiel**
+
+- ⏳ 🟡 Korner 10.5 Üst · @1.58
+- ⏳ 🔴 ↳ Korner 11.5 Üst · @1.96
+
+**22:00 · Telstar – Willem II**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.62
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.03
+
+**22:30 · Bayern Münih – Werder Bremen**
+
+- ⏳ 🟢 Korner 12.5 Alt · @1.23
+- ⏳ 🟡 ↳ Korner 11.5 Alt · @1.42
+
+**22:30 · Hellas Verona – Cremonese**
+
+- ⏳ 🟡 En çok korner 1 · @1.50
+
+**22:45 · Antwerp – O.H. Leuven**
+
+- ⏳ 🟢 En çok korner 1 · @1.43
+
+**22:45 · Lecce – Inter**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.21
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.40
+
+**23:00 · West Bromwich – Sheffield United**
+
+- ⏳ 🟡 En çok korner 1 · @1.40
 
 ## 17.12.2026 Perşembe
 
@@ -37,21 +90,26 @@
 
 - ⏳ 🟢 Korner 7.5 Üst · @1.21
 - ⏳ 🟡 ↳ Korner 8.5 Üst · @1.45
+- ⏳ 🟡 En çok korner 1 · @1.55
 
 **23:00 · Un. Craiova – Kopenhag**
 
 - ⏳ 🟢 Korner 7.5 Üst · @1.22
 - ⏳ 🟡 ↳ Korner 8.5 Üst · @1.46
+- ⏳ 🔴 ↳ Korner 9.5 Üst · @2.08
 
 **23:00 · Inter Club De Escaldes – AGF Aarhus**
 
 - ⏳ 🟢 Korner 7.5 Üst · @1.22
 - ⏳ 🟡 ↳ Korner 8.5 Üst · @1.46
+- ⏳ 🔴 ↳ Korner 9.5 Üst · @1.73
 
 **23:00 · Twente – K Almaty**
 
 - ⏳ 🟢 Korner 7.5 Üst · @1.23
 - ⏳ 🟡 ↳ Korner 8.5 Üst · @1.48
+- ⏳ 🟡 Korner 9.5 Üst · @1.65
+- ⏳ 🔴 ↳ Korner 10.5 Üst · @2.09
 
 **23:00 · Braga – KF Egnatia Rrogozhine**
 
@@ -81,17 +139,22 @@
 
 - ⏳ 🟡 Korner 9.5 Alt · @1.61
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @2.05
+- ⏳ 🟢 Korner 11.5 Alt · @1.22
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.43
 
 **23:00 · CSKA Sofya – Thun**
 
 - ⏳ 🟡 Korner 9.5 Alt · @1.63
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @2.07
+- ⏳ 🟢 Korner 11.5 Alt · @1.21
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.40
 
 **23:00 · Lugano – St. Truidense**
 
 - ⏳ 🟡 Korner 9.5 Alt · @1.65
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @2.10
 - ⏳ 🟢 Korner 11.5 Alt · @1.20
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.40
 
 ## 14.12.2026 Pazartesi
 

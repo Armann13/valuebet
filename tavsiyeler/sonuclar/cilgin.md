@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**30/298 tuttu** (isabet %10, beklenen %12) · +224.54 birim · 73 tahmin sonuç bekliyor
+**30/298 tuttu** (isabet %10, beklenen %12) · +224.54 birim · 77 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 17.12 22:52 gönderilen kupon · 4 maç, oran 164.050,85
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 18.12 20:00 Kasımpaşa – Fenerbahçe · İY/MS 1/2 · @20.10
+- ⏳ 18.12 20:30 E. Cottbus – Holstein Kiel · İY/MS 1/2 · @21.30
+- ⏳ 18.12 22:45 Lecce – Inter · İY/MS 1/2 · @19.55
+- ⏳ 18.12 22:45 AFC Fylde – Southend · İY/MS 1/2 · @19.60
 
 ## 17.12 09:11 gönderilen kupon · 4 maç, oran 299.742,30
 

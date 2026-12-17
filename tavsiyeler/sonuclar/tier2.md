@@ -2,9 +2,75 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1532/2826 tuttu** (isabet %54, beklenen %58) · -431.19 birim · 121 tahmin sonuç bekliyor
+**1532/2826 tuttu** (isabet %54, beklenen %58) · -431.19 birim · 152 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 18.12.2026 Cuma
+
+**20:00 · Kasımpaşa – Fenerbahçe**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @1.80
+- ⏳ Korner 10.5 Alt · @1.51
+
+**20:00 · Amed Sportif Faaliyetler – Göztepe**
+
+- ⏳ En çok korner 1 · @1.52
+
+**20:30 · Nürnberg – Osnabruck**
+
+- ⏳ MS 1 · @1.66
+- ⏳ Korner 9.5 Üst · @1.46
+
+**20:30 · E. Cottbus – Holstein Kiel**
+
+- ⏳ MS 2 · @1.79
+- ⏳ Korner 10.5 Üst · @1.58
+
+**20:30 · Frosinone – Lazio**
+
+- ⏳ ↳ Korner 11.5 Alt · @1.51
+
+**22:00 · Telstar – Willem II**
+
+- ⏳ MS 1 · @1.60
+- ⏳ Korner 10.5 Alt · @1.62
+
+**22:30 · Bayern Münih – Werder Bremen**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.47
+- ⏳ ↳ Korner 11.5 Alt · @1.42
+
+**22:30 · Queen's Park – Raith Rovers**
+
+- ⏳ MS 2 · @1.49
+
+**22:30 · Hellas Verona – Cremonese**
+
+- ⏳ MS 1 · @1.74
+- ⏳ En çok korner 1 · @1.50
+
+**22:45 · Lecce – Inter**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @1.50
+- ⏳ ↳ Korner 10.5 Alt · @1.40
+
+**22:45 · Antwerp – O.H. Leuven**
+
+- ⏳ 2.5 Üst · @1.52
+
+**22:45 · Cambridge – Stevenage**
+
+- ⏳ KG Yok · @1.57
+
+**22:45 · AFC Fylde – Southend**
+
+- ⏳ ÇŞ 1-X · @1.44
+
+**23:00 · West Bromwich – Sheffield United**
+
+- ⏳ MS 1 · @1.76
+- ⏳ En çok korner 1 · @1.40
 
 ## 17.12.2026 Perşembe
 
@@ -12,6 +78,7 @@
 
 - ⏳ KG Yok · @1.55
 - ⏳ ↳ Korner 8.5 Üst · @1.50
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.41
 
 **23:00 · Inter Club De Escaldes – AGF Aarhus**
 
@@ -22,11 +89,14 @@
 **23:00 · Midtjylland – Hajduk Split**
 
 - ⏳ MS 1 · @1.42
+- ⏳ 2.5 Üst · @1.48
 
 **23:00 · Pafos FC – Hearts**
 
 - ⏳ 2.5 Üst · @1.43
 - ⏳ Korner 9.5 Alt · @1.61
+- ⏳ ÇŞ 1-X · @1.48
+- ⏳ ↳ Korner 10.5 Alt · @1.43
 
 **23:00 · Kızıl Yıldız – Trabzonspor**
 
@@ -43,11 +113,13 @@
 - ⏳ 2.5 Üst · @1.46
 - ⏳ ↳ Korner 8.5 Üst · @1.45
 - ⏳ MS 1 · @1.73
+- ⏳ En çok korner 1 · @1.55
 
 **23:00 · CSKA Sofya – Thun**
 
 - ⏳ MS 1 · @1.53
 - ⏳ Korner 9.5 Alt · @1.63
+- ⏳ ↳ Korner 10.5 Alt · @1.40
 
 **23:00 · Crewe Alexandra – Salford City**
 
@@ -72,6 +144,7 @@
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @1.82
 - ⏳ ↳ Korner 8.5 Üst · @1.50
+- ⏳ KG Yok · @1.58
 
 **23:00 · Atalanta – Mjallby**
 
@@ -86,11 +159,13 @@
 **23:00 · Twente – K Almaty**
 
 - ⏳ ↳ Korner 8.5 Üst · @1.48
+- ⏳ Korner 9.5 Üst · @1.65
 
 **23:00 · Lugano – St. Truidense**
 
 - ⏳ Korner 9.5 Alt · @1.65
 - ⏳ ÇŞ X-2 · @1.49
+- ⏳ ↳ Korner 10.5 Alt · @1.40
 
 ## 16.12.2026 Çarşamba
 
