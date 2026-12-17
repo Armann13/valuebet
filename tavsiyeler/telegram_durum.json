@@ -1,5 +1,5 @@
 {
- "son_ozet": "2026-12-17 08",
+ "son_ozet": "2026-12-17 18",
  "gonderilen": [
   "2026-10-04|Castellon – AD Ceuta|2.5 Alt",
   "2026-10-10|Ajax – NEC Nijmegen|2.5 Alt",
@@ -233,10 +233,6 @@
   "2026-12-16"
  ],
  "kuponlar": [
-  "🎲|Dinamo Zagreb – B. Leverkusen:İY/MS 1/2|Doncaster – Huddersfield:İY/MS 1/2|Southampton – Middlesbrough:İY/MS 1/2|Torreense – Celtic:İY/MS 1/2",
-  "2️⃣|A. de Viseu  – Alverca FC:En çok korner 2|Osnabruck – Hannover 96:En çok korner 2",
-  "3️⃣|Charleroi – SK Beveren:En çok korner 2|Preston – Norwich City:En çok korner 1|Wrexham – Portsmouth:En çok korner 2",
-  "4️⃣|Groningen – Willem II:MS 1 & KG Var|Paris Saint Germain – Lorient:MS 1 & KG Var|Rangers – Falkirk:MS 1 & KG Var|US Palermo – Benevento:En çok korner 2",
   "🎲|Elche – Atletico Madrid:İY/MS 1/2|Frosinone – Parma:İY/MS 2/1|Paris Saint Germain – Lorient:İY/MS 2/1|Rangers – Falkirk:İY/MS 2/1",
   "4️⃣|Millwall – Burnley:En çok korner 2|Paris Saint Germain – Lorient:MS 1 & KG Var|Rangers – Falkirk:MS 1 & KG Var|US Palermo – Benevento:En çok korner 2",
   "3️⃣|B. Dortmund – B. Leverkusen:En çok korner 2|Charleroi – SK Beveren:En çok korner 2|Gaziantep FK – Amed Sportif Faaliyetler:MS 2 & 2.5 Üst",
@@ -332,6 +328,10 @@
   "🎲|Crewe Alexandra – Salford City:İY/MS 1/2|Inter Club De Escaldes – AGF Aarhus:İY/MS 1/2|Pafos FC – Hearts:İY/MS 1/2|Panathinaikos – Brighton:İY/MS 1/2",
   "2️⃣|Ajax – Getafe:MS 1 & 2.5 Üst|CSKA Sofya – Thun:MS 1 & 2.5 Üst",
   "3️⃣|Banja Luka – Riga FC:MS 1 & 2.5 Üst|KAA Gent – Brann:MS 1 & 2.5 Üst|Midtjylland – Hajduk Split:MS 1 & 2.5 Üst",
-  "🎲|Inter Club De Escaldes – AGF Aarhus:İY/MS 1/2|KAA Gent – Brann:İY/MS 2/1|Lugano – St. Truidense:İY/MS 1/2|Pafos FC – Hearts:İY/MS 1/2"
+  "🎲|Inter Club De Escaldes – AGF Aarhus:İY/MS 1/2|KAA Gent – Brann:İY/MS 2/1|Lugano – St. Truidense:İY/MS 1/2|Pafos FC – Hearts:İY/MS 1/2",
+  "2️⃣|Ajax – Getafe:MS 1 & 2.5 Üst|CSKA Sofya – Thun:MS 1 & KG Var",
+  "3️⃣|Frosinone – Lazio:MS 2 & 2.5 Üst|Kasımpaşa – Fenerbahçe:MS 2 & KG Var|Lecce – Inter:MS 2 & KG Var",
+  "4️⃣|E. Cottbus – Holstein Kiel:MS 2 & KG Var|KAA Gent – Brann:MS 1 & 2.5 Üst|Nürnberg – Osnabruck:MS 1 & 2.5 Üst|Telstar – Willem II:MS 1 & 2.5 Üst",
+  "🎲|AFC Fylde – Southend:İY/MS 1/2|E. Cottbus – Holstein Kiel:İY/MS 1/2|Kasımpaşa – Fenerbahçe:İY/MS 1/2|Lecce – Inter:İY/MS 1/2"
  ]
 }
