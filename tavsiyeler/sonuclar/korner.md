@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1439/2741 tuttu** (isabet %52, beklenen %58) · -449.60 birim · 131 tahmin sonuç bekliyor
+**1439/2741 tuttu** (isabet %52, beklenen %58) · -449.60 birim · 133 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -30,6 +30,8 @@
 
 - ⏳ 🟢 Korner 10.5 Alt · @1.21
 - ⏳ 🟡 ↳ Korner 9.5 Alt · @1.43
+- ⏳ 🟢 Korner 7.5 Üst · @1.25
+- ⏳ 🟡 ↳ Korner 8.5 Üst · @1.50
 
 **23:00 · Banja Luka – Riga FC**
 

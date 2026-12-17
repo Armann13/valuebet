@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**73/190 tuttu** (isabet %38, beklenen %39) · +1.60 birim · 11 tahmin sonuç bekliyor
+**76/193 tuttu** (isabet %39, beklenen %39) · +7.19 birim · 11 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 17.12 09:11 gönderilen kupon · 3 maç, oran 10,52
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 17.12 23:00 KAA Gent – Brann · MS 1 & 2.5 Üst · @2.13
+- ⏳ 17.12 23:00 Midtjylland – Hajduk Split · MS 1 & 2.5 Üst · @2.04
+- ⏳ 17.12 23:00 Banja Luka – Riga FC · MS 1 & 2.5 Üst · @2.42
 
 ## 16.12 20:24 gönderilen kupon · 3 maç, oran 10,70
 
@@ -24,19 +32,19 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 ## 15.12 15:07 gönderilen kupon · 3 maç, oran 23,63
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/3 maç tuttu
 
 - ❌ 15.12 22:45 Dunfermline – G. Morton · MS 1 & KG Var · @2.68 · 1-0
-- ⏳ 15.12 22:45 Cove Rangers – East Kilbri · MS 2 & KG Var · @3.04
+- ✅ 15.12 22:45 Cove Rangers – East Kilbri · MS 2 & KG Var · @3.04 · 1-2
 - ❌ 15.12 22:45 Barnsley – MK Dons · MS 2 & KG Var · @2.90 · 1-1
 
 ## 14.12 17:27 gönderilen kupon · 3 maç, oran 21,46
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 2/3 maç tuttu
 
 - ❌ 15.12 22:45 Dunfermline – G. Morton · MS 1 & KG Var · @2.81 · 1-0
-- ⏳ 15.12 22:45 Cove Rangers – East Kilbri · MS 2 & KG Var · @3.03
-- ⏳ 15.12 22:45 Spartans Edinburgh FC – Dumbarton · MS 1 & KG Var · @2.52
+- ✅ 15.12 22:45 Cove Rangers – East Kilbri · MS 2 & KG Var · @3.03 · 1-2
+- ✅ 15.12 22:45 Spartans Edinburgh FC – Dumbarton · MS 1 & KG Var · @2.52 · 3-2
 
 ## 13.12 09:02 gönderilen kupon · 3 maç, oran 16,50
 

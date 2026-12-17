@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**24/157 tuttu** (isabet %15, beklenen %16) · -26.51 birim · 9 tahmin sonuç bekliyor
+**24/157 tuttu** (isabet %15, beklenen %16) · -26.51 birim · 10 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -11,6 +11,7 @@
 **23:00 · Zalgiris Kaunas – Freiburg**
 
 - ⏳ 0-2 · @5.11
+- ⏳ 0-3 · @5.90
 
 **23:00 · Braga – KF Egnatia Rrogozhine**
 

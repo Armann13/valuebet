@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**371/1426 tuttu** (isabet %26, beklenen %27) · -239.80 birim · 66 tahmin sonuç bekliyor
+**373/1428 tuttu** (isabet %26, beklenen %27) · -236.25 birim · 65 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -11,6 +11,7 @@
 **23:00 · Lugano – St. Truidense**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @2.63
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.76
 
 **23:00 · KAA Gent – Brann**
 
@@ -58,11 +59,11 @@
 
 **22:45 · Spartans Edinburgh FC – Dumbarton**
 
-- ⏳ ↳ MS 1 & KG Var · @2.52
+- ✅ ↳ MS 1 & KG Var · @2.52 · 3-2
 
 **22:45 · Cove Rangers – East Kilbri**
 
-- ⏳ ↳ MS 2 & KG Var · @3.03
+- ✅ ↳ MS 2 & KG Var · @3.03 · 1-2
 
 **22:45 · Barrow – Forest Green**
 

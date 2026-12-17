@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**845/2211 tuttu** (isabet %38, beklenen %40) · -318.42 birim · 98 tahmin sonuç bekliyor
+**847/2213 tuttu** (isabet %38, beklenen %40) · -316.21 birim · 97 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -20,6 +20,7 @@
 
 - ⏳ ↳ MS 1 · @1.94
 - ⏳ ↳ Korner 8.5 Alt · @2.10
+- ⏳ ↳ MS 2 · @2.72
 
 **23:00 · Midtjylland – Hajduk Split**
 
@@ -78,11 +79,11 @@
 
 **22:45 · Spartans Edinburgh FC – Dumbarton**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.87
+- ✅ ↳ MS 1 & 2.5 Üst · @1.87 · 3-2
 
 **22:45 · Cove Rangers – East Kilbri**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.34
+- ✅ ↳ MS 2 & 2.5 Üst · @2.34 · 1-2
 
 **22:45 · Dunfermline – G. Morton**
 

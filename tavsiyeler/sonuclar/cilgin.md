@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**30/294 tuttu** (isabet %10, beklenen %12) · +228.54 birim · 73 tahmin sonuç bekliyor
+**30/298 tuttu** (isabet %10, beklenen %12) · +224.54 birim · 73 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 17.12 09:11 gönderilen kupon · 4 maç, oran 299.742,30
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 17.12 23:00 Inter Club De Escaldes – AGF Aarhus · İY/MS 1/2 · @20.55
+- ⏳ 17.12 23:00 Pafos FC – Hearts · İY/MS 1/2 · @26.00
+- ⏳ 17.12 23:00 KAA Gent – Brann · İY/MS 2/1 · @20.40
+- ⏳ 17.12 23:00 Lugano – St. Truidense · İY/MS 1/2 · @27.50
 
 ## 16.12 20:24 gönderilen kupon · 4 maç, oran 301.222,52
 
@@ -19,29 +28,29 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 16.12 20:00 Atromitos – AEK Athens · İY/MS 1/2 · @22.45
+- ❌ 16.12 20:00 Atromitos – AEK Athens · İY/MS 1/2 · @22.45 · İY 0-0, MS 0-3
 - ⏳ 17.12 23:00 Crewe Alexandra – Salford City · İY/MS 1/2 · @23.30
 - ⏳ 17.12 23:00 Inter Club De Escaldes – AGF Aarhus · İY/MS 1/2 · @20.45
 - ⏳ 17.12 23:00 Panathinaikos – Brighton · İY/MS 1/2 · @23.30
 
 ## 15.12 15:07 gönderilen kupon · 4 maç, oran 288.900,96
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
-- ⏳ 15.12 22:45 Dunfermline – G. Morton · İY/MS 2/1 · @22.90
-- ❌ 15.12 22:45 Barnsley – MK Dons · İY/MS 1/2 · @20.90
-- ❌ 15.12 22:45 Colchester – Port Vale · İY/MS 1/2 · @27.50
-- ⏳ 16.12 20:00 Atromitos – AEK Athens · İY/MS 1/2 · @21.95
+- ❌ 15.12 22:45 Dunfermline – G. Morton · İY/MS 2/1 · @22.90 · İY 0-0, MS 1-0
+- ❌ 15.12 22:45 Barnsley – MK Dons · İY/MS 1/2 · @20.90 · İY 1-1, MS 1-1
+- ❌ 15.12 22:45 Colchester – Port Vale · İY/MS 1/2 · @27.50 · İY 2-0, MS 2-1
+- ❌ 16.12 20:00 Atromitos – AEK Athens · İY/MS 1/2 · @21.95 · İY 0-0, MS 0-3
 
 ## 14.12 17:27 gönderilen kupon · 5 maç, oran 630.317,43
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/5 maç tuttu
 
 - ❌ 14.12 20:00 Gaziantep FK – Beşiktaş · İY/MS 1/2 · @20.00 · İY 0-0, MS 1-3
 - ❌ 14.12 23:00 Hull City – Tottenham · İY/MS 1/2 · @25.00 · İY 2-0, MS 2-0
 - ❌ 14.12 23:15 Benfica – Braga · 2.5 Alt · @2.41 · 3-2
-- ⏳ 15.12 22:45 Dunfermline – G. Morton · İY/MS 2/1 · @23.30
-- ❌ 15.12 22:45 Barnsley – MK Dons · İY/MS 1/2 · @22.45
+- ❌ 15.12 22:45 Dunfermline – G. Morton · İY/MS 2/1 · @23.30 · İY 0-0, MS 1-0
+- ❌ 15.12 22:45 Barnsley – MK Dons · İY/MS 1/2 · @22.45 · İY 1-1, MS 1-1
 
 ## 13.12 09:02 gönderilen kupon · 4 maç, oran 247.582,69
 

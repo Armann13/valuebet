@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**207/1902 tuttu** (isabet %11, beklenen %11) · -391.95 birim · 80 tahmin sonuç bekliyor
+**207/1902 tuttu** (isabet %11, beklenen %11) · -391.95 birim · 81 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -35,6 +35,7 @@
 **23:00 · Lugano – St. Truidense**
 
 - ⏳ 2-1 · @7.90
+- ⏳ 1-2 · @9.55
 
 **23:00 · Jablonec – FC Iberia 1999**
 

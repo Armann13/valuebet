@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1058/1499 tuttu** (isabet %71, beklenen %73) · -188.89 birim · 104 tahmin sonuç bekliyor
+**1058/1499 tuttu** (isabet %71, beklenen %73) · -188.89 birim · 105 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -34,6 +34,7 @@
 
 - ⏳ KG Yok · @1.50
 - ⏳ Korner 10.5 Alt · @1.21
+- ⏳ Korner 7.5 Üst · @1.25
 
 **23:00 · Lugano – St. Truidense**
 

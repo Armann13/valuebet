@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1530/2824 tuttu** (isabet %54, beklenen %58) · -432.24 birim · 121 tahmin sonuç bekliyor
+**1532/2826 tuttu** (isabet %54, beklenen %58) · -431.19 birim · 121 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -81,6 +81,7 @@
 **23:00 · Zalgiris Kaunas – Freiburg**
 
 - ⏳ ↳ Korner 9.5 Alt · @1.43
+- ⏳ ↳ Korner 8.5 Üst · @1.50
 
 **23:00 · Twente – K Almaty**
 
@@ -89,6 +90,7 @@
 **23:00 · Lugano – St. Truidense**
 
 - ⏳ Korner 9.5 Alt · @1.65
+- ⏳ ÇŞ X-2 · @1.49
 
 ## 16.12.2026 Çarşamba
 
@@ -100,7 +102,7 @@
 
 **22:45 · Spartans Edinburgh FC – Dumbarton**
 
-- ⏳ MS 1 · @1.40
+- ✅ MS 1 · @1.40 · 3-2
 
 **22:45 · Doncaster – Oxford**
 
@@ -108,7 +110,7 @@
 
 **22:45 · Cove Rangers – East Kilbri**
 
-- ⏳ MS 2 · @1.65
+- ✅ MS 2 · @1.65 · 1-2
 
 **22:45 · Dunfermline – G. Morton**
 
