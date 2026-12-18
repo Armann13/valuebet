@@ -2,15 +2,24 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**30/306 tuttu** (isabet %10, beklenen %11) · +216.54 birim · 73 tahmin sonuç bekliyor
+**30/309 tuttu** (isabet %10, beklenen %11) · +213.54 birim · 74 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 18.12 20:49 gönderilen kupon · 4 maç, oran 261.942,92
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 18.12 22:45 Lecce – Inter · İY/MS 1/2 · @21.10
+- ⏳ 19.12 13:30 Konyaspor – Eyüpspor · İY/MS 2/1 · @25.50
+- ⏳ 19.12 15:30 Barnsley – Huddersfield · İY/MS 1/2 · @19.75
+- ⏳ 19.12 18:00 Stenhousemuir – Inverness · İY/MS 1/2 · @24.65
 
 ## 18.12 12:52 gönderilen kupon · 4 maç, oran 248.249,41
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 18.12 20:00 Kasımpaşa – Fenerbahçe · İY/MS 1/2 · @20.15
+- ❌ 18.12 20:00 Kasımpaşa – Fenerbahçe · İY/MS 1/2 · @20.15
 - ⏳ 19.12 13:30 Konyaspor – Eyüpspor · İY/MS 2/1 · @24.65
 - ⏳ 19.12 15:30 Barnsley – Huddersfield · İY/MS 1/2 · @19.60
 - ⏳ 19.12 18:00 Stenhousemuir – Inverness · İY/MS 1/2 · @25.50
@@ -19,8 +28,8 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 18.12 20:00 Kasımpaşa – Fenerbahçe · İY/MS 1/2 · @20.10
-- ⏳ 18.12 20:30 E. Cottbus – Holstein Kiel · İY/MS 1/2 · @21.30
+- ❌ 18.12 20:00 Kasımpaşa – Fenerbahçe · İY/MS 1/2 · @20.10
+- ❌ 18.12 20:30 E. Cottbus – Holstein Kiel · İY/MS 1/2 · @21.30
 - ⏳ 18.12 22:45 Lecce – Inter · İY/MS 1/2 · @19.55
 - ⏳ 18.12 22:45 AFC Fylde – Southend · İY/MS 1/2 · @19.60
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1542/2858 tuttu** (isabet %54, beklenen %58) · -448.45 birim · 255 tahmin sonuç bekliyor
+**1544/2866 tuttu** (isabet %54, beklenen %58) · -453.48 birim · 252 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -129,6 +129,7 @@
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @1.53
 - ⏳ ↳ Korner 10.5 Alt · @1.66
+- ⏳ ↳ Korner 11.5 Alt · @1.40
 
 **17:30 · Elversberg – Hamburg**
 
@@ -153,6 +154,7 @@
 **18:00 · Stenhousemuir – Inverness**
 
 - ⏳ MS 2 · @1.41
+- ⏳ 2.5 Alt · @1.59
 
 **18:00 · Airdrieonian – Ross County**
 
@@ -203,6 +205,7 @@
 
 - ⏳ MS 1 · @1.61
 - ⏳ ↳ Korner 9.5 Alt · @1.69
+- ⏳ ↳ Korner 10.5 Alt · @1.40
 
 **18:00 · Wycombe – Doncaster**
 
@@ -303,6 +306,7 @@
 **18:15 · Valencia – Espanyol**
 
 - ⏳ ↳ Korner 9.5 Alt · @1.67
+- ⏳ En çok korner 1 · @1.62
 
 **18:30 · Excelsior – AZ Alkmaar**
 
@@ -423,8 +427,8 @@
 
 **20:00 · Kasımpaşa – Fenerbahçe**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @1.80
-- ⏳ Korner 10.5 Alt · @1.51
+- ❌ ↳ MS 2 & 2.5 Üst · @1.80 · 0-0
+- ❌ Korner 10.5 Alt · @1.51 · korner 5-12
 
 **20:00 · Amed Sportif Faaliyetler – Göztepe**
 
@@ -433,18 +437,18 @@
 
 **20:30 · Nürnberg – Osnabruck**
 
-- ⏳ MS 1 · @1.66
-- ⏳ Korner 9.5 Üst · @1.46
-- ⏳ Korner 10.5 Alt · @1.62
+- ❌ MS 1 · @1.66 · 2-2
+- ✅ Korner 9.5 Üst · @1.46 · korner 6-5
+- ❌ Korner 10.5 Alt · @1.62 · korner 6-5
 
 **20:30 · E. Cottbus – Holstein Kiel**
 
-- ⏳ MS 2 · @1.79
-- ⏳ Korner 10.5 Üst · @1.58
+- ❌ MS 2 · @1.79 · 1-0
+- ❌ Korner 10.5 Üst · @1.58 · korner 4-6
 
 **20:30 · Frosinone – Lazio**
 
-- ⏳ ↳ Korner 11.5 Alt · @1.51
+- ✅ ↳ Korner 11.5 Alt · @1.51 · korner 5-4
 
 **22:00 · Telstar – Willem II**
 
@@ -455,6 +459,7 @@
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @1.47
 - ⏳ ↳ Korner 11.5 Alt · @1.42
+- ⏳ Korner 10.5 Alt · @1.60
 
 **22:30 · Queen's Park – Raith Rovers**
 

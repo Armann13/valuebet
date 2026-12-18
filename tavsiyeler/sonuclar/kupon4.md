@@ -2,15 +2,24 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**81/253 tuttu** (isabet %32, beklenen %37) · -32.05 birim · 11 tahmin sonuç bekliyor
+**81/256 tuttu** (isabet %32, beklenen %37) · -35.05 birim · 12 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 18.12 20:49 gönderilen kupon · 4 maç, oran 37,28
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 19.12 16:00 Sevilla – Santander · MS 1 & KG Var · @2.43
+- ⏳ 19.12 18:00 Bournemouth – Coventry · MS 1 & KG Var · @2.55
+- ⏳ 19.12 18:00 Leeds United – Fulham · En çok korner 2 · @2.65
+- ⏳ 19.12 19:00 Galatasaray – Alanyaspor · MS 1 & KG Var · @2.27
 
 ## 18.12 12:52 gönderilen kupon · 4 maç, oran 39,49
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 18.12 20:00 Kasımpaşa – Fenerbahçe · MS 2 & KG Var · @2.53
+- ❌ 18.12 20:00 Kasımpaşa – Fenerbahçe · MS 2 & KG Var · @2.53 · 0-0
 - ⏳ 19.12 17:00 Benevento – AC Pisa · En çok korner 2 · @2.31
 - ⏳ 19.12 18:00 Leeds United – Fulham · En çok korner 2 · @2.65
 - ⏳ 19.12 18:00 Bournemouth – Coventry · MS 1 & KG Var · @2.55
@@ -20,8 +29,8 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ❌ 17.12 23:00 KAA Gent – Brann · MS 1 & 2.5 Üst · @2.33 · 2-0
-- ⏳ 18.12 20:30 E. Cottbus – Holstein Kiel · MS 2 & KG Var · @3.03
-- ⏳ 18.12 20:30 Nürnberg – Osnabruck · MS 1 & 2.5 Üst · @2.34
+- ❌ 18.12 20:30 E. Cottbus – Holstein Kiel · MS 2 & KG Var · @3.03 · 1-0
+- ❌ 18.12 20:30 Nürnberg – Osnabruck · MS 1 & 2.5 Üst · @2.34 · 2-2
 - ⏳ 18.12 22:00 Telstar – Willem II · MS 1 & 2.5 Üst · @2.28
 
 ## 13.12 09:02 gönderilen kupon · 4 maç, oran 80,46

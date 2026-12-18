@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**207/1915 tuttu** (isabet %11, beklenen %11) · -404.95 birim · 171 tahmin sonuç bekliyor
+**207/1919 tuttu** (isabet %11, beklenen %11) · -408.95 birim · 167 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -364,7 +364,7 @@
 
 **20:00 · Kasımpaşa – Fenerbahçe**
 
-- ⏳ 1-2 · @7.14
+- ❌ 1-2 · @7.14 · 0-0
 
 **20:00 · Amed Sportif Faaliyetler – Göztepe**
 
@@ -372,15 +372,15 @@
 
 **20:30 · E. Cottbus – Holstein Kiel**
 
-- ⏳ 1-2 · @7.64
+- ❌ 1-2 · @7.64 · 1-0
 
 **20:30 · Frosinone – Lazio**
 
-- ⏳ 1-2 · @8.58
+- ❌ 1-2 · @8.58 · 2-6
 
 **20:30 · Nürnberg – Osnabruck**
 
-- ⏳ 2-1 · @7.33
+- ❌ 2-1 · @7.33 · 2-2
 
 **22:00 · Telstar – Willem II**
 

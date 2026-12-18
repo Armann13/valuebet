@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**374/1437 tuttu** (isabet %26, beklenen %27) · -242.43 birim · 143 tahmin sonuç bekliyor
+**375/1440 tuttu** (isabet %26, beklenen %27) · -242.68 birim · 140 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -325,15 +325,15 @@
 
 **20:30 · Frosinone – Lazio**
 
-- ⏳ ↳ MS 2 & KG Var · @2.75
+- ✅ ↳ MS 2 & KG Var · @2.75 · 2-6
 
 **20:30 · E. Cottbus – Holstein Kiel**
 
-- ⏳ ↳ MS 2 & KG Var · @3.03
+- ❌ ↳ MS 2 & KG Var · @3.03 · 1-0
 
 **20:30 · Nürnberg – Osnabruck**
 
-- ⏳ ↳ MS 1 & KG Var · @3.05
+- ❌ ↳ MS 1 & KG Var · @3.05 · 2-2
 
 **22:00 · Telstar – Willem II**
 

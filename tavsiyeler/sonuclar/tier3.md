@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**850/2232 tuttu** (isabet %38, beklenen %40) · -328.84 birim · 211 tahmin sonuç bekliyor
+**852/2240 tuttu** (isabet %38, beklenen %40) · -332.75 birim · 205 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -122,6 +122,7 @@
 **17:30 · Elversberg – Hamburg**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @2.14
+- ⏳ ↳ Korner 9.5 Alt · @2.05
 
 **17:30 · Augsburg – Paderborn**
 
@@ -391,23 +392,23 @@
 
 **20:00 · Kasımpaşa – Fenerbahçe**
 
-- ⏳ ↳ MS 2 & KG Var · @2.56
-- ⏳ ↳ Korner 9.5 Alt · @1.87
+- ❌ ↳ MS 2 & KG Var · @2.56 · 0-0
+- ❌ ↳ Korner 9.5 Alt · @1.87 · korner 5-12
 
 **20:30 · Frosinone – Lazio**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.29
+- ✅ ↳ MS 2 & 2.5 Üst · @2.29 · 2-6
 
 **20:30 · Nürnberg – Osnabruck**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.34
-- ⏳ ↳ Korner 10.5 Üst · @1.80
-- ⏳ ↳ Korner 9.5 Alt · @2.03
+- ❌ ↳ MS 1 & 2.5 Üst · @2.34 · 2-2
+- ✅ ↳ Korner 10.5 Üst · @1.80 · korner 6-5
+- ❌ ↳ Korner 9.5 Alt · @2.03 · korner 6-5
 
 **20:30 · E. Cottbus – Holstein Kiel**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.41
-- ⏳ ↳ Korner 11.5 Üst · @1.96
+- ❌ ↳ MS 2 & 2.5 Üst · @2.41 · 1-0
+- ❌ ↳ Korner 11.5 Üst · @1.96 · korner 4-6
 
 **22:00 · Telstar – Willem II**
 
@@ -417,6 +418,7 @@
 **22:30 · Bayern Münih – Werder Bremen**
 
 - ⏳ ↳ MS 1 & KG Var · @2.02
+- ⏳ ↳ Korner 9.5 Alt · @2.01
 
 **22:30 · Queen's Park – Raith Rovers**
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1073/1520 tuttu** (isabet %71, beklenen %73) · -191.25 birim · 142 tahmin sonuç bekliyor
+**1075/1523 tuttu** (isabet %71, beklenen %73) · -191.76 birim · 140 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -15,6 +15,7 @@
 **16:00 · Sevilla – Santander**
 
 - ⏳ En çok korner 1 · @1.28
+- ⏳ 2.5 Üst · @1.30
 
 **16:00 · CE Sabadell FC – Las Palmas**
 
@@ -163,7 +164,7 @@
 
 **20:00 · Kasımpaşa – Fenerbahçe**
 
-- ⏳ MS 2 · @1.33
+- ❌ MS 2 · @1.33 · 0-0
 
 **20:00 · Amed Sportif Faaliyetler – Göztepe**
 
@@ -171,8 +172,8 @@
 
 **20:30 · Frosinone – Lazio**
 
-- ⏳ 2.5 Üst · @1.20
-- ⏳ Korner 12.5 Alt · @1.29
+- ✅ 2.5 Üst · @1.20 · 2-6
+- ✅ Korner 12.5 Alt · @1.29 · korner 5-4
 
 **22:30 · Bayern Münih – Werder Bremen**
 

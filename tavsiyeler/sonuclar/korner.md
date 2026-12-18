@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1454/2776 tuttu** (isabet %52, beklenen %58) · -465.01 birim · 226 tahmin sonuç bekliyor
+**1458/2786 tuttu** (isabet %52, beklenen %58) · -468.95 birim · 223 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -102,11 +102,13 @@
 
 - ⏳ 🟢 Korner 12.5 Alt · @1.20
 - ⏳ 🟡 ↳ Korner 10.5 Alt · @1.64
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.05
 
 **17:30 · B. Leverkusen – Eintracht Frankfurt**
 
 - ⏳ 🟢 Korner 12.5 Alt · @1.21
 - ⏳ 🟡 ↳ Korner 10.5 Alt · @1.66
+- ⏳ 🟡 ↳ Korner 11.5 Alt · @1.40
 
 **17:30 · Augsburg – Paderborn**
 
@@ -121,6 +123,8 @@
 
 - ⏳ 🟢 Korner 11.5 Alt · @1.20
 - ⏳ 🟡 ↳ Korner 9.5 Alt · @1.69
+- ⏳ 4 En çok korner 2 · @2.65
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.40
 - ⏳ 4 En çok korner 2 · @2.65
 
 **18:00 · Manchester City – Hull City**
@@ -169,6 +173,7 @@
 
 - ⏳ 🟢 Korner 11.5 Alt · @1.20
 - ⏳ 🟡 ↳ Korner 9.5 Alt · @1.67
+- ⏳ 🟡 En çok korner 1 · @1.62
 
 **18:15 · AD Ceuta – Eibar**
 
@@ -280,25 +285,25 @@
 
 **20:00 · Kasımpaşa – Fenerbahçe**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.51
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.87
+- ❌ 🟡 Korner 10.5 Alt · @1.51 · korner 5-12
+- ❌ 🔴 ↳ Korner 9.5 Alt · @1.87 · korner 5-12
 
 **20:30 · Frosinone – Lazio**
 
-- ⏳ 🟢 Korner 12.5 Alt · @1.29
-- ⏳ 🟡 ↳ Korner 11.5 Alt · @1.51
+- ✅ 🟢 Korner 12.5 Alt · @1.29 · korner 5-4
+- ✅ 🟡 ↳ Korner 11.5 Alt · @1.51 · korner 5-4
 
 **20:30 · Nürnberg – Osnabruck**
 
-- ⏳ 🟡 Korner 9.5 Üst · @1.46
-- ⏳ 🔴 ↳ Korner 10.5 Üst · @1.80
-- ⏳ 🟡 Korner 10.5 Alt · @1.62
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.03
+- ✅ 🟡 Korner 9.5 Üst · @1.46 · korner 6-5
+- ✅ 🔴 ↳ Korner 10.5 Üst · @1.80 · korner 6-5
+- ❌ 🟡 Korner 10.5 Alt · @1.62 · korner 6-5
+- ❌ 🔴 ↳ Korner 9.5 Alt · @2.03 · korner 6-5
 
 **20:30 · E. Cottbus – Holstein Kiel**
 
-- ⏳ 🟡 Korner 10.5 Üst · @1.58
-- ⏳ 🔴 ↳ Korner 11.5 Üst · @1.96
+- ❌ 🟡 Korner 10.5 Üst · @1.58 · korner 4-6
+- ❌ 🔴 ↳ Korner 11.5 Üst · @1.96 · korner 4-6
 
 **22:00 · Telstar – Willem II**
 
@@ -309,6 +314,8 @@
 
 - ⏳ 🟢 Korner 12.5 Alt · @1.23
 - ⏳ 🟡 ↳ Korner 11.5 Alt · @1.42
+- ⏳ 🟡 Korner 10.5 Alt · @1.60
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.01
 
 **22:30 · Hellas Verona – Cremonese**
 

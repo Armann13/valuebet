@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**78/201 tuttu** (isabet %39, beklenen %39) · +3.39 birim · 9 tahmin sonuç bekliyor
+**79/203 tuttu** (isabet %39, beklenen %39) · +3.68 birim · 7 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -16,10 +16,10 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 ## 17.12 22:52 gönderilen kupon · 3 maç, oran 13,31
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
-- ⏳ 18.12 20:00 Kasımpaşa – Fenerbahçe · MS 2 & KG Var · @2.56
-- ⏳ 18.12 20:30 Frosinone – Lazio · MS 2 & 2.5 Üst · @2.29
+- ❌ 18.12 20:00 Kasımpaşa – Fenerbahçe · MS 2 & KG Var · @2.56 · 0-0
+- ✅ 18.12 20:30 Frosinone – Lazio · MS 2 & 2.5 Üst · @2.29 · 2-6
 - ⏳ 18.12 22:45 Lecce – Inter · MS 2 & KG Var · @2.27
 
 ## 17.12 09:11 gönderilen kupon · 3 maç, oran 10,52
