@@ -2,9 +2,27 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**24/160 tuttu** (isabet %15, beklenen %16) · -29.51 birim · 9 tahmin sonuç bekliyor
+**24/160 tuttu** (isabet %15, beklenen %16) · -29.51 birim · 13 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 19.12.2026 Cumartesi
+
+**15:30 · Northampton – Exeter City**
+
+- ⏳ 1-0 · @4.73
+
+**15:30 · Sutton United – Kidderminster Harriers**
+
+- ⏳ 1-0 · @4.91
+
+**18:00 · Stenhousemuir – Inverness**
+
+- ⏳ 0-1 · @4.54
+
+**18:00 · York City – Crawley Town**
+
+- ⏳ 2-1 · @6.40
 
 ## 18.12.2026 Cuma
 

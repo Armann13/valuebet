@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**78/201 tuttu** (isabet %39, beklenen %39) · +3.39 birim · 6 tahmin sonuç bekliyor
+**78/201 tuttu** (isabet %39, beklenen %39) · +3.39 birim · 9 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 18.12 12:52 gönderilen kupon · 3 maç, oran 13,85
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 19.12 13:30 Konyaspor – Eyüpspor · MS 1 & KG Var · @3.13
+- ⏳ 19.12 15:00 Wolfsburg – Arminia Bielefeld · En çok korner 2 · @2.19
+- ⏳ 19.12 17:00 Padova – AC Cesena · En çok korner 2 · @2.02
 
 ## 17.12 22:52 gönderilen kupon · 3 maç, oran 13,31
 

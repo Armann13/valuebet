@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**81/253 tuttu** (isabet %32, beklenen %37) · -32.05 birim · 7 tahmin sonuç bekliyor
+**81/253 tuttu** (isabet %32, beklenen %37) · -32.05 birim · 11 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 18.12 12:52 gönderilen kupon · 4 maç, oran 39,49
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 18.12 20:00 Kasımpaşa – Fenerbahçe · MS 2 & KG Var · @2.53
+- ⏳ 19.12 17:00 Benevento – AC Pisa · En çok korner 2 · @2.31
+- ⏳ 19.12 18:00 Leeds United – Fulham · En çok korner 2 · @2.65
+- ⏳ 19.12 18:00 Bournemouth – Coventry · MS 1 & KG Var · @2.55
 
 ## 17.12 22:52 gönderilen kupon · 4 maç, oran 37,67
 

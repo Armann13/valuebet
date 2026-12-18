@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**54/128 tuttu** (isabet %42, beklenen %52) · -18.67 birim · 2 tahmin sonuç bekliyor
+**54/128 tuttu** (isabet %42, beklenen %52) · -18.67 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 18.12 12:52 gönderilen kupon · 2 maç, oran 4,04
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 19.12 15:00 Saint Pauli – Hertha Berlin · En çok korner 1 · @1.81
+- ⏳ 19.12 15:30 Brentford – Newcastle United · En çok korner 2 · @2.23
 
 ## 17.12 22:52 gönderilen kupon · 2 maç, oran 3,88
 
