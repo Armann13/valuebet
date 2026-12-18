@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1458/2786 tuttu** (isabet %52, beklenen %58) · -468.95 birim · 223 tahmin sonuç bekliyor
+**1466/2797 tuttu** (isabet %52, beklenen %58) · -467.14 birim · 212 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -307,25 +307,25 @@
 
 **22:00 · Telstar – Willem II**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.62
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.03
+- ✅ 🟡 Korner 10.5 Alt · @1.62 · korner 1-2
+- ✅ 🔴 ↳ Korner 9.5 Alt · @2.03 · korner 1-2
 
 **22:30 · Bayern Münih – Werder Bremen**
 
-- ⏳ 🟢 Korner 12.5 Alt · @1.23
-- ⏳ 🟡 ↳ Korner 11.5 Alt · @1.42
-- ⏳ 🟡 Korner 10.5 Alt · @1.60
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.01
+- ✅ 🟢 Korner 12.5 Alt · @1.23 · korner 8-1
+- ✅ 🟡 ↳ Korner 11.5 Alt · @1.42 · korner 8-1
+- ✅ 🟡 Korner 10.5 Alt · @1.60 · korner 8-1
+- ✅ 🔴 ↳ Korner 9.5 Alt · @2.01 · korner 8-1
 
 **22:30 · Hellas Verona – Cremonese**
 
-- ⏳ 🟡 En çok korner 1 · @1.50
-- ⏳ 🟡 Korner 9.5 Alt · @1.57
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @1.98
+- ✅ 🟡 En çok korner 1 · @1.50 · korner 7-4
+- ❌ 🟡 Korner 9.5 Alt · @1.57 · korner 7-4
+- ❌ 🔴 ↳ Korner 8.5 Alt · @1.98 · korner 7-4
 
 **22:45 · Antwerp – O.H. Leuven**
 
-- ⏳ 🟢 En çok korner 1 · @1.43
+- ❌ 🟢 En çok korner 1 · @1.43 · korner 3-8
 
 **22:45 · Lecce – Inter**
 
@@ -334,7 +334,7 @@
 
 **23:00 · West Bromwich – Sheffield United**
 
-- ⏳ 🟡 En çok korner 1 · @1.40
+- ✅ 🟡 En çok korner 1 · @1.40 · korner 7-1
 
 ## 17.12.2026 Perşembe
 

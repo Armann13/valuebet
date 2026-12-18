@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**375/1440 tuttu** (isabet %26, beklenen %27) · -242.68 birim · 140 tahmin sonuç bekliyor
+**376/1444 tuttu** (isabet %26, beklenen %27) · -243.52 birim · 136 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -337,19 +337,19 @@
 
 **22:00 · Telstar – Willem II**
 
-- ⏳ ↳ MS 1 & KG Var · @3.02
+- ❌ ↳ MS 1 & KG Var · @3.02 · 2-0
 
 **22:30 · Hellas Verona – Cremonese**
 
-- ⏳ ↳ MS 1 & KG Var · @3.66
+- ❌ ↳ MS 1 & KG Var · @3.66 · 2-2
 
 **22:45 · AFC Fylde – Southend**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.16
+- ✅ ↳ MS 1 & 2.5 Üst · @3.16 · 2-1
 
 **22:45 · Antwerp – O.H. Leuven**
 
-- ⏳ ↳ MS 1 & KG Var · @4.00
+- ❌ ↳ MS 1 & KG Var · @4.00 · 1-0
 
 ## 17.12.2026 Perşembe
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**207/1919 tuttu** (isabet %11, beklenen %11) · -408.95 birim · 167 tahmin sonuç bekliyor
+**208/1925 tuttu** (isabet %11, beklenen %11) · -406.02 birim · 161 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -384,15 +384,15 @@
 
 **22:00 · Telstar – Willem II**
 
-- ⏳ 2-1 · @7.25
+- ❌ 2-1 · @7.25 · 2-0
 
 **22:30 · Hellas Verona – Cremonese**
 
-- ⏳ 2-1 · @7.50
+- ❌ 2-1 · @7.50 · 2-2
 
 **22:30 · Bayern Münih – Werder Bremen**
 
-- ⏳ 3-1 · @8.62
+- ❌ 3-1 · @8.62 · 2-0
 
 **22:45 · Lecce – Inter**
 
@@ -400,15 +400,15 @@
 
 **22:45 · AFC Fylde – Southend**
 
-- ⏳ 2-1 · @8.93
+- ✅ 2-1 · @8.93 · 2-1
 
 **22:45 · Antwerp – O.H. Leuven**
 
-- ⏳ 2-1 · @8.21
+- ❌ 2-1 · @8.21 · 1-0
 
 **23:00 · West Bromwich – Sheffield United**
 
-- ⏳ 1-0 · @5.88
+- ❌ 1-0 · @5.88 · 2-0
 
 ## 17.12.2026 Perşembe
 

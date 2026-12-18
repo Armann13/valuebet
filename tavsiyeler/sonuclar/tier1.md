@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1075/1523 tuttu** (isabet %71, beklenen %73) · -191.76 birim · 140 tahmin sonuç bekliyor
+**1078/1527 tuttu** (isabet %71, beklenen %73) · -192.11 birim · 136 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -177,8 +177,8 @@
 
 **22:30 · Bayern Münih – Werder Bremen**
 
-- ⏳ MS 1 · @1.22
-- ⏳ Korner 12.5 Alt · @1.23
+- ✅ MS 1 · @1.22 · 2-0
+- ✅ Korner 12.5 Alt · @1.23 · korner 8-1
 
 **22:45 · Lecce – Inter**
 
@@ -187,11 +187,11 @@
 
 **22:45 · Antwerp – O.H. Leuven**
 
-- ⏳ En çok korner 1 · @1.43
+- ❌ En çok korner 1 · @1.43 · korner 3-8
 
 **23:00 · West Bromwich – Sheffield United**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ✅ ÇŞ 1-2 · @1.20 · 2-0
 
 ## 17.12.2026 Perşembe
 

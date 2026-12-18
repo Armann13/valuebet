@@ -6,10 +6,10 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 2804 | 2759 | 1367 | -340.96 |
-| sonra | 2260 | 2221 | 1085 | -271.74 |
+| önce | 2804 | 2790 | 1383 | -344.66 |
+| sonra | 2260 | 2248 | 1097 | -276.55 |
 
-Değişen tahmin: 630 (619 sonuçlandı: eski 434, yeni 333 tuttu).
+Değişen tahmin: 630 (623 sonuçlandı: eski 438, yeni 335 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
 
@@ -17,64 +17,64 @@ Değişen tahmin: 630 (619 sonuçlandı: eski 434, yeni 333 tuttu).
 
 Kadro mesajı: 18.12 22:01
 
-- 🟡 Tier 2: ⏳ ÇŞ 1-X @1.44 → ⏳ ÇŞ 1-X @1.47 (aynı)
-- 🔴 Tier 3: ⏳ MS 1 @2.54 → ⏳ MS 1 @2.63 (aynı)
-- 🟣 Tier 4: ⏳ MS 1 & 2.5 Üst @3.16 → ⏳ MS 1 & 2.5 Üst @3.28 (aynı)
+- 🟡 Tier 2: ✅ ÇŞ 1-X @1.44 → ✅ ÇŞ 1-X @1.47 (aynı)
+- 🔴 Tier 3: ✅ MS 1 @2.54 → ✅ MS 1 @2.63 (aynı)
+- 🟣 Tier 4: ✅ MS 1 & 2.5 Üst @3.16 → ✅ MS 1 & 2.5 Üst @3.28 (aynı)
 
 ## 18.12 · Antwerp – O.H. Leuven
 
 Kadro mesajı: 18.12 22:01
 
-- 🟢 Tier 1: ⏳ En çok korner 1 @1.43 → ⏳ En çok korner 1 @1.49 (aynı)
-- 🟡 Tier 2: ⏳ 2.5 Üst @1.52 → ⏳ 2.5 Üst @1.55 (aynı)
-- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @3.28 → ⏳ MS 1 & 2.5 Üst @3.48 (aynı)
-- 🟣 Tier 4: ⏳ MS 1 & KG Var @4.00 → ⏳ MS 1 & KG Var @4.22 (aynı)
+- 🟢 Tier 1: ❌ En çok korner 1 @1.43 → ❌ En çok korner 1 @1.49 (aynı)
+- 🟡 Tier 2: ❌ 2.5 Üst @1.52 → ❌ 2.5 Üst @1.55 (aynı)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @3.28 → ❌ MS 1 & 2.5 Üst @3.48 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @4.00 → ❌ MS 1 & KG Var @4.22 (aynı)
 
 ## 18.12 · Queen's Park – Raith Rovers
 
 Kadro mesajı: 18.12 22:01
 
-- 🟡 Tier 2: ⏳ MS 2 @1.49 → ⏳ MS 2 @1.43 (aynı)
-- 🔴 Tier 3: ⏳ İY/MS 2/2 @2.28 → ⏳ İY/MS 2/2 @2.16 (aynı)
+- 🟡 Tier 2: ❌ MS 2 @1.49 → ❌ MS 2 @1.43 (aynı)
+- 🔴 Tier 3: ❌ İY/MS 2/2 @2.28 → ❌ İY/MS 2/2 @2.16 (aynı)
 
 ## 18.12 · West Bromwich – Sheffield United
 
 Kadro mesajı: 18.12 22:01
 
-- 🟢 Tier 1: ⏳ ÇŞ 1-2 @1.20 → ⏳ ÇŞ 1-2 @1.20 (aynı)
-- 🟡 Tier 2: ⏳ MS 1 @1.76, ⏳ En çok korner 1 @1.40 → ⏳ En çok korner 1 @1.42 (değişti)
-- 🔴 Tier 3: ⏳ İY/MS 1/1 @2.72 → ⏳ MS 1 @1.85 (değişti)
+- 🟢 Tier 1: ✅ ÇŞ 1-2 @1.20 → ✅ ÇŞ 1-2 @1.20 (aynı)
+- 🟡 Tier 2: ✅ MS 1 @1.76, ✅ En çok korner 1 @1.40 → ✅ En çok korner 1 @1.42 (değişti)
+- 🔴 Tier 3: ⏳ İY/MS 1/1 @2.72 → ✅ MS 1 @1.85 (değişti)
 - 🟣 Tier 4: — → ⏳ İY/MS 1/1 @2.89 (yeni)
 
 ## 18.12 · Bayern Münih – Werder Bremen
 
 Kadro mesajı: 18.12 21:46
 
-- 🟢 Tier 1: ⏳ MS 1 @1.22, ⏳ Korner 12.5 Alt @1.23 → ⏳ MS 1 & 2.5 Üst @1.28 (değişti)
-- 🟡 Tier 2: ⏳ MS 1 & 2.5 Üst @1.47, ⏳ Korner 11.5 Alt @1.42, ⏳ Korner 10.5 Alt @1.60 → ⏳ Korner 10.5 Alt @1.61 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 & KG Var @2.02, ⏳ Korner 9.5 Alt @2.01 → ⏳ MS 1 & KG Var @1.80, ⏳ Korner 9.5 Alt @2.02 (aynı)
+- 🟢 Tier 1: ✅ MS 1 @1.22, ✅ Korner 12.5 Alt @1.23 → ❌ MS 1 & 2.5 Üst @1.28 (değişti)
+- 🟡 Tier 2: ❌ MS 1 & 2.5 Üst @1.47, ✅ Korner 11.5 Alt @1.42, ✅ Korner 10.5 Alt @1.60 → ✅ Korner 10.5 Alt @1.61 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & KG Var @2.02, ✅ Korner 9.5 Alt @2.01 → ❌ MS 1 & KG Var @1.80, ✅ Korner 9.5 Alt @2.02 (aynı)
 
 ## 18.12 · Cambridge – Stevenage
 
 Kadro mesajı: 18.12 21:46
 
-- 🟡 Tier 2: ⏳ KG Yok @1.57 → ⏳ KG Yok @1.50 (aynı)
+- 🟡 Tier 2: ✅ KG Yok @1.57 → ✅ KG Yok @1.50 (aynı)
 
 ## 18.12 · Hellas Verona – Cremonese
 
 Kadro mesajı: 18.12 21:46
 
-- 🟡 Tier 2: ⏳ MS 1 @1.74, ⏳ En çok korner 1 @1.50, ⏳ Korner 9.5 Alt @1.57 → ⏳ MS 1 @1.67, ⏳ Korner 9.5 Alt @1.57 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.75, ⏳ Korner 8.5 Alt @1.98 → ⏳ MS 1 & 2.5 Üst @2.60, ⏳ Korner 8.5 Alt @1.99 (aynı)
-- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.66 → ⏳ MS 1 & KG Var @3.52 (aynı)
+- 🟡 Tier 2: ❌ MS 1 @1.74, ✅ En çok korner 1 @1.50, ❌ Korner 9.5 Alt @1.57 → ❌ MS 1 @1.67, ❌ Korner 9.5 Alt @1.57 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.75, ❌ Korner 8.5 Alt @1.98 → ❌ MS 1 & 2.5 Üst @2.60, ❌ Korner 8.5 Alt @1.99 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.66 → ❌ MS 1 & KG Var @3.52 (aynı)
 
 ## 18.12 · Telstar – Willem II
 
 Kadro mesajı: 18.12 21:12
 
-- 🟡 Tier 2: ⏳ MS 1 @1.60, ⏳ Korner 10.5 Alt @1.62 → ⏳ MS 1 @1.56, ⏳ Korner 10.5 Alt @1.62 (aynı)
-- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.28, ⏳ Korner 9.5 Alt @2.03 → ⏳ MS 1 & 2.5 Üst @2.26, ⏳ Korner 9.5 Alt @2.03 (aynı)
-- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.02 → ⏳ MS 1 & KG Var @3.06 (aynı)
+- 🟡 Tier 2: ✅ MS 1 @1.60, ✅ Korner 10.5 Alt @1.62 → ✅ MS 1 @1.56, ✅ Korner 10.5 Alt @1.62 (aynı)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.28, ✅ Korner 9.5 Alt @2.03 → ❌ MS 1 & 2.5 Üst @2.26, ✅ Korner 9.5 Alt @2.03 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.02 → ❌ MS 1 & KG Var @3.06 (aynı)
 
 ## 18.12 · E. Cottbus – Holstein Kiel
 

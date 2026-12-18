@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**852/2240 tuttu** (isabet %38, beklenen %40) · -332.75 birim · 205 tahmin sonuç bekliyor
+**855/2249 tuttu** (isabet %38, beklenen %40) · -335.17 birim · 196 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -412,22 +412,22 @@
 
 **22:00 · Telstar – Willem II**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.28
-- ⏳ ↳ Korner 9.5 Alt · @2.03
+- ❌ ↳ MS 1 & 2.5 Üst · @2.28 · 2-0
+- ✅ ↳ Korner 9.5 Alt · @2.03 · korner 1-2
 
 **22:30 · Bayern Münih – Werder Bremen**
 
-- ⏳ ↳ MS 1 & KG Var · @2.02
-- ⏳ ↳ Korner 9.5 Alt · @2.01
+- ❌ ↳ MS 1 & KG Var · @2.02 · 2-0
+- ✅ ↳ Korner 9.5 Alt · @2.01 · korner 8-1
 
 **22:30 · Queen's Park – Raith Rovers**
 
-- ⏳ ↳ İY/MS 2/2 · @2.28
+- ❌ ↳ İY/MS 2/2 · @2.28
 
 **22:30 · Hellas Verona – Cremonese**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.75
-- ⏳ ↳ Korner 8.5 Alt · @1.98
+- ❌ ↳ MS 1 & 2.5 Üst · @2.75 · 2-2
+- ❌ ↳ Korner 8.5 Alt · @1.98 · korner 7-4
 
 **22:45 · Lecce – Inter**
 
@@ -435,11 +435,11 @@
 
 **22:45 · AFC Fylde – Southend**
 
-- ⏳ ↳ MS 1 · @2.54
+- ✅ ↳ MS 1 · @2.54 · 2-1
 
 **22:45 · Antwerp – O.H. Leuven**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.28
+- ❌ ↳ MS 1 & 2.5 Üst · @3.28 · 1-0
 
 **23:00 · West Bromwich – Sheffield United**
 

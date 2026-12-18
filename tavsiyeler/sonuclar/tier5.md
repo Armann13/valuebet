@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**24/160 tuttu** (isabet %15, beklenen %16) · -29.51 birim · 13 tahmin sonuç bekliyor
+**25/162 tuttu** (isabet %15, beklenen %16) · -26.63 birim · 11 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -28,11 +28,11 @@
 
 **22:30 · Queen's Park – Raith Rovers**
 
-- ⏳ 0-1 · @4.41
+- ❌ 0-1 · @4.41 · 1-1
 
 **22:45 · Cambridge – Stevenage**
 
-- ⏳ 1-0 · @4.88
+- ✅ 1-0 · @4.88 · 1-0
 
 ## 17.12.2026 Perşembe
 
