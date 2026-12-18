@@ -15393,3 +15393,9 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-18 20:49,2026-12-19,19.12,T1,Konyaspor,Eyupspor,Konyaspor – Eyüpspor,T1,🎲 Çılgın kupon,İY/MS 2/1,0.04744621333684503,25.5,0.20987844008954837,oran,,,,2026-12-19 13:30,,,,,,
 2026-12-18 20:49,2026-12-19,19.12,E2,Barnsley,Huddersfield,Barnsley – Huddersfield,E2,🎲 Çılgın kupon,İY/MS 1/2,0.059526464372117165,19.75,0.17564767134931403,oran,,,,2026-12-19 15:30,,,,,,
 2026-12-18 20:49,2026-12-18,18.12,I1,Lecce,Inter,Lecce – Inter,I1,🎲 Çılgın kupon,İY/MS 1/2,0.05430699610341727,21.1,0.1458776177821044,oran,,,,2026-12-18 22:45,,,,,,
+2026-12-18 21:12,2026-12-18,18.12,N1,Telstar,Willem II,Telstar – Willem II,N1,🟡 Tier 2 — Orta risk,MS 1,0.5895121136277796,1.56,-0.08036110274066388,oran,False,,,2026-12-18 22:00,,,,,,kadro
+2026-12-18 21:12,2026-12-18,18.12,N1,Telstar,Willem II,Telstar – Willem II,N1,🔴 Tier 3 — Yüksek risk,MS 1 & 2.5 Üst,0.4005593663386921,2.26,-0.09473583207455594,oran,True,,,2026-12-18 22:00,,,,,,kadro
+2026-12-18 21:12,2026-12-18,18.12,N1,Telstar,Willem II,Telstar – Willem II,N1,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.29319420318408557,3.06,-0.10282573825669816,oran,True,,,2026-12-18 22:00,,,,,,kadro
+2026-12-18 21:12,2026-12-18,18.12,N1,Telstar,Willem II,Telstar – Willem II,N1,🟡 Tier 2 — Orta risk,Korner 10.5 Alt,0.5463443378662884,1.62,-0.11492217265661264,korner,False,,,2026-12-18 22:00,,,,,,kadro
+2026-12-18 21:12,2026-12-18,18.12,N1,Telstar,Willem II,Telstar – Willem II,N1,🔴 Tier 3 — Yüksek risk,Korner 9.5 Alt,0.44560320999074365,2.03,-0.09542548371879045,korner,True,,,2026-12-18 22:00,,,,,,kadro
+2026-12-18 21:12,2026-12-18,18.12,N1,Telstar,Willem II,Telstar – Willem II,N1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.09803765578913548,7.18,-0.29608963143400724,oran,,,,2026-12-18 22:00,,,,,,kadro
