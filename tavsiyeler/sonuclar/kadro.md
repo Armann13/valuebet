@@ -6,12 +6,45 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 2750 | 2737 | 1360 | -331.26 |
-| sonra | 2212 | 2201 | 1080 | -261.30 |
+| önce | 2772 | 2737 | 1360 | -331.26 |
+| sonra | 2232 | 2201 | 1080 | -261.30 |
 
-Değişen tahmin: 623 (617 sonuçlandı: eski 432, yeni 333 tuttu).
+Değişen tahmin: 625 (617 sonuçlandı: eski 432, yeni 333 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
+
+## 18.12 · E. Cottbus – Holstein Kiel
+
+Kadro mesajı: 18.12 19:56
+
+- 🟡 Tier 2: ⏳ MS 2 @1.79, ⏳ Korner 10.5 Üst @1.58 → ⏳ MS 2 @1.61, ⏳ Korner 10.5 Üst @1.58 (aynı)
+- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @2.41, ⏳ Korner 11.5 Üst @1.96 → ⏳ MS 2 & 2.5 Üst @2.16, ⏳ Korner 11.5 Üst @1.96 (aynı)
+- 🟣 Tier 4: ⏳ MS 2 & KG Var @3.03 → ⏳ MS 2 & KG Var @2.80 (aynı)
+
+## 18.12 · Frosinone – Lazio
+
+Kadro mesajı: 18.12 19:56
+
+- 🟢 Tier 1: ⏳ 2.5 Üst @1.20, ⏳ Korner 12.5 Alt @1.29 → ⏳ 2.5 Üst @1.23, ⏳ Korner 12.5 Alt @1.28 (aynı)
+- 🟡 Tier 2: ⏳ Korner 11.5 Alt @1.51 → ⏳ Korner 11.5 Alt @1.49 (aynı)
+- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @2.29 → ⏳ MS 2 & 2.5 Üst @2.54 (aynı)
+- 🟣 Tier 4: ⏳ MS 2 & KG Var @2.75 → ⏳ MS 2 & KG Var @3.02 (aynı)
+
+## 18.12 · Nürnberg – Osnabruck
+
+Kadro mesajı: 18.12 19:56
+
+- 🟡 Tier 2: ⏳ MS 1 @1.66, ⏳ Korner 9.5 Üst @1.46, ⏳ Korner 10.5 Alt @1.62 → ⏳ MS 1 @1.69, ⏳ Korner 10.5 Alt @1.65 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.34, ⏳ Korner 10.5 Üst @1.80, ⏳ Korner 9.5 Alt @2.03 → ⏳ MS 1 & 2.5 Üst @2.37, ⏳ Korner 9.5 Alt @2.09 (değişti)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.05 → ⏳ MS 1 & KG Var @3.05 (aynı)
+
+## 18.12 · Kasımpaşa – Fenerbahçe
+
+Kadro mesajı: 18.12 19:22
+
+- 🟢 Tier 1: ⏳ MS 2 @1.33 → ⏳ MS 2 @1.26 (aynı)
+- 🟡 Tier 2: ⏳ MS 2 & 2.5 Üst @1.80, ⏳ Korner 10.5 Alt @1.51 → ⏳ MS 2 & 2.5 Üst @1.67, ⏳ Korner 10.5 Alt @1.50 (aynı)
+- 🔴 Tier 3: ⏳ MS 2 & KG Var @2.56, ⏳ Korner 9.5 Alt @1.87 → ⏳ MS 2 & KG Var @2.43, ⏳ Korner 9.5 Alt @1.85 (aynı)
 
 ## 17.12 · Ajax – Getafe
 
