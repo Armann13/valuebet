@@ -15353,3 +15353,9 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-18 12:52,2026-12-19,19.12,E2,Barnsley,Huddersfield,Barnsley – Huddersfield,E2,🎲 Çılgın kupon,İY/MS 1/2,0.06081537516452805,19.6,0.19198135322474985,oran,,,,2026-12-19 15:30,,,,,,
 2026-12-18 12:52,2026-12-19,19.12,SC1,Stenhousemuir,Inverness C,Stenhousemuir – Inverness,SC1,🎲 Çılgın kupon,İY/MS 1/2,0.04620295930096081,25.5,0.17817546217450064,oran,,,,2026-12-19 18:00,,,,,,
 2026-12-18 12:52,2026-12-19,19.12,T1,Konyaspor,Eyupspor,Konyaspor – Eyüpspor,T1,🎲 Çılgın kupon,İY/MS 2/1,0.04682929383300213,24.65,0.15434209298350243,oran,,,,2026-12-19 13:30,,,,,,
+2026-12-18 19:22,2026-12-18,18.12,T1,Kasimpasa,Fenerbahce,Kasımpaşa – Fenerbahçe,T1,🟢 Tier 1 — Düşük risk,MS 2,0.7495661394986178,1.26,-0.05554666423174148,oran,False,,,2026-12-18 20:00,,,,,,kadro
+2026-12-18 19:22,2026-12-18,18.12,T1,Kasimpasa,Fenerbahce,Kasımpaşa – Fenerbahçe,T1,🟡 Tier 2 — Orta risk,MS 2 & 2.5 Üst,0.5594641085608032,1.67,-0.06569493870345866,oran,True,,,2026-12-18 20:00,,,,,,kadro
+2026-12-18 19:22,2026-12-18,18.12,T1,Kasimpasa,Fenerbahce,Kasımpaşa – Fenerbahçe,T1,🔴 Tier 3 — Yüksek risk,MS 2 & KG Var,0.4190703403628489,2.43,0.01834092708172297,oran,True,,,2026-12-18 20:00,,,,,,kadro
+2026-12-18 19:22,2026-12-18,18.12,T1,Kasimpasa,Fenerbahce,Kasımpaşa – Fenerbahçe,T1,🟡 Tier 2 — Orta risk,Korner 10.5 Alt,0.6006600883787722,1.5,-0.09900986743184181,korner,False,,,2026-12-18 20:00,,,,,,kadro
+2026-12-18 19:22,2026-12-18,18.12,T1,Kasimpasa,Fenerbahce,Kasımpaşa – Fenerbahçe,T1,🔴 Tier 3 — Yüksek risk,Korner 9.5 Alt,0.49932358682034306,1.85,-0.07625136438236535,korner,True,,,2026-12-18 20:00,,,,,,kadro
+2026-12-18 19:22,2026-12-18,18.12,T1,Kasimpasa,Fenerbahce,Kasımpaşa – Fenerbahçe,T1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.14036564335980337,7.27,0.02045822722577051,oran,,,,2026-12-18 20:00,,,,,,kadro
