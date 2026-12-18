@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**76/193 tuttu** (isabet %39, beklenen %39) · +7.19 birim · 14 tahmin sonuç bekliyor
+**78/201 tuttu** (isabet %39, beklenen %39) · +3.39 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -16,27 +16,27 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 ## 17.12 09:11 gönderilen kupon · 3 maç, oran 10,52
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/3 maç tuttu
 
-- ⏳ 17.12 23:00 KAA Gent – Brann · MS 1 & 2.5 Üst · @2.13
-- ⏳ 17.12 23:00 Midtjylland – Hajduk Split · MS 1 & 2.5 Üst · @2.04
-- ⏳ 17.12 23:00 Banja Luka – Riga FC · MS 1 & 2.5 Üst · @2.42
+- ❌ 17.12 23:00 KAA Gent – Brann · MS 1 & 2.5 Üst · @2.13 · 2-0
+- ❌ 17.12 23:00 Midtjylland – Hajduk Split · MS 1 & 2.5 Üst · @2.04 · 0-0
+- ❌ 17.12 23:00 Banja Luka – Riga FC · MS 1 & 2.5 Üst · @2.42 · 0-6
 
 ## 16.12 20:24 gönderilen kupon · 3 maç, oran 10,70
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/3 maç tuttu
 
-- ⏳ 17.12 23:00 Midtjylland – Hajduk Split · MS 1 & 2.5 Üst · @2.08
-- ⏳ 17.12 23:00 CSKA Sofya – Thun · MS 1 & 2.5 Üst · @2.10
-- ⏳ 17.12 23:00 Banja Luka – Riga FC · MS 1 & 2.5 Üst · @2.45
+- ❌ 17.12 23:00 Midtjylland – Hajduk Split · MS 1 & 2.5 Üst · @2.08 · 0-0
+- ✅ 17.12 23:00 CSKA Sofya – Thun · MS 1 & 2.5 Üst · @2.10 · 4-1
+- ❌ 17.12 23:00 Banja Luka – Riga FC · MS 1 & 2.5 Üst · @2.45 · 0-6
 
 ## 16.12 09:02 gönderilen kupon · 3 maç, oran 12,08
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/3 maç tuttu
 
 - ❌ 16.12 20:00 Atromitos – AEK Athens · MS 2 & KG Var · @2.82 · 0-3
-- ⏳ 17.12 23:00 CSKA Sofya – Thun · MS 1 & 2.5 Üst · @2.10
-- ⏳ 17.12 23:00 Midtjylland – Hajduk Split · MS 1 & 2.5 Üst · @2.04
+- ✅ 17.12 23:00 CSKA Sofya – Thun · MS 1 & 2.5 Üst · @2.10 · 4-1
+- ❌ 17.12 23:00 Midtjylland – Hajduk Split · MS 1 & 2.5 Üst · @2.04 · 0-0
 
 ## 15.12 15:07 gönderilen kupon · 3 maç, oran 23,63
 

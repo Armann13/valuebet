@@ -6,10 +6,10 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 2750 | 2668 | 1333 | -302.27 |
-| sonra | 2212 | 2156 | 1065 | -238.83 |
+| önce | 2750 | 2737 | 1360 | -331.26 |
+| sonra | 2212 | 2201 | 1080 | -261.30 |
 
-Değişen tahmin: 623 (600 sonuçlandı: eski 422, yeni 327 tuttu).
+Değişen tahmin: 623 (617 sonuçlandı: eski 432, yeni 333 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
 
@@ -17,95 +17,95 @@ Değişen tahmin: 623 (600 sonuçlandı: eski 422, yeni 327 tuttu).
 
 Kadro mesajı: 17.12 22:19
 
-- 🟢 Tier 1: ⏳ MS 1 @1.30, ⏳ Korner 7.5 Üst @1.21, ⏳ En çok korner 1 @1.28 → ⏳ MS 1 @1.33, ⏳ En çok korner 1 @1.27 (değişti)
-- 🟡 Tier 2: ⏳ MS 1 & 2.5 Üst @1.80, ⏳ Korner 8.5 Üst @1.43 → ⏳ MS 1 & 2.5 Üst @1.80 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 & KG Var @2.64 → ⏳ MS 1 & KG Var @2.53 (aynı)
+- 🟢 Tier 1: ❌ MS 1 @1.30, ✅ Korner 7.5 Üst @1.21, ❌ En çok korner 1 @1.28 → ❌ MS 1 @1.33, ❌ En çok korner 1 @1.27 (değişti)
+- 🟡 Tier 2: ❌ MS 1 & 2.5 Üst @1.80, ❌ Korner 8.5 Üst @1.43 → ❌ MS 1 & 2.5 Üst @1.80 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & KG Var @2.64 → ❌ MS 1 & KG Var @2.53 (aynı)
 
 ## 17.12 · Banja Luka – Riga FC
 
 Kadro mesajı: 17.12 22:19
 
-- 🟢 Tier 1: ⏳ Korner 7.5 Üst @1.21 → — (kalktı)
-- 🟡 Tier 2: ⏳ 2.5 Üst @1.46, ⏳ Korner 8.5 Üst @1.45, ⏳ MS 1 @1.73, ⏳ En çok korner 1 @1.55 → ⏳ MS 1 @1.71, ⏳ En çok korner 1 @1.55 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.59 → ⏳ MS 1 & 2.5 Üst @2.34 (aynı)
-- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.27 → ⏳ MS 1 & KG Var @2.99 (aynı)
+- 🟢 Tier 1: ✅ Korner 7.5 Üst @1.21 → — (kalktı)
+- 🟡 Tier 2: ✅ 2.5 Üst @1.46, ✅ Korner 8.5 Üst @1.45, ❌ MS 1 @1.73, ❌ En çok korner 1 @1.55 → ❌ MS 1 @1.71, ❌ En çok korner 1 @1.55 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.59 → ❌ MS 1 & 2.5 Üst @2.34 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.27 → ❌ MS 1 & KG Var @2.99 (aynı)
 
 ## 17.12 · Braga – KF Egnatia Rrogozhine
 
 Kadro mesajı: 17.12 22:19
 
-- 🟢 Tier 1: ⏳ Korner 7.5 Üst @1.25, ⏳ En çok korner 1 @1.29, ⏳ 2.5 Üst @1.26 → ⏳ 2.5 Üst @1.28, ⏳ En çok korner 1 @1.24 (değişti)
-- 🟡 Tier 2: ⏳ KG Yok @1.55, ⏳ Korner 8.5 Üst @1.50, ⏳ MS 1 & 2.5 Üst @1.41 → ⏳ MS 1 & 2.5 Üst @1.42 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 & KG Var @2.33 → ⏳ MS 1 & KG Var @2.37 (aynı)
+- 🟢 Tier 1: ✅ Korner 7.5 Üst @1.25, ✅ En çok korner 1 @1.29, ✅ 2.5 Üst @1.26 → ✅ 2.5 Üst @1.28, ✅ En çok korner 1 @1.24 (değişti)
+- 🟡 Tier 2: ❌ KG Yok @1.55, ✅ Korner 8.5 Üst @1.50, ✅ MS 1 & 2.5 Üst @1.41 → ✅ MS 1 & 2.5 Üst @1.42 (değişti)
+- 🔴 Tier 3: ✅ MS 1 & KG Var @2.33 → ✅ MS 1 & KG Var @2.37 (aynı)
 
 ## 17.12 · CSKA Sofya – Thun
 
 Kadro mesajı: 17.12 22:19
 
-- 🟢 Tier 1: ⏳ 2.5 Üst @1.21, ⏳ Korner 11.5 Alt @1.21 → ⏳ 2.5 Üst @1.21, ⏳ Korner 11.5 Alt @1.21 (aynı)
-- 🟡 Tier 2: ⏳ MS 1 @1.53, ⏳ Korner 9.5 Alt @1.63, ⏳ Korner 10.5 Alt @1.40 → ⏳ MS 1 & 2.5 Üst @1.74, ⏳ Korner 10.5 Alt @1.40 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.10, ⏳ Korner 8.5 Alt @2.07 → ⏳ MS 1 & KG Var @2.28 (değişti)
-- 🟣 Tier 4: ⏳ MS 1 & KG Var @2.82 → — (kalktı)
+- 🟢 Tier 1: ✅ 2.5 Üst @1.21, ✅ Korner 11.5 Alt @1.21 → ✅ 2.5 Üst @1.21, ✅ Korner 11.5 Alt @1.21 (aynı)
+- 🟡 Tier 2: ✅ MS 1 @1.53, ❌ Korner 9.5 Alt @1.63, ✅ Korner 10.5 Alt @1.40 → ✅ MS 1 & 2.5 Üst @1.74, ✅ Korner 10.5 Alt @1.40 (değişti)
+- 🔴 Tier 3: ✅ MS 1 & 2.5 Üst @2.10, ❌ Korner 8.5 Alt @2.07 → ✅ MS 1 & KG Var @2.28 (değişti)
+- 🟣 Tier 4: ✅ MS 1 & KG Var @2.82 → — (kalktı)
 
 ## 17.12 · Inter Club De Escaldes – AGF Aarhus
 
 Kadro mesajı: 17.12 22:19
 
-- 🟢 Tier 1: ⏳ Korner 7.5 Üst @1.22 → ⏳ MS 2 @1.20 (değişti)
-- 🟡 Tier 2: ⏳ MS 2 @1.41, ⏳ Korner 8.5 Üst @1.46, ⏳ 2.5 Üst @1.41 → ⏳ MS 2 & 2.5 Üst @1.65, ⏳ Korner 8.5 Üst @1.41 (değişti)
-- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @1.95, ⏳ Korner 9.5 Üst @1.73 → ⏳ MS 2 & KG Var @2.55, ⏳ Korner 9.5 Üst @1.73 (değişti)
-- 🟣 Tier 4: ⏳ MS 2 & KG Var @2.70 → — (kalktı)
+- 🟢 Tier 1: ❌ Korner 7.5 Üst @1.22 → ❌ MS 2 @1.20 (değişti)
+- 🟡 Tier 2: ❌ MS 2 @1.41, ❌ Korner 8.5 Üst @1.46, ❌ 2.5 Üst @1.41 → ❌ MS 2 & 2.5 Üst @1.65, ❌ Korner 8.5 Üst @1.41 (değişti)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @1.95, ❌ Korner 9.5 Üst @1.73 → ❌ MS 2 & KG Var @2.55, ❌ Korner 9.5 Üst @1.73 (değişti)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @2.70 → — (kalktı)
 
 ## 17.12 · KAA Gent – Brann
 
 Kadro mesajı: 17.12 22:19
 
-- 🟢 Tier 1: ⏳ Korner 8.5 Üst @1.21 → ⏳ Korner 8.5 Üst @1.21 (aynı)
-- 🟡 Tier 2: ⏳ MS 1 @1.50, ⏳ Korner 9.5 Üst @1.41 → ⏳ MS 1 @1.67, ⏳ Korner 9.5 Üst @1.43 (aynı)
-- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.02 → ⏳ MS 1 & 2.5 Üst @2.33 (aynı)
-- 🟣 Tier 4: ⏳ MS 1 & KG Var @2.69 → ⏳ MS 1 & KG Var @3.01 (aynı)
+- 🟢 Tier 1: ✅ Korner 8.5 Üst @1.21 → ✅ Korner 8.5 Üst @1.21 (aynı)
+- 🟡 Tier 2: ✅ MS 1 @1.50, ✅ Korner 9.5 Üst @1.41 → ✅ MS 1 @1.67, ✅ Korner 9.5 Üst @1.43 (aynı)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.02 → ❌ MS 1 & 2.5 Üst @2.33 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @2.69 → ❌ MS 1 & KG Var @3.01 (aynı)
 
 ## 17.12 · Midtjylland – Hajduk Split
 
 Kadro mesajı: 17.12 22:19
 
-- 🟢 Tier 1: ⏳ En çok korner 1 @1.29 → ⏳ En çok korner 1 @1.28 (aynı)
-- 🟡 Tier 2: ⏳ MS 1 @1.42, ⏳ 2.5 Üst @1.48 → ⏳ 2.5 Üst @1.48 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.04 → ⏳ MS 1 & 2.5 Üst @1.93 (aynı)
-- 🟣 Tier 4: ⏳ MS 1 & KG Var @2.88 → ⏳ MS 1 & KG Var @2.81 (aynı)
+- 🟢 Tier 1: ✅ En çok korner 1 @1.29 → ✅ En çok korner 1 @1.28 (aynı)
+- 🟡 Tier 2: ❌ MS 1 @1.42, ❌ 2.5 Üst @1.48 → ❌ 2.5 Üst @1.48 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.04 → ❌ MS 1 & 2.5 Üst @1.93 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @2.88 → ❌ MS 1 & KG Var @2.81 (aynı)
 
 ## 17.12 · Panathinaikos – Brighton
 
 Kadro mesajı: 17.12 22:19
 
-- 🟡 Tier 2: ⏳ MS 2 @1.68, ⏳ En çok korner 2 @1.50 → ⏳ MS 2 @1.61, ⏳ En çok korner 2 @1.44 (aynı)
-- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @2.56 → ⏳ MS 2 & 2.5 Üst @2.29 (aynı)
-- 🟣 Tier 4: ⏳ MS 2 & KG Var @3.41 → ⏳ MS 2 & KG Var @3.03 (aynı)
+- 🟡 Tier 2: ❌ MS 2 @1.68, ❌ En çok korner 2 @1.50 → ❌ MS 2 @1.61, ❌ En çok korner 2 @1.44 (aynı)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @2.56 → ❌ MS 2 & 2.5 Üst @2.29 (aynı)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @3.41 → ❌ MS 2 & KG Var @3.03 (aynı)
 
 ## 17.12 · Crewe Alexandra – Salford City
 
 Kadro mesajı: 17.12 22:03
 
-- 🟡 Tier 2: ⏳ 2.5 Üst @1.48 → ⏳ 2.5 Üst @1.50 (aynı)
-- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @2.74 → ⏳ MS 2 & 2.5 Üst @2.87 (aynı)
-- 🟣 Tier 4: ⏳ MS 2 & KG Var @3.42 → ⏳ MS 2 & KG Var @3.57 (aynı)
+- 🟡 Tier 2: ❌ 2.5 Üst @1.48 → ❌ 2.5 Üst @1.50 (aynı)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @2.74 → ❌ MS 2 & 2.5 Üst @2.87 (aynı)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @3.42 → ❌ MS 2 & KG Var @3.57 (aynı)
 
 ## 17.12 · Jablonec – FC Iberia 1999
 
 Kadro mesajı: 17.12 22:03
 
-- 🟢 Tier 1: ⏳ MS 1 @1.26, ⏳ Korner 7.5 Üst @1.25, ⏳ En çok korner 1 @1.20 → ⏳ En çok korner 1 @1.21 (değişti)
-- 🟡 Tier 2: ⏳ MS 1 & 2.5 Üst @1.82, ⏳ Korner 8.5 Üst @1.50, ⏳ KG Yok @1.58 → ⏳ KG Yok @1.58 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 & KG Var @2.80 → — (kalktı)
+- 🟢 Tier 1: ✅ MS 1 @1.26, ✅ Korner 7.5 Üst @1.25, ✅ En çok korner 1 @1.20 → ✅ En çok korner 1 @1.21 (değişti)
+- 🟡 Tier 2: ❌ MS 1 & 2.5 Üst @1.82, ✅ Korner 8.5 Üst @1.50, ✅ KG Yok @1.58 → ✅ KG Yok @1.58 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & KG Var @2.80 → — (kalktı)
 
 ## 17.12 · Lugano – St. Truidense
 
 Kadro mesajı: 17.12 22:03
 
-- 🟢 Tier 1: ⏳ ÇŞ 1-X @1.23, ⏳ Korner 11.5 Alt @1.20 → ⏳ Korner 11.5 Alt @1.25 (değişti)
-- 🟡 Tier 2: ⏳ Korner 9.5 Alt @1.65, ⏳ ÇŞ X-2 @1.49, ⏳ Korner 10.5 Alt @1.40 → ⏳ ÇŞ X-2 @1.48, ⏳ Korner 10.5 Alt @1.46 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 @1.94, ⏳ Korner 8.5 Alt @2.10, ⏳ MS 2 @2.72 → ⏳ MS 2 @2.70 (değişti)
-- 🟣 Tier 4: ⏳ MS 1 & 2.5 Üst @2.63, ⏳ MS 2 & 2.5 Üst @3.76 → ⏳ MS 2 & 2.5 Üst @3.80 (değişti)
+- 🟢 Tier 1: ✅ ÇŞ 1-X @1.23, ❌ Korner 11.5 Alt @1.20 → ❌ Korner 11.5 Alt @1.25 (değişti)
+- 🟡 Tier 2: ❌ Korner 9.5 Alt @1.65, ❌ ÇŞ X-2 @1.49, ❌ Korner 10.5 Alt @1.40 → ❌ ÇŞ X-2 @1.48, ❌ Korner 10.5 Alt @1.46 (değişti)
+- 🔴 Tier 3: ✅ MS 1 @1.94, ❌ Korner 8.5 Alt @2.10, ❌ MS 2 @2.72 → ❌ MS 2 @2.70 (değişti)
+- 🟣 Tier 4: ❌ MS 1 & 2.5 Üst @2.63, ❌ MS 2 & 2.5 Üst @3.76 → ❌ MS 2 & 2.5 Üst @3.80 (değişti)
 
 ## 06.12 · Famalicao – A. de Viseu 
 

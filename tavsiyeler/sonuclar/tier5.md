@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**24/157 tuttu** (isabet %15, beklenen %16) · -26.51 birim · 12 tahmin sonuç bekliyor
+**24/160 tuttu** (isabet %15, beklenen %16) · -29.51 birim · 9 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -25,7 +25,7 @@
 
 **23:00 · Braga – KF Egnatia Rrogozhine**
 
-- ⏳ 3-0 · @6.22
+- ❌ 3-0 · @6.22 · 4-2
 
 **23:00 · Un. Craiova – Kopenhag**
 
@@ -33,11 +33,11 @@
 
 **23:00 · Crewe Alexandra – Salford City**
 
-- ⏳ 1-2 · @6.73
+- ❌ 1-2 · @6.73 · 1-1
 
 **23:00 · Midtjylland – Hajduk Split**
 
-- ⏳ 2-1 · @7.06
+- ❌ 2-1 · @7.06 · 0-0
 
 ## 16.12.2026 Çarşamba
 

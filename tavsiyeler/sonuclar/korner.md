@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1439/2741 tuttu** (isabet %52, beklenen %58) · -449.60 birim · 161 tahmin sonuç bekliyor
+**1454/2776 tuttu** (isabet %52, beklenen %58) · -465.01 birim · 126 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -63,21 +63,21 @@
 
 **23:00 · Atalanta – Mjallby**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.21
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.40
-- ⏳ 🟡 Korner 9.5 Alt · @1.65
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.10
+- ✅ 🟢 Korner 11.5 Alt · @1.21 · korner 8-3
+- ❌ 🟡 ↳ Korner 10.5 Alt · @1.40 · korner 8-3
+- ❌ 🟡 Korner 9.5 Alt · @1.65 · korner 8-3
+- ❌ 🔴 ↳ Korner 8.5 Alt · @2.10 · korner 8-3
 
 **23:00 · KAA Gent – Brann**
 
-- ⏳ 🟢 Korner 8.5 Üst · @1.21
-- ⏳ 🟡 ↳ Korner 9.5 Üst · @1.41
+- ✅ 🟢 Korner 8.5 Üst · @1.21 · korner 6-6
+- ✅ 🟡 ↳ Korner 9.5 Üst · @1.41 · korner 6-6
 
 **23:00 · Ajax – Getafe**
 
-- ⏳ 🟢 Korner 7.5 Üst · @1.21
-- ⏳ 🟡 ↳ Korner 8.5 Üst · @1.43
-- ⏳ 🟢 En çok korner 1 · @1.28
+- ✅ 🟢 Korner 7.5 Üst · @1.21 · korner 2-6
+- ❌ 🟡 ↳ Korner 8.5 Üst · @1.43 · korner 2-6
+- ❌ 🟢 En çok korner 1 · @1.28 · korner 2-6
 
 **23:00 · Zalgiris Kaunas – Freiburg**
 
@@ -88,9 +88,9 @@
 
 **23:00 · Banja Luka – Riga FC**
 
-- ⏳ 🟢 Korner 7.5 Üst · @1.21
-- ⏳ 🟡 ↳ Korner 8.5 Üst · @1.45
-- ⏳ 🟡 En çok korner 1 · @1.55
+- ✅ 🟢 Korner 7.5 Üst · @1.21 · korner 3-8
+- ✅ 🟡 ↳ Korner 8.5 Üst · @1.45 · korner 3-8
+- ❌ 🟡 En çok korner 1 · @1.55 · korner 3-8
 
 **23:00 · Un. Craiova – Kopenhag**
 
@@ -100,36 +100,36 @@
 
 **23:00 · Inter Club De Escaldes – AGF Aarhus**
 
-- ⏳ 🟢 Korner 7.5 Üst · @1.22
-- ⏳ 🟡 ↳ Korner 8.5 Üst · @1.46
-- ⏳ 🔴 ↳ Korner 9.5 Üst · @1.73
+- ❌ 🟢 Korner 7.5 Üst · @1.22 · korner 1-6
+- ❌ 🟡 ↳ Korner 8.5 Üst · @1.46 · korner 1-6
+- ❌ 🔴 ↳ Korner 9.5 Üst · @1.73 · korner 1-6
 
 **23:00 · Twente – K Almaty**
 
-- ⏳ 🟢 Korner 7.5 Üst · @1.23
-- ⏳ 🟡 ↳ Korner 8.5 Üst · @1.48
-- ⏳ 🟡 Korner 9.5 Üst · @1.65
-- ⏳ 🔴 ↳ Korner 10.5 Üst · @2.09
+- ❌ 🟢 Korner 7.5 Üst · @1.23 · korner 4-3
+- ❌ 🟡 ↳ Korner 8.5 Üst · @1.48 · korner 4-3
+- ❌ 🟡 Korner 9.5 Üst · @1.65 · korner 4-3
+- ❌ 🔴 ↳ Korner 10.5 Üst · @2.09 · korner 4-3
 
 **23:00 · Braga – KF Egnatia Rrogozhine**
 
-- ⏳ 🟢 Korner 7.5 Üst · @1.25
-- ⏳ 🟡 ↳ Korner 8.5 Üst · @1.50
-- ⏳ 🟢 En çok korner 1 · @1.29
+- ✅ 🟢 Korner 7.5 Üst · @1.25 · korner 7-4
+- ✅ 🟡 ↳ Korner 8.5 Üst · @1.50 · korner 7-4
+- ✅ 🟢 En çok korner 1 · @1.29 · korner 7-4
 
 **23:00 · Jablonec – FC Iberia 1999**
 
-- ⏳ 🟢 Korner 7.5 Üst · @1.25
-- ⏳ 🟡 ↳ Korner 8.5 Üst · @1.50
-- ⏳ 🟢 En çok korner 1 · @1.20
+- ✅ 🟢 Korner 7.5 Üst · @1.25 · korner 9-3
+- ✅ 🟡 ↳ Korner 8.5 Üst · @1.50 · korner 9-3
+- ✅ 🟢 En çok korner 1 · @1.20 · korner 9-3
 
 **23:00 · Midtjylland – Hajduk Split**
 
-- ⏳ 🟢 En çok korner 1 · @1.29
+- ✅ 🟢 En çok korner 1 · @1.29 · korner 7-2
 
 **23:00 · Panathinaikos – Brighton**
 
-- ⏳ 🟡 En çok korner 2 · @1.50
+- ❌ 🟡 En çok korner 2 · @1.50 · korner 6-6
 
 **23:00 · Kızıl Yıldız – Trabzonspor**
 
@@ -144,17 +144,17 @@
 
 **23:00 · CSKA Sofya – Thun**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.63
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.07
-- ⏳ 🟢 Korner 11.5 Alt · @1.21
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.40
+- ❌ 🟡 Korner 9.5 Alt · @1.63 · korner 5-5
+- ❌ 🔴 ↳ Korner 8.5 Alt · @2.07 · korner 5-5
+- ✅ 🟢 Korner 11.5 Alt · @1.21 · korner 5-5
+- ✅ 🟡 ↳ Korner 10.5 Alt · @1.40 · korner 5-5
 
 **23:00 · Lugano – St. Truidense**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.65
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.10
-- ⏳ 🟢 Korner 11.5 Alt · @1.20
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.40
+- ❌ 🟡 Korner 9.5 Alt · @1.65 · korner 8-4
+- ❌ 🔴 ↳ Korner 8.5 Alt · @2.10 · korner 8-4
+- ❌ 🟢 Korner 11.5 Alt · @1.20 · korner 8-4
+- ❌ 🟡 ↳ Korner 10.5 Alt · @1.40 · korner 8-4
 
 ## 14.12.2026 Pazartesi
 

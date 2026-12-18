@@ -2,30 +2,30 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**52/122 tuttu** (isabet %43, beklenen %52) · -16.93 birim · 8 tahmin sonuç bekliyor
+**54/128 tuttu** (isabet %42, beklenen %52) · -18.67 birim · 2 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 17.12 22:52 gönderilen kupon · 2 maç, oran 3,88
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/2 maç tuttu
 
-- ⏳ 17.12 23:00 CSKA Sofya – Thun · MS 1 & KG Var · @2.23
-- ⏳ 17.12 23:00 Ajax – Getafe · MS 1 & 2.5 Üst · @1.74
+- ✅ 17.12 23:00 CSKA Sofya – Thun · MS 1 & KG Var · @2.23 · 4-1
+- ❌ 17.12 23:00 Ajax – Getafe · MS 1 & 2.5 Üst · @1.74 · 1-2
 
 ## 17.12 09:11 gönderilen kupon · 2 maç, oran 3,55
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/2 maç tuttu
 
-- ⏳ 17.12 23:00 Ajax – Getafe · MS 1 & 2.5 Üst · @1.75
-- ⏳ 17.12 23:00 CSKA Sofya – Thun · MS 1 & 2.5 Üst · @2.03
+- ❌ 17.12 23:00 Ajax – Getafe · MS 1 & 2.5 Üst · @1.75 · 1-2
+- ✅ 17.12 23:00 CSKA Sofya – Thun · MS 1 & 2.5 Üst · @2.03 · 4-1
 
 ## 16.12 09:02 gönderilen kupon · 2 maç, oran 3,64
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/2 maç tuttu
 
-- ⏳ 17.12 23:00 Ajax – Getafe · MS 1 & 2.5 Üst · @1.80
-- ⏳ 17.12 23:00 KAA Gent – Brann · MS 1 & 2.5 Üst · @2.02
+- ❌ 17.12 23:00 Ajax – Getafe · MS 1 & 2.5 Üst · @1.80 · 1-2
+- ❌ 17.12 23:00 KAA Gent – Brann · MS 1 & 2.5 Üst · @2.02 · 2-0
 
 ## 14.12 17:27 gönderilen kupon · 2 maç, oran 3,20
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**207/1902 tuttu** (isabet %11, beklenen %11) · -391.95 birim · 96 tahmin sonuç bekliyor
+**207/1915 tuttu** (isabet %11, beklenen %11) · -404.95 birim · 83 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -60,37 +60,37 @@
 
 **23:00 · CSKA Sofya – Thun**
 
-- ⏳ 2-1 · @7.22
+- ❌ 2-1 · @7.22 · 4-1
 
 **23:00 · Panathinaikos – Brighton**
 
-- ⏳ 1-2 · @7.33
+- ❌ 1-2 · @7.33 · 1-1
 
 **23:00 · KAA Gent – Brann**
 
-- ⏳ 2-1 · @7.23
+- ❌ 2-1 · @7.23 · 2-0
 
 **23:00 · Inter Club De Escaldes – AGF Aarhus**
 
-- ⏳ 1-2 · @7.09
+- ❌ 1-2 · @7.09 · 0-0
 
 **23:00 · Banja Luka – Riga FC**
 
-- ⏳ 2-1 · @7.55
+- ❌ 2-1 · @7.55 · 0-6
 
 **23:00 · Ajax – Getafe**
 
-- ⏳ 2-1 · @7.09
+- ❌ 2-1 · @7.09 · 1-2
 
 **23:00 · Lugano – St. Truidense**
 
-- ⏳ 2-1 · @7.90
-- ⏳ 1-2 · @9.55
+- ❌ 2-1 · @7.90 · 2-0
+- ❌ 1-2 · @9.55 · 2-0
 
 **23:00 · Jablonec – FC Iberia 1999**
 
-- ⏳ 2-1 · @7.17
-- ⏳ 2-0 · @5.35
+- ❌ 2-1 · @7.17 · 1-0
+- ❌ 2-0 · @5.35 · 1-0
 
 **23:00 · Kızıl Yıldız – Trabzonspor**
 
@@ -102,11 +102,11 @@
 
 **23:00 · Atalanta – Mjallby**
 
-- ⏳ 3-1 · @8.57
+- ❌ 3-1 · @8.57 · 4-0
 
 **23:00 · Twente – K Almaty**
 
-- ⏳ 3-1 · @8.73
+- ❌ 3-1 · @8.73 · 1-0
 
 **23:00 · Un. Craiova – Kopenhag**
 
@@ -114,7 +114,7 @@
 
 **23:00 · Braga – KF Egnatia Rrogozhine**
 
-- ⏳ 3-1 · @8.74
+- ❌ 3-1 · @8.74 · 4-2
 
 ## 15.12.2026 Salı
 

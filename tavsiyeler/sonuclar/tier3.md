@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**847/2213 tuttu** (isabet %38, beklenen %40) · -316.21 birim · 120 tahmin sonuç bekliyor
+**850/2232 tuttu** (isabet %38, beklenen %40) · -328.84 birim · 101 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -68,48 +68,48 @@
 
 **23:00 · Inter Club De Escaldes – AGF Aarhus**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @1.95
-- ⏳ ↳ Korner 9.5 Üst · @1.73
+- ❌ ↳ MS 2 & 2.5 Üst · @1.95 · 0-0
+- ❌ ↳ Korner 9.5 Üst · @1.73 · korner 1-6
 
 **23:00 · KAA Gent – Brann**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.02
+- ❌ ↳ MS 1 & 2.5 Üst · @2.02 · 2-0
 
 **23:00 · Lugano – St. Truidense**
 
-- ⏳ ↳ MS 1 · @1.94
-- ⏳ ↳ Korner 8.5 Alt · @2.10
-- ⏳ ↳ MS 2 · @2.72
+- ✅ ↳ MS 1 · @1.94 · 2-0
+- ❌ ↳ Korner 8.5 Alt · @2.10 · korner 8-4
+- ❌ ↳ MS 2 · @2.72 · 2-0
 
 **23:00 · Midtjylland – Hajduk Split**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.04
+- ❌ ↳ MS 1 & 2.5 Üst · @2.04 · 0-0
 
 **23:00 · CSKA Sofya – Thun**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.10
-- ⏳ ↳ Korner 8.5 Alt · @2.07
+- ✅ ↳ MS 1 & 2.5 Üst · @2.10 · 4-1
+- ❌ ↳ Korner 8.5 Alt · @2.07 · korner 5-5
 
 **23:00 · Banja Luka – Riga FC**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.59
+- ❌ ↳ MS 1 & 2.5 Üst · @2.59 · 0-6
 
 **23:00 · Panathinaikos – Brighton**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.56
+- ❌ ↳ MS 2 & 2.5 Üst · @2.56 · 1-1
 
 **23:00 · Ajax – Getafe**
 
-- ⏳ ↳ MS 1 & KG Var · @2.64
+- ❌ ↳ MS 1 & KG Var · @2.64 · 1-2
 
 **23:00 · Atalanta – Mjallby**
 
-- ⏳ ↳ MS 1 & KG Var · @2.19
-- ⏳ ↳ Korner 8.5 Alt · @2.10
+- ❌ ↳ MS 1 & KG Var · @2.19 · 4-0
+- ❌ ↳ Korner 8.5 Alt · @2.10 · korner 8-3
 
 **23:00 · Crewe Alexandra – Salford City**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.74
+- ❌ ↳ MS 2 & 2.5 Üst · @2.74 · 1-1
 
 **23:00 · Pafos FC – Hearts**
 
@@ -119,12 +119,12 @@
 
 **23:00 · Twente – K Almaty**
 
-- ⏳ ↳ MS 1 & KG Var · @2.28
-- ⏳ ↳ Korner 10.5 Üst · @2.09
+- ❌ ↳ MS 1 & KG Var · @2.28 · 1-0
+- ❌ ↳ Korner 10.5 Üst · @2.09 · korner 4-3
 
 **23:00 · Jablonec – FC Iberia 1999**
 
-- ⏳ ↳ MS 1 & KG Var · @2.80
+- ❌ ↳ MS 1 & KG Var · @2.80 · 1-0
 
 **23:00 · Kızıl Yıldız – Trabzonspor**
 
@@ -137,7 +137,7 @@
 
 **23:00 · Braga – KF Egnatia Rrogozhine**
 
-- ⏳ ↳ MS 1 & KG Var · @2.33
+- ✅ ↳ MS 1 & KG Var · @2.33 · 4-2
 
 ## 16.12.2026 Çarşamba
 

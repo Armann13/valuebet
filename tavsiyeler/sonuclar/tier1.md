@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1058/1499 tuttu** (isabet %71, beklenen %73) · -188.89 birim · 119 tahmin sonuç bekliyor
+**1073/1520 tuttu** (isabet %71, beklenen %73) · -191.25 birim · 98 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -39,25 +39,25 @@
 
 **23:00 · Jablonec – FC Iberia 1999**
 
-- ⏳ MS 1 · @1.26
-- ⏳ Korner 7.5 Üst · @1.25
-- ⏳ En çok korner 1 · @1.20
+- ✅ MS 1 · @1.26 · 1-0
+- ✅ Korner 7.5 Üst · @1.25 · korner 9-3
+- ✅ En çok korner 1 · @1.20 · korner 9-3
 
 **23:00 · Atalanta – Mjallby**
 
-- ⏳ MS 1 & 2.5 Üst · @1.35
-- ⏳ Korner 11.5 Alt · @1.21
+- ✅ MS 1 & 2.5 Üst · @1.35 · 4-0
+- ✅ Korner 11.5 Alt · @1.21 · korner 8-3
 
 **23:00 · Twente – K Almaty**
 
-- ⏳ MS 1 & 2.5 Üst · @1.34
-- ⏳ Korner 7.5 Üst · @1.23
+- ❌ MS 1 & 2.5 Üst · @1.34 · 1-0
+- ❌ Korner 7.5 Üst · @1.23 · korner 4-3
 
 **23:00 · Ajax – Getafe**
 
-- ⏳ MS 1 · @1.30
-- ⏳ Korner 7.5 Üst · @1.21
-- ⏳ En çok korner 1 · @1.28
+- ❌ MS 1 · @1.30 · 1-2
+- ✅ Korner 7.5 Üst · @1.21 · korner 2-6
+- ❌ En çok korner 1 · @1.28 · korner 2-6
 
 **23:00 · Zalgiris Kaunas – Freiburg**
 
@@ -67,16 +67,16 @@
 
 **23:00 · Lugano – St. Truidense**
 
-- ⏳ ÇŞ 1-X · @1.23
-- ⏳ Korner 11.5 Alt · @1.20
+- ✅ ÇŞ 1-X · @1.23 · 2-0
+- ❌ Korner 11.5 Alt · @1.20 · korner 8-4
 
 **23:00 · KAA Gent – Brann**
 
-- ⏳ Korner 8.5 Üst · @1.21
+- ✅ Korner 8.5 Üst · @1.21 · korner 6-6
 
 **23:00 · Banja Luka – Riga FC**
 
-- ⏳ Korner 7.5 Üst · @1.21
+- ✅ Korner 7.5 Üst · @1.21 · korner 3-8
 
 **23:00 · Un. Craiova – Kopenhag**
 
@@ -85,22 +85,22 @@
 
 **23:00 · Inter Club De Escaldes – AGF Aarhus**
 
-- ⏳ Korner 7.5 Üst · @1.22
+- ❌ Korner 7.5 Üst · @1.22 · korner 1-6
 
 **23:00 · Braga – KF Egnatia Rrogozhine**
 
-- ⏳ Korner 7.5 Üst · @1.25
-- ⏳ En çok korner 1 · @1.29
-- ⏳ 2.5 Üst · @1.26
+- ✅ Korner 7.5 Üst · @1.25 · korner 7-4
+- ✅ En çok korner 1 · @1.29 · korner 7-4
+- ✅ 2.5 Üst · @1.26 · 4-2
 
 **23:00 · Midtjylland – Hajduk Split**
 
-- ⏳ En çok korner 1 · @1.29
+- ✅ En çok korner 1 · @1.29 · korner 7-2
 
 **23:00 · CSKA Sofya – Thun**
 
-- ⏳ 2.5 Üst · @1.21
-- ⏳ Korner 11.5 Alt · @1.21
+- ✅ 2.5 Üst · @1.21 · 4-1
+- ✅ Korner 11.5 Alt · @1.21 · korner 5-5
 
 **23:00 · Pafos FC – Hearts**
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**373/1428 tuttu** (isabet %26, beklenen %27) · -236.25 birim · 74 tahmin sonuç bekliyor
+**374/1437 tuttu** (isabet %26, beklenen %27) · -242.43 birim · 65 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -44,36 +44,36 @@
 
 **23:00 · Lugano – St. Truidense**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.63
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.76
+- ❌ ↳ MS 1 & 2.5 Üst · @2.63 · 2-0
+- ❌ ↳ MS 2 & 2.5 Üst · @3.76 · 2-0
 
 **23:00 · KAA Gent – Brann**
 
-- ⏳ ↳ MS 1 & KG Var · @2.69
+- ❌ ↳ MS 1 & KG Var · @2.69 · 2-0
 
 **23:00 · Inter Club De Escaldes – AGF Aarhus**
 
-- ⏳ ↳ MS 2 & KG Var · @2.70
+- ❌ ↳ MS 2 & KG Var · @2.70 · 0-0
 
 **23:00 · CSKA Sofya – Thun**
 
-- ⏳ ↳ MS 1 & KG Var · @2.82
+- ✅ ↳ MS 1 & KG Var · @2.82 · 4-1
 
 **23:00 · Midtjylland – Hajduk Split**
 
-- ⏳ ↳ MS 1 & KG Var · @2.88
+- ❌ ↳ MS 1 & KG Var · @2.88 · 0-0
 
 **23:00 · Banja Luka – Riga FC**
 
-- ⏳ ↳ MS 1 & KG Var · @3.27
+- ❌ ↳ MS 1 & KG Var · @3.27 · 0-6
 
 **23:00 · Panathinaikos – Brighton**
 
-- ⏳ ↳ MS 2 & KG Var · @3.41
+- ❌ ↳ MS 2 & KG Var · @3.41 · 1-1
 
 **23:00 · Crewe Alexandra – Salford City**
 
-- ⏳ ↳ MS 2 & KG Var · @3.42
+- ❌ ↳ MS 2 & KG Var · @3.42 · 1-1
 
 **23:00 · Pafos FC – Hearts**
 

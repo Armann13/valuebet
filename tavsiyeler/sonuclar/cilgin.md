@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**30/298 tuttu** (isabet %10, beklenen %12) · +224.54 birim · 77 tahmin sonuç bekliyor
+**30/306 tuttu** (isabet %10, beklenen %11) · +216.54 birim · 69 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -19,28 +19,28 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 17.12 23:00 Inter Club De Escaldes – AGF Aarhus · İY/MS 1/2 · @20.55
+- ❌ 17.12 23:00 Inter Club De Escaldes – AGF Aarhus · İY/MS 1/2 · @20.55
 - ⏳ 17.12 23:00 Pafos FC – Hearts · İY/MS 1/2 · @26.00
 - ⏳ 17.12 23:00 KAA Gent – Brann · İY/MS 2/1 · @20.40
-- ⏳ 17.12 23:00 Lugano – St. Truidense · İY/MS 1/2 · @27.50
+- ❌ 17.12 23:00 Lugano – St. Truidense · İY/MS 1/2 · @27.50
 
 ## 16.12 20:24 gönderilen kupon · 4 maç, oran 301.222,52
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 17.12 23:00 Inter Club De Escaldes – AGF Aarhus · İY/MS 1/2 · @20.55
+- ❌ 17.12 23:00 Inter Club De Escaldes – AGF Aarhus · İY/MS 1/2 · @20.55
 - ⏳ 17.12 23:00 Pafos FC – Hearts · İY/MS 1/2 · @27.00
-- ⏳ 17.12 23:00 Crewe Alexandra – Salford City · İY/MS 1/2 · @23.30
-- ⏳ 17.12 23:00 Panathinaikos – Brighton · İY/MS 1/2 · @23.30
+- ❌ 17.12 23:00 Crewe Alexandra – Salford City · İY/MS 1/2 · @23.30
+- ❌ 17.12 23:00 Panathinaikos – Brighton · İY/MS 1/2 · @23.30
 
 ## 16.12 09:02 gönderilen kupon · 4 maç, oran 249.242,16
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
 - ❌ 16.12 20:00 Atromitos – AEK Athens · İY/MS 1/2 · @22.45 · İY 0-0, MS 0-3
-- ⏳ 17.12 23:00 Crewe Alexandra – Salford City · İY/MS 1/2 · @23.30
-- ⏳ 17.12 23:00 Inter Club De Escaldes – AGF Aarhus · İY/MS 1/2 · @20.45
-- ⏳ 17.12 23:00 Panathinaikos – Brighton · İY/MS 1/2 · @23.30
+- ❌ 17.12 23:00 Crewe Alexandra – Salford City · İY/MS 1/2 · @23.30
+- ❌ 17.12 23:00 Inter Club De Escaldes – AGF Aarhus · İY/MS 1/2 · @20.45
+- ❌ 17.12 23:00 Panathinaikos – Brighton · İY/MS 1/2 · @23.30
 
 ## 15.12 15:07 gönderilen kupon · 4 maç, oran 288.900,96
 
