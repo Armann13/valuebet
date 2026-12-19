@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**376/1445 tuttu** (isabet %26, beklenen %27) · -244.52 birim · 181 tahmin sonuç bekliyor
+**390/1500 tuttu** (isabet %26, beklenen %27) · -252.88 birim · 126 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -144,63 +144,63 @@
 
 **15:00 · Wolfsburg – Arminia Bielefeld**
 
-- ⏳ ↳ MS 1 & KG Var · @3.26
+- ❌ ↳ MS 1 & KG Var · @3.26 · 1-1
 
 **15:00 · Saint Pauli – Hertha Berlin**
 
-- ⏳ ↳ MS 2 & KG Var · @3.62
+- ✅ ↳ MS 2 & KG Var · @3.62 · 1-4
 
 **15:00 · Karlsruhe – Dynamo Dresden**
 
-- ⏳ ↳ MS 2 & KG Var · @3.76
+- ✅ ↳ MS 2 & KG Var · @3.76 · 3-4
 
 **15:30 · Barnsley – Huddersfield**
 
-- ⏳ ↳ MS 2 & KG Var · @2.53
+- ✅ ↳ MS 2 & KG Var · @2.53 · 3-4
 
 **15:30 · Swansea City – Preston**
 
-- ⏳ ↳ MS 1 & KG Var · @2.91
+- ❌ ↳ MS 1 & KG Var · @2.91 · 1-1
 
 **15:30 · Brentford – Newcastle United**
 
-- ⏳ ↳ MS 1 & KG Var · @3.17
+- ❌ ↳ MS 1 & KG Var · @3.17 · 1-4
 
 **15:30 · Hornchurch – Harrogate**
 
-- ⏳ ↳ MS 2 & KG Var · @3.19
+- ❌ ↳ MS 2 & KG Var · @3.19 · 2-2
 
 **15:30 · Woking – Eastleigh**
 
-- ⏳ ↳ MS 1 & KG Var · @3.25
+- ✅ ↳ MS 1 & KG Var · @3.25 · 4-2
 
 **15:30 · Sheffield Wednesday – Luton Town**
 
-- ⏳ ↳ MS 2 & KG Var · @3.34
+- ❌ ↳ MS 2 & KG Var · @3.34 · 1-1
 
 **15:30 · Millwall – Charlton**
 
-- ⏳ ↳ MS 1 & KG Var · @3.38
+- ❌ ↳ MS 1 & KG Var · @3.38 · 1-1
 
 **15:30 · Bristol City – Cardiff City**
 
-- ⏳ ↳ MS 2 & KG Var · @3.65
+- ✅ ↳ MS 2 & KG Var · @3.65 · 1-4
 
 **15:30 · Boston United – Yeovil Town**
 
-- ⏳ ↳ MS 1 & KG Var · @3.55
+- ❌ ↳ MS 1 & KG Var · @3.55 · 1-3
 
 **15:30 · Watford – Bolton**
 
-- ⏳ ↳ MS 1 & KG Var · @3.99
+- ✅ ↳ MS 1 & KG Var · @3.99 · 3-2
 
 **15:30 · Birmingham – West Ham**
 
-- ⏳ ↳ MS 2 & KG Var · @4.09
+- ❌ ↳ MS 2 & KG Var · @4.09 · 0-2
 
 **15:30 · Sutton United – Kidderminster Harriers**
 
-- ⏳ ↳ MS 1 & KG Var · @3.84
+- ❌ ↳ MS 1 & KG Var · @3.84 · 1-2
 
 **16:00 · Başakşehir – Erzurumspor FK**
 
@@ -208,34 +208,34 @@
 
 **17:00 · Benevento – AC Pisa**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.31
+- ✅ ↳ MS 1 & 2.5 Üst · @3.31 · 4-1
 
 **17:00 · Carrarese Calcio 1908 – AS Avellino 1912**
 
-- ⏳ ↳ İY/MS 1/1 · @3.25
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.23
+- ❌ ↳ İY/MS 1/1 · @3.25
+- ❌ ↳ MS 1 & 2.5 Üst · @3.23 · 1-1
 
 **17:00 · Sassuolo – Parma**
 
-- ⏳ ↳ MS 1 & KG Var · @3.58
+- ✅ ↳ MS 1 & KG Var · @3.58 · 4-1
 
 **17:00 · Padova – AC Cesena**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.48
+- ❌ ↳ MS 2 & 2.5 Üst · @3.48 · 2-0
 
 **17:00 · Juve Stabia – Mantova 1911**
 
-- ⏳ ↳ MS 2 & KG Var · @3.84
-- ⏳ ↳ MS 1 & 2.5 Üst · @4.15
+- ✅ ↳ MS 2 & KG Var · @3.84 · 1-2
+- ❌ ↳ MS 1 & 2.5 Üst · @4.15 · 1-2
 
 **17:00 · LR Vicenza Virtus – FC Sudtirol**
 
-- ⏳ ↳ İY/MS 1/1 · @3.78
-- ⏳ ↳ MS X & KG Var · @4.08
+- ❌ ↳ İY/MS 1/1 · @3.78
+- ❌ ↳ MS X & KG Var · @4.08 · 0-1
 
 **17:30 · Elversberg – Hamburg**
 
-- ⏳ ↳ MS 1 & KG Var · @2.79
+- ❌ ↳ MS 1 & KG Var · @2.79 · 1-1
 
 **17:30 · Mainz – Köln**
 
@@ -251,35 +251,35 @@
 
 **18:00 · P. Thistle – Ayr United**
 
-- ⏳ ↳ MS 1 & KG Var · @2.68
+- ✅ ↳ MS 1 & KG Var · @2.68 · 2-1
 
 **18:00 · Stockport – MK Dons**
 
-- ⏳ ↳ MS 1 & KG Var · @2.72
+- ❌ ↳ MS 1 & KG Var · @2.72 · 2-0
 
 **18:00 · Southampton – Blackburn Rovers**
 
-- ⏳ ↳ MS 1 & KG Var · @2.77
+- ✅ ↳ MS 1 & KG Var · @2.77 · 3-2
 
 **18:00 · Middlesbrough – Portsmouth**
 
-- ⏳ ↳ MS 1 & KG Var · @3.01
+- ❌ ↳ MS 1 & KG Var · @3.01 · 1-0
 
 **18:00 · Wycombe – Doncaster**
 
-- ⏳ ↳ MS 1 & KG Var · @2.89
+- ❌ ↳ MS 1 & KG Var · @2.89 · 0-1
 
 **18:00 · Bromley – Bradford**
 
-- ⏳ ↳ MS 2 & KG Var · @3.11
+- ❌ ↳ MS 2 & KG Var · @3.11 · 0-1
 
 **18:00 · Port Vale – Rotherham**
 
-- ⏳ ↳ MS 1 & KG Var · @3.15
+- ✅ ↳ MS 1 & KG Var · @3.15 · 3-1
 
 **18:00 · SK Beveren – Mechelen**
 
-- ⏳ ↳ MS 1 & KG Var · @3.23
+- ❌ ↳ MS 1 & KG Var · @3.23 · 1-1
 
 **18:00 · Edinburgh – Stranraer**
 
@@ -287,23 +287,23 @@
 
 **18:00 · Blackpool – Burton Albion**
 
-- ⏳ ↳ MS 1 & KG Var · @3.19
+- ❌ ↳ MS 1 & KG Var · @3.19 · 0-1
 
 **18:00 · Plymouth – Mansfield**
 
-- ⏳ ↳ MS 1 & KG Var · @3.26
+- ❌ ↳ MS 1 & KG Var · @3.26 · 2-2
 
 **18:00 · Gillingham – Cheltenham**
 
-- ⏳ ↳ MS 1 & KG Var · @3.47
+- ❌ ↳ MS 1 & KG Var · @3.47 · 1-0
 
 **18:00 · Accrington – Chesterfield**
 
-- ⏳ ↳ MS 2 & KG Var · @3.48
+- ❌ ↳ MS 2 & KG Var · @3.48 · 3-1
 
 **18:00 · Walsall – Shrewsbury**
 
-- ⏳ ↳ MS 1 & KG Var · @3.19
+- ❌ ↳ MS 1 & KG Var · @3.19 · 1-2
 
 **18:00 · Wrexham – Queens Park Rangers**
 
@@ -315,19 +315,19 @@
 
 **18:00 · Rochdale – Bristol Rovers**
 
-- ⏳ ↳ MS 2 & KG Var · @3.57
+- ❌ ↳ MS 2 & KG Var · @3.57 · 1-0
 
 **18:00 · Wimbledon – Oxford**
 
-- ⏳ ↳ MS 2 & KG Var · @3.26
+- ❌ ↳ MS 2 & KG Var · @3.26 · 0-1
 
 **18:00 · Wigan Athletic – Peterborough**
 
-- ⏳ ↳ MS 1 & KG Var · @3.34
+- ❌ ↳ MS 1 & KG Var · @3.34 · 1-1
 
 **18:00 · Derby County – Lincoln City**
 
-- ⏳ ↳ İY/MS 1/1 · @3.40
+- ❌ ↳ İY/MS 1/1 · @3.40
 
 **18:00 · Kelty Hearts – Clyde Bank**
 
@@ -335,11 +335,11 @@
 
 **18:00 · Leyton Orient – Notts County**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.52
+- ❌ ↳ MS 1 & 2.5 Üst · @3.52 · 0-1
 
 **18:00 · Burnley – Stoke City**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.71
+- ❌ ↳ MS 1 & 2.5 Üst · @3.71 · 3-3
 
 **18:00 · Queen of The South – Peterhead**
 
@@ -348,15 +348,15 @@
 
 **18:00 · Swindon Town – Tranmere**
 
-- ⏳ ↳ MS 2 & KG Var · @3.70
+- ❌ ↳ MS 2 & KG Var · @3.70 · 1-1
 
 **18:00 · Reading – Leicester City**
 
-- ⏳ ↳ MS 1 & KG Var · @3.61
+- ✅ ↳ MS 1 & KG Var · @3.61 · 2-1
 
 **18:00 · Norwich City – Wolverhampton**
 
-- ⏳ ↳ MS 2 & KG Var · @3.87
+- ❌ ↳ MS 2 & KG Var · @3.87 · 3-1
 
 **18:00 · Elgin City – Spartans Edinburgh FC**
 
@@ -365,7 +365,7 @@
 
 **18:00 · Grimsby Town – Barnet**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.85
+- ❌ ↳ MS 2 & 2.5 Üst · @3.85 · 1-1
 
 **18:00 · Forfar – Dumbarton**
 
@@ -373,31 +373,31 @@
 
 **18:00 · Stenhousemuir – Inverness**
 
-- ⏳ ↳ MS 2 & KG Var · @3.34
+- ❌ ↳ MS 2 & KG Var · @3.34 · 2-1
 
 **18:15 · Valencia – Espanyol**
 
-- ⏳ ↳ İY/MS 1/1 · @3.14
+- ❌ ↳ İY/MS 1/1 · @3.14
 
 **18:15 · AD Ceuta – Eibar**
 
-- ⏳ ↳ MS 2 & KG Var · @3.68
+- ❌ ↳ MS 2 & KG Var · @3.68 · 0-2
 
 **18:30 · Excelsior – AZ Alkmaar**
 
-- ⏳ ↳ MS 2 & KG Var · @2.90
+- ✅ ↳ MS 2 & KG Var · @2.90 · 1-3
 
 **19:15 · Empoli – Sampdoria**
 
-- ⏳ ↳ İY/MS 2/2 · @3.12
+- ❌ ↳ İY/MS 2/2 · @3.12
 
 **20:00 · AC Milan – Como 1907**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.53
+- ❌ ↳ MS 1 & 2.5 Üst · @3.53 · 1-1
 
 **20:15 · Cercle Brugge – Zulte Waregem**
 
-- ⏳ ↳ MS 1 & KG Var · @3.92
+- ❌ ↳ MS 1 & KG Var · @3.92 · 3-3
 
 **20:30 · Forest Green – Scunthorpe**
 

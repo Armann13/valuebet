@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**51/154 tuttu** (isabet %33, beklenen %42) · -34.69 birim · 6 tahmin sonuç bekliyor
+**51/157 tuttu** (isabet %32, beklenen %41) · -37.69 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -22,15 +22,15 @@
 
 **15:30 · Sutton United – Kidderminster Harriers**
 
-- ⏳ MS 1 & 2.5 Üst · @3.39
+- ❌ MS 1 & 2.5 Üst · @3.39 · 1-2
 
 **15:30 · Birmingham – West Ham**
 
-- ⏳ MS 2 & 2.5 Üst · @4.02
+- ❌ MS 2 & 2.5 Üst · @4.02 · 0-2
 
 **15:30 · Boston United – Yeovil Town**
 
-- ⏳ MS 1 · @2.57
+- ❌ MS 1 · @2.57 · 1-3
 
 **20:30 · Leipzig – B. Dortmund**
 

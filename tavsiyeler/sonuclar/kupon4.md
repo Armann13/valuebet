@@ -2,36 +2,36 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**81/258 tuttu** (isabet %31, beklenen %37) · -37.05 birim · 14 tahmin sonuç bekliyor
+**83/268 tuttu** (isabet %31, beklenen %37) · -42.49 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 19.12 08:29 gönderilen kupon · 4 maç, oran 52,30
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
 - ❌ 19.12 13:30 Konyaspor – Eyüpspor · MS 1 & KG Var · @3.19 · 1-0
-- ⏳ 19.12 15:30 Hornchurch – Harrogate · MS 2 & 2.5 Üst · @2.76
-- ⏳ 19.12 17:00 Benevento – AC Pisa · En çok korner 2 · @2.25
-- ⏳ 19.12 18:00 Leeds United – Fulham · En çok korner 2 · @2.64
+- ❌ 19.12 15:30 Hornchurch – Harrogate · MS 2 & 2.5 Üst · @2.76 · 2-2
+- ✅ 19.12 17:00 Benevento – AC Pisa · En çok korner 2 · @2.25 · korner 2-6
+- ❌ 19.12 18:00 Leeds United – Fulham · En çok korner 2 · @2.64 · korner 5-1
 
 ## 18.12 20:49 gönderilen kupon · 4 maç, oran 37,28
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
-- ⏳ 19.12 16:00 Sevilla – Santander · MS 1 & KG Var · @2.43
-- ⏳ 19.12 18:00 Bournemouth – Coventry · MS 1 & KG Var · @2.55
-- ⏳ 19.12 18:00 Leeds United – Fulham · En çok korner 2 · @2.65
-- ⏳ 19.12 19:00 Galatasaray – Alanyaspor · MS 1 & KG Var · @2.27
+- ❌ 19.12 16:00 Sevilla – Santander · MS 1 & KG Var · @2.43 · 4-0
+- ❌ 19.12 18:00 Bournemouth – Coventry · MS 1 & KG Var · @2.55 · 1-1
+- ❌ 19.12 18:00 Leeds United – Fulham · En çok korner 2 · @2.65 · korner 5-1
+- ❌ 19.12 19:00 Galatasaray – Alanyaspor · MS 1 & KG Var · @2.27 · 1-1
 
 ## 18.12 12:52 gönderilen kupon · 4 maç, oran 39,49
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
 - ❌ 18.12 20:00 Kasımpaşa – Fenerbahçe · MS 2 & KG Var · @2.53 · 0-0
-- ⏳ 19.12 17:00 Benevento – AC Pisa · En çok korner 2 · @2.31
-- ⏳ 19.12 18:00 Leeds United – Fulham · En çok korner 2 · @2.65
-- ⏳ 19.12 18:00 Bournemouth – Coventry · MS 1 & KG Var · @2.55
+- ✅ 19.12 17:00 Benevento – AC Pisa · En çok korner 2 · @2.31 · korner 2-6
+- ❌ 19.12 18:00 Leeds United – Fulham · En çok korner 2 · @2.65 · korner 5-1
+- ❌ 19.12 18:00 Bournemouth – Coventry · MS 1 & KG Var · @2.55 · 1-1
 
 ## 17.12 22:52 gönderilen kupon · 4 maç, oran 37,67
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**30/310 tuttu** (isabet %10, beklenen %11) · +212.54 birim · 79 tahmin sonuç bekliyor
+**30/313 tuttu** (isabet %10, beklenen %11) · +209.54 birim · 76 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -11,7 +11,7 @@
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ⏳ 19.12 13:30 Konyaspor – Eyüpspor · İY/MS 2/1 · @25.50
-- ⏳ 19.12 18:00 Stenhousemuir – Inverness · İY/MS 1/2 · @24.65
+- ❌ 19.12 18:00 Stenhousemuir – Inverness · İY/MS 1/2 · @24.65
 - ⏳ 19.12 18:00 Bromley – Bradford · İY/MS 1/2 · @24.65
 - ⏳ 19.12 20:30 Leipzig – B. Dortmund · MS 2 · @3.51
 - ⏳ 20.12 18:00 Olympiacos – Paneitolikos · 2.5 Alt · @2.49
@@ -24,7 +24,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 - ⏳ 18.12 22:45 Lecce – Inter · İY/MS 1/2 · @21.10
 - ⏳ 19.12 13:30 Konyaspor – Eyüpspor · İY/MS 2/1 · @25.50
 - ⏳ 19.12 15:30 Barnsley – Huddersfield · İY/MS 1/2 · @19.75
-- ⏳ 19.12 18:00 Stenhousemuir – Inverness · İY/MS 1/2 · @24.65
+- ❌ 19.12 18:00 Stenhousemuir – Inverness · İY/MS 1/2 · @24.65
 
 ## 18.12 12:52 gönderilen kupon · 4 maç, oran 248.249,41
 
@@ -33,7 +33,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 - ❌ 18.12 20:00 Kasımpaşa – Fenerbahçe · İY/MS 1/2 · @20.15
 - ⏳ 19.12 13:30 Konyaspor – Eyüpspor · İY/MS 2/1 · @24.65
 - ⏳ 19.12 15:30 Barnsley – Huddersfield · İY/MS 1/2 · @19.60
-- ⏳ 19.12 18:00 Stenhousemuir – Inverness · İY/MS 1/2 · @25.50
+- ❌ 19.12 18:00 Stenhousemuir – Inverness · İY/MS 1/2 · @25.50
 
 ## 17.12 22:52 gönderilen kupon · 4 maç, oran 164.050,85
 

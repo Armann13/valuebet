@@ -2,25 +2,25 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**79/204 tuttu** (isabet %39, beklenen %39) · +2.68 birim · 9 tahmin sonuç bekliyor
+**80/207 tuttu** (isabet %39, beklenen %39) · +1.90 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 19.12 08:29 gönderilen kupon · 3 maç, oran 18,50
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
-- ⏳ 19.12 15:30 Brentford – Newcastle United · En çok korner 2 · @2.22
+- ✅ 19.12 15:30 Brentford – Newcastle United · En çok korner 2 · @2.22 · korner 3-8
 - ⏳ 20.12 19:15 US Palermo – Virtus Entella · En çok korner 2 · @3.11
 - ⏳ 20.12 19:30 Union Berlin – Hoffenheim · En çok korner 1 · @2.68
 
 ## 18.12 12:52 gönderilen kupon · 3 maç, oran 13,85
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/3 maç tuttu
 
 - ❌ 19.12 13:30 Konyaspor – Eyüpspor · MS 1 & KG Var · @3.13 · 1-0
-- ⏳ 19.12 15:00 Wolfsburg – Arminia Bielefeld · En çok korner 2 · @2.19
-- ⏳ 19.12 17:00 Padova – AC Cesena · En çok korner 2 · @2.02
+- ❌ 19.12 15:00 Wolfsburg – Arminia Bielefeld · En çok korner 2 · @2.19 · korner 7-1
+- ❌ 19.12 17:00 Padova – AC Cesena · En çok korner 2 · @2.02 · korner 2-1
 
 ## 17.12 22:52 gönderilen kupon · 3 maç, oran 13,31
 

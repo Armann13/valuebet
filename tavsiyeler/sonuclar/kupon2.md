@@ -2,23 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**54/128 tuttu** (isabet %42, beklenen %52) · -18.67 birim · 6 tahmin sonuç bekliyor
+**57/131 tuttu** (isabet %44, beklenen %52) · -15.80 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 19.12 08:29 gönderilen kupon · 2 maç, oran 3,68
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
-- ⏳ 19.12 15:00 Saint Pauli – Hertha Berlin · En çok korner 1 · @1.83
+- ✅ 19.12 15:00 Saint Pauli – Hertha Berlin · En çok korner 1 · @1.83 · korner 11-8
 - ⏳ 20.12 21:00 CF Estrela – Maritimo · En çok korner 2 · @2.01
 
 ## 18.12 12:52 gönderilen kupon · 2 maç, oran 4,04
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+✅ TUTTU! 1 birim → 4,04 birim
 
-- ⏳ 19.12 15:00 Saint Pauli – Hertha Berlin · En çok korner 1 · @1.81
-- ⏳ 19.12 15:30 Brentford – Newcastle United · En çok korner 2 · @2.23
+- ✅ 19.12 15:00 Saint Pauli – Hertha Berlin · En çok korner 1 · @1.81 · korner 11-8
+- ✅ 19.12 15:30 Brentford – Newcastle United · En çok korner 2 · @2.23 · korner 3-8
 
 ## 17.12 22:52 gönderilen kupon · 2 maç, oran 3,88
 

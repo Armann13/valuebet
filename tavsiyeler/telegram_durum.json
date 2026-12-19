@@ -1,5 +1,5 @@
 {
- "son_ozet": "2026-12-19 08",
+ "son_ozet": "2026-12-19 18",
  "gonderilen": [
   "2026-10-04|Castellon – AD Ceuta|2.5 Alt",
   "2026-10-10|Ajax – NEC Nijmegen|2.5 Alt",
@@ -159,6 +159,7 @@
   "2026-12-19|Boston United – Yeovil Town|MS 1",
   "2026-12-19|Leipzig – B. Dortmund|MS 2",
   "2026-12-19|Sutton United – Kidderminster Harriers|MS 1 & 2.5 Üst",
+  "2026-12-19|Utrecht – Heerenveen|MS 2 & KG Var",
   "2026-12-20|Olympiacos – Paneitolikos|2.5 Alt",
   "2026-12-21|Rio Ave – Benfica|2.5 Alt"
  ],
@@ -241,10 +242,6 @@
   "2026-12-18"
  ],
  "kuponlar": [
-  "3️⃣|B. Dortmund – B. Leverkusen:En çok korner 2|Brighton – Newcastle United:En çok korner 2|Granada – AD Ceuta:En çok korner 2",
-  "4️⃣|Almeria – S.Gijon:En çok korner 2|Antwerp – Anderlecht:En çok korner 1|Eyüpspor – Başakşehir:En çok korner 1|Çorum FK – Kocaelispor:En çok korner 2",
-  "🎲|Atromitos – Panathinaikos:İY/MS 1/2|Benfica – Famalicao:2.5 Alt|Cadiz – Cordoba:İY/MS 1/2|Deportivo La Coruna – Barcelona:İY/MS 1/2|Eyüpspor – Başakşehir:İY/MS 1/2|NEC Nijmegen – Twente:MS 1",
-  "2️⃣|Beşiktaş – Galatasaray:En çok korner 2|NEC Nijmegen – Twente:En çok korner 1",
   "3️⃣|B. Dortmund – B. Leverkusen:En çok korner 2|Göztepe – Trabzonspor:En çok korner 1|Toulouse – Rennes:MS 2",
   "4️⃣|Almeria – S.Gijon:En çok korner 2|Celta Vigo – Villarreal:MS 2|Porto – Sporting Lizbon:En çok korner 2|Sampdoria – Cremonese:MS 1",
   "🎲|Benfica – Famalicao:İY/MS 2/1|Cadiz – Cordoba:İY/MS 1/2|Göztepe – Trabzonspor:İY/MS 1/2|NEC Nijmegen – Twente:İY/MS 1/2",
@@ -340,6 +337,10 @@
   "2️⃣|CF Estrela – Maritimo:En çok korner 2|Saint Pauli – Hertha Berlin:En çok korner 1",
   "3️⃣|Brentford – Newcastle United:En çok korner 2|US Palermo – Virtus Entella:En çok korner 2|Union Berlin – Hoffenheim:En çok korner 1",
   "4️⃣|Benevento – AC Pisa:En çok korner 2|Hornchurch – Harrogate:MS 2 & 2.5 Üst|Konyaspor – Eyüpspor:MS 1 & KG Var|Leeds United – Fulham:En çok korner 2",
-  "🎲|Bromley – Bradford:İY/MS 1/2|Deportivo La Coruna – Real Madrid:İY/MS 1/2|Konyaspor – Eyüpspor:İY/MS 2/1|Leipzig – B. Dortmund:MS 2|Olympiacos – Paneitolikos:2.5 Alt|Stenhousemuir – Inverness:İY/MS 1/2"
+  "🎲|Bromley – Bradford:İY/MS 1/2|Deportivo La Coruna – Real Madrid:İY/MS 1/2|Konyaspor – Eyüpspor:İY/MS 2/1|Leipzig – B. Dortmund:MS 2|Olympiacos – Paneitolikos:2.5 Alt|Stenhousemuir – Inverness:İY/MS 1/2",
+  "2️⃣|CF Estrela – Maritimo:En çok korner 2|Westerlo – KAA Gent:En çok korner 1",
+  "3️⃣|US Palermo – Virtus Entella:En çok korner 2|Union Berlin – Hoffenheim:En çok korner 1|Utrecht – Heerenveen:MS 2 & 2.5 Üst",
+  "4️⃣|Albacete – Mallorca:MS 1|Castellon – Granada:MS 1 & KG Var|FC Andorra – Cadiz:MS 1 & KG Var|Freiburg – Stuttgart:MS 1 & KG Var",
+  "🎲|Deportivo La Coruna – Real Madrid:İY/MS 1/2|Olympiacos – Paneitolikos:2.5 Alt|Panathinaikos – POT Iraklis:İY/MS 2/1|Union Berlin – Hoffenheim:İY/MS 1/2|Utrecht – Heerenveen:İY/MS 1/2"
  ]
 }

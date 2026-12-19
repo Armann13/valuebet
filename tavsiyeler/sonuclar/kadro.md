@@ -6,12 +6,451 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 2804 | 2790 | 1383 | -344.66 |
-| sonra | 2260 | 2248 | 1097 | -276.55 |
+| önce | 3043 | 2969 | 1461 | -390.67 |
+| sonra | 2446 | 2385 | 1150 | -316.54 |
 
-Değişen tahmin: 630 (623 sonuçlandı: eski 438, yeni 335 tuttu).
+Değişen tahmin: 696 (671 sonuçlandı: eski 469, yeni 358 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
+
+## 19.12 · Bochum – Magdeburg
+
+Kadro mesajı: 19.12 21:54
+
+- 🟡 Tier 2: ⏳ 2.5 Üst @1.44, ⏳ En çok korner 1 @1.68 → ⏳ 2.5 Üst @1.52, ⏳ Korner 10.5 Alt @1.53 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @3.06 → ⏳ MS 1 & 2.5 Üst @3.15, ⏳ Korner 9.5 Alt @1.90 (değişti)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.71 → ⏳ MS 1 & KG Var @3.86 (aynı)
+
+## 19.12 · Lommel SK – RAAL La Louviere
+
+Kadro mesajı: 19.12 21:54
+
+- 🟡 Tier 2: ⏳ 2.5 Üst @1.64, ⏳ En çok korner 2 @1.95 → ⏳ 2.5 Üst @1.64, ⏳ En çok korner 2 @1.95 (aynı)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @3.33 → ⏳ MS 1 & 2.5 Üst @3.57 (aynı)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @4.13 → ⏳ MS 1 & KG Var @4.37 (aynı)
+
+## 19.12 · Ascoli – Modena FC
+
+Kadro mesajı: 19.12 20:50
+
+- 🟢 Tier 1: ⏳ ÇŞ X-2 @1.23 → ⏳ ÇŞ 1-2 @1.20 (değişti)
+- 🟡 Tier 2: ⏳ En çok korner 1 @1.72 → ⏳ En çok korner 1 @1.68 (aynı)
+- 🔴 Tier 3: ⏳ MS 2 @2.04 → ⏳ MS 2 @1.88 (aynı)
+- 🟣 Tier 4: ⏳ MS 2 & 2.5 Üst @3.04 → ⏳ MS 2 & 2.5 Üst @2.85 (aynı)
+
+## 19.12 · Alverca FC – Gil Vicente
+
+Kadro mesajı: 19.12 20:05
+
+- 🟢 Tier 1: ⏳ ÇŞ 1-2 @1.21, ⏳ Korner 10.5 Alt @1.28 → ⏳ Korner 10.5 Alt @1.28 (değişti)
+- 🟡 Tier 2: ⏳ Korner 9.5 Alt @1.52, ⏳ ÇŞ X-2 @1.40 → ⏳ ÇŞ X-2 @1.40, ⏳ Korner 9.5 Alt @1.52 (aynı)
+- 🔴 Tier 3: ⏳ MS 1 @2.31, ⏳ MS 2 @2.74 → ⏳ MS 2 @2.69 (değişti)
+- 🟣 Tier 4: ⏳ İY/MS 1/1 @3.79, ⏳ İY/MS 2/2 @4.65 → ⏳ İY/MS 2/2 @4.54 (değişti)
+
+## 19.12 · CF Burgos – Girona
+
+Kadro mesajı: 19.12 20:05
+
+- 🟢 Tier 1: ⏳ ÇŞ 1-2 @1.21, ⏳ Korner 10.5 Alt @1.22 → ⏳ Korner 10.5 Alt @1.22 (değişti)
+- 🟡 Tier 2: ⏳ Korner 9.5 Alt @1.43, ⏳ 2.5 Alt @1.54 → ⏳ KG Var @1.74, ⏳ Korner 9.5 Alt @1.43 (değişti)
+- 🔴 Tier 3: ⏳ MS 2 @2.24 → — (kalktı)
+- 🟣 Tier 4: ⏳ İY/MS 2/2 @3.66 → ⏳ MS X & KG Var @4.11 (değişti)
+
+## 19.12 · Liverpool – Tottenham
+
+Kadro mesajı: 19.12 20:05
+
+- 🟡 Tier 2: ⏳ MS 1 @1.66, ⏳ Korner 10.5 Alt @1.64 → ⏳ MS 1 @1.69, ⏳ En çok korner 1 @1.42 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.35, ⏳ Korner 9.5 Alt @2.06 → ⏳ MS 1 & 2.5 Üst @2.18 (değişti)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.06 → ⏳ MS 1 & KG Var @2.75 (aynı)
+
+## 19.12 · Osasuna – Villarreal
+
+Kadro mesajı: 19.12 20:05
+
+- 🟢 Tier 1: ⏳ Korner 11.5 Alt @1.23 → ⏳ Korner 11.5 Alt @1.23 (aynı)
+- 🟡 Tier 2: ⏳ 2.5 Üst @1.56, ⏳ Korner 10.5 Alt @1.43, ⏳ ÇŞ 1-X @1.50 → ⏳ ÇŞ 1-X @1.53, ⏳ Korner 10.5 Alt @1.43 (değişti)
+- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @3.01, ⏳ MS 1 @2.80 → ⏳ MS 1 @2.94 (değişti)
+- 🟣 Tier 4: ⏳ MS 2 & KG Var @3.77, ⏳ MS 1 & 2.5 Üst @4.07 → ⏳ MS 1 & 2.5 Üst @4.48 (değişti)
+
+## 19.12 · Real Sociedad B – Cordoba
+
+Kadro mesajı: 19.12 20:05
+
+- 🟡 Tier 2: ⏳ ÇŞ 1-X @1.46, ⏳ En çok korner 2 @1.64 → ⏳ ÇŞ 1-X @1.41, ⏳ En çok korner 2 @1.64 (aynı)
+- 🔴 Tier 3: ⏳ MS 1 @2.60 → ⏳ MS 1 @2.44 (aynı)
+- 🟣 Tier 4: ⏳ MS 1 & 2.5 Üst @3.56 → ⏳ MS 1 & 2.5 Üst @3.34 (aynı)
+
+## 19.12 · Altrincham – Boreham Wood
+
+Kadro mesajı: 19.12 19:49
+
+- 🟢 Tier 1: ⏳ 2.5 Üst @1.21 → — (kalktı)
+- 🟡 Tier 2: ⏳ MS 2 @1.49 → ⏳ MS 2 @1.44 (aynı)
+- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @1.85 → ⏳ MS 2 & 2.5 Üst @1.81 (aynı)
+- 🟣 Tier 4: ⏳ MS 2 & KG Var @2.34 → ⏳ MS 2 & KG Var @2.34 (aynı)
+
+## 19.12 · Fortuna Sittard – Sparta Rotterdam
+
+Kadro mesajı: 19.12 19:49
+
+- 🟢 Tier 1: ⏳ Korner 12.5 Alt @1.21 → — (kalktı)
+- 🟡 Tier 2: ⏳ 2.5 Üst @1.44, ⏳ Korner 10.5 Alt @1.66 → ⏳ 2.5 Üst @1.58, ⏳ Korner 10.5 Alt @1.64 (aynı)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @3.28 → ⏳ Korner 9.5 Alt @2.06 (değişti)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.94, ⏳ MS 2 & 2.5 Üst @3.32 → ⏳ MS 2 & 2.5 Üst @3.41 (değişti)
+
+## 19.12 · Leipzig – B. Dortmund
+
+Kadro mesajı: 19.12 19:49
+
+- 🟢 Tier 1: ⏳ KG Var @1.20 → — (kalktı)
+- 🟡 Tier 2: ⏳ En çok korner 1 @1.72, ⏳ Korner 10.5 Alt @1.43 → ⏳ ÇŞ X-2 @1.72, ⏳ Korner 10.5 Alt @1.58 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 & KG Var @2.63, ⏳ Korner 9.5 Alt @1.73 → ⏳ MS 2 @3.14, ⏳ Korner 9.5 Alt @1.97 (değişti)
+- 🟣 Tier 4: — → ⏳ MS 2 & 2.5 Üst @3.78 (yeni)
+
+## 19.12 · Cercle Brugge – Zulte Waregem
+
+Kadro mesajı: 19.12 19:36
+
+- 🟢 Tier 1: — → ✅ Korner 12.5 Alt @1.20 (yeni)
+- 🟡 Tier 2: ✅ 2.5 Üst @1.57, ✅ En çok korner 1 @1.47, ✅ KG Var @1.46 → ✅ KG Var @1.41, ✅ Korner 10.5 Alt @1.64 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @3.18 → — (kalktı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.92 → ❌ MS 1 & KG Var @4.22 (aynı)
+
+## 19.12 · AC Milan – Como 1907
+
+Kadro mesajı: 19.12 19:22
+
+- 🟢 Tier 1: ❌ Korner 10.5 Alt @1.20 → — (kalktı)
+- 🟡 Tier 2: ❌ 2.5 Üst @1.60, ❌ Korner 9.5 Alt @1.40 → ❌ 2.5 Üst @1.53, ❌ Korner 8.5 Alt @1.71 (değişti)
+- 🔴 Tier 3: — → ❌ Korner 7.5 Alt @2.24 (yeni)
+- 🟣 Tier 4: ❌ MS 1 & 2.5 Üst @3.53 → ❌ MS 1 & 2.5 Üst @3.53 (aynı)
+
+## 19.12 · Empoli – Sampdoria
+
+Kadro mesajı: 19.12 18:36
+
+- 🟢 Tier 1: ✅ ÇŞ 1-2 @1.21 → ✅ ÇŞ 1-2 @1.21 (aynı)
+- 🟡 Tier 2: ❌ En çok korner 1 @1.93 → ❌ En çok korner 1 @1.95 (aynı)
+- 🔴 Tier 3: ❌ MS 2 @1.98 → ❌ MS 2 @2.00 (aynı)
+- 🟣 Tier 4: ❌ İY/MS 2/2 @3.12 → ❌ İY/MS 2/2 @3.14 (aynı)
+
+## 19.12 · Galatasaray – Alanyaspor
+
+Kadro mesajı: 19.12 18:36
+
+- 🟢 Tier 1: ❌ MS 1 & 2.5 Üst @1.36, ❌ 2.5 Üst @1.23 → ❌ 2.5 Üst @1.28 (değişti)
+- 🟡 Tier 2: ❌ Korner 9.5 Alt @1.67 → ❌ MS 1 & 2.5 Üst @1.43, ❌ Korner 9.5 Alt @1.67 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & KG Var @2.27, ❌ Korner 8.5 Alt @2.15 → ❌ MS 1 & KG Var @2.35, ❌ Korner 8.5 Alt @2.15 (aynı)
+
+## 19.12 · Accrington – Chesterfield
+
+Kadro mesajı: 19.12 17:37
+
+- 🟡 Tier 2: ❌ MS 2 @1.70, ✅ KG Var @1.52 → ✅ KG Var @1.51 (değişti)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @2.64 → — (kalktı)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @3.48 → ❌ MS 2 & KG Var @3.52 (aynı)
+
+## 19.12 · Excelsior – AZ Alkmaar
+
+Kadro mesajı: 19.12 17:37
+
+- 🟡 Tier 2: ✅ MS 2 @1.63, ❌ Korner 9.5 Alt @1.63, ✅ KG Var @1.43 → ✅ MS 2 @1.71, ❌ Korner 9.5 Alt @1.68 (değişti)
+- 🔴 Tier 3: ✅ MS 2 & 2.5 Üst @2.23, ❌ Korner 8.5 Alt @2.09 → ✅ MS 2 & 2.5 Üst @2.43, ❌ Korner 8.5 Alt @2.16 (aynı)
+- 🟣 Tier 4: ✅ MS 2 & KG Var @2.90 → ✅ MS 2 & KG Var @3.13 (aynı)
+
+## 19.12 · Grimsby Town – Barnet
+
+Kadro mesajı: 19.12 17:37
+
+- 🟡 Tier 2: ✅ ÇŞ X-2 @1.44 → ✅ ÇŞ X-2 @1.47 (aynı)
+- 🔴 Tier 3: ❌ MS 2 @2.68 → ❌ MS 2 @2.72 (aynı)
+- 🟣 Tier 4: ❌ MS 2 & 2.5 Üst @3.85 → ❌ MS 2 & 2.5 Üst @3.92 (aynı)
+
+## 19.12 · P. Thistle – Ayr United
+
+Kadro mesajı: 19.12 17:37
+
+- 🟢 Tier 1: ✅ MS 1 @1.30 → — (kalktı)
+- 🟡 Tier 2: ✅ 2.5 Üst @1.45 → ✅ 2.5 Üst @1.45 (aynı)
+- 🔴 Tier 3: ✅ MS 1 & 2.5 Üst @1.86 → ✅ MS 1 & 2.5 Üst @1.95 (aynı)
+- 🟣 Tier 4: ✅ MS 1 & KG Var @2.68 → ✅ MS 1 & KG Var @2.75 (aynı)
+
+## 19.12 · AD Ceuta – Eibar
+
+Kadro mesajı: 19.12 17:19
+
+- 🟢 Tier 1: ❌ En çok korner 1 @1.90, ✅ ÇŞ X-2 @1.20 → ✅ ÇŞ X-2 @1.21, ❌ En çok korner 1 @1.76 (aynı)
+- 🟡 Tier 2: ❌ 2.5 Üst @1.62 → — (kalktı)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @2.85, ✅ MS 2 @1.95 → ✅ MS 2 @2.03 (değişti)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @3.68 → ❌ MS 2 & 2.5 Üst @3.34 (değişti)
+
+## 19.12 · Bromley – Bradford
+
+Kadro mesajı: 19.12 17:19
+
+- 🟡 Tier 2: ✅ MS 2 @1.44, ❌ KG Var @1.66 → ❌ KG Var @1.59 (değişti)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @2.21 → ❌ MS 2 & KG Var @3.20 (değişti)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @3.11 → — (kalktı)
+
+## 19.12 · Derby County – Lincoln City
+
+Kadro mesajı: 19.12 17:19
+
+- 🟢 Tier 1: ❌ ÇŞ 1-2 @1.21, ❌ En çok korner 1 @1.57 → ❌ ÇŞ 1-2 @1.21, ❌ En çok korner 1 @1.59 (aynı)
+- 🔴 Tier 3: ❌ MS 1 @2.10 → ❌ MS 1 @2.13 (aynı)
+- 🟣 Tier 4: ❌ İY/MS 1/1 @3.40 → ❌ İY/MS 1/1 @3.44 (aynı)
+
+## 19.12 · G. Morton – Arbroath
+
+Kadro mesajı: 19.12 17:19
+
+- 🟡 Tier 2: ✅ 2.5 Alt @1.65 → ✅ 2.5 Alt @1.62 (aynı)
+
+## 19.12 · Leyton Orient – Notts County
+
+Kadro mesajı: 19.12 17:19
+
+- 🟡 Tier 2: ❌ 2.5 Üst @1.62, ✅ 2.5 Alt @1.64 → ✅ 2.5 Alt @1.69 (değişti)
+- 🟣 Tier 4: ❌ MS 1 & 2.5 Üst @3.52 → — (kalktı)
+
+## 19.12 · Livingston – Dunfermline
+
+Kadro mesajı: 19.12 17:19
+
+- 🟡 Tier 2: ✅ KG Yok @1.73, ✅ 2.5 Alt @1.57 → ❌ KG Var @1.61 (değişti)
+- 🟣 Tier 4: — → ❌ MS X & KG Var @4.03 (yeni)
+
+## 19.12 · Norwich City – Wolverhampton
+
+Kadro mesajı: 19.12 17:19
+
+- 🟡 Tier 2: ✅ 2.5 Üst @1.59, ❌ Korner 9.5 Alt @1.62, ✅ KG Var @1.47 → ✅ 2.5 Üst @1.65, ❌ Korner 9.5 Alt @1.62 (değişti)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @3.10, ❌ Korner 8.5 Alt @2.06 → ❌ MS 2 & 2.5 Üst @3.06, ❌ Korner 8.5 Alt @2.06 (aynı)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @3.87 → ❌ MS 2 & KG Var @3.88 (aynı)
+
+## 19.12 · Plymouth – Mansfield
+
+Kadro mesajı: 19.12 17:19
+
+- 🟡 Tier 2: ✅ 2.5 Üst @1.42 → ✅ ÇŞ X-2 @1.40 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.60 → ❌ MS 2 @2.55 (değişti)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.26 → ❌ MS 2 & 2.5 Üst @3.60 (değişti)
+
+## 19.12 · Port Vale – Rotherham
+
+Kadro mesajı: 19.12 17:19
+
+- 🟡 Tier 2: ✅ MS 1 @1.44, ✅ KG Var @1.65 → ✅ KG Var @1.65 (değişti)
+- 🔴 Tier 3: ✅ MS 1 & 2.5 Üst @2.23 → ✅ MS 1 & KG Var @3.19 (değişti)
+- 🟣 Tier 4: ✅ MS 1 & KG Var @3.15 → — (kalktı)
+
+## 19.12 · Reading – Leicester City
+
+Kadro mesajı: 19.12 17:19
+
+- 🔴 Tier 3: ✅ MS 1 & 2.5 Üst @3.04, ✅ MS 1 @2.16 → ❌ MS 2 @2.32 (değişti)
+- 🟣 Tier 4: ✅ MS 1 & KG Var @3.61 → ❌ MS 2 & 2.5 Üst @3.21 (değişti)
+
+## 19.12 · Rochdale – Bristol Rovers
+
+Kadro mesajı: 19.12 17:19
+
+- 🟡 Tier 2: ❌ 2.5 Üst @1.58, ❌ KG Var @1.48 → ❌ KG Var @1.48 (değişti)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @2.79 → — (kalktı)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @3.57 → ❌ MS 2 & KG Var @3.61 (aynı)
+
+## 19.12 · SK Beveren – Mechelen
+
+Kadro mesajı: 19.12 17:19
+
+- 🟡 Tier 2: ❌ MS 1 @1.75, ✅ En çok korner 1 @1.45, ✅ KG Var @1.44 → ✅ ÇŞ X-2 @1.68, ✅ En çok korner 1 @1.45 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.52 → ✅ MS X @3.54 (değişti)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.23 → ✅ MS X & KG Var @4.18 (değişti)
+
+## 19.12 · Southampton – Blackburn Rovers
+
+Kadro mesajı: 19.12 17:19
+
+- 🟡 Tier 2: ✅ MS 1 @1.48, ❌ Korner 11.5 Alt @1.50, ✅ 2.5 Üst @1.42 → ✅ KG Var @1.45, ❌ Korner 11.5 Alt @1.51 (değişti)
+- 🔴 Tier 3: ✅ MS 1 & 2.5 Üst @2.04, ❌ Korner 10.5 Alt @1.84 → ✅ MS 1 & KG Var @2.45, ❌ Korner 10.5 Alt @1.86 (değişti)
+- 🟣 Tier 4: ✅ MS 1 & KG Var @2.77 → — (kalktı)
+
+## 19.12 · Stenhousemuir – Inverness
+
+Kadro mesajı: 19.12 17:19
+
+- 🟡 Tier 2: ❌ MS 2 @1.41, ❌ 2.5 Alt @1.59 → ❌ MS 2 @1.40 (değişti)
+- 🔴 Tier 3: ❌ İY/MS 2/2 @2.12, ❌ MS 2 & 2.5 Üst @2.28 → ❌ MS 2 & 2.5 Üst @2.24 (değişti)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @3.34 → ❌ MS 2 & KG Var @3.26 (aynı)
+
+## 19.12 · Valencia – Espanyol
+
+Kadro mesajı: 19.12 17:19
+
+- 🟢 Tier 1: ✅ ÇŞ 1-2 @1.21, ❌ Korner 11.5 Alt @1.20 → ❌ ÇŞ 1-X @1.20 (değişti)
+- 🟡 Tier 2: ❌ Korner 9.5 Alt @1.67, ❌ En çok korner 1 @1.62 → ❌ En çok korner 1 @1.60 (değişti)
+- 🔴 Tier 3: ❌ MS 1 @1.98 → ❌ MS 1 @2.02 (aynı)
+- 🟣 Tier 4: ❌ İY/MS 1/1 @3.14 → ❌ İY/MS 1/1 @3.20 (aynı)
+
+## 19.12 · Volos – APO Levadeiakos FC
+
+Kadro mesajı: 19.12 17:19
+
+- 🟡 Tier 2: ❌ 2.5 Alt @1.44 → ❌ KG Yok @1.57 (değişti)
+
+## 19.12 · Wrexham – Queens Park Rangers
+
+Kadro mesajı: 19.12 17:19
+
+- 🟢 Tier 1: ✅ ÇŞ 1-2 @1.21, ✅ ÇŞ 1-X @1.22 → ✅ ÇŞ 1-X @1.25 (değişti)
+- 🟡 Tier 2: ✅ Korner 9.5 Alt @1.59 → ✅ Korner 9.5 Alt @1.59 (aynı)
+- 🔴 Tier 3: ✅ MS 1 @2.04, ✅ Korner 8.5 Alt @2.02 → ✅ MS 1 @2.19, ✅ Korner 8.5 Alt @2.02 (aynı)
+- 🟣 Tier 4: ⏳ İY/MS 1/1 @3.29 → ⏳ İY/MS 1/1 @3.56 (aynı)
+
+## 19.12 · Augsburg – Paderborn
+
+Kadro mesajı: 19.12 17:02
+
+- 🟢 Tier 1: ✅ 2.5 Üst @1.23 → ✅ 2.5 Üst @1.28 (aynı)
+- 🟡 Tier 2: ✅ MS 1 & 2.5 Üst @1.83, ✅ En çok korner 1 @1.43, ✅ Korner 10.5 Alt @1.54 → ✅ Korner 10.5 Alt @1.52 (değişti)
+- 🔴 Tier 3: ✅ MS 1 & KG Var @2.37, ✅ Korner 9.5 Alt @1.92 → ✅ MS 1 & 2.5 Üst @1.74, ✅ Korner 9.5 Alt @1.89 (değişti)
+- 🟣 Tier 4: — → ✅ MS 1 & KG Var @2.37 (yeni)
+
+## 19.12 · B. Leverkusen – Eintracht Frankfurt
+
+Kadro mesajı: 19.12 17:02
+
+- 🟢 Tier 1: ✅ MS 1 @1.32, ✅ Korner 12.5 Alt @1.21 → ✅ Korner 12.5 Alt @1.26 (değişti)
+- 🟡 Tier 2: ✅ MS 1 & 2.5 Üst @1.53, ❌ Korner 10.5 Alt @1.66, ❌ Korner 11.5 Alt @1.40 → ✅ MS 1 & 2.5 Üst @1.45, ❌ Korner 11.5 Alt @1.47 (değişti)
+- 🔴 Tier 3: ✅ MS 1 & KG Var @1.97 → ✅ MS 1 & KG Var @1.88 (aynı)
+
+## 19.12 · Blackpool – Burton Albion
+
+Kadro mesajı: 19.12 17:02
+
+- 🟡 Tier 2: ❌ MS 1 @1.75, ❌ 2.5 Üst @1.44 → ❌ 2.5 Üst @1.44 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.51 → ❌ MS 1 & 2.5 Üst @2.48 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.19 → ❌ MS 1 & KG Var @3.17 (aynı)
+
+## 19.12 · Bournemouth – Coventry
+
+Kadro mesajı: 19.12 17:02
+
+- 🟢 Tier 1: ❌ MS 1 @1.25 → — (kalktı)
+- 🟡 Tier 2: ❌ MS 1 & 2.5 Üst @1.71, ✅ Korner 9.5 Üst @1.58, ✅ KG Var @1.60 → ✅ KG Var @1.62, ✅ Korner 9.5 Üst @1.55 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & KG Var @2.55, ✅ Korner 10.5 Üst @1.97 → ❌ MS 1 & KG Var @2.60, ✅ Korner 10.5 Üst @1.94 (aynı)
+
+## 19.12 · Burnley – Stoke City
+
+Kadro mesajı: 19.12 17:02
+
+- 🟡 Tier 2: ✅ 2.5 Üst @1.70, ✅ En çok korner 1 @1.67 → ✅ 2.5 Üst @1.72, ✅ En çok korner 1 @1.67 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & 2.5 Üst @3.71 → ❌ MS 1 & 2.5 Üst @3.88 (aynı)
+
+## 19.12 · Elversberg – Hamburg
+
+Kadro mesajı: 19.12 17:02
+
+- 🟢 Tier 1: ✅ Korner 12.5 Alt @1.20 → ✅ Korner 12.5 Alt @1.20 (aynı)
+- 🟡 Tier 2: ❌ MS 1 @1.58, ❌ Korner 10.5 Alt @1.64, ✅ KG Var @1.40 → ❌ MS 1 @1.50, ❌ Korner 10.5 Alt @1.65 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.14, ❌ Korner 9.5 Alt @2.05 → ❌ MS 1 & 2.5 Üst @2.00 (değişti)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @2.79 → ❌ MS 1 & KG Var @2.64 (aynı)
+
+## 19.12 · Gillingham – Cheltenham
+
+Kadro mesajı: 19.12 17:02
+
+- 🟡 Tier 2: ✅ MS 1 @1.65, ❌ KG Var @1.57 → ❌ KG Var @1.53 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.59 → — (kalktı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.47 → ❌ MS 1 & KG Var @3.48 (aynı)
+
+## 19.12 · Leeds United – Fulham
+
+Kadro mesajı: 19.12 17:02
+
+- 🟢 Tier 1: ✅ Korner 11.5 Alt @1.20 → ✅ Korner 11.5 Alt @1.20 (aynı)
+- 🟡 Tier 2: ✅ MS 1 @1.61, ✅ Korner 9.5 Alt @1.69, ✅ Korner 10.5 Alt @1.40 → ✅ MS 1 @1.67, ✅ Korner 9.5 Alt @1.67 (değişti)
+- 🔴 Tier 3: ⏳ İY/MS 1/1 @2.44 → ⏳ İY/MS 1/1 @2.58 (aynı)
+
+## 19.12 · Manchester City – Hull City
+
+Kadro mesajı: 19.12 17:02
+
+- 🟢 Tier 1: ✅ 2.5 Üst @1.25, ❌ Korner 9.5 Üst @1.26 → ❌ Korner 9.5 Üst @1.28 (değişti)
+- 🟡 Tier 2: ✅ MS 1 & 2.5 Üst @1.43, ❌ Korner 10.5 Üst @1.49, ✅ KG Var @1.75 → ✅ KG Var @1.88, ❌ Korner 10.5 Üst @1.50 (değişti)
+- 🔴 Tier 3: ✅ MS 1 & KG Var @2.27 → ✅ MS 1 & KG Var @2.49 (aynı)
+
+## 19.12 · Middlesbrough – Portsmouth
+
+Kadro mesajı: 19.12 17:02
+
+- 🟢 Tier 1: ✅ MS 1 @1.28 → — (kalktı)
+- 🟡 Tier 2: ✅ Korner 10.5 Alt @1.67, ❌ 2.5 Üst @1.58 → ❌ 2.5 Üst @1.62, ✅ Korner 10.5 Alt @1.61 (aynı)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @1.94, ❌ Korner 9.5 Alt @2.11 → ❌ MS 1 & 2.5 Üst @2.03, ❌ Korner 9.5 Alt @2.02 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.01 → ❌ MS 1 & KG Var @3.12 (aynı)
+
+## 19.12 · Newport – Oldham
+
+Kadro mesajı: 19.12 17:02
+
+- 🟡 Tier 2: ✅ 2.5 Alt @1.60 → ✅ 2.5 Alt @1.57 (aynı)
+
+## 19.12 · Stockport – MK Dons
+
+Kadro mesajı: 19.12 17:02
+
+- 🟡 Tier 2: ✅ MS 1 @1.44 → ❌ 2.5 Üst @1.40 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.01 → ❌ MS 1 & 2.5 Üst @2.03 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @2.72 → ❌ MS 1 & KG Var @2.75 (aynı)
+
+## 19.12 · Swindon Town – Tranmere
+
+Kadro mesajı: 19.12 17:02
+
+- 🟡 Tier 2: ❌ 2.5 Üst @1.43 → ❌ 2.5 Üst @1.43 (aynı)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @3.04 → ❌ MS 2 & 2.5 Üst @2.95 (aynı)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @3.70 → ❌ MS 2 & KG Var @3.59 (aynı)
+
+## 19.12 · Walsall – Shrewsbury
+
+Kadro mesajı: 19.12 17:02
+
+- 🟡 Tier 2: ❌ MS 1 @1.72 → ❌ MS 1 @1.66 (aynı)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.49 → ❌ MS 1 & 2.5 Üst @2.40 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.19 → ❌ MS 1 & KG Var @3.11 (aynı)
+
+## 19.12 · Wigan Athletic – Peterborough
+
+Kadro mesajı: 19.12 17:02
+
+- 🟡 Tier 2: ❌ 2.5 Üst @1.42 → ❌ 2.5 Üst @1.58 (aynı)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.70 → ❌ MS 1 & 2.5 Üst @3.02 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.34 → ❌ MS 1 & KG Var @3.78 (aynı)
+
+## 19.12 · Wimbledon – Oxford
+
+Kadro mesajı: 19.12 17:02
+
+- 🟡 Tier 2: ✅ MS 2 @1.70, ❌ 2.5 Üst @1.54 → ❌ 2.5 Üst @1.51 (değişti)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @2.52 → ❌ MS 2 & 2.5 Üst @2.53 (aynı)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @3.26 → ❌ MS 2 & KG Var @3.27 (aynı)
+
+## 19.12 · Wycombe – Doncaster
+
+Kadro mesajı: 19.12 17:02
+
+- 🟡 Tier 2: ❌ MS 1 @1.61 → ❌ 2.5 Üst @1.41 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.24 → ❌ MS 1 & 2.5 Üst @2.29 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @2.89 → ❌ MS 1 & KG Var @2.96 (aynı)
+
+## 19.12 · York City – Crawley Town
+
+Kadro mesajı: 19.12 17:02
+
+- 🟢 Tier 1: ✅ MS 1 @1.24 → — (kalktı)
+- 🟡 Tier 2: ✅ MS 1 & 2.5 Üst @1.62, ✅ KG Var @1.43 → ✅ KG Var @1.43 (değişti)
+- 🔴 Tier 3: ✅ MS 1 & KG Var @2.31 → ✅ MS 1 & KG Var @2.30 (aynı)
 
 ## 18.12 · AFC Fylde – Southend
 

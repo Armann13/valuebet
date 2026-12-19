@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**25/162 tuttu** (isabet %15, beklenen %16) · -26.63 birim · 15 tahmin sonuç bekliyor
+**25/168 tuttu** (isabet %15, beklenen %16) · -32.63 birim · 9 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -20,24 +20,24 @@
 
 **15:30 · Northampton – Exeter City**
 
-- ⏳ 1-0 · @4.73
+- ❌ 1-0 · @4.73 · 2-2
 
 **15:30 · Sutton United – Kidderminster Harriers**
 
-- ⏳ 1-0 · @4.91
+- ❌ 1-0 · @4.91 · 1-2
 
 **17:00 · LR Vicenza Virtus – FC Sudtirol**
 
-- ⏳ 1-1 · @5.02
+- ❌ 1-1 · @5.02 · 0-1
 
 **18:00 · Stenhousemuir – Inverness**
 
-- ⏳ 0-1 · @4.54
-- ⏳ 1-2 · @6.34
+- ❌ 0-1 · @4.54 · 2-1
+- ❌ 1-2 · @6.34 · 2-1
 
 **18:00 · York City – Crawley Town**
 
-- ⏳ 2-1 · @6.40
+- ❌ 2-1 · @6.40 · 4-1
 
 ## 18.12.2026 Cuma
 
