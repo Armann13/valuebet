@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**25/168 tuttu** (isabet %15, beklenen %16) · -32.63 birim · 9 tahmin sonuç bekliyor
+**25/168 tuttu** (isabet %15, beklenen %16) · -32.63 birim · 10 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -11,6 +11,10 @@
 **18:00 · Olympiacos – Paneitolikos**
 
 - ⏳ 2-0 · @4.29
+
+**18:30 · N. Madeira – Moreirense**
+
+- ⏳ 1-1 · @4.93
 
 **20:00 · Genoa – Udinese**
 

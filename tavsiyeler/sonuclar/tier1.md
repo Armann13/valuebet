@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1100/1559 tuttu** (isabet %71, beklenen %73) · -196.90 birim · 139 tahmin sonuç bekliyor
+**1101/1560 tuttu** (isabet %71, beklenen %73) · -196.62 birim · 144 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -16,6 +16,7 @@
 
 - ⏳ ÇŞ 1-X · @1.21
 - ⏳ Korner 10.5 Alt · @1.42
+- ⏳ ÇŞ 1-2 · @1.20
 
 **15:30 · Standard Liege – Anderlecht**
 
@@ -45,6 +46,7 @@
 **17:00 · Nottingham Forest – Everton**
 
 - ⏳ ÇŞ 1-2 · @1.20
+- ⏳ Korner 11.5 Alt · @1.20
 
 **17:00 · Venezia – AC Monza**
 
@@ -62,6 +64,10 @@
 **17:00 · Brighton – Ipswich Town**
 
 - ⏳ Korner 11.5 Alt · @1.21
+
+**17:00 · Wealdstone – Barrow**
+
+- ⏳ ÇŞ X-2 · @1.20
 
 **18:00 · St. Truidense – Kortrijk**
 
@@ -106,6 +112,10 @@
 **23:00 · Castellon – Granada**
 
 - ⏳ En çok korner 1 · @1.20
+
+**23:00 · Deportivo La Coruna – Real Madrid**
+
+- ⏳ 2.5 Üst · @1.21
 
 **23:30 · Santa Clara – Vitoria Guimaraes**
 
@@ -232,7 +242,7 @@
 
 **20:30 · Worthing – Gateshead**
 
-- ⏳ MS 1 · @1.28
+- ✅ MS 1 · @1.28 · 1-0
 
 **20:30 · CF Burgos – Girona**
 
@@ -271,6 +281,11 @@
 **23:00 · Utrecht – Heerenveen**
 
 - ⏳ Korner 11.5 Alt · @1.31
+
+**23:30 · FC Arouca – Casa Pia AC**
+
+- ⏳ ÇŞ 1-2 · @1.21
+- ⏳ Korner 11.5 Alt · @1.20
 
 ## 18.12.2026 Cuma
 

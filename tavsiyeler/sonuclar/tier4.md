@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**390/1500 tuttu** (isabet %26, beklenen %27) · -252.88 birim · 126 tahmin sonuç bekliyor
+**390/1500 tuttu** (isabet %26, beklenen %27) · -252.88 birim · 129 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -75,6 +75,7 @@
 **17:00 · Wealdstone – Barrow**
 
 - ⏳ ↳ MS 2 & KG Var · @3.52
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.90
 
 **17:30 · Freiburg – Stuttgart**
 
@@ -95,6 +96,10 @@
 **18:45 · Go Ahead Eagles – Ajax**
 
 - ⏳ ↳ MS 2 & KG Var · @2.37
+
+**19:15 · US Palermo – Virtus Entella**
+
+- ⏳ ↳ MS 1 & KG Var · @3.00
 
 **19:30 · Union Berlin – Hoffenheim**
 
@@ -474,6 +479,7 @@
 **23:00 · Utrecht – Heerenveen**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @3.63
+- ⏳ ↳ MS 2 & KG Var · @3.77
 
 ## 18.12.2026 Cuma
 

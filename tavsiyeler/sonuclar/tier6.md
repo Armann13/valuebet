@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**212/1996 tuttu** (isabet %11, beklenen %11) · -447.56 birim · 151 tahmin sonuç bekliyor
+**212/1997 tuttu** (isabet %11, beklenen %11) · -448.56 birim · 153 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -131,6 +131,7 @@
 **19:15 · US Palermo – Virtus Entella**
 
 - ⏳ 2-0 · @5.90
+- ⏳ 2-1 · @7.15
 
 **19:30 · Union Berlin – Hoffenheim**
 
@@ -500,7 +501,7 @@
 
 **20:30 · Worthing – Gateshead**
 
-- ⏳ 2-1 · @6.39
+- ❌ 2-1 · @6.39 · 1-0
 
 **20:30 · Liverpool – Tottenham**
 
@@ -561,10 +562,12 @@
 **23:00 · Barcelona – Real Sociedad**
 
 - ⏳ 3-1 · @8.98
+- ⏳ 3-0 · @8.93
 
 **23:00 · Utrecht – Heerenveen**
 
 - ⏳ 2-1 · @9.55
+- ⏳ 1-2 · @8.24
 
 **23:30 · FC Arouca – Casa Pia AC**
 

@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**80/207 tuttu** (isabet %39, beklenen %39) · +1.90 birim · 6 tahmin sonuç bekliyor
+**80/207 tuttu** (isabet %39, beklenen %39) · +1.90 birim · 9 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 19.12 22:12 gönderilen kupon · 3 maç, oran 25,82
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 19.12 23:00 Utrecht – Heerenveen · MS 2 & 2.5 Üst · @3.11
+- ⏳ 20.12 19:15 US Palermo – Virtus Entella · En çok korner 2 · @3.11
+- ⏳ 20.12 19:30 Union Berlin – Hoffenheim · En çok korner 1 · @2.67
 
 ## 19.12 08:29 gönderilen kupon · 3 maç, oran 18,50
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1619/3002 tuttu** (isabet %54, beklenen %58) · -471.95 birim · 235 tahmin sonuç bekliyor
+**1619/3004 tuttu** (isabet %54, beklenen %58) · -473.95 birim · 239 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -34,6 +34,7 @@
 
 - ⏳ KG Var · @1.49
 - ⏳ Korner 10.5 Alt · @1.72
+- ⏳ 2.5 Üst · @1.62
 
 **15:30 · Heidenheim – Braunschweig**
 
@@ -126,6 +127,7 @@
 **18:30 · N. Madeira – Moreirense**
 
 - ⏳ ↳ Korner 9.5 Alt · @1.53
+- ⏳ 2.5 Alt · @1.40
 
 **18:45 · Go Ahead Eagles – Ajax**
 
@@ -144,6 +146,7 @@
 
 - ⏳ KG Yok · @1.67
 - ⏳ Korner 9.5 Alt · @1.49
+- ⏳ 2.5 Üst · @1.58
 
 **19:30 · Ofi Crete – PAE PS Kalamata**
 
@@ -182,6 +185,7 @@
 
 - ⏳ KG Var · @1.65
 - ⏳ Korner 9.5 Alt · @1.57
+- ⏳ MS 1 · @1.64
 
 **20:30 · Getafe – Levante**
 
@@ -600,8 +604,8 @@
 
 **20:30 · Worthing – Gateshead**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.65
-- ⏳ KG Var · @1.43
+- ❌ ↳ MS 1 & 2.5 Üst · @1.65 · 1-0
+- ❌ KG Var · @1.43 · 1-0
 
 **20:30 · Osasuna – Villarreal**
 
@@ -660,6 +664,7 @@
 
 - ⏳ 2.5 Üst · @1.44
 - ⏳ En çok korner 1 · @1.68
+- ⏳ Korner 10.5 Alt · @1.53
 
 **22:45 · Tamworth – Hartlepool**
 
@@ -697,6 +702,7 @@
 
 - ⏳ ÇŞ 1-X · @1.50
 - ⏳ ↳ Korner 10.5 Alt · @1.55
+- ⏳ 2.5 Üst · @1.45
 
 **23:30 · FC Arouca – Casa Pia AC**
 

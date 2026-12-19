@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**881/2330 tuttu** (isabet %38, beklenen %40) · -355.52 birim · 190 tahmin sonuç bekliyor
+**881/2331 tuttu** (isabet %38, beklenen %40) · -356.52 birim · 196 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -42,6 +42,7 @@
 **15:30 · Darmstadt 98 – Greuther Furth**
 
 - ⏳ ↳ Korner 9.5 Alt · @2.19
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.25
 
 **16:00 · Vallecano – Malaga CF**
 
@@ -91,6 +92,10 @@
 - ⏳ ↳ İY/MS 1/1 · @2.42
 - ⏳ ↳ Korner 8.5 Alt · @2.11
 
+**17:00 · Wealdstone – Barrow**
+
+- ⏳ ↳ MS 2 · @1.95
+
 **17:30 · Freiburg – Stuttgart**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @2.49
@@ -130,6 +135,7 @@
 **19:15 · US Palermo – Virtus Entella**
 
 - ⏳ ↳ Korner 8.5 Alt · @1.86
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.96
 
 **19:30 · Union Berlin – Hoffenheim**
 
@@ -168,6 +174,7 @@
 **20:30 · Alaves – Elche**
 
 - ⏳ ↳ Korner 8.5 Alt · @1.99
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.54
 
 **21:30 · Schalke 04 – Monchengladbach**
 
@@ -511,7 +518,7 @@
 
 **20:30 · Worthing – Gateshead**
 
-- ⏳ ↳ MS 1 & KG Var · @2.31
+- ❌ ↳ MS 1 & KG Var · @2.31 · 1-0
 
 **20:30 · Liverpool – Tottenham**
 
@@ -556,6 +563,7 @@
 **22:30 · Bochum – Magdeburg**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @3.06
+- ⏳ ↳ Korner 9.5 Alt · @1.90
 
 **22:45 · AS Roma – Juventus**
 
@@ -578,6 +586,7 @@
 
 - ⏳ ↳ MS 1 & KG Var · @1.73
 - ⏳ ↳ Korner 10.5 Alt · @1.76
+- ⏳ KG Yok · @2.21
 
 **23:00 · Almeria – Real Valladolid**
 
@@ -587,6 +596,7 @@
 **23:00 · Utrecht – Heerenveen**
 
 - ⏳ ↳ MS 1 · @2.68
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.11
 
 **23:30 · FC Arouca – Casa Pia AC**
 

@@ -6,19 +6,61 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3043 | 2969 | 1461 | -390.67 |
-| sonra | 2446 | 2385 | 1150 | -316.54 |
+| önce | 3078 | 2969 | 1461 | -390.67 |
+| sonra | 2469 | 2385 | 1150 | -316.54 |
 
-Değişen tahmin: 696 (671 sonuçlandı: eski 469, yeni 358 tuttu).
+Değişen tahmin: 705 (671 sonuçlandı: eski 469, yeni 358 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
+
+## 19.12 · AS Roma – Juventus
+
+Kadro mesajı: 19.12 22:09
+
+- 🟢 Tier 1: ⏳ Korner 11.5 Alt @1.28 → ⏳ Korner 11.5 Alt @1.27 (aynı)
+- 🟡 Tier 2: ⏳ MS 1 @1.74, ⏳ Korner 10.5 Alt @1.50, ⏳ 2.5 Üst @1.54 → ⏳ 2.5 Üst @1.51, ⏳ Korner 10.5 Alt @1.50 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.56 → ⏳ MS 1 & 2.5 Üst @2.69 (aynı)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.33 → ⏳ MS 1 & KG Var @3.43 (aynı)
+
+## 19.12 · Almeria – Real Valladolid
+
+Kadro mesajı: 19.12 22:09
+
+- 🟡 Tier 2: ⏳ MS 1 @1.65, ⏳ Korner 9.5 Alt @1.63, ⏳ 2.5 Üst @1.55 → ⏳ 2.5 Üst @1.66, ⏳ Korner 9.5 Alt @1.63 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.40, ⏳ Korner 8.5 Alt @2.08 → ⏳ MS 1 & 2.5 Üst @2.62, ⏳ Korner 8.5 Alt @2.08 (aynı)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.19 → ⏳ MS 1 & KG Var @3.52 (aynı)
+
+## 19.12 · Barcelona – Real Sociedad
+
+Kadro mesajı: 19.12 22:09
+
+- 🟡 Tier 2: ⏳ KG Var @1.46, ⏳ Korner 11.5 Alt @1.45 → ⏳ Korner 11.5 Alt @1.48 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 & KG Var @1.73, ⏳ Korner 10.5 Alt @1.76, ⏳ KG Yok @2.21 → ⏳ KG Yok @2.21, ⏳ Korner 10.5 Alt @1.80 (değişti)
+
+## 19.12 · Charleroi – KRC Genk
+
+Kadro mesajı: 19.12 22:09
+
+- 🟢 Tier 1: ⏳ Korner 11.5 Alt @1.26 → ⏳ Korner 11.5 Alt @1.26 (aynı)
+- 🟡 Tier 2: ⏳ 2.5 Üst @1.50, ⏳ Korner 10.5 Alt @1.48, ⏳ ÇŞ X-2 @1.43 → ⏳ 2.5 Üst @1.52, ⏳ Korner 10.5 Alt @1.48 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @3.06, ⏳ MS 2 @2.60 → ⏳ MS 1 & 2.5 Üst @3.16 (değişti)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.77, ⏳ MS 2 & 2.5 Üst @3.85 → ⏳ MS 1 & KG Var @3.87 (değişti)
+
+## 19.12 · Utrecht – Heerenveen
+
+Kadro mesajı: 19.12 22:09
+
+- 🟢 Tier 1: ⏳ Korner 11.5 Alt @1.31 → ⏳ Korner 11.5 Alt @1.28 (aynı)
+- 🟡 Tier 2: ⏳ ÇŞ 1-X @1.50, ⏳ Korner 10.5 Alt @1.55, ⏳ 2.5 Üst @1.45 → ⏳ 2.5 Üst @1.45, ⏳ Korner 10.5 Alt @1.52 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 @2.68, ⏳ MS 2 & 2.5 Üst @3.11 → ⏳ MS 2 & 2.5 Üst @3.11 (değişti)
+- 🟣 Tier 4: ⏳ MS 1 & 2.5 Üst @3.63, ⏳ MS 2 & KG Var @3.77 → ⏳ MS 2 & KG Var @3.77 (değişti)
 
 ## 19.12 · Bochum – Magdeburg
 
 Kadro mesajı: 19.12 21:54
 
-- 🟡 Tier 2: ⏳ 2.5 Üst @1.44, ⏳ En çok korner 1 @1.68 → ⏳ 2.5 Üst @1.52, ⏳ Korner 10.5 Alt @1.53 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @3.06 → ⏳ MS 1 & 2.5 Üst @3.15, ⏳ Korner 9.5 Alt @1.90 (değişti)
+- 🟡 Tier 2: ⏳ 2.5 Üst @1.44, ⏳ En çok korner 1 @1.68, ⏳ Korner 10.5 Alt @1.53 → ⏳ 2.5 Üst @1.52, ⏳ Korner 10.5 Alt @1.53 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @3.06, ⏳ Korner 9.5 Alt @1.90 → ⏳ MS 1 & 2.5 Üst @3.15, ⏳ Korner 9.5 Alt @1.90 (aynı)
 - 🟣 Tier 4: ⏳ MS 1 & KG Var @3.71 → ⏳ MS 1 & KG Var @3.86 (aynı)
 
 ## 19.12 · Lommel SK – RAAL La Louviere

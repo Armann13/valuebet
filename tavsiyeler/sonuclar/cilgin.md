@@ -2,9 +2,19 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**30/313 tuttu** (isabet %10, beklenen %11) · +209.54 birim · 76 tahmin sonuç bekliyor
+**30/313 tuttu** (isabet %10, beklenen %11) · +209.54 birim · 81 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 19.12 22:12 gönderilen kupon · 5 maç, oran 567.764,41
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 19.12 23:00 Utrecht – Heerenveen · İY/MS 1/2 · @24.65
+- ⏳ 20.12 18:00 Olympiacos – Paneitolikos · 2.5 Alt · @2.49
+- ⏳ 20.12 18:30 Panathinaikos – POT Iraklis · İY/MS 2/1 · @23.30
+- ⏳ 20.12 19:30 Union Berlin – Hoffenheim · İY/MS 1/2 · @19.90
+- ⏳ 20.12 23:00 Deportivo La Coruna – Real Madrid · İY/MS 1/2 · @19.95
 
 ## 19.12 08:29 gönderilen kupon · 6 maç, oran 2.654.217,83
 

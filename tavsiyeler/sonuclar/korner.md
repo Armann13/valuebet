@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1502/2875 tuttu** (isabet %52, beklenen %58) · -485.20 birim · 221 tahmin sonuç bekliyor
+**1502/2875 tuttu** (isabet %52, beklenen %58) · -485.20 birim · 229 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -93,6 +93,7 @@
 
 - ⏳ 🟡 Korner 9.5 Alt · @1.65
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @2.11
+- ⏳ 🟢 Korner 11.5 Alt · @1.20
 
 **17:30 · Freiburg – Stuttgart**
 
@@ -133,6 +134,7 @@
 - ⏳ 🟡 Korner 9.5 Alt · @1.49
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @1.86
 - ⏳ 3 En çok korner 2 · @3.11
+- ⏳ 3 En çok korner 2 · @3.11
 
 **19:30 · Arsenal – Manchester United**
 
@@ -144,6 +146,7 @@
 - ⏳ 🟡 Korner 10.5 Alt · @1.43
 - ⏳ 🔴 ↳ Korner 9.5 Alt · @1.75
 - ⏳ 3 En çok korner 1 · @2.68
+- ⏳ 3 En çok korner 1 · @2.67
 
 **20:00 · Genoa – Udinese**
 
@@ -178,10 +181,12 @@
 
 - ⏳ 🟡 En çok korner 2 · @2.01
 - ⏳ 2 En çok korner 2 · @2.01
+- ⏳ 2 En çok korner 2 · @2.01
 
 **21:15 · Westerlo – KAA Gent**
 
 - ⏳ 🟡 En çok korner 1 · @2.07
+- ⏳ 2 En çok korner 1 · @2.07
 
 **21:30 · Schalke 04 – Monchengladbach**
 
@@ -457,6 +462,8 @@
 **22:30 · Bochum – Magdeburg**
 
 - ⏳ 🟡 En çok korner 1 · @1.68
+- ⏳ 🟡 Korner 10.5 Alt · @1.53
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.90
 
 **22:45 · AS Roma – Juventus**
 
@@ -491,6 +498,7 @@
 
 - ⏳ 🟡 Korner 9.5 Alt · @1.65
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @2.11
+- ⏳ 🟢 Korner 11.5 Alt · @1.20
 
 ## 18.12.2026 Cuma
 
