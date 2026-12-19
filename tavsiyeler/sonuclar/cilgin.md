@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**30/313 tuttu** (isabet %10, beklenen %11) · +209.54 birim · 81 tahmin sonuç bekliyor
+**30/315 tuttu** (isabet %10, beklenen %11) · +207.54 birim · 79 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,7 +10,7 @@
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 19.12 23:00 Utrecht – Heerenveen · İY/MS 1/2 · @24.65
+- ❌ 19.12 23:00 Utrecht – Heerenveen · İY/MS 1/2 · @24.65
 - ⏳ 20.12 18:00 Olympiacos – Paneitolikos · 2.5 Alt · @2.49
 - ⏳ 20.12 18:30 Panathinaikos – POT Iraklis · İY/MS 2/1 · @23.30
 - ⏳ 20.12 19:30 Union Berlin – Hoffenheim · İY/MS 1/2 · @19.90
@@ -23,7 +23,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 - ⏳ 19.12 13:30 Konyaspor – Eyüpspor · İY/MS 2/1 · @25.50
 - ❌ 19.12 18:00 Stenhousemuir – Inverness · İY/MS 1/2 · @24.65
 - ⏳ 19.12 18:00 Bromley – Bradford · İY/MS 1/2 · @24.65
-- ⏳ 19.12 20:30 Leipzig – B. Dortmund · MS 2 · @3.51
+- ❌ 19.12 20:30 Leipzig – B. Dortmund · MS 2 · @3.51 · 2-0
 - ⏳ 20.12 18:00 Olympiacos – Paneitolikos · 2.5 Alt · @2.49
 - ⏳ 20.12 23:00 Deportivo La Coruna – Real Madrid · İY/MS 1/2 · @19.60
 

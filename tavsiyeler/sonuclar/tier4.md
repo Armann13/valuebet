@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**390/1500 tuttu** (isabet %26, beklenen %27) · -252.88 birim · 129 tahmin sonuç bekliyor
+**395/1522 tuttu** (isabet %26, beklenen %27) · -257.70 birim · 107 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -406,80 +406,80 @@
 
 **20:30 · Forest Green – Scunthorpe**
 
-- ⏳ ↳ MS 1 & KG Var · @2.45
+- ❌ ↳ MS 1 & KG Var · @2.45 · 1-1
 
 **20:30 · Liverpool – Tottenham**
 
-- ⏳ ↳ MS 1 & KG Var · @3.06
+- ✅ ↳ MS 1 & KG Var · @3.06 · 2-1
 
 **20:30 · Real Sociedad B – Cordoba**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.56
+- ❌ ↳ MS 1 & 2.5 Üst · @3.56 · 2-2
 
 **20:30 · Osasuna – Villarreal**
 
-- ⏳ ↳ MS 2 & KG Var · @3.77
-- ⏳ ↳ MS 1 & 2.5 Üst · @4.07
+- ✅ ↳ MS 2 & KG Var · @3.77 · 1-3
+- ❌ ↳ MS 1 & 2.5 Üst · @4.07 · 1-3
 
 **20:30 · CF Burgos – Girona**
 
-- ⏳ ↳ İY/MS 2/2 · @3.66
+- ❌ ↳ İY/MS 2/2 · @3.66
 
 **20:30 · Altrincham – Boreham Wood**
 
-- ⏳ ↳ MS 2 & KG Var · @2.34
+- ❌ ↳ MS 2 & KG Var · @2.34 · 1-0
 
 **20:30 · Asteras Tripolis – PAOK**
 
-- ⏳ ↳ MS 2 & KG Var · @3.18
+- ✅ ↳ MS 2 & KG Var · @3.18 · 1-2
 
 **20:45 · Fortuna Sittard – Sparta Rotterdam**
 
-- ⏳ ↳ MS 1 & KG Var · @3.94
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.32
+- ❌ ↳ MS 1 & KG Var · @3.94 · 1-2
+- ✅ ↳ MS 2 & 2.5 Üst · @3.32 · 1-2
 
 **21:00 · Alverca FC – Gil Vicente**
 
-- ⏳ ↳ İY/MS 1/1 · @3.79
+- ❌ ↳ İY/MS 1/1 · @3.79
 - ⏳ ↳ İY/MS 2/2 · @4.65
 
 **21:00 · AE Kifisia FC – Atromitos**
 
-- ⏳ ↳ MS X & KG Var · @3.93
+- ❌ ↳ MS X & KG Var · @3.93 · 2-1
 
 **21:30 · Ascoli – Modena FC**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.04
+- ❌ ↳ MS 2 & 2.5 Üst · @3.04 · 0-2
 
 **22:30 · Bochum – Magdeburg**
 
-- ⏳ ↳ MS 1 & KG Var · @3.71
+- ❌ ↳ MS 1 & KG Var · @3.71 · 2-3
 
 **22:45 · AS Roma – Juventus**
 
-- ⏳ ↳ MS 1 & KG Var · @3.33
+- ❌ ↳ MS 1 & KG Var · @3.33 · 0-3
 
 **22:45 · Charleroi – KRC Genk**
 
-- ⏳ ↳ MS 1 & KG Var · @3.77
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.85
+- ❌ ↳ MS 1 & KG Var · @3.77 · 2-3
+- ✅ ↳ MS 2 & 2.5 Üst · @3.85 · 2-3
 
 **22:45 · Tamworth – Hartlepool**
 
-- ⏳ ↳ MS 2 & KG Var · @3.81
+- ❌ ↳ MS 2 & KG Var · @3.81 · 1-1
 
 **22:45 · Lommel SK – RAAL La Louviere**
 
-- ⏳ ↳ MS 1 & KG Var · @4.13
+- ❌ ↳ MS 1 & KG Var · @4.13 · 3-3
 
 **23:00 · Almeria – Real Valladolid**
 
-- ⏳ ↳ MS 1 & KG Var · @3.19
+- ❌ ↳ MS 1 & KG Var · @3.19 · 1-3
 
 **23:00 · Utrecht – Heerenveen**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.63
-- ⏳ ↳ MS 2 & KG Var · @3.77
+- ❌ ↳ MS 1 & 2.5 Üst · @3.63 · 0-0
+- ❌ ↳ MS 2 & KG Var · @3.77 · 0-0
 
 ## 18.12.2026 Cuma
 

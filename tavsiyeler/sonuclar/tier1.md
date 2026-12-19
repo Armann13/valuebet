@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1101/1560 tuttu** (isabet %71, beklenen %73) · -196.62 birim · 144 tahmin sonuç bekliyor
+**1109/1575 tuttu** (isabet %70, beklenen %73) · -201.67 birim · 129 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -234,11 +234,11 @@
 
 **20:30 · Altrincham – Boreham Wood**
 
-- ⏳ 2.5 Üst · @1.21
+- ❌ 2.5 Üst · @1.21 · 1-0
 
 **20:30 · Leipzig – B. Dortmund**
 
-- ⏳ KG Var · @1.20
+- ❌ KG Var · @1.20 · 2-0
 
 **20:30 · Worthing – Gateshead**
 
@@ -246,46 +246,46 @@
 
 **20:30 · CF Burgos – Girona**
 
-- ⏳ ÇŞ 1-2 · @1.21
-- ⏳ Korner 10.5 Alt · @1.22
+- ✅ ÇŞ 1-2 · @1.21 · 3-1
+- ✅ Korner 10.5 Alt · @1.22 · korner 1-3
 
 **20:30 · Forest Green – Scunthorpe**
 
-- ⏳ 2.5 Üst · @1.25
+- ❌ 2.5 Üst · @1.25 · 1-1
 
 **20:30 · Osasuna – Villarreal**
 
-- ⏳ Korner 11.5 Alt · @1.23
+- ✅ Korner 11.5 Alt · @1.23 · korner 3-5
 
 **20:45 · Fortuna Sittard – Sparta Rotterdam**
 
-- ⏳ Korner 12.5 Alt · @1.21
+- ❌ Korner 12.5 Alt · @1.21 · korner 12-4
 
 **21:00 · Alverca FC – Gil Vicente**
 
-- ⏳ ÇŞ 1-2 · @1.21
-- ⏳ Korner 10.5 Alt · @1.28
+- ✅ ÇŞ 1-2 · @1.21 · 0-1
+- ❌ Korner 10.5 Alt · @1.28 · korner 5-6
 
 **21:30 · Ascoli – Modena FC**
 
-- ⏳ ÇŞ X-2 · @1.23
+- ✅ ÇŞ X-2 · @1.23 · 0-2
 
 **22:45 · AS Roma – Juventus**
 
-- ⏳ Korner 11.5 Alt · @1.28
+- ✅ Korner 11.5 Alt · @1.28 · korner 8-3
 
 **22:45 · Charleroi – KRC Genk**
 
-- ⏳ Korner 11.5 Alt · @1.26
+- ✅ Korner 11.5 Alt · @1.26 · korner 4-7
 
 **23:00 · Utrecht – Heerenveen**
 
-- ⏳ Korner 11.5 Alt · @1.31
+- ✅ Korner 11.5 Alt · @1.31 · korner 2-6
 
 **23:30 · FC Arouca – Casa Pia AC**
 
-- ⏳ ÇŞ 1-2 · @1.21
-- ⏳ Korner 11.5 Alt · @1.20
+- ❌ ÇŞ 1-2 · @1.21 · 1-1
+- ❌ Korner 11.5 Alt · @1.20 · korner 9-3
 
 ## 18.12.2026 Cuma
 

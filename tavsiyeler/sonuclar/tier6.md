@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**212/1997 tuttu** (isabet %11, beklenen %11) · -448.56 birim · 153 tahmin sonuç bekliyor
+**217/2026 tuttu** (isabet %11, beklenen %11) · -439.33 birim · 124 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -479,25 +479,25 @@
 
 **20:30 · Asteras Tripolis – PAOK**
 
-- ⏳ 0-2 · @5.42
-- ⏳ 1-2 · @6.34
+- ❌ 0-2 · @5.42 · 1-2
+- ✅ 1-2 · @6.34 · 1-2
 
 **20:30 · Altrincham – Boreham Wood**
 
-- ⏳ 1-2 · @6.78
+- ❌ 1-2 · @6.78 · 1-0
 
 **20:30 · Leipzig – B. Dortmund**
 
-- ⏳ 2-1 · @8.44
+- ❌ 2-1 · @8.44 · 2-0
 
 **20:30 · Forest Green – Scunthorpe**
 
-- ⏳ 2-1 · @6.60
+- ❌ 2-1 · @6.60 · 1-1
 
 **20:30 · CF Burgos – Girona**
 
-- ⏳ 0-1 · @6.68
-- ⏳ 1-1 · @5.09
+- ❌ 0-1 · @6.68 · 3-1
+- ❌ 1-1 · @5.09 · 3-1
 
 **20:30 · Worthing – Gateshead**
 
@@ -505,73 +505,73 @@
 
 **20:30 · Liverpool – Tottenham**
 
-- ⏳ 2-1 · @7.34
+- ✅ 2-1 · @7.34 · 2-1
 
 **20:30 · Osasuna – Villarreal**
 
-- ⏳ 1-2 · @7.86
-- ⏳ 2-1 · @9.59
+- ❌ 1-2 · @7.86 · 1-3
+- ❌ 2-1 · @9.59 · 1-3
 
 **20:30 · Real Sociedad B – Cordoba**
 
-- ⏳ 2-1 · @9.33
+- ❌ 2-1 · @9.33 · 2-2
 
 **20:45 · Fortuna Sittard – Sparta Rotterdam**
 
-- ⏳ 2-1 · @8.53
-- ⏳ 1-2 · @8.38
+- ❌ 2-1 · @8.53 · 1-2
+- ✅ 1-2 · @8.38 · 1-2
 
 **21:00 · AE Kifisia FC – Atromitos**
 
-- ⏳ 1-1 · @4.62
+- ❌ 1-1 · @4.62 · 2-1
 
 **21:00 · Alverca FC – Gil Vicente**
 
-- ⏳ 1-0 · @6.65
-- ⏳ 0-1 · @7.24
+- ❌ 1-0 · @6.65 · 0-1
+- ✅ 0-1 · @7.24 · 0-1
 
 **21:30 · Ascoli – Modena FC**
 
-- ⏳ 1-2 · @7.97
+- ❌ 1-2 · @7.97 · 0-2
 
 **22:30 · Bochum – Magdeburg**
 
-- ⏳ 2-1 · @8.21
+- ❌ 2-1 · @8.21 · 2-3
 
 **22:45 · AS Roma – Juventus**
 
-- ⏳ 2-1 · @7.44
+- ❌ 2-1 · @7.44 · 0-3
 
 **22:45 · Charleroi – KRC Genk**
 
-- ⏳ 2-1 · @8.02
-- ⏳ 1-2 · @9.11
+- ❌ 2-1 · @8.02 · 2-3
+- ❌ 1-2 · @9.11 · 2-3
 
 **22:45 · Tamworth – Hartlepool**
 
-- ⏳ 1-2 · @7.30
+- ❌ 1-2 · @7.30 · 1-1
 
 **22:45 · Lommel SK – RAAL La Louviere**
 
-- ⏳ 2-1 · @8.05
+- ❌ 2-1 · @8.05 · 3-3
 
 **23:00 · Almeria – Real Valladolid**
 
-- ⏳ 2-1 · @7.28
+- ❌ 2-1 · @7.28 · 1-3
 
 **23:00 · Barcelona – Real Sociedad**
 
-- ⏳ 3-1 · @8.98
-- ⏳ 3-0 · @8.93
+- ❌ 3-1 · @8.98 · 3-0
+- ✅ 3-0 · @8.93 · 3-0
 
 **23:00 · Utrecht – Heerenveen**
 
-- ⏳ 2-1 · @9.55
-- ⏳ 1-2 · @8.24
+- ❌ 2-1 · @9.55 · 0-0
+- ❌ 1-2 · @8.24 · 0-0
 
 **23:30 · FC Arouca – Casa Pia AC**
 
-- ⏳ 1-0 · @5.69
+- ❌ 1-0 · @5.69 · 1-1
 
 ## 18.12.2026 Cuma
 

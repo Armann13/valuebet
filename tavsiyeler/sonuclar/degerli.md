@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**51/157 tuttu** (isabet %32, beklenen %41) · -37.69 birim · 4 tahmin sonuç bekliyor
+**51/159 tuttu** (isabet %32, beklenen %41) · -39.69 birim · 2 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -34,11 +34,11 @@
 
 **20:30 · Leipzig – B. Dortmund**
 
-- ⏳ MS 2 · @3.51
+- ❌ MS 2 · @3.51 · 2-0
 
 **23:00 · Utrecht – Heerenveen**
 
-- ⏳ MS 2 & KG Var · @3.77
+- ❌ MS 2 & KG Var · @3.77 · 0-0
 
 ## 14.12.2026 Pazartesi
 
