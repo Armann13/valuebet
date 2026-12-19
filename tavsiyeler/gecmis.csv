@@ -16106,3 +16106,10 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-19 22:25,2026-12-19,19.12,EC,Tamworth,Hartlepool,Tamworth – Hartlepool,EC,🔴 Tier 3 — Yüksek risk,MS 2 & 2.5 Üst,0.25986717688177,2.95,-0.23339182819877835,piyasa,True,,,2026-12-19 22:45,,,,,,kadro
 2026-12-19 22:25,2026-12-19,19.12,EC,Tamworth,Hartlepool,Tamworth – Hartlepool,EC,🟣 Tier 4 — Çok yüksek risk,MS 2 & KG Var,0.2183559996443139,3.59,-0.21610196127691317,piyasa,True,,,2026-12-19 22:45,,,,,,kadro
 2026-12-19 22:25,2026-12-19,19.12,EC,Tamworth,Hartlepool,Tamworth – Hartlepool,EC,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.09898131122160475,7.16,-0.2912938116533099,piyasa,,,,2026-12-19 22:45,,,,,,kadro
+2026-12-19 22:38,2026-12-19,19.12,P1,Arouca,Casa Pia,FC Arouca – Casa Pia AC,P1,🟢 Tier 1 — Düşük risk,ÇŞ 1-X,0.7934982811968802,1.21,-0.03986707975177506,piyasa,False,,,2026-12-19 23:30,,,,,,kadro
+2026-12-19 22:38,2026-12-19,19.12,P1,Arouca,Casa Pia,FC Arouca – Casa Pia AC,P1,🟡 Tier 2 — Orta risk,MS 1,0.506249616699762,2.03,0.027686721900516797,piyasa,True,,,2026-12-19 23:30,,,,,,kadro
+2026-12-19 22:38,2026-12-19,19.12,P1,Arouca,Casa Pia,FC Arouca – Casa Pia AC,P1,🔴 Tier 3 — Yüksek risk,İY/MS 1/1,0.29967630599347167,3.19,-0.04403258388082543,piyasa,True,,,2026-12-19 23:30,,,,,,kadro
+2026-12-19 22:38,2026-12-19,19.12,P1,Arouca,Casa Pia,FC Arouca – Casa Pia AC,P1,🟢 Tier 1 — Düşük risk,Korner 11.5 Alt,0.7338239487526876,1.2,-0.11941126149677483,korner,False,,,2026-12-19 23:30,,,,,,kadro
+2026-12-19 22:38,2026-12-19,19.12,P1,Arouca,Casa Pia,FC Arouca – Casa Pia AC,P1,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.5456735886135056,1.68,-0.08326837112931074,korner,True,,,2026-12-19 23:30,,,,,,kadro
+2026-12-19 22:38,2026-12-19,19.12,P1,Arouca,Casa Pia,FC Arouca – Casa Pia AC,P1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-0,0.12917867231851904,7.08,-0.08541499998488522,piyasa,,,,2026-12-19 23:30,,,,,,kadro
+2026-12-19 22:38,2026-12-19,19.12,P1,Arouca,Casa Pia,FC Arouca – Casa Pia AC,P1,💎 Değeri pozitif olanlar,MS 1,0.506249616699762,2.03,0.027686721900516797,piyasa,,,,2026-12-19 23:30,,,,,,kadro
