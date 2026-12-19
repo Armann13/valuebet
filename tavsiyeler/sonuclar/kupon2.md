@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**54/128 tuttu** (isabet %42, beklenen %52) · -18.67 birim · 4 tahmin sonuç bekliyor
+**54/128 tuttu** (isabet %42, beklenen %52) · -18.67 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 19.12 08:29 gönderilen kupon · 2 maç, oran 3,68
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 19.12 15:00 Saint Pauli – Hertha Berlin · En çok korner 1 · @1.83
+- ⏳ 20.12 21:00 CF Estrela – Maritimo · En çok korner 2 · @2.01
 
 ## 18.12 12:52 gönderilen kupon · 2 maç, oran 4,04
 

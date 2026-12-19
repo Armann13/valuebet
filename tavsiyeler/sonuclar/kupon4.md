@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**81/257 tuttu** (isabet %32, beklenen %37) · -36.05 birim · 11 tahmin sonuç bekliyor
+**81/258 tuttu** (isabet %31, beklenen %37) · -37.05 birim · 14 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 19.12 08:29 gönderilen kupon · 4 maç, oran 52,30
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ❌ 19.12 13:30 Konyaspor – Eyüpspor · MS 1 & KG Var · @3.19 · 1-0
+- ⏳ 19.12 15:30 Hornchurch – Harrogate · MS 2 & 2.5 Üst · @2.76
+- ⏳ 19.12 17:00 Benevento – AC Pisa · En çok korner 2 · @2.25
+- ⏳ 19.12 18:00 Leeds United – Fulham · En çok korner 2 · @2.64
 
 ## 18.12 20:49 gönderilen kupon · 4 maç, oran 37,28
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**51/154 tuttu** (isabet %33, beklenen %42) · -34.69 birim · 2 tahmin sonuç bekliyor
+**51/154 tuttu** (isabet %33, beklenen %42) · -34.69 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -17,6 +17,12 @@
 **18:00 · Olympiacos – Paneitolikos**
 
 - ⏳ 2.5 Alt · @2.49
+
+## 19.12.2026 Cumartesi
+
+**20:30 · Leipzig – B. Dortmund**
+
+- ⏳ MS 2 · @3.51
 
 ## 14.12.2026 Pazartesi
 

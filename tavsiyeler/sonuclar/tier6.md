@@ -2,15 +2,209 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**208/1925 tuttu** (isabet %11, beklenen %11) · -406.02 birim · 161 tahmin sonuç bekliyor
+**208/1926 tuttu** (isabet %11, beklenen %11) · -407.02 birim · 221 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 20.12.2026 Pazar
+
+**13:30 · Gençlerbirliği – Çorum FK**
+
+- ⏳ 1-2 · @8.41
+
+**14:15 · NEC Nijmegen – ADO Den Haag**
+
+- ⏳ 2-1 · @7.47
+
+**14:30 · Fiorentina – Bologna**
+
+- ⏳ 2-1 · @8.01
+
+**15:00 · Halifax Town – Solihull Moors**
+
+- ⏳ 2-1 · @6.36
+
+**15:30 · Standard Liege – Anderlecht**
+
+- ⏳ 1-2 · @7.75
+
+**15:30 · Hannover 96 – Kaiserslautern**
+
+- ⏳ 2-1 · @7.91
+
+**15:30 · Heidenheim – Braunschweig**
+
+- ⏳ 2-1 · @7.56
+
+**15:30 · Darmstadt 98 – Greuther Furth**
+
+- ⏳ 2-1 · @7.97
+
+**16:00 · Albacete – Mallorca**
+
+- ⏳ 1-0 · @6.78
+
+**16:00 · Vallecano – Malaga CF**
+
+- ⏳ 2-1 · @7.07
+
+**16:00 · Colchester – Fleetwood**
+
+- ⏳ 1-2 · @7.27
+
+**16:00 · Samsunspor – Gaziantep FK**
+
+- ⏳ 2-1 · @7.51
+
+**16:30 · SC Cambuur – Groningen**
+
+- ⏳ 1-2 · @8.80
+
+**16:30 · Feyenoord – Twente**
+
+- ⏳ 1-2 · @9.77
+
+**17:00 · Torino – Cagliari**
+
+- ⏳ 1-0 · @5.85
+
+**17:00 · Brighton – Ipswich Town**
+
+- ⏳ 2-1 · @7.42
+
+**17:00 · US Catanzaro 1929 – SS Arezzo**
+
+- ⏳ 2-0 · @7.02
+
+**17:00 · Nottingham Forest – Everton**
+
+- ⏳ 2-1 · @7.85
+
+**17:00 · Sunderland – Crystal Palace**
+
+- ⏳ 2-1 · @8.18
+
+**17:00 · Venezia – AC Monza**
+
+- ⏳ 2-1 · @8.02
+
+**17:00 · Wealdstone – Barrow**
+
+- ⏳ 1-2 · @6.81
+
+**17:30 · Freiburg – Stuttgart**
+
+- ⏳ 2-1 · @7.68
+
+**18:00 · St. Truidense – Kortrijk**
+
+- ⏳ 2-1 · @7.29
+
+**18:15 · Tenerife – Real Oviedo**
+
+- ⏳ 1-0 · @5.90
+
+**18:15 · Celta Vigo – Atletico Madrid**
+
+- ⏳ 1-2 · @7.59
+
+**18:30 · Panathinaikos – POT Iraklis**
+
+- ⏳ 2-0 · @4.66
+
+**18:30 · N. Madeira – Moreirense**
+
+- ⏳ 1-0 · @6.14
+
+**18:45 · Go Ahead Eagles – Ajax**
+
+- ⏳ 1-2 · @7.59
+
+**19:00 · Beşiktaş – Rizespor**
+
+- ⏳ 2-1 · @7.55
+
+**19:00 · Carlisle – Aldershot**
+
+- ⏳ 2-1 · @6.93
+
+**19:15 · US Palermo – Virtus Entella**
+
+- ⏳ 2-0 · @5.90
+
+**19:30 · Union Berlin – Hoffenheim**
+
+- ⏳ 1-2 · @7.50
+
+**19:30 · Arsenal – Manchester United**
+
+- ⏳ 2-1 · @7.28
+
+**19:30 · Ofi Crete – PAE PS Kalamata**
+
+- ⏳ 2-1 · @6.38
+
+**20:30 · S.Gijon – Leganes**
+
+- ⏳ 1-0 · @5.88
+
+**20:30 · FC Andorra – Cadiz**
+
+- ⏳ 2-1 · @7.14
+
+**20:30 · Getafe – Levante**
+
+- ⏳ 1-0 · @6.31
+
+**20:30 · Aris – AEK Athens**
+
+- ⏳ 1-2 · @6.52
+
+**20:30 · Alaves – Elche**
+
+- ⏳ 2-1 · @7.27
+
+**20:30 · Union Saint Gilloise – Club Brugge**
+
+- ⏳ 1-2 · @9.33
+
+**21:00 · CF Estrela – Maritimo**
+
+- ⏳ 2-1 · @7.59
+
+**21:15 · Westerlo – KAA Gent**
+
+- ⏳ 1-2 · @7.95
+
+**21:30 · Schalke 04 – Monchengladbach**
+
+- ⏳ 2-1 · @7.84
+
+**22:00 · PSV – Zwolle**
+
+- ⏳ 3-1 · @8.72
+
+**22:45 · Atalanta – Napoli**
+
+- ⏳ 0-1 · @12.55
+
+**23:00 · Deportivo La Coruna – Real Madrid**
+
+- ⏳ 1-2 · @8.27
+
+**23:00 · Castellon – Granada**
+
+- ⏳ 2-1 · @7.15
+
+**23:30 · Santa Clara – Vitoria Guimaraes**
+
+- ⏳ 1-0 · @6.16
 
 ## 19.12.2026 Cumartesi
 
 **13:30 · Konyaspor – Eyüpspor**
 
-- ⏳ 2-1 · @7.54
+- ❌ 2-1 · @7.54 · 1-0
 
 **15:00 · Saint Pauli – Hertha Berlin**
 
@@ -47,6 +241,7 @@
 **15:30 · Bristol City – Cardiff City**
 
 - ⏳ 1-2 · @8.34
+- ⏳ 0-1 · @11.35
 
 **15:30 · Boston United – Yeovil Town**
 
@@ -68,6 +263,10 @@
 
 - ⏳ 2-1 · @8.00
 
+**15:30 · Sutton United – Kidderminster Harriers**
+
+- ⏳ 2-1 · @6.61
+
 **16:00 · CE Sabadell FC – Las Palmas**
 
 - ⏳ 1-0 · @5.77
@@ -75,6 +274,7 @@
 **16:00 · Sevilla – Santander**
 
 - ⏳ 2-1 · @7.26
+- ⏳ 1-1 · @8.43
 
 **16:00 · Başakşehir – Erzurumspor FK**
 
@@ -83,6 +283,7 @@
 **17:00 · Juve Stabia – Mantova 1911**
 
 - ⏳ 1-2 · @7.92
+- ⏳ 2-1 · @9.42
 
 **17:00 · Sassuolo – Parma**
 
@@ -91,6 +292,7 @@
 **17:00 · Carrarese Calcio 1908 – AS Avellino 1912**
 
 - ⏳ 1-0 · @6.54
+- ⏳ 2-1 · @7.88
 
 **17:00 · LR Vicenza Virtus – FC Sudtirol**
 
@@ -227,6 +429,7 @@
 **18:00 · Livingston – Dunfermline**
 
 - ⏳ 0-1 · @6.71
+- ⏳ 1-1 · @4.73
 
 **18:00 · Walsall – Shrewsbury**
 
@@ -243,6 +446,7 @@
 **18:00 · Leyton Orient – Notts County**
 
 - ⏳ 2-1 · @7.40
+- ⏳ 1-1 · @4.79
 
 **18:15 · Valencia – Espanyol**
 
@@ -275,6 +479,7 @@
 **20:30 · Asteras Tripolis – PAOK**
 
 - ⏳ 0-2 · @5.42
+- ⏳ 1-2 · @6.34
 
 **20:30 · Altrincham – Boreham Wood**
 
@@ -291,6 +496,7 @@
 **20:30 · CF Burgos – Girona**
 
 - ⏳ 0-1 · @6.68
+- ⏳ 1-1 · @5.09
 
 **20:30 · Worthing – Gateshead**
 
@@ -303,6 +509,7 @@
 **20:30 · Osasuna – Villarreal**
 
 - ⏳ 1-2 · @7.86
+- ⏳ 2-1 · @9.59
 
 **20:30 · Real Sociedad B – Cordoba**
 
@@ -311,6 +518,7 @@
 **20:45 · Fortuna Sittard – Sparta Rotterdam**
 
 - ⏳ 2-1 · @8.53
+- ⏳ 1-2 · @8.38
 
 **21:00 · AE Kifisia FC – Atromitos**
 
@@ -319,6 +527,7 @@
 **21:00 · Alverca FC – Gil Vicente**
 
 - ⏳ 1-0 · @6.65
+- ⏳ 0-1 · @7.24
 
 **21:30 · Ascoli – Modena FC**
 
@@ -335,6 +544,7 @@
 **22:45 · Charleroi – KRC Genk**
 
 - ⏳ 2-1 · @8.02
+- ⏳ 1-2 · @9.11
 
 **22:45 · Tamworth – Hartlepool**
 

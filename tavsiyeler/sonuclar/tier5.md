@@ -2,9 +2,19 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**25/162 tuttu** (isabet %15, beklenen %16) · -26.63 birim · 11 tahmin sonuç bekliyor
+**25/162 tuttu** (isabet %15, beklenen %16) · -26.63 birim · 15 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 20.12.2026 Pazar
+
+**18:00 · Olympiacos – Paneitolikos**
+
+- ⏳ 2-0 · @4.29
+
+**20:00 · Genoa – Udinese**
+
+- ⏳ 1-1 · @4.88
 
 ## 19.12.2026 Cumartesi
 
@@ -16,9 +26,14 @@
 
 - ⏳ 1-0 · @4.91
 
+**17:00 · LR Vicenza Virtus – FC Sudtirol**
+
+- ⏳ 1-1 · @5.02
+
 **18:00 · Stenhousemuir – Inverness**
 
 - ⏳ 0-1 · @4.54
+- ⏳ 1-2 · @6.34
 
 **18:00 · York City – Crawley Town**
 
