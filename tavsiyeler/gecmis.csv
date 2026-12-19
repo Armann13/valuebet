@@ -16102,3 +16102,7 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-19 22:09,2026-12-19,19.12,SP1,Barcelona,Sociedad,Barcelona – Real Sociedad,SP1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),3-0,0.09600814840157097,8.93,-0.14264723477397123,piyasa,,,,2026-12-19 23:00,,,,,,kadro
 2026-12-19 22:09,2026-12-19,19.12,SP2,Almeria,Valladolid,Almeria – Real Valladolid,SP2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.08413217638210412,7.3,-0.38583511241063995,piyasa,,,,2026-12-19 23:00,,,,,,kadro
 2026-12-19 22:09,2026-12-19,19.12,N1,Utrecht,Heerenveen,Utrecht – Heerenveen,N1,💎 Değeri pozitif olanlar,MS 2 & KG Var,0.26971811909313015,3.77,0.016837308981100696,piyasa,,,,2026-12-19 23:00,,,,,,kadro
+2026-12-19 22:25,2026-12-19,19.12,EC,Tamworth,Hartlepool,Tamworth – Hartlepool,EC,🟡 Tier 2 — Orta risk,2.5 Üst,0.5700881290657358,1.43,-0.18477397543599783,piyasa,False,,,2026-12-19 22:45,,,,,,kadro
+2026-12-19 22:25,2026-12-19,19.12,EC,Tamworth,Hartlepool,Tamworth – Hartlepool,EC,🔴 Tier 3 — Yüksek risk,MS 2 & 2.5 Üst,0.25986717688177,2.95,-0.23339182819877835,piyasa,True,,,2026-12-19 22:45,,,,,,kadro
+2026-12-19 22:25,2026-12-19,19.12,EC,Tamworth,Hartlepool,Tamworth – Hartlepool,EC,🟣 Tier 4 — Çok yüksek risk,MS 2 & KG Var,0.2183559996443139,3.59,-0.21610196127691317,piyasa,True,,,2026-12-19 22:45,,,,,,kadro
+2026-12-19 22:25,2026-12-19,19.12,EC,Tamworth,Hartlepool,Tamworth – Hartlepool,EC,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.09898131122160475,7.16,-0.2912938116533099,piyasa,,,,2026-12-19 22:45,,,,,,kadro
