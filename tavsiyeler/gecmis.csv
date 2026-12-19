@@ -15967,3 +15967,8 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-19 19:22,2026-12-19,19.12,I1,Milan,Como,AC Milan – Como 1907,I1,🟡 Tier 2 — Orta risk,Korner 8.5 Alt,0.5607699184006452,1.71,-0.04108343953489679,korner,False,,,2026-12-19 20:00,,,,,,kadro
 2026-12-19 19:22,2026-12-19,19.12,I1,Milan,Como,AC Milan – Como 1907,I1,🔴 Tier 3 — Yüksek risk,Korner 7.5 Alt,0.4433486614766382,2.24,-0.006898998292330316,korner,True,,,2026-12-19 20:00,,,,,,kadro
 2026-12-19 19:22,2026-12-19,19.12,I1,Milan,Como,AC Milan – Como 1907,I1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.0889639888542741,8.65,-0.23046149641052893,piyasa,,,,2026-12-19 20:00,,,,,,kadro
+2026-12-19 19:36,2026-12-19,19.12,B1,Cercle Brugge,Waregem,Cercle Brugge – Zulte Waregem,B1,🟡 Tier 2 — Orta risk,KG Var,0.5932544789077627,1.41,-0.16351118474005455,piyasa,False,,,2026-12-19 20:15,,,,,,kadro
+2026-12-19 19:36,2026-12-19,19.12,B1,Cercle Brugge,Waregem,Cercle Brugge – Zulte Waregem,B1,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.2113566570228134,4.22,-0.10807490736372749,piyasa,True,,,2026-12-19 20:15,,,,,,kadro
+2026-12-19 19:36,2026-12-19,19.12,B1,Cercle Brugge,Waregem,Cercle Brugge – Zulte Waregem,B1,🟢 Tier 1 — Düşük risk,Korner 12.5 Alt,0.7130970546114619,1.2,-0.14428353446624576,korner,False,,,2026-12-19 20:15,,,,,,kadro
+2026-12-19 19:36,2026-12-19,19.12,B1,Cercle Brugge,Waregem,Cercle Brugge – Zulte Waregem,B1,🟡 Tier 2 — Orta risk,Korner 10.5 Alt,0.5344082945022928,1.64,-0.12357039701623995,korner,True,,,2026-12-19 20:15,,,,,,kadro
+2026-12-19 19:36,2026-12-19,19.12,B1,Cercle Brugge,Waregem,Cercle Brugge – Zulte Waregem,B1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.08322757923425529,8.63,-0.28174599120837673,piyasa,,,,2026-12-19 20:15,,,,,,kadro
