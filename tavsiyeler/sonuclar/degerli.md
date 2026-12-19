@@ -2,9 +2,21 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**51/154 tuttu** (isabet %33, beklenen %42) · -34.69 birim
+**51/154 tuttu** (isabet %33, beklenen %42) · -34.69 birim · 2 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 21.12.2026 Pazartesi
+
+**21:45 · Rio Ave – Benfica**
+
+- ⏳ 2.5 Alt · @3.34
+
+## 20.12.2026 Pazar
+
+**18:00 · Olympiacos – Paneitolikos**
+
+- ⏳ 2.5 Alt · @2.49
 
 ## 14.12.2026 Pazartesi
 
