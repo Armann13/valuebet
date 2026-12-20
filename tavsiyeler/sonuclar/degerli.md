@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**51/159 tuttu** (isabet %32, beklenen %41) · -39.69 birim · 2 tahmin sonuç bekliyor
+**51/159 tuttu** (isabet %32, beklenen %41) · -39.69 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -17,6 +17,10 @@
 **18:00 · Olympiacos – Paneitolikos**
 
 - ⏳ 2.5 Alt · @2.49
+
+**19:30 · Ofi Crete – PAE PS Kalamata**
+
+- ⏳ MS 1 & KG Var · @3.85
 
 ## 19.12.2026 Cumartesi
 
