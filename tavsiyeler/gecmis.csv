@@ -16298,3 +16298,8 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-20 22:25,2026-12-21,21.12,P1,Rio Ave,Benfica,Rio Ave – Benfica,P1,🎲 Çılgın kupon,İY/MS 1/2,0.050600732426686605,21.85,0.10562600352310247,piyasa,,,,2026-12-21 21:45,,,,,,
 2026-12-20 22:25,2026-12-21,21.12,P1,Famalicao,Porto,Famalicao – Porto,P1,🎲 Çılgın kupon,İY/MS 1/2,0.04187748722398005,24.2,0.013435190820317189,piyasa,,,,2026-12-21 23:45,,,,,,
 2026-12-20 22:25,2026-12-20,20.12,SP2,Castellon,Granada,Castellon – Granada,SP2,🎲 Çılgın kupon,İY/MS 2/1,0.044830265914889866,22.0,-0.01373414987242294,piyasa,,,,2026-12-20 23:00,,,,,,
+2026-12-20 22:39,2026-12-20,20.12,P1,Santa Clara,Guimaraes,Santa Clara – Vitoria Guimaraes,P1,🟢 Tier 1 — Düşük risk,ÇŞ 1-2,0.7051338132259022,1.22,-0.13973674786439938,piyasa,False,,,2026-12-20 23:30,,,,,,kadro
+2026-12-20 22:39,2026-12-20,20.12,P1,Santa Clara,Guimaraes,Santa Clara – Vitoria Guimaraes,P1,🔴 Tier 3 — Yüksek risk,MS 1,0.39021040468286944,2.43,-0.05178871662062723,piyasa,True,,,2026-12-20 23:30,,,,,,kadro
+2026-12-20 22:39,2026-12-20,20.12,P1,Santa Clara,Guimaraes,Santa Clara – Vitoria Guimaraes,P1,🟣 Tier 4 — Çok yüksek risk,İY/MS 1/1,0.21926901978796676,4.05,-0.11196046985873465,piyasa,True,,,2026-12-20 23:30,,,,,,kadro
+2026-12-20 22:39,2026-12-20,20.12,P1,Santa Clara,Guimaraes,Santa Clara – Vitoria Guimaraes,P1,🟡 Tier 2 — Orta risk,En çok korner 2,0.5593644684372684,1.74,-0.026705824919152965,korner,False,,,2026-12-20 23:30,,,,,,kadro
+2026-12-20 22:39,2026-12-20,20.12,P1,Santa Clara,Guimaraes,Santa Clara – Vitoria Guimaraes,P1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-0,0.11583520486392246,6.5,-0.24707116838450405,piyasa,,,,2026-12-20 23:30,,,,,,kadro
