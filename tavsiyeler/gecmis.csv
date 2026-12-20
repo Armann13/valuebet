@@ -16262,3 +16262,7 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-20 20:09,2026-12-20,20.12,P1,Estrela,Maritimo,CF Estrela – Maritimo,P1,🟣 Tier 4 — Çok yüksek risk,MS 1 & 2.5 Üst,0.27846971386145114,3.41,-0.05041827573245161,piyasa,True,,,2026-12-20 21:00,,,,,,kadro
 2026-12-20 20:09,2026-12-20,20.12,P1,Estrela,Maritimo,CF Estrela – Maritimo,P1,🟡 Tier 2 — Orta risk,En çok korner 2,0.5965359574035195,1.96,0.16921047651089816,korner,False,,,2026-12-20 21:00,,,,,,kadro
 2026-12-20 20:09,2026-12-20,20.12,P1,Estrela,Maritimo,CF Estrela – Maritimo,P1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.08790285765728928,7.98,-0.29853519589483146,piyasa,,,,2026-12-20 21:00,,,,,,kadro
+2026-12-20 20:31,2026-12-20,20.12,B1,Westerlo,Gent,Westerlo – KAA Gent,B1,🟡 Tier 2 — Orta risk,KG Var,0.6062963012779117,1.41,-0.1451222151981446,piyasa,False,,,2026-12-20 21:15,,,,,,kadro
+2026-12-20 20:31,2026-12-20,20.12,B1,Westerlo,Gent,Westerlo – KAA Gent,B1,🟣 Tier 4 — Çok yüksek risk,MS 2 & KG Var,0.21991822895986896,3.71,-0.18410337055888615,piyasa,True,,,2026-12-20 21:15,,,,,,kadro
+2026-12-20 20:31,2026-12-20,20.12,B1,Westerlo,Gent,Westerlo – KAA Gent,B1,🟡 Tier 2 — Orta risk,En çok korner 1,0.5299262303348657,2.01,0.06515172297308003,korner,False,,,2026-12-20 21:15,,,,,,kadro
+2026-12-20 20:31,2026-12-20,20.12,B1,Westerlo,Gent,Westerlo – KAA Gent,B1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.09057991130408824,8.03,-0.2726433122281715,piyasa,,,,2026-12-20 21:15,,,,,,kadro
