@@ -16232,3 +16232,18 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-20 19:24,2026-12-20,20.12,I1,Genoa,Udinese,Genoa – Udinese,I1,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.5638636636729011,1.5,-0.15420450449064838,korner,False,,,2026-12-20 20:00,,,,,,kadro
 2026-12-20 19:24,2026-12-20,20.12,I1,Genoa,Udinese,Genoa – Udinese,I1,🔴 Tier 3 — Yüksek risk,Korner 8.5 Alt,0.4548896444669114,1.89,-0.14025857195753755,korner,True,,,2026-12-20 20:00,,,,,,kadro
 2026-12-20 19:24,2026-12-20,20.12,I1,Genoa,Udinese,Genoa – Udinese,I1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-1,0.15340105529881923,4.8,-0.2636749345656677,piyasa,,,,2026-12-20 20:00,,,,,,kadro
+2026-12-20 19:36,2026-12-20,20.12,SP2,Andorra,Cadiz,FC Andorra – Cadiz,SP2,🟡 Tier 2 — Orta risk,MS 1,0.6248874664867878,1.48,-0.07516654959955404,oran,False,,,2026-12-20 20:30,,,,,,kadro
+2026-12-20 19:36,2026-12-20,20.12,SP1,Alaves,Elche,Alaves – Elche,SP1,🟡 Tier 2 — Orta risk,MS 1,0.5416670226881322,1.62,-0.12249942324522589,piyasa,False,,,2026-12-20 20:30,,,,,,kadro
+2026-12-20 19:36,2026-12-20,20.12,SP1,Getafe,Levante,Getafe – Levante,SP1,🟡 Tier 2 — Orta risk,KG Yok,0.5099741930402993,1.71,-0.12794412990108817,piyasa,False,,,2026-12-20 20:30,,,,,,kadro
+2026-12-20 19:36,2026-12-20,20.12,SP2,Andorra,Cadiz,FC Andorra – Cadiz,SP2,🔴 Tier 3 — Yüksek risk,MS 1 & 2.5 Üst,0.41660767534977744,2.16,-0.10012742124448071,oran,True,,,2026-12-20 20:30,,,,,,kadro
+2026-12-20 19:36,2026-12-20,20.12,SP1,Alaves,Elche,Alaves – Elche,SP1,🔴 Tier 3 — Yüksek risk,MS 1 & 2.5 Üst,0.332103865893592,2.55,-0.15313514197134048,piyasa,True,,,2026-12-20 20:30,,,,,,kadro
+2026-12-20 19:36,2026-12-20,20.12,SP2,Andorra,Cadiz,FC Andorra – Cadiz,SP2,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.31400323487723175,2.99,-0.06113032771707705,oran,True,,,2026-12-20 20:30,,,,,,kadro
+2026-12-20 19:36,2026-12-20,20.12,SP1,Alaves,Elche,Alaves – Elche,SP1,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.24770123176172473,3.49,-0.1355227011515806,piyasa,True,,,2026-12-20 20:30,,,,,,kadro
+2026-12-20 19:36,2026-12-20,20.12,SP1,Getafe,Levante,Getafe – Levante,SP1,🟡 Tier 2 — Orta risk,En çok korner 1,0.604090782149591,1.51,-0.08782291895411753,korner,False,,,2026-12-20 20:30,,,,,,kadro
+2026-12-20 19:36,2026-12-20,20.12,SP1,Alaves,Elche,Alaves – Elche,SP1,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.5927845361493698,1.64,-0.027833360715033617,korner,False,,,2026-12-20 20:30,,,,,,kadro
+2026-12-20 19:36,2026-12-20,20.12,SP2,Andorra,Cadiz,FC Andorra – Cadiz,SP2,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.5441920509099551,1.65,-0.102083115998574,korner,False,,,2026-12-20 20:30,,,,,,kadro
+2026-12-20 19:36,2026-12-20,20.12,SP1,Alaves,Elche,Alaves – Elche,SP1,🔴 Tier 3 — Yüksek risk,Korner 8.5 Alt,0.4836704841424173,2.09,0.010871311857652222,korner,True,,,2026-12-20 20:30,,,,,,kadro
+2026-12-20 19:36,2026-12-20,20.12,SP2,Andorra,Cadiz,FC Andorra – Cadiz,SP2,🔴 Tier 3 — Yüksek risk,Korner 8.5 Alt,0.43663239098019957,2.11,-0.07870565503177895,korner,True,,,2026-12-20 20:30,,,,,,kadro
+2026-12-20 19:36,2026-12-20,20.12,SP2,Andorra,Cadiz,FC Andorra – Cadiz,SP2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.12903275732780178,7.11,-0.08257709539932923,oran,,,,2026-12-20 20:30,,,,,,kadro
+2026-12-20 19:36,2026-12-20,20.12,SP1,Getafe,Levante,Getafe – Levante,SP1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-0,0.11254512800656997,6.21,-0.30109475507920047,piyasa,,,,2026-12-20 20:30,,,,,,kadro
+2026-12-20 19:36,2026-12-20,20.12,SP1,Alaves,Elche,Alaves – Elche,SP1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.10650033606093627,7.3,-0.2225475467551652,piyasa,,,,2026-12-20 20:30,,,,,,kadro
