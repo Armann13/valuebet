@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1110/1576 tuttu** (isabet %70, beklenen %73) · -201.47 birim · 133 tahmin sonuç bekliyor
+**1131/1604 tuttu** (isabet %71, beklenen %73) · -203.48 birim · 105 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -28,72 +28,72 @@
 
 **14:30 · Fiorentina – Bologna**
 
-- ⏳ ÇŞ 1-X · @1.21
-- ⏳ Korner 10.5 Alt · @1.42
-- ⏳ ÇŞ 1-2 · @1.20
+- ❌ ÇŞ 1-X · @1.21 · 1-3
+- ✅ Korner 10.5 Alt · @1.42 · korner 5-5
+- ✅ ÇŞ 1-2 · @1.20 · 1-3
 
 **15:30 · Standard Liege – Anderlecht**
 
-- ⏳ ÇŞ X-2 · @1.21
+- ✅ ÇŞ X-2 · @1.21 · 0-2
 
 **15:30 · Hannover 96 – Kaiserslautern**
 
-- ⏳ Korner 12.5 Alt · @1.21
+- ✅ Korner 12.5 Alt · @1.21 · korner 2-4
 
 **16:00 · Albacete – Mallorca**
 
-- ⏳ ÇŞ 1-2 · @1.21
+- ❌ ÇŞ 1-2 · @1.21 · 1-1
 
 **16:00 · Vallecano – Malaga CF**
 
-- ⏳ En çok korner 1 · @1.31
+- ✅ En çok korner 1 · @1.31 · korner 12-7
 
 **16:30 · SC Cambuur – Groningen**
 
-- ⏳ KG Var · @1.25
-- ⏳ Korner 11.5 Alt · @1.24
+- ✅ KG Var · @1.25 · 1-2
+- ❌ Korner 11.5 Alt · @1.24 · korner 6-7
 
 **16:30 · Feyenoord – Twente**
 
-- ⏳ Korner 11.5 Alt · @1.22
+- ✅ Korner 11.5 Alt · @1.22 · korner 4-1
 
 **17:00 · Nottingham Forest – Everton**
 
-- ⏳ ÇŞ 1-2 · @1.20
-- ⏳ Korner 11.5 Alt · @1.20
+- ✅ ÇŞ 1-2 · @1.20 · 2-1
+- ✅ Korner 11.5 Alt · @1.20 · korner 4-3
 
 **17:00 · Venezia – AC Monza**
 
-- ⏳ ÇŞ 1-2 · @1.20
-- ⏳ Korner 10.5 Alt · @1.26
+- ✅ ÇŞ 1-2 · @1.20 · 1-2
+- ✅ Korner 10.5 Alt · @1.26 · korner 2-3
 
 **17:00 · Sunderland – Crystal Palace**
 
-- ⏳ ÇŞ 1-2 · @1.21
+- ❌ ÇŞ 1-2 · @1.21 · 2-2
 
 **17:00 · Torino – Cagliari**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ✅ ÇŞ 1-2 · @1.20 · 1-0
 
 **17:00 · Brighton – Ipswich Town**
 
-- ⏳ Korner 11.5 Alt · @1.21
+- ❌ Korner 11.5 Alt · @1.21 · korner 12-1
 
 **17:00 · Wealdstone – Barrow**
 
-- ⏳ ÇŞ X-2 · @1.20
+- ✅ ÇŞ X-2 · @1.20 · 1-1
 
 **18:00 · St. Truidense – Kortrijk**
 
-- ⏳ MS 1 · @1.26
+- ✅ MS 1 · @1.26 · 5-1
 
 **18:15 · Tenerife – Real Oviedo**
 
-- ⏳ ÇŞ 1-X · @1.21
+- ✅ ÇŞ 1-X · @1.21 · 0-0
 
 **18:15 · Celta Vigo – Atletico Madrid**
 
-- ⏳ ÇŞ 1-2 · @1.21
+- ✅ ÇŞ 1-2 · @1.21 · 0-2
 
 **18:30 · N. Madeira – Moreirense**
 
@@ -102,18 +102,18 @@
 
 **18:45 · Go Ahead Eagles – Ajax**
 
-- ⏳ 2.5 Üst · @1.23
-- ⏳ Korner 12.5 Alt · @1.21
+- ❌ 2.5 Üst · @1.23 · 0-0
+- ❌ Korner 12.5 Alt · @1.21 · korner 11-7
 
 **19:00 · Beşiktaş – Rizespor**
 
-- ⏳ 2.5 Üst · @1.22
-- ⏳ Korner 11.5 Alt · @1.21
+- ✅ 2.5 Üst · @1.22 · 3-0
+- ✅ Korner 11.5 Alt · @1.21 · korner 9-2
 
 **19:30 · Arsenal – Manchester United**
 
-- ⏳ MS 1 · @1.24
-- ⏳ Korner 11.5 Alt · @1.29
+- ✅ MS 1 · @1.24 · 3-2
+- ✅ Korner 11.5 Alt · @1.29 · korner 4-6
 
 **20:30 · S.Gijon – Leganes**
 
@@ -122,7 +122,7 @@
 
 **20:30 · Union Saint Gilloise – Club Brugge**
 
-- ⏳ Korner 11.5 Alt · @1.27
+- ✅ Korner 11.5 Alt · @1.27 · korner 7-2
 
 **22:45 · Atalanta – Napoli**
 

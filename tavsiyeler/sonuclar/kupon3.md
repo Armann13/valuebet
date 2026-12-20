@@ -2,33 +2,33 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**80/208 tuttu** (isabet %38, beklenen %39) · +0.90 birim · 11 tahmin sonuç bekliyor
+**84/215 tuttu** (isabet %39, beklenen %40) · +4.01 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 20.12 08:17 gönderilen kupon · 3 maç, oran 17,35
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 2/3 maç tuttu
 
-- ⏳ 20.12 17:00 Venezia – AC Monza · En çok korner 2 · @2.09
-- ⏳ 20.12 19:15 US Palermo – Virtus Entella · En çok korner 2 · @3.11
-- ⏳ 20.12 19:30 Union Berlin – Hoffenheim · En çok korner 1 · @2.67
+- ✅ 20.12 17:00 Venezia – AC Monza · En çok korner 2 · @2.09 · korner 2-3
+- ❌ 20.12 19:15 US Palermo – Virtus Entella · En çok korner 2 · @3.11 · korner 6-4
+- ✅ 20.12 19:30 Union Berlin – Hoffenheim · En çok korner 1 · @2.67 · korner 5-4
 
 ## 19.12 22:12 gönderilen kupon · 3 maç, oran 25,82
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/3 maç tuttu
 
 - ❌ 19.12 23:00 Utrecht – Heerenveen · MS 2 & 2.5 Üst · @3.11 · 0-0
-- ⏳ 20.12 19:15 US Palermo – Virtus Entella · En çok korner 2 · @3.11
-- ⏳ 20.12 19:30 Union Berlin – Hoffenheim · En çok korner 1 · @2.67
+- ❌ 20.12 19:15 US Palermo – Virtus Entella · En çok korner 2 · @3.11 · korner 6-4
+- ✅ 20.12 19:30 Union Berlin – Hoffenheim · En çok korner 1 · @2.67 · korner 5-4
 
 ## 19.12 08:29 gönderilen kupon · 3 maç, oran 18,50
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 2/3 maç tuttu
 
 - ✅ 19.12 15:30 Brentford – Newcastle United · En çok korner 2 · @2.22 · korner 3-8
-- ⏳ 20.12 19:15 US Palermo – Virtus Entella · En çok korner 2 · @3.11
-- ⏳ 20.12 19:30 Union Berlin – Hoffenheim · En çok korner 1 · @2.68
+- ❌ 20.12 19:15 US Palermo – Virtus Entella · En çok korner 2 · @3.11 · korner 6-4
+- ✅ 20.12 19:30 Union Berlin – Hoffenheim · En çok korner 1 · @2.68 · korner 5-4
 
 ## 18.12 12:52 gönderilen kupon · 3 maç, oran 13,85
 

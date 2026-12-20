@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**217/2027 tuttu** (isabet %11, beklenen %11) · -440.33 birim · 129 tahmin sonuç bekliyor
+**223/2064 tuttu** (isabet %11, beklenen %11) · -431.37 birim · 92 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -36,104 +36,104 @@
 
 **14:15 · NEC Nijmegen – ADO Den Haag**
 
-- ⏳ 2-1 · @7.47
+- ❌ 2-1 · @7.47 · 3-0
 
 **14:30 · Fiorentina – Bologna**
 
-- ⏳ 2-1 · @8.01
+- ❌ 2-1 · @8.01 · 1-3
 
 **15:00 · Halifax Town – Solihull Moors**
 
-- ⏳ 2-1 · @6.36
+- ✅ 2-1 · @6.36 · 2-1
 
 **15:30 · Standard Liege – Anderlecht**
 
-- ⏳ 1-2 · @7.75
+- ❌ 1-2 · @7.75 · 0-2
 
 **15:30 · Hannover 96 – Kaiserslautern**
 
-- ⏳ 2-1 · @7.91
+- ❌ 2-1 · @7.91 · 3-1
 
 **15:30 · Heidenheim – Braunschweig**
 
-- ⏳ 2-1 · @7.56
+- ❌ 2-1 · @7.56 · 3-2
 
 **15:30 · Darmstadt 98 – Greuther Furth**
 
-- ⏳ 2-1 · @7.97
+- ❌ 2-1 · @7.97 · 2-0
 
 **16:00 · Albacete – Mallorca**
 
-- ⏳ 1-0 · @6.78
+- ❌ 1-0 · @6.78 · 1-1
 
 **16:00 · Vallecano – Malaga CF**
 
-- ⏳ 2-1 · @7.07
+- ❌ 2-1 · @7.07 · 3-2
 
 **16:00 · Colchester – Fleetwood**
 
-- ⏳ 1-2 · @7.27
+- ❌ 1-2 · @7.27 · 0-1
 
 **16:00 · Samsunspor – Gaziantep FK**
 
-- ⏳ 2-1 · @7.51
+- ❌ 2-1 · @7.51 · 1-1
 
 **16:30 · SC Cambuur – Groningen**
 
-- ⏳ 1-2 · @8.80
+- ✅ 1-2 · @8.80 · 1-2
 
 **16:30 · Feyenoord – Twente**
 
-- ⏳ 1-2 · @9.77
+- ❌ 1-2 · @9.77 · 1-4
 
 **17:00 · Torino – Cagliari**
 
-- ⏳ 1-0 · @5.85
+- ✅ 1-0 · @5.85 · 1-0
 
 **17:00 · Brighton – Ipswich Town**
 
-- ⏳ 2-1 · @7.42
+- ❌ 2-1 · @7.42 · 4-0
 
 **17:00 · US Catanzaro 1929 – SS Arezzo**
 
-- ⏳ 2-0 · @7.02
+- ❌ 2-0 · @7.02 · 1-1
 
 **17:00 · Nottingham Forest – Everton**
 
-- ⏳ 2-1 · @7.85
+- ✅ 2-1 · @7.85 · 2-1
 
 **17:00 · Sunderland – Crystal Palace**
 
-- ⏳ 2-1 · @8.18
+- ❌ 2-1 · @8.18 · 2-2
 
 **17:00 · Venezia – AC Monza**
 
-- ⏳ 2-1 · @8.02
-- ⏳ 1-2 · @9.42
+- ❌ 2-1 · @8.02 · 1-2
+- ✅ 1-2 · @9.42 · 1-2
 
 **17:00 · Wealdstone – Barrow**
 
-- ⏳ 1-2 · @6.81
+- ❌ 1-2 · @6.81 · 1-1
 
 **17:30 · Freiburg – Stuttgart**
 
-- ⏳ 2-1 · @7.68
+- ✅ 2-1 · @7.68 · 2-1
 
 **18:00 · St. Truidense – Kortrijk**
 
-- ⏳ 2-1 · @7.29
+- ❌ 2-1 · @7.29 · 5-1
 
 **18:15 · Tenerife – Real Oviedo**
 
-- ⏳ 1-0 · @5.90
+- ❌ 1-0 · @5.90 · 0-0
 
 **18:15 · Celta Vigo – Atletico Madrid**
 
-- ⏳ 1-2 · @7.59
+- ❌ 1-2 · @7.59 · 0-2
 
 **18:30 · Panathinaikos – POT Iraklis**
 
-- ⏳ 2-0 · @4.66
+- ❌ 2-0 · @4.66 · 3-1
 
 **18:30 · N. Madeira – Moreirense**
 
@@ -141,32 +141,32 @@
 
 **18:45 · Go Ahead Eagles – Ajax**
 
-- ⏳ 1-2 · @7.59
+- ❌ 1-2 · @7.59 · 0-0
 
 **19:00 · Beşiktaş – Rizespor**
 
-- ⏳ 2-1 · @7.55
+- ❌ 2-1 · @7.55 · 3-0
 
 **19:00 · Carlisle – Aldershot**
 
-- ⏳ 2-1 · @6.93
+- ❌ 2-1 · @6.93 · 3-2
 
 **19:15 · US Palermo – Virtus Entella**
 
-- ⏳ 2-0 · @5.90
-- ⏳ 2-1 · @7.15
+- ❌ 2-0 · @5.90 · 5-0
+- ❌ 2-1 · @7.15 · 5-0
 
 **19:30 · Union Berlin – Hoffenheim**
 
-- ⏳ 1-2 · @7.50
+- ❌ 1-2 · @7.50 · 1-5
 
 **19:30 · Arsenal – Manchester United**
 
-- ⏳ 2-1 · @7.28
+- ❌ 2-1 · @7.28 · 3-2
 
 **19:30 · Ofi Crete – PAE PS Kalamata**
 
-- ⏳ 2-1 · @6.38
+- ❌ 2-1 · @6.38 · 1-0
 
 **20:30 · S.Gijon – Leganes**
 
@@ -174,7 +174,7 @@
 
 **20:30 · FC Andorra – Cadiz**
 
-- ⏳ 2-1 · @7.14
+- ❌ 2-1 · @7.14 · 1-0
 
 **20:30 · Getafe – Levante**
 
@@ -186,11 +186,11 @@
 
 **20:30 · Alaves – Elche**
 
-- ⏳ 2-1 · @7.27
+- ❌ 2-1 · @7.27 · 2-0
 
 **20:30 · Union Saint Gilloise – Club Brugge**
 
-- ⏳ 1-2 · @9.33
+- ❌ 1-2 · @9.33 · 2-2
 
 **21:00 · CF Estrela – Maritimo**
 
