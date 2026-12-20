@@ -16226,3 +16226,9 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-20 18:52,2026-12-20,20.12,G1,OFI Crete,Kalamata,Ofi Crete – PAE PS Kalamata,G1,🟡 Tier 2 — Orta risk,KG Var,0.5566225087088456,1.67,-0.07044041045622795,piyasa,False,,,2026-12-20 19:30,,,,,,kadro
 2026-12-20 18:52,2026-12-20,20.12,G1,OFI Crete,Kalamata,Ofi Crete – PAE PS Kalamata,G1,🔴 Tier 3 — Yüksek risk,MS 1 & KG Var,0.269984810013753,3.64,-0.01725529154993899,piyasa,True,,,2026-12-20 19:30,,,,,,kadro
 2026-12-20 18:52,2026-12-20,20.12,G1,OFI Crete,Kalamata,Ofi Crete – PAE PS Kalamata,G1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.10855115620832272,6.56,-0.28790441527340305,piyasa,,,,2026-12-20 19:30,,,,,,kadro
+2026-12-20 19:24,2026-12-20,20.12,I1,Genoa,Udinese,Genoa – Udinese,I1,🟡 Tier 2 — Orta risk,ÇŞ X-2,0.5797054155406627,1.46,-0.1536300933106325,piyasa,False,,,2026-12-20 20:00,,,,,,kadro
+2026-12-20 19:24,2026-12-20,20.12,I1,Genoa,Udinese,Genoa – Udinese,I1,🔴 Tier 3 — Yüksek risk,MS X,0.30907406092574186,2.68,-0.17168151671901177,piyasa,True,,,2026-12-20 20:00,,,,,,kadro
+2026-12-20 19:24,2026-12-20,20.12,I1,Genoa,Udinese,Genoa – Udinese,I1,🟣 Tier 4 — Çok yüksek risk,MS X & KG Var,0.20762689640004348,4.22,-0.12381449719181659,piyasa,True,,,2026-12-20 20:00,,,,,,kadro
+2026-12-20 19:24,2026-12-20,20.12,I1,Genoa,Udinese,Genoa – Udinese,I1,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.5638636636729011,1.5,-0.15420450449064838,korner,False,,,2026-12-20 20:00,,,,,,kadro
+2026-12-20 19:24,2026-12-20,20.12,I1,Genoa,Udinese,Genoa – Udinese,I1,🔴 Tier 3 — Yüksek risk,Korner 8.5 Alt,0.4548896444669114,1.89,-0.14025857195753755,korner,True,,,2026-12-20 20:00,,,,,,kadro
+2026-12-20 19:24,2026-12-20,20.12,I1,Genoa,Udinese,Genoa – Udinese,I1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-1,0.15340105529881923,4.8,-0.2636749345656677,piyasa,,,,2026-12-20 20:00,,,,,,kadro
