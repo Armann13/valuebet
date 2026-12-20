@@ -6,10 +6,10 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3187 | 3138 | 1536 | -429.23 |
-| sonra | 2572 | 2526 | 1217 | -347.03 |
+| önce | 3188 | 3144 | 1539 | -430.41 |
+| sonra | 2572 | 2531 | 1219 | -348.81 |
 
-Değişen tahmin: 721 (706 sonuçlandı: eski 495, yeni 380 tuttu).
+Değişen tahmin: 721 (707 sonuçlandı: eski 496, yeni 381 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
 
@@ -33,7 +33,7 @@ Kadro mesajı: 20.12 22:06
 
 Kadro mesajı: 20.12 22:06
 
-- 🟢 Tier 1: ⏳ 2.5 Üst @1.21 → ⏳ Korner 12.5 Alt @1.20 (değişti)
+- 🟢 Tier 1: ⏳ 2.5 Üst @1.21, ⏳ Korner 12.5 Alt @1.20 → ⏳ Korner 12.5 Alt @1.20 (değişti)
 - 🟡 Tier 2: ⏳ KG Var @1.60, ⏳ Korner 10.5 Alt @1.62 → ⏳ KG Var @1.58, ⏳ Korner 10.5 Alt @1.65 (aynı)
 - 🔴 Tier 3: ⏳ MS 2 & KG Var @2.14, ⏳ Korner 9.5 Alt @2.04 → ⏳ MS 2 & KG Var @2.09 (değişti)
 
@@ -72,9 +72,9 @@ Kadro mesajı: 20.12 20:09
 
 Kadro mesajı: 20.12 19:47
 
-- 🟡 Tier 2: ⏳ 2.5 Üst @1.61 → ⏳ 2.5 Üst @1.74 (aynı)
-- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @2.57 → ⏳ MS 2 & 2.5 Üst @2.56 (aynı)
-- 🟣 Tier 4: ⏳ MS 2 & KG Var @3.41 → ⏳ MS 2 & KG Var @3.58 (aynı)
+- 🟡 Tier 2: ❌ 2.5 Üst @1.61 → ❌ 2.5 Üst @1.74 (aynı)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @2.57 → ❌ MS 2 & 2.5 Üst @2.56 (aynı)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @3.41 → ❌ MS 2 & KG Var @3.58 (aynı)
 
 ## 20.12 · Union Saint Gilloise – Club Brugge
 
@@ -105,7 +105,7 @@ Kadro mesajı: 20.12 19:36
 
 Kadro mesajı: 20.12 19:36
 
-- 🟡 Tier 2: ⏳ KG Yok @1.70, ⏳ En çok korner 1 @1.56, ⏳ 2.5 Alt @1.56 → ⏳ KG Yok @1.71, ⏳ En çok korner 1 @1.51 (değişti)
+- 🟡 Tier 2: ✅ KG Yok @1.70, ✅ En çok korner 1 @1.56, ✅ 2.5 Alt @1.56 → ✅ KG Yok @1.71, ✅ En çok korner 1 @1.51 (değişti)
 
 ## 20.12 · Genoa – Udinese
 

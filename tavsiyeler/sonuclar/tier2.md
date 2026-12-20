@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1679/3111 tuttu** (isabet %54, beklenen %58) · -488.43 birim · 146 tahmin sonuç bekliyor
+**1682/3115 tuttu** (isabet %54, beklenen %58) · -487.61 birim · 143 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -25,6 +25,7 @@
 **23:00 · Athletic Bilbao – Real Betis**
 
 - ⏳ 2.5 Üst · @1.53
+- ⏳ MS 1 · @1.73
 
 **23:00 · Chelsea – Aston Villa**
 
@@ -212,7 +213,7 @@
 
 **20:30 · Aris – AEK Athens**
 
-- ⏳ 2.5 Üst · @1.61
+- ❌ 2.5 Üst · @1.61 · 0-0
 
 **20:30 · Alaves – Elche**
 
@@ -222,9 +223,9 @@
 
 **20:30 · Getafe – Levante**
 
-- ⏳ KG Yok · @1.70
-- ⏳ En çok korner 1 · @1.56
-- ⏳ 2.5 Alt · @1.56
+- ✅ KG Yok · @1.70 · 1-0
+- ✅ En çok korner 1 · @1.56 · korner 4-2
+- ✅ 2.5 Alt · @1.56 · 1-0
 
 **20:30 · S.Gijon – Leganes**
 

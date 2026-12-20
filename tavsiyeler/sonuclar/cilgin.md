@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**30/317 tuttu** (isabet %9, beklenen %11) · +205.54 birim · 81 tahmin sonuç bekliyor
+**30/317 tuttu** (isabet %9, beklenen %11) · +205.54 birim · 85 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 20.12 22:25 gönderilen kupon · 4 maç, oran 226.260,68
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 20.12 23:00 Deportivo La Coruna – Real Madrid · İY/MS 1/2 · @19.45
+- ⏳ 20.12 23:00 Castellon – Granada · İY/MS 2/1 · @22.00
+- ⏳ 21.12 21:45 Rio Ave – Benfica · İY/MS 1/2 · @21.85
+- ⏳ 21.12 23:45 Famalicao – Porto · İY/MS 1/2 · @24.20
 
 ## 20.12 08:17 gönderilen kupon · 4 maç, oran 293.091,75
 

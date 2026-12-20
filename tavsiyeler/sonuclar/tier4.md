@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**404/1551 tuttu** (isabet %26, beklenen %27) · -258.19 birim · 85 tahmin sonuç bekliyor
+**404/1552 tuttu** (isabet %26, beklenen %27) · -259.19 birim · 84 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -140,7 +140,7 @@
 
 **20:30 · Aris – AEK Athens**
 
-- ⏳ ↳ MS 2 & KG Var · @3.41
+- ❌ ↳ MS 2 & KG Var · @3.41 · 0-0
 
 **20:30 · Union Saint Gilloise – Club Brugge**
 

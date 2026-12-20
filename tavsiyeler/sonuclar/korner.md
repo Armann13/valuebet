@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1553/2975 tuttu** (isabet %52, beklenen %58) · -502.53 birim · 144 tahmin sonuç bekliyor
+**1554/2976 tuttu** (isabet %52, beklenen %58) · -501.97 birim · 146 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -21,6 +21,7 @@
 **22:30 · Celta Vigo B – Club Deportivo Eldense**
 
 - ⏳ 🟡 En çok korner 2 · @1.78
+- ⏳ 2 En çok korner 2 · @1.78
 
 **23:00 · Athletic Bilbao – Real Betis**
 
@@ -200,7 +201,7 @@
 
 **20:30 · Getafe – Levante**
 
-- ⏳ 🟡 En çok korner 1 · @1.56
+- ✅ 🟡 En çok korner 1 · @1.56 · korner 4-2
 
 **20:30 · Alaves – Elche**
 
@@ -246,10 +247,12 @@
 
 - ⏳ 🟡 Korner 10.5 Alt · @1.62
 - ⏳ 🔴 ↳ Korner 9.5 Alt · @2.04
+- ⏳ 🟢 Korner 12.5 Alt · @1.20
 
 **23:30 · Santa Clara – Vitoria Guimaraes**
 
 - ⏳ 🟡 En çok korner 2 · @1.74
+- ⏳ 2 En çok korner 2 · @1.74
 
 ## 19.12.2026 Cumartesi
 

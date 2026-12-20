@@ -1,6 +1,6 @@
 # Tavsiyeler — 20.12.2026
 
-İddaa oranlarının son kaydı: 20.12 22:22 (TR saati)
+İddaa oranlarının son kaydı: 20.12 22:35 (TR saati)
 
 Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değer** (İddaa oranı adil oranın üstündeyse +). Risk seviyesi tahminin tutma olasılığına göredir; **değer ayrı bir şeydir**: düşük riskli bir tahmin değeri negatifse uzun vadede kaybettirir. Olasılıklar: keskin piyasa (Pinnacle / Betfair) varsa ona ayarlanmış model; yoksa İddaa oranının marjı arındırılmış haline ayarlı _(İddaa oranına ayarlı)_ — bu durumda değer ölçülemez, fiyat kendisiyle kıyaslanır; oran da yoksa _sadece model_ (en az isabetli). Kombinasyon ve kesin skor olasılıkları modelin skor tablosundan gelir. İddaa'da listelenen maçlarda oranı olmayan (kapalı) bahisler listelenmez.
 
@@ -52,13 +52,13 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 • Venezia – Monza (I1, 20.12): **ÇŞ 1-2** — olasılık %71, adil oran 1.40, İddaa oranı yok
 • Sunderland – Crystal Palace (E0, 20.12): **ÇŞ 1-2** — olasılık %71, adil oran 1.41, İddaa oranı yok
 • Albacete – Mallorca (SP2, 20.12): **ÇŞ 1-2** — olasılık %71, adil oran 1.42, İddaa oranı yok
-• Santa Clara – Vitoria Guimaraes (P1, 20.12 23:30): **ÇŞ 1-2** — olasılık %71, adil oran 1.42, İddaa 1.21 (değer -15%)
+• Santa Clara – Vitoria Guimaraes (P1, 20.12 23:30): **ÇŞ 1-2** — olasılık %71, adil oran 1.42, İddaa 1.22 (değer -14%)
 • St Truiden – Kortrijk (B1, 20.12): **MS 1** — olasılık %70, adil oran 1.42, İddaa oranı yok
 • Arsenal – Man United (E0, 20.12): **MS 1** — olasılık %70, adil oran 1.43, İddaa oranı yok
 • Castellon – Granada (SP2, 20.12 23:00): **En çok korner 1** — olasılık %75, adil oran 1.33, İddaa 1.20 (değer -10%) _(korner modeli)_
 • Atalanta – Napoli (I1, 20.12 22:45): **Korner 11.5 Alt** — olasılık %74, adil oran 1.34, İddaa 1.32 (değer -2%) _(korner modeli)_
 • Athletic Bilbao – Real Betis (SP1, 21.12 23:00): **En çok korner 1** — olasılık %73, adil oran 1.38, İddaa 1.43 (değer +4%) _(korner modeli)_
-• Deportivo La Coruna – Real Madrid (SP1, 20.12 23:00): **Korner 12.5 Alt** — olasılık %72, adil oran 1.39, İddaa 1.20 (değer -14%) _(korner modeli)_
+• Deportivo La Coruna – Real Madrid (SP1, 20.12 23:00): **Korner 12.5 Alt** — olasılık %72, adil oran 1.39, İddaa 1.21 (değer -13%) _(korner modeli)_
 
 ## 🟡 Tier 2 — Orta risk
 
@@ -92,11 +92,11 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 • ↳ Freiburg – Stuttgart (D1, 20.12): **MS 1** — olasılık %51, adil oran 1.98, İddaa oranı yok
 • Athletic Bilbao – Real Betis (SP1, 21.12 23:00): **MS 1** — olasılık %50, adil oran 1.99, İddaa 1.73 (değer -13%)
 • ↳ Atalanta – Napoli (I1, 20.12 22:45): **Korner 10.5 Alt** — olasılık %66, adil oran 1.52, İddaa 1.56 (değer +3%) _(korner modeli)_
+• ↳ Deportivo La Coruna – Real Madrid (SP1, 20.12 23:00): **Korner 11.5 Alt** — olasılık %64, adil oran 1.57, İddaa 1.40 (değer -11%) _(korner modeli)_
 • Chelsea – Aston Villa (E0, 21.12 23:00): **En çok korner 1** — olasılık %61, adil oran 1.63, İddaa 1.46 (değer -11%) _(korner modeli)_
 • Trabzonspor – Kocaelispor (T1, 21.12 20:00): **Korner 9.5 Alt** — olasılık %58, adil oran 1.74, İddaa 1.50 (değer -14%) _(korner modeli)_
 • Santa Clara – Vitoria Guimaraes (P1, 20.12 23:30): **En çok korner 2** — olasılık %56, adil oran 1.79, İddaa 1.74 (değer -3%) _(korner modeli)_
 • Celta Vigo B – Club Deportivo Eldense (SP2, 21.12 22:30): **En çok korner 2** — olasılık %56, adil oran 1.79, İddaa 1.78 (değer -1%) _(korner modeli)_
-• ↳ Deportivo La Coruna – Real Madrid (SP1, 20.12 23:00): **Korner 10.5 Alt** — olasılık %54, adil oran 1.84, İddaa 1.65 (değer -11%) _(korner modeli)_
 • Famalicao – Porto (P1, 21.12 23:45): **Korner 9.5 Alt** — olasılık %53, adil oran 1.87, İddaa 1.58 (değer -16%) _(korner modeli)_
 • Rio Ave – Benfica (P1, 21.12 21:45): **Korner 10.5 Üst** — olasılık %51, adil oran 1.98, İddaa 1.71 (değer -14%) _(korner modeli)_
 
@@ -137,7 +137,7 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 • ↳ Heidenheim – Braunschweig (D2, 20.12): **MS 1 & 2.5 Üst** — olasılık %40, adil oran 2.50, İddaa oranı yok
 • ↳ Besiktas – Rizespor (T1, 20.12): **MS 1 & KG Var** — olasılık %39, adil oran 2.54, İddaa oranı yok
 • ↳ Getafe – Levante (SP1, 20.12): **MS 1** — olasılık %39, adil oran 2.55, İddaa oranı yok
-• ↳ Santa Clara – Vitoria Guimaraes (P1, 20.12 23:30): **MS 1** — olasılık %39, adil oran 2.56, İddaa 2.36 (değer -8%)
+• ↳ Santa Clara – Vitoria Guimaraes (P1, 20.12 23:30): **MS 1** — olasılık %39, adil oran 2.56, İddaa 2.43 (değer -5%)
 • ↳ Cambuur – Groningen (N1, 20.12): **MS 2** — olasılık %39, adil oran 2.58, İddaa oranı yok
 • ↳ Colchester – Fleetwood Town (E3, 20.12): **MS 2** — olasılık %39, adil oran 2.59, İddaa oranı yok
 • ↳ Nijmegen – Den Haag (N1, 20.12): **MS 1 & KG Var** — olasılık %38, adil oran 2.63, İddaa oranı yok
@@ -149,7 +149,7 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 • ↳ Nacional – Moreirense (P1, 20.12): **MS 1** — olasılık %36, adil oran 2.81, İddaa oranı yok
 • ↳ St Truiden – Kortrijk (B1, 20.12): **MS 1 & KG Var** — olasılık %36, adil oran 2.81, İddaa oranı yok
 • ↳ Brighton – Ipswich (E0, 20.12): **MS 1 & KG Var** — olasılık %35, adil oran 2.82, İddaa oranı yok
-• Atalanta – Napoli (I1, 20.12 22:45): **KG Yok** — olasılık %35, adil oran 2.84, İddaa 2.71 (değer -4%)
+• Atalanta – Napoli (I1, 20.12 22:45): **KG Yok** — olasılık %35, adil oran 2.84, İddaa 2.69 (değer -5%)
 • ↳ Arsenal – Man United (E0, 20.12): **MS 1 & KG Var** — olasılık %35, adil oran 2.84, İddaa oranı yok
 • ↳ OFI Crete – Kalamata (G1, 20.12): **MS 1 & 2.5 Üst** — olasılık %34, adil oran 2.90, İddaa oranı yok
 • ↳ Aris – AEK (G1, 20.12): **MS 2 & 2.5 Üst** — olasılık %34, adil oran 2.96, İddaa oranı yok
@@ -159,7 +159,7 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 • ↳ Castellon – Granada (SP2, 20.12 23:00): **MS 1 & KG Var** — olasılık %32, adil oran 3.10, İddaa 2.79 (değer -10%)
 • ↳ Trabzonspor – Kocaelispor (T1, 21.12 20:00): **Korner 8.5 Alt** — olasılık %47, adil oran 2.14, İddaa 1.89 (değer -12%) _(korner modeli)_
 • ↳ Atalanta – Napoli (I1, 20.12 22:45): **Korner 8.5 Alt** — olasılık %45, adil oran 2.23, İddaa 2.58 (değer +16%) _(korner modeli)_
-• ↳ Deportivo La Coruna – Real Madrid (SP1, 20.12 23:00): **Korner 9.5 Alt** — olasılık %44, adil oran 2.27, İddaa 2.09 (değer -8%) _(korner modeli)_
+• ↳ Deportivo La Coruna – Real Madrid (SP1, 20.12 23:00): **Korner 9.5 Alt** — olasılık %44, adil oran 2.27, İddaa 2.14 (değer -6%) _(korner modeli)_
 • ↳ Famalicao – Porto (P1, 21.12 23:45): **Korner 8.5 Alt** — olasılık %43, adil oran 2.35, İddaa 2.00 (değer -15%) _(korner modeli)_
 • ↳ Rio Ave – Benfica (P1, 21.12 21:45): **Korner 11.5 Üst** — olasılık %41, adil oran 2.42, İddaa 2.16 (değer -11%) _(korner modeli)_
 
@@ -203,13 +203,13 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 • ↳ Catanzaro – Arezzo (I2, 20.12): **MS 1 & KG Var** — olasılık %22, adil oran 4.46, İddaa oranı yok
 • ↳ Tenerife – Oviedo (SP2, 20.12): **MS 1 & 2.5 Üst** — olasılık %22, adil oran 4.46, İddaa oranı yok
 • ↳ Genclerbirligi – Corum (T1, 20.12): **MS 2 & 2.5 Üst** — olasılık %22, adil oran 4.50, İddaa oranı yok
-• ↳ Santa Clara – Vitoria Guimaraes (P1, 20.12 23:30): **İY/MS 1/1** — olasılık %22, adil oran 4.56, İddaa 3.92 (değer -14%)
+• ↳ Santa Clara – Vitoria Guimaraes (P1, 20.12 23:30): **İY/MS 1/1** — olasılık %22, adil oran 4.56, İddaa 4.05 (değer -11%)
 • ↳ Celta Vigo B – Club Deportivo Eldense (SP2, 21.12 22:30): **MS 1 & 2.5 Üst** — olasılık %21, adil oran 4.66, İddaa 3.80 (değer -18%)
 • ↳ Genoa – Udinese (I1, 20.12): **MS 1 & 2.5 Üst** — olasılık %21, adil oran 4.67, İddaa oranı yok
 • ↳ Getafe – Levante (SP1, 20.12): **MS 1 & 2.5 Üst** — olasılık %21, adil oran 4.80, İddaa oranı yok
 • ↳ Albacete – Mallorca (SP2, 20.12): **MS 1 & 2.5 Üst** — olasılık %20, adil oran 4.90, İddaa oranı yok
 • ↳ Trabzonspor – Kocaelispor (T1, 21.12 20:00): **Korner 7.5 Alt** — olasılık %36, adil oran 2.82, İddaa 2.53 (değer -10%) _(korner modeli)_
-• ↳ Deportivo La Coruna – Real Madrid (SP1, 20.12 23:00): **Korner 8.5 Alt** — olasılık %34, adil oran 2.94, İddaa 2.81 (değer -4%) _(korner modeli)_
+• ↳ Deportivo La Coruna – Real Madrid (SP1, 20.12 23:00): **Korner 8.5 Alt** — olasılık %34, adil oran 2.94, İddaa 2.88 (değer -2%) _(korner modeli)_
 • ↳ Rio Ave – Benfica (P1, 21.12 21:45): **Korner 12.5 Üst** — olasılık %33, adil oran 3.03, İddaa 2.80 (değer -8%) _(korner modeli)_
 • ↳ Famalicao – Porto (P1, 21.12 23:45): **Korner 7.5 Alt** — olasılık %32, adil oran 3.14, İddaa 2.70 (değer -14%) _(korner modeli)_
 
@@ -237,7 +237,7 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 • Carlisle – Aldershot (EC, 20.12): **2-1** — olasılık %12, adil oran 8.22, İddaa oranı yok
 • Standard – Anderlecht (B1, 20.12): **1-2** — olasılık %12, adil oran 8.26, İddaa oranı yok
 • Arsenal – Man United (E0, 20.12): **2-1** — olasılık %12, adil oran 8.55, İddaa oranı yok
-• Santa Clara – Vitoria Guimaraes (P1, 20.12 23:30): **1-0** — olasılık %12, adil oran 8.63, İddaa 6.51 (değer -25%)
+• Santa Clara – Vitoria Guimaraes (P1, 20.12 23:30): **1-0** — olasılık %12, adil oran 8.63, İddaa 6.50 (değer -25%)
 • Go Ahead Eagles – Ajax (N1, 20.12): **1-2** — olasılık %11, adil oran 8.70, İddaa oranı yok
 • Brighton – Ipswich (E0, 20.12): **2-1** — olasılık %11, adil oran 8.76, İddaa oranı yok
 • Aberdeen – Celtic (SC0, 20.12): **1-2** — olasılık %11, adil oran 8.81, İddaa oranı yok
@@ -281,7 +281,7 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 • Genoa – Udinese (I1, 20.12): **2-1** — olasılık %8, adil oran 12.97, İddaa oranı yok
 • Celta Vigo B – Club Deportivo Eldense (SP2, 21.12 22:30): **2-1** — olasılık %7, adil oran 13.60, İddaa 8.63 (değer -37%)
 • Darmstadt – Greuther Furth (D2, 20.12): **2-1** — olasılık %7, adil oran 13.80, İddaa oranı yok
-• Atalanta – Napoli (I1, 20.12 22:45): **0-1** — olasılık %6, adil oran 17.56, İddaa 13.80 (değer -21%)
+• Atalanta – Napoli (I1, 20.12 22:45): **0-1** — olasılık %6, adil oran 17.56, İddaa 13.55 (değer -23%)
 
 ## 2️⃣ 2'li kupon
 
@@ -304,8 +304,8 @@ Kuponlara girebilecek tüm ayaklar (oran 1.60+; MS, MS & 2.5 Üst, MS & KG Var, 
 
 • Celta Vigo B – Club Deportivo Eldense (SP2, 21.12 22:30): **En çok korner 2** — olasılık %56, adil oran 1.79, İddaa 1.78 (değer -1%) _(korner modeli)_
 • Santa Clara – Vitoria Guimaraes (P1, 20.12 23:30): **En çok korner 2** — olasılık %56, adil oran 1.79, İddaa 1.74 (değer -3%) _(korner modeli)_
+• Santa Clara – Vitoria Guimaraes (P1, 20.12 23:30): **MS 1** — olasılık %39, adil oran 2.56, İddaa 2.43 (değer -5%)
 • Atalanta – Napoli (I1, 20.12 22:45): **En çok korner 2** — olasılık %49, adil oran 2.03, İddaa 1.88 (değer -7%) _(korner modeli)_
-• Santa Clara – Vitoria Guimaraes (P1, 20.12 23:30): **MS 1** — olasılık %39, adil oran 2.56, İddaa 2.36 (değer -8%)
 • Chelsea – Aston Villa (E0, 21.12 23:00): **MS 1** — olasılık %48, adil oran 2.07, İddaa 1.87 (değer -10%)
 
 ## 💎 Değeri pozitif olanlar (risk seviyesinden bağımsız)

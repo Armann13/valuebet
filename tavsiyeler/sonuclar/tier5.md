@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**25/171 tuttu** (isabet %15, beklenen %16) · -35.63 birim · 10 tahmin sonuç bekliyor
+**25/172 tuttu** (isabet %15, beklenen %16) · -36.63 birim · 9 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -32,7 +32,7 @@
 
 **20:30 · Getafe – Levante**
 
-- ⏳ 1-1 · @5.02
+- ❌ 1-1 · @5.02 · 1-0
 
 ## 19.12.2026 Cumartesi
 

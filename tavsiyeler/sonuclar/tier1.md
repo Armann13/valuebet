@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1131/1604 tuttu** (isabet %71, beklenen %73) · -203.48 birim · 105 tahmin sonuç bekliyor
+**1131/1604 tuttu** (isabet %71, beklenen %73) · -203.48 birim · 106 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -135,6 +135,7 @@
 **23:00 · Deportivo La Coruna – Real Madrid**
 
 - ⏳ 2.5 Üst · @1.21
+- ⏳ Korner 12.5 Alt · @1.20
 
 **23:30 · Santa Clara – Vitoria Guimaraes**
 

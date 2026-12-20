@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**223/2064 tuttu** (isabet %11, beklenen %11) · -431.37 birim · 92 tahmin sonuç bekliyor
+**224/2066 tuttu** (isabet %11, beklenen %11) · -427.06 birim · 90 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -178,11 +178,11 @@
 
 **20:30 · Getafe – Levante**
 
-- ⏳ 1-0 · @6.31
+- ✅ 1-0 · @6.31 · 1-0
 
 **20:30 · Aris – AEK Athens**
 
-- ⏳ 1-2 · @6.52
+- ❌ 1-2 · @6.52 · 0-0
 
 **20:30 · Alaves – Elche**
 

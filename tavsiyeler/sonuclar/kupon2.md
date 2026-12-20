@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**57/131 tuttu** (isabet %44, beklenen %52) · -15.80 birim · 5 tahmin sonuç bekliyor
+**57/131 tuttu** (isabet %44, beklenen %52) · -15.80 birim · 7 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 20.12 22:25 gönderilen kupon · 2 maç, oran 3,10
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 20.12 23:30 Santa Clara – Vitoria Guimaraes · En çok korner 2 · @1.74
+- ⏳ 21.12 22:30 Celta Vigo B – Club Deportivo Eldense · En çok korner 2 · @1.78
 
 ## 19.12 22:12 gönderilen kupon · 2 maç, oran 4,16
 
