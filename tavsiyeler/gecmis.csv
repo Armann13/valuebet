@@ -16257,3 +16257,8 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-20 19:47,2026-12-20,20.12,B1,St. Gilloise,Club Brugge,Union Saint Gilloise – Club Brugge,B1,🟡 Tier 2 — Orta risk,Korner 10.5 Alt,0.6101008042799496,1.49,-0.09094980162287503,korner,True,,,2026-12-20 20:30,,,,,,kadro
 2026-12-20 19:47,2026-12-20,20.12,G1,Aris,AEK,Aris – AEK Athens,G1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.11073102871970611,6.55,-0.27471176188592505,piyasa,,,,2026-12-20 20:30,,,,,,kadro
 2026-12-20 19:47,2026-12-20,20.12,B1,St. Gilloise,Club Brugge,Union Saint Gilloise – Club Brugge,B1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.0942011404102806,9.37,-0.1173353143556708,piyasa,,,,2026-12-20 20:30,,,,,,kadro
+2026-12-20 20:09,2026-12-20,20.12,P1,Estrela,Maritimo,CF Estrela – Maritimo,P1,🟢 Tier 1 — Düşük risk,ÇŞ 1-X,0.7567406157382494,1.2,-0.09191126111410086,piyasa,False,,,2026-12-20 21:00,,,,,,kadro
+2026-12-20 20:09,2026-12-20,20.12,P1,Estrela,Maritimo,CF Estrela – Maritimo,P1,🔴 Tier 3 — Yüksek risk,MS 1,0.47387699690885293,2.0,-0.052246006182294136,piyasa,True,,,2026-12-20 21:00,,,,,,kadro
+2026-12-20 20:09,2026-12-20,20.12,P1,Estrela,Maritimo,CF Estrela – Maritimo,P1,🟣 Tier 4 — Çok yüksek risk,MS 1 & 2.5 Üst,0.27846971386145114,3.41,-0.05041827573245161,piyasa,True,,,2026-12-20 21:00,,,,,,kadro
+2026-12-20 20:09,2026-12-20,20.12,P1,Estrela,Maritimo,CF Estrela – Maritimo,P1,🟡 Tier 2 — Orta risk,En çok korner 2,0.5965359574035195,1.96,0.16921047651089816,korner,False,,,2026-12-20 21:00,,,,,,kadro
+2026-12-20 20:09,2026-12-20,20.12,P1,Estrela,Maritimo,CF Estrela – Maritimo,P1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.08790285765728928,7.98,-0.29853519589483146,piyasa,,,,2026-12-20 21:00,,,,,,kadro
