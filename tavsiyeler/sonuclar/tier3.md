@@ -2,16 +2,43 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**890/2362 tuttu** (isabet %38, beklenen %40) · -366.75 birim · 165 tahmin sonuç bekliyor
+**890/2364 tuttu** (isabet %38, beklenen %40) · -368.75 birim · 172 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 21.12.2026 Pazartesi
+
+**20:00 · Trabzonspor – Kocaelispor**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.86
+- ⏳ ↳ Korner 8.5 Alt · @1.89
+
+**21:45 · Rio Ave – Benfica**
+
+- ⏳ ↳ Korner 11.5 Üst · @2.16
+
+**22:30 · Celta Vigo B – Club Deportivo Eldense**
+
+- ⏳ ↳ MS 1 · @2.38
+
+**23:00 · Chelsea – Aston Villa**
+
+- ⏳ ↳ MS 1 · @1.86
+
+**23:00 · Athletic Bilbao – Real Betis**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.54
+
+**23:45 · Famalicao – Porto**
+
+- ⏳ ↳ Korner 8.5 Alt · @1.99
 
 ## 20.12.2026 Pazar
 
 **13:30 · Gençlerbirliği – Çorum FK**
 
-- ⏳ ↳ MS 2 · @2.28
-- ⏳ ↳ Korner 8.5 Alt · @2.00
+- ❌ ↳ MS 2 · @2.28 · 2-1
+- ❌ ↳ Korner 8.5 Alt · @2.00 · korner 5-5
 
 **14:15 · NEC Nijmegen – ADO Den Haag**
 
@@ -82,6 +109,7 @@
 **17:00 · Venezia – AC Monza**
 
 - ⏳ ↳ MS 1 · @2.08
+- ⏳ ↳ MS 2 · @2.73
 
 **17:00 · Brighton – Ipswich Town**
 
@@ -114,6 +142,10 @@
 
 - ⏳ ↳ MS 1 · @2.12
 - ⏳ ↳ Korner 8.5 Alt · @2.05
+
+**18:15 · Celta Vigo – Atletico Madrid**
+
+- ⏳ ↳ MS 2 · @1.89
 
 **18:30 · N. Madeira – Moreirense**
 

@@ -2,16 +2,45 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1517/2907 tuttu** (isabet %52, beklenen %58) · -495.06 birim · 197 tahmin sonuç bekliyor
+**1517/2909 tuttu** (isabet %52, beklenen %58) · -497.06 birim · 210 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 21.12.2026 Pazartesi
+
+**20:00 · Trabzonspor – Kocaelispor**
+
+- ⏳ 🟡 Korner 9.5 Alt · @1.50
+- ⏳ 🔴 ↳ Korner 8.5 Alt · @1.89
+
+**21:45 · Rio Ave – Benfica**
+
+- ⏳ 🟡 Korner 10.5 Üst · @1.71
+- ⏳ 🔴 ↳ Korner 11.5 Üst · @2.16
+
+**22:30 · Celta Vigo B – Club Deportivo Eldense**
+
+- ⏳ 🟡 En çok korner 2 · @1.78
+
+**23:00 · Athletic Bilbao – Real Betis**
+
+- ⏳ 🟢 En çok korner 1 · @1.50
+
+**23:00 · Chelsea – Aston Villa**
+
+- ⏳ 🟡 En çok korner 1 · @1.46
+
+**23:45 · Famalicao – Porto**
+
+- ⏳ 🟡 Korner 9.5 Alt · @1.58
+- ⏳ 🔴 ↳ Korner 8.5 Alt · @1.99
 
 ## 20.12.2026 Pazar
 
 **13:30 · Gençlerbirliği – Çorum FK**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.58
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.00
+- ❌ 🟡 Korner 9.5 Alt · @1.58 · korner 5-5
+- ❌ 🔴 ↳ Korner 8.5 Alt · @2.00 · korner 5-5
 
 **14:15 · NEC Nijmegen – ADO Den Haag**
 
@@ -73,6 +102,7 @@
 
 - ⏳ 🟢 Korner 10.5 Alt · @1.26
 - ⏳ 🟡 ↳ Korner 9.5 Alt · @1.50
+- ⏳ 3 En çok korner 2 · @2.09
 
 **17:00 · Sunderland – Crystal Palace**
 
@@ -94,11 +124,13 @@
 - ⏳ 🟡 Korner 9.5 Alt · @1.65
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @2.11
 - ⏳ 🟢 Korner 11.5 Alt · @1.20
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.43
 
 **17:30 · Freiburg – Stuttgart**
 
 - ⏳ 🟡 Korner 9.5 Alt · @1.54
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @1.94
+- ⏳ 4 En çok korner 2 · @2.20
 
 **18:00 · St. Truidense – Kortrijk**
 
@@ -123,6 +155,7 @@
 
 - ⏳ 🟡 Korner 10.5 Alt · @1.58
 - ⏳ 🔴 ↳ Korner 9.5 Alt · @1.99
+- ⏳ 🟢 Korner 12.5 Alt · @1.21
 
 **19:00 · Beşiktaş – Rizespor**
 
@@ -133,6 +166,7 @@
 
 - ⏳ 🟡 Korner 9.5 Alt · @1.49
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @1.86
+- ⏳ 3 En çok korner 2 · @3.11
 - ⏳ 3 En çok korner 2 · @3.11
 - ⏳ 3 En çok korner 2 · @3.11
 
@@ -146,6 +180,7 @@
 - ⏳ 🟡 Korner 10.5 Alt · @1.43
 - ⏳ 🔴 ↳ Korner 9.5 Alt · @1.75
 - ⏳ 3 En çok korner 1 · @2.68
+- ⏳ 3 En çok korner 1 · @2.67
 - ⏳ 3 En çok korner 1 · @2.67
 
 **20:00 · Genoa – Udinese**

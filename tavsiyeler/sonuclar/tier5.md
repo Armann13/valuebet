@@ -2,11 +2,21 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**25/168 tuttu** (isabet %15, beklenen %16) · -32.63 birim · 10 tahmin sonuç bekliyor
+**25/169 tuttu** (isabet %15, beklenen %16) · -33.63 birim · 12 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
+## 21.12.2026 Pazartesi
+
+**23:45 · Famalicao – Porto**
+
+- ⏳ 0-1 · @5.48
+
 ## 20.12.2026 Pazar
+
+**13:30 · Gençlerbirliği – Çorum FK**
+
+- ❌ 1-1 · @5.33 · 2-1
 
 **18:00 · Olympiacos – Paneitolikos**
 
@@ -19,6 +29,10 @@
 **20:00 · Genoa – Udinese**
 
 - ⏳ 1-1 · @4.88
+
+**20:30 · Getafe – Levante**
+
+- ⏳ 1-1 · @5.02
 
 ## 19.12.2026 Cumartesi
 

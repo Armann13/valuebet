@@ -2,15 +2,45 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1641/3048 tuttu** (isabet %54, beklenen %58) · -484.41 birim · 195 tahmin sonuç bekliyor
+**1642/3050 tuttu** (isabet %54, beklenen %58) · -484.87 birim · 207 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 21.12.2026 Pazartesi
+
+**20:00 · Trabzonspor – Kocaelispor**
+
+- ⏳ 2.5 Üst · @1.43
+- ⏳ Korner 9.5 Alt · @1.50
+
+**21:45 · Rio Ave – Benfica**
+
+- ⏳ KG Yok · @1.63
+- ⏳ Korner 10.5 Üst · @1.71
+
+**22:30 · Celta Vigo B – Club Deportivo Eldense**
+
+- ⏳ En çok korner 2 · @1.78
+
+**23:00 · Athletic Bilbao – Real Betis**
+
+- ⏳ 2.5 Üst · @1.53
+
+**23:00 · Chelsea – Aston Villa**
+
+- ⏳ En çok korner 1 · @1.46
+
+**23:45 · Famalicao – Porto**
+
+- ⏳ 2.5 Alt · @1.78
+- ⏳ Korner 9.5 Alt · @1.58
 
 ## 20.12.2026 Pazar
 
 **13:30 · Gençlerbirliği – Çorum FK**
 
-- ⏳ Korner 9.5 Alt · @1.58
+- ❌ Korner 9.5 Alt · @1.58 · korner 5-5
+- ✅ KG Var · @1.54 · 2-1
 
 **14:15 · NEC Nijmegen – ADO Den Haag**
 
@@ -48,6 +78,7 @@
 **16:00 · Vallecano – Malaga CF**
 
 - ⏳ MS 1 · @1.43
+- ⏳ KG Var · @1.58
 
 **16:00 · Samsunspor – Gaziantep FK**
 
@@ -88,6 +119,7 @@
 **17:00 · Venezia – AC Monza**
 
 - ⏳ ↳ Korner 9.5 Alt · @1.50
+- ⏳ ÇŞ X-2 · @1.43
 
 **17:00 · Sunderland – Crystal Palace**
 
@@ -100,6 +132,7 @@
 **17:00 · Nottingham Forest – Everton**
 
 - ⏳ Korner 9.5 Alt · @1.65
+- ⏳ ↳ Korner 10.5 Alt · @1.43
 
 **17:30 · Freiburg – Stuttgart**
 
@@ -191,6 +224,7 @@
 
 - ⏳ KG Yok · @1.70
 - ⏳ En çok korner 1 · @1.56
+- ⏳ 2.5 Alt · @1.56
 
 **20:30 · S.Gijon – Leganes**
 

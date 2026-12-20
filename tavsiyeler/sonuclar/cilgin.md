@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**30/315 tuttu** (isabet %10, beklenen %11) · +207.54 birim · 79 tahmin sonuç bekliyor
+**30/315 tuttu** (isabet %10, beklenen %11) · +207.54 birim · 83 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 20.12 08:17 gönderilen kupon · 4 maç, oran 293.091,75
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 20.12 18:15 Celta Vigo – Atletico Madrid · İY/MS 1/2 · @28.50
+- ⏳ 20.12 18:30 Panathinaikos – POT Iraklis · İY/MS 2/1 · @23.30
+- ⏳ 20.12 23:00 Deportivo La Coruna – Real Madrid · İY/MS 1/2 · @20.20
+- ⏳ 21.12 21:45 Rio Ave – Benfica · İY/MS 1/2 · @21.85
 
 ## 19.12 22:12 gönderilen kupon · 5 maç, oran 567.764,41
 

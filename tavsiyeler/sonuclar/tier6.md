@@ -2,15 +2,37 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**217/2026 tuttu** (isabet %11, beklenen %11) · -439.33 birim · 124 tahmin sonuç bekliyor
+**217/2027 tuttu** (isabet %11, beklenen %11) · -440.33 birim · 129 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 21.12.2026 Pazartesi
+
+**20:00 · Trabzonspor – Kocaelispor**
+
+- ⏳ 2-1 · @7.08
+
+**21:45 · Rio Ave – Benfica**
+
+- ⏳ 0-2 · @6.71
+
+**22:30 · Celta Vigo B – Club Deportivo Eldense**
+
+- ⏳ 2-1 · @8.63
+
+**23:00 · Athletic Bilbao – Real Betis**
+
+- ⏳ 2-1 · @7.37
+
+**23:00 · Chelsea – Aston Villa**
+
+- ⏳ 2-1 · @7.77
 
 ## 20.12.2026 Pazar
 
 **13:30 · Gençlerbirliği – Çorum FK**
 
-- ⏳ 1-2 · @8.41
+- ❌ 1-2 · @8.41 · 2-1
 
 **14:15 · NEC Nijmegen – ADO Den Haag**
 
@@ -87,6 +109,7 @@
 **17:00 · Venezia – AC Monza**
 
 - ⏳ 2-1 · @8.02
+- ⏳ 1-2 · @9.42
 
 **17:00 · Wealdstone – Barrow**
 

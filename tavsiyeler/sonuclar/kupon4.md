@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**83/268 tuttu** (isabet %31, beklenen %37) · -42.49 birim · 8 tahmin sonuç bekliyor
+**83/268 tuttu** (isabet %31, beklenen %37) · -42.49 birim · 12 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 20.12 08:17 gönderilen kupon · 4 maç, oran 65,72
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 20.12 17:30 Freiburg – Stuttgart · En çok korner 2 · @2.20
+- ⏳ 20.12 18:15 Celta Vigo – Atletico Madrid · MS 2 & 2.5 Üst · @3.40
+- ⏳ 20.12 20:30 FC Andorra – Cadiz · MS 1 & KG Var · @3.23
+- ⏳ 20.12 20:30 Aris – AEK Athens · MS 2 & 2.5 Üst · @2.72
 
 ## 19.12 22:12 gönderilen kupon · 4 maç, oran 71,65
 
