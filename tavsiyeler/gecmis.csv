@@ -16344,3 +16344,8 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-21 22:11,2026-12-21,21.12,E0,Chelsea,Aston Villa,Chelsea – Aston Villa,E0,🔴 Tier 3 — Yüksek risk,Korner 9.5 Alt,0.46335748645672237,2.03,-0.05938430249285365,korner,True,,,2026-12-21 23:00,,,,,,kadro
 2026-12-21 22:11,2026-12-21,21.12,SP1,Ath Bilbao,Betis,Athletic Bilbao – Real Betis,SP1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.11298364567177756,7.57,-0.1447138022646438,piyasa,,,,2026-12-21 23:00,,,,,,kadro
 2026-12-21 22:11,2026-12-21,21.12,E0,Chelsea,Aston Villa,Chelsea – Aston Villa,E0,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.09425657078298814,7.74,-0.2704541421396718,piyasa,,,,2026-12-21 23:00,,,,,,kadro
+2026-12-21 22:53,2026-12-21,21.12,P1,Famalicao,Porto,Famalicao – Porto,P1,🟡 Tier 2 — Orta risk,2.5 Alt,0.5249197210603164,2.0,0.04983944212063274,piyasa,False,,,2026-12-21 23:45,,,,,,kadro
+2026-12-21 22:53,2026-12-21,21.12,P1,Famalicao,Porto,Famalicao – Porto,P1,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.5341429590823235,1.63,-0.12934697669581285,korner,False,,,2026-12-21 23:45,,,,,,kadro
+2026-12-21 22:53,2026-12-21,21.12,P1,Famalicao,Porto,Famalicao – Porto,P1,🔴 Tier 3 — Yüksek risk,Korner 8.5 Alt,0.4263008124432829,2.09,-0.10903130199353883,korner,True,,,2026-12-21 23:45,,,,,,kadro
+2026-12-21 22:53,2026-12-21,21.12,P1,Famalicao,Porto,Famalicao – Porto,P1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),0-1,0.1737233983840217,6.17,0.07187336802941391,piyasa,,,,2026-12-21 23:45,,,,,,kadro
+2026-12-21 22:53,2026-12-21,21.12,P1,Famalicao,Porto,Famalicao – Porto,P1,💎 Değeri pozitif olanlar,2.5 Alt,0.5249197210603164,2.0,0.04983944212063274,piyasa,,,,2026-12-21 23:45,,,,,,kadro
