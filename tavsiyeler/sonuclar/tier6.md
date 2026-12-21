@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**224/2066 tuttu** (isabet %11, beklenen %11) · -427.06 birim · 90 tahmin sonuç bekliyor
+**225/2074 tuttu** (isabet %11, beklenen %11) · -427.22 birim · 82 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -194,35 +194,35 @@
 
 **21:00 · CF Estrela – Maritimo**
 
-- ⏳ 2-1 · @7.59
+- ❌ 2-1 · @7.59 · 1-1
 
 **21:15 · Westerlo – KAA Gent**
 
-- ⏳ 1-2 · @7.95
+- ❌ 1-2 · @7.95 · 3-2
 
 **21:30 · Schalke 04 – Monchengladbach**
 
-- ⏳ 2-1 · @7.84
+- ✅ 2-1 · @7.84 · 2-1
 
 **22:00 · PSV – Zwolle**
 
-- ⏳ 3-1 · @8.72
+- ❌ 3-1 · @8.72 · 1-0
 
 **22:45 · Atalanta – Napoli**
 
-- ⏳ 0-1 · @12.55
+- ❌ 0-1 · @12.55 · 2-2
 
 **23:00 · Deportivo La Coruna – Real Madrid**
 
-- ⏳ 1-2 · @8.27
+- ❌ 1-2 · @8.27 · 0-3
 
 **23:00 · Castellon – Granada**
 
-- ⏳ 2-1 · @7.15
+- ❌ 2-1 · @7.15 · 1-0
 
 **23:30 · Santa Clara – Vitoria Guimaraes**
 
-- ⏳ 1-0 · @6.16
+- ❌ 1-0 · @6.16 · 1-1
 
 ## 19.12.2026 Cumartesi
 

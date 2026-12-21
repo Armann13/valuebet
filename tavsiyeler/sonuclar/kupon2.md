@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**57/131 tuttu** (isabet %44, beklenen %52) · -15.80 birim · 7 tahmin sonuç bekliyor
+**57/135 tuttu** (isabet %42, beklenen %52) · -19.80 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,22 +10,22 @@
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 20.12 23:30 Santa Clara – Vitoria Guimaraes · En çok korner 2 · @1.74
+- ❌ 20.12 23:30 Santa Clara – Vitoria Guimaraes · En çok korner 2 · @1.74 · korner 10-7
 - ⏳ 21.12 22:30 Celta Vigo B – Club Deportivo Eldense · En çok korner 2 · @1.78
 
 ## 19.12 22:12 gönderilen kupon · 2 maç, oran 4,16
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/2 maç tuttu
 
-- ⏳ 20.12 21:00 CF Estrela – Maritimo · En çok korner 2 · @2.01
-- ⏳ 20.12 21:15 Westerlo – KAA Gent · En çok korner 1 · @2.07
+- ❌ 20.12 21:00 CF Estrela – Maritimo · En çok korner 2 · @2.01 · korner 6-1
+- ❌ 20.12 21:15 Westerlo – KAA Gent · En çok korner 1 · @2.07 · korner 4-10
 
 ## 19.12 08:29 gönderilen kupon · 2 maç, oran 3,68
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 1/2 maç tuttu
 
 - ✅ 19.12 15:00 Saint Pauli – Hertha Berlin · En çok korner 1 · @1.83 · korner 11-8
-- ⏳ 20.12 21:00 CF Estrela – Maritimo · En çok korner 2 · @2.01
+- ❌ 20.12 21:00 CF Estrela – Maritimo · En çok korner 2 · @2.01 · korner 6-1
 
 ## 18.12 12:52 gönderilen kupon · 2 maç, oran 4,04
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**85/275 tuttu** (isabet %31, beklenen %37) · -44.10 birim · 5 tahmin sonuç bekliyor
+**85/276 tuttu** (isabet %31, beklenen %37) · -45.10 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -17,12 +17,12 @@
 
 ## 19.12 22:12 gönderilen kupon · 4 maç, oran 71,65
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
 - ❌ 20.12 16:00 Albacete – Mallorca · MS 1 · @2.44 · 1-1
 - ✅ 20.12 17:30 Freiburg – Stuttgart · MS 1 & KG Var · @3.19 · 2-1
 - ❌ 20.12 20:30 FC Andorra – Cadiz · MS 1 & KG Var · @3.23 · 1-0
-- ⏳ 20.12 23:00 Castellon – Granada · MS 1 & KG Var · @2.85
+- ❌ 20.12 23:00 Castellon – Granada · MS 1 & KG Var · @2.85 · 1-0
 
 ## 19.12 08:29 gönderilen kupon · 4 maç, oran 52,30
 

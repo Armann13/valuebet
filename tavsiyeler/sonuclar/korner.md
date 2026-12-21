@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1554/2976 tuttu** (isabet %52, beklenen %58) · -501.97 birim · 146 tahmin sonuç bekliyor
+**1561/2993 tuttu** (isabet %52, beklenen %58) · -508.72 birim · 129 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -215,44 +215,44 @@
 
 **21:00 · CF Estrela – Maritimo**
 
-- ⏳ 🟡 En çok korner 2 · @2.01
-- ⏳ 2 En çok korner 2 · @2.01
-- ⏳ 2 En çok korner 2 · @2.01
+- ❌ 🟡 En çok korner 2 · @2.01 · korner 6-1
+- ❌ 2 En çok korner 2 · @2.01 · korner 6-1
+- ❌ 2 En çok korner 2 · @2.01 · korner 6-1
 
 **21:15 · Westerlo – KAA Gent**
 
-- ⏳ 🟡 En çok korner 1 · @2.07
-- ⏳ 2 En çok korner 1 · @2.07
+- ❌ 🟡 En çok korner 1 · @2.07 · korner 4-10
+- ❌ 2 En çok korner 1 · @2.07 · korner 4-10
 
 **21:30 · Schalke 04 – Monchengladbach**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.55
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @1.96
+- ❌ 🟡 Korner 9.5 Alt · @1.55 · korner 6-8
+- ❌ 🔴 ↳ Korner 8.5 Alt · @1.96 · korner 6-8
 
 **22:00 · PSV – Zwolle**
 
-- ⏳ 🟡 Korner 10.5 Üst · @1.52
-- ⏳ 🔴 ↳ Korner 11.5 Üst · @1.87
+- ✅ 🟡 Korner 10.5 Üst · @1.52 · korner 13-1
+- ✅ 🔴 ↳ Korner 11.5 Üst · @1.87 · korner 13-1
 
 **22:45 · Atalanta – Napoli**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.30
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.54
+- ✅ 🟢 Korner 11.5 Alt · @1.30 · korner 1-7
+- ✅ 🟡 ↳ Korner 10.5 Alt · @1.54 · korner 1-7
 
 **23:00 · Castellon – Granada**
 
-- ⏳ 🟢 En çok korner 1 · @1.20
+- ✅ 🟢 En çok korner 1 · @1.20 · korner 10-1
 
 **23:00 · Deportivo La Coruna – Real Madrid**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.62
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.04
-- ⏳ 🟢 Korner 12.5 Alt · @1.20
+- ✅ 🟡 Korner 10.5 Alt · @1.62 · korner 4-6
+- ❌ 🔴 ↳ Korner 9.5 Alt · @2.04 · korner 4-6
+- ✅ 🟢 Korner 12.5 Alt · @1.20 · korner 4-6
 
 **23:30 · Santa Clara – Vitoria Guimaraes**
 
-- ⏳ 🟡 En çok korner 2 · @1.74
-- ⏳ 2 En çok korner 2 · @1.74
+- ❌ 🟡 En çok korner 2 · @1.74 · korner 10-7
+- ❌ 2 En çok korner 2 · @1.74 · korner 10-7
 
 ## 19.12.2026 Cumartesi
 

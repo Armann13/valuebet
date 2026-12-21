@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1682/3115 tuttu** (isabet %54, beklenen %58) · -487.61 birim · 143 tahmin sonuç bekliyor
+**1688/3128 tuttu** (isabet %54, beklenen %58) · -491.43 birim · 130 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -233,40 +233,40 @@
 
 **21:00 · CF Estrela – Maritimo**
 
-- ⏳ KG Var · @1.64
-- ⏳ En çok korner 2 · @2.01
+- ✅ KG Var · @1.64 · 1-1
+- ❌ En çok korner 2 · @2.01 · korner 6-1
 
 **21:15 · Westerlo – KAA Gent**
 
-- ⏳ KG Var · @1.43
-- ⏳ En çok korner 1 · @2.07
+- ✅ KG Var · @1.43 · 3-2
+- ❌ En çok korner 1 · @2.07 · korner 4-10
 
 **21:30 · Schalke 04 – Monchengladbach**
 
-- ⏳ 2.5 Üst · @1.43
-- ⏳ Korner 9.5 Alt · @1.55
+- ✅ 2.5 Üst · @1.43 · 2-1
+- ❌ Korner 9.5 Alt · @1.55 · korner 6-8
 
 **22:00 · PSV – Zwolle**
 
-- ⏳ KG Var · @1.54
-- ⏳ Korner 10.5 Üst · @1.52
+- ❌ KG Var · @1.54 · 1-0
+- ✅ Korner 10.5 Üst · @1.52 · korner 13-1
 
 **22:45 · Atalanta – Napoli**
 
-- ⏳ ↳ Korner 10.5 Alt · @1.54
+- ✅ ↳ Korner 10.5 Alt · @1.54 · korner 1-7
 
 **23:00 · Deportivo La Coruna – Real Madrid**
 
-- ⏳ KG Var · @1.60
-- ⏳ Korner 10.5 Alt · @1.62
+- ❌ KG Var · @1.60 · 0-3
+- ✅ Korner 10.5 Alt · @1.62 · korner 4-6
 
 **23:00 · Castellon – Granada**
 
-- ⏳ KG Var · @1.70
+- ❌ KG Var · @1.70 · 1-0
 
 **23:30 · Santa Clara – Vitoria Guimaraes**
 
-- ⏳ En çok korner 2 · @1.74
+- ❌ En çok korner 2 · @1.74 · korner 10-7
 
 ## 19.12.2026 Cumartesi
 

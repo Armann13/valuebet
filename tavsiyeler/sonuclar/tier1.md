@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1131/1604 tuttu** (isabet %71, beklenen %73) · -203.48 birim · 106 tahmin sonuç bekliyor
+**1135/1609 tuttu** (isabet %71, beklenen %73) · -203.57 birim · 101 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -126,20 +126,20 @@
 
 **22:45 · Atalanta – Napoli**
 
-- ⏳ Korner 11.5 Alt · @1.30
+- ✅ Korner 11.5 Alt · @1.30 · korner 1-7
 
 **23:00 · Castellon – Granada**
 
-- ⏳ En çok korner 1 · @1.20
+- ✅ En çok korner 1 · @1.20 · korner 10-1
 
 **23:00 · Deportivo La Coruna – Real Madrid**
 
-- ⏳ 2.5 Üst · @1.21
-- ⏳ Korner 12.5 Alt · @1.20
+- ✅ 2.5 Üst · @1.21 · 0-3
+- ✅ Korner 12.5 Alt · @1.20 · korner 4-6
 
 **23:30 · Santa Clara – Vitoria Guimaraes**
 
-- ⏳ ÇŞ 1-2 · @1.21
+- ❌ ÇŞ 1-2 · @1.21 · 1-1
 
 ## 19.12.2026 Cumartesi
 

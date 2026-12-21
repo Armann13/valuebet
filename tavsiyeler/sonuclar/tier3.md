@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**913/2416 tuttu** (isabet %38, beklenen %40) · -369.80 birim · 120 tahmin sonuç bekliyor
+**915/2425 tuttu** (isabet %38, beklenen %40) · -374.19 birim · 111 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -210,30 +210,30 @@
 
 **21:30 · Schalke 04 – Monchengladbach**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.74
-- ⏳ ↳ Korner 8.5 Alt · @1.96
+- ✅ ↳ MS 1 & 2.5 Üst · @2.74 · 2-1
+- ❌ ↳ Korner 8.5 Alt · @1.96 · korner 6-8
 
 **22:00 · PSV – Zwolle**
 
-- ⏳ ↳ MS 1 & KG Var · @1.87
-- ⏳ ↳ Korner 11.5 Üst · @1.87
+- ❌ ↳ MS 1 & KG Var · @1.87 · 1-0
+- ✅ ↳ Korner 11.5 Üst · @1.87 · korner 13-1
 
 **22:45 · Atalanta – Napoli**
 
-- ⏳ KG Yok · @2.55
+- ❌ KG Yok · @2.55 · 2-2
 
 **23:00 · Deportivo La Coruna – Real Madrid**
 
-- ⏳ ↳ MS 2 & KG Var · @2.14
-- ⏳ ↳ Korner 9.5 Alt · @2.04
+- ❌ ↳ MS 2 & KG Var · @2.14 · 0-3
+- ❌ ↳ Korner 9.5 Alt · @2.04 · korner 4-6
 
 **23:00 · Castellon – Granada**
 
-- ⏳ ↳ MS 1 & KG Var · @2.81
+- ❌ ↳ MS 1 & KG Var · @2.81 · 1-0
 
 **23:30 · Santa Clara – Vitoria Guimaraes**
 
-- ⏳ ↳ MS 1 · @2.16
+- ❌ ↳ MS 1 · @2.16 · 1-1
 
 ## 19.12.2026 Cumartesi
 
