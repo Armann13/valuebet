@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**30/317 tuttu** (isabet %9, beklenen %11) · +205.54 birim · 85 tahmin sonuç bekliyor
+**30/317 tuttu** (isabet %9, beklenen %11) · +205.54 birim · 89 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 21.12 13:50 gönderilen kupon · 4 maç, oran 273.572,01
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 21.12 21:45 Rio Ave – Benfica · İY/MS 1/2 · @23.30
+- ⏳ 21.12 23:45 Famalicao – Porto · İY/MS 1/2 · @24.65
+- ⏳ 22.12 21:45 Braga – A. de Viseu  · İY/MS 2/1 · @22.90
+- ⏳ 22.12 23:45 Sporting Lizbon – Estoril Praia · İY/MS 2/1 · @20.80
 
 ## 20.12 22:25 gönderilen kupon · 4 maç, oran 226.260,68
 

@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**57/135 tuttu** (isabet %42, beklenen %52) · -19.80 birim · 3 tahmin sonuç bekliyor
+**57/135 tuttu** (isabet %42, beklenen %52) · -19.80 birim · 5 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 21.12 13:50 gönderilen kupon · 2 maç, oran 4,00
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 21.12 22:30 Celta Vigo B – Club Deportivo Eldense · En çok korner 2 · @1.78
+- ⏳ 22.12 23:45 Sporting Lizbon – Estoril Praia · MS 1 & KG Var · @2.25
 
 ## 20.12 22:25 gönderilen kupon · 2 maç, oran 3,10
 

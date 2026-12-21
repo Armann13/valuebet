@@ -2,9 +2,19 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**225/2074 tuttu** (isabet %11, beklenen %11) · -427.22 birim · 82 tahmin sonuç bekliyor
+**225/2074 tuttu** (isabet %11, beklenen %11) · -427.22 birim · 84 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 22.12.2026 Salı
+
+**22:45 · Mansfield – Leyton Orient**
+
+- ⏳ 2-1 · @6.68
+
+**23:45 · Sporting Lizbon – Estoril Praia**
+
+- ⏳ 2-1 · @8.30
 
 ## 21.12.2026 Pazartesi
 

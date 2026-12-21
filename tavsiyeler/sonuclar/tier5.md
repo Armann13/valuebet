@@ -2,9 +2,15 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**25/172 tuttu** (isabet %15, beklenen %16) · -36.63 birim · 9 tahmin sonuç bekliyor
+**25/172 tuttu** (isabet %15, beklenen %16) · -36.63 birim · 10 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 22.12.2026 Salı
+
+**21:45 · Braga – A. de Viseu **
+
+- ⏳ 2-1 · @7.22
 
 ## 21.12.2026 Pazartesi
 

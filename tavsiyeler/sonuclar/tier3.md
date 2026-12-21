@@ -2,9 +2,25 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**915/2425 tuttu** (isabet %38, beklenen %40) · -374.19 birim · 111 tahmin sonuç bekliyor
+**915/2425 tuttu** (isabet %38, beklenen %40) · -374.19 birim · 117 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 22.12.2026 Salı
+
+**21:45 · Braga – A. de Viseu **
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.88
+- ⏳ ↳ Korner 8.5 Alt · @2.12
+
+**22:45 · Mansfield – Leyton Orient**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.53
+
+**23:45 · Sporting Lizbon – Estoril Praia**
+
+- ⏳ ↳ MS 1 & KG Var · @2.25
+- ⏳ ↳ Korner 8.5 Alt · @2.31
 
 ## 21.12.2026 Pazartesi
 
@@ -24,6 +40,7 @@
 **23:00 · Chelsea – Aston Villa**
 
 - ⏳ ↳ MS 1 · @1.86
+- ⏳ ↳ Korner 9.5 Alt · @2.00
 
 **23:00 · Athletic Bilbao – Real Betis**
 
