@@ -16,7 +16,7 @@ Az veriyle sonuçlar çok gürültülüdür; asıl ölçüt birkaç yüz maçtan
 | EC | 107 | 94 | +0.0357 ± 0.0308 (n=94) | +0.0229 ± 0.0249 (n=93) |
 | F1 | 70 | 70 | +0.0014 ± 0.0381 (n=70) | +0.0269 ± 0.0255 (n=70) |
 | F2 | 30 | 30 | +0.0479 ± 0.0664 (n=30) | +0.0006 ± 0.0438 (n=30) |
-| G1 | 69 | 62 | +0.0994 ± 0.0460 (n=61) | +0.0204 ± 0.0420 (n=61) |
+| G1 | 69 | 62 | +0.1012 ± 0.0454 (n=62) | +0.0233 ± 0.0417 (n=62) |
 | I1 | 99 | 91 | +0.0145 ± 0.0377 (n=91) | +0.0167 ± 0.0392 (n=91) |
 | I2 | 105 | 96 | +0.0303 ± 0.0305 (n=96) | +0.0071 ± 0.0237 (n=96) |
 | N1 | 82 | 73 | -0.0168 ± 0.0458 (n=73) | +0.0087 ± 0.0304 (n=73) |
@@ -28,12 +28,12 @@ Az veriyle sonuçlar çok gürültülüdür; asıl ölçüt birkaç yüz maçtan
 | SP1 | 94 | 84 | +0.0552 ± 0.0362 (n=84) | +0.0107 ± 0.0306 (n=84) |
 | SP2 | 125 | 114 | +0.0266 ± 0.0295 (n=114) | +0.0055 ± 0.0222 (n=114) |
 | T1 | 79 | 72 | +0.0712 ± 0.0426 (n=72) | -0.0198 ± 0.0659 (n=72) |
-| toplam | 1806 | 1642 | +0.0315 ± 0.0086 (n=1641) | +0.0109 ± 0.0073 (n=1640) |
+| toplam | 1806 | 1642 | +0.0316 ± 0.0086 (n=1642) | +0.0111 ± 0.0073 (n=1641) |
 
 ## Kağıt bahisler
 | kural | bahis | açık | sonuçlanan | ort. oran | ROI_% | CLV_ort_% | CLV ±GA_% | CLV>0_% |
 |---|---|---|---|---|---|---|---|---|
-| Model | 2011 | 176 | 1835 | 3.08 | -14.35 | -7.58 | 0.40 | 16.75 |
+| Model | 2011 | 176 | 1835 | 3.08 | -14.35 | -7.59 | 0.40 | 16.73 |
 | Keskin açılış adil fiyatı (model yok) | 14 | 0 | 14 | 3.29 | -18.36 | -1.45 | 3.74 | 42.86 |
 | Model + keskin piyasa onayı (predict'teki VALUE kuralı) | 22 | 1 | 21 | 4.33 | -34.29 | -1.29 | 4.10 | 47.62 |
 
@@ -43,9 +43,9 @@ Kurallar backtest'tekiyle aynı (bkz. reports/backtest_summary.md → Strateji k
 
 | grup | sonuç sayısı | maç | ort. oran | CLV ilk oran_% | ±GA_% | CLV son oran_% | CLV>0_% | ROI_% |
 |---|---|---|---|---|---|---|---|---|
-| Tüm İddaa fiyatları | 9636 | 1940 | 2.62 | -14.76 | 0.16 | -14.84 | 1.77 | -15.83 |
+| Tüm İddaa fiyatları | 9670 | 1947 | 2.62 | -14.74 | 0.16 | -14.82 | 1.83 | -15.79 |
 | İddaa > keskin açılış adil fiyatı | 9 | 8 | 2.87 | -0.93 | 6.02 | -14.27 | 33.33 | -71.78 |
 | Model edge ≥ %3 (onaysız) | 1068 | 744 | 4.25 | -17.81 | 0.64 | -18.09 | 3.56 | -29.56 |
 | Model edge + keskin onay (VALUE) | 4 | 4 | 2.93 | 3.00 | 10.83 | -11.77 | 50.00 | -36.50 |
 
-Sonuçlanmamış (açık) maç: 493. 'İlk oran' = İddaa'da ilk görülen, 'son oran' = başlamadan önceki son kayıt. Oran = `odd` (ekrandaki; `wodd` ayrıca kayıtlı). Ayrıntı: tracking/iddaa_clv.csv
+Sonuçlanmamış (açık) maç: 497. 'İlk oran' = İddaa'da ilk görülen, 'son oran' = başlamadan önceki son kayıt. Oran = `odd` (ekrandaki; `wodd` ayrıca kayıtlı). Ayrıntı: tracking/iddaa_clv.csv
