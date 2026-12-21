@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**51/161 tuttu** (isabet %32, beklenen %41) · -41.69 birim · 1 tahmin sonuç bekliyor
+**51/162 tuttu** (isabet %31, beklenen %41) · -42.69 birim
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,7 +10,7 @@
 
 **21:45 · Rio Ave – Benfica**
 
-- ⏳ 2.5 Alt · @3.34
+- ❌ 2.5 Alt · @3.34 · 2-5
 
 ## 20.12.2026 Pazar
 

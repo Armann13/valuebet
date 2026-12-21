@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**225/2074 tuttu** (isabet %11, beklenen %11) · -427.22 birim · 84 tahmin sonuç bekliyor
+**225/2076 tuttu** (isabet %11, beklenen %11) · -429.22 birim · 82 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -20,11 +20,11 @@
 
 **20:00 · Trabzonspor – Kocaelispor**
 
-- ⏳ 2-1 · @7.08
+- ❌ 2-1 · @7.08 · 0-1
 
 **21:45 · Rio Ave – Benfica**
 
-- ⏳ 0-2 · @6.71
+- ❌ 0-2 · @6.71 · 2-5
 
 **22:30 · Celta Vigo B – Club Deportivo Eldense**
 

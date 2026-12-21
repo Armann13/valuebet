@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**405/1556 tuttu** (isabet %26, beklenen %27) · -259.81 birim · 83 tahmin sonuç bekliyor
+**405/1557 tuttu** (isabet %26, beklenen %27) · -260.81 birim · 82 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -20,7 +20,7 @@
 
 **20:00 · Trabzonspor – Kocaelispor**
 
-- ⏳ ↳ MS 1 & KG Var · @2.70
+- ❌ ↳ MS 1 & KG Var · @2.70 · 0-1
 
 **22:30 · Celta Vigo B – Club Deportivo Eldense**
 
