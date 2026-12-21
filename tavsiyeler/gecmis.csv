@@ -16333,3 +16333,14 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-21 20:58,2026-12-21,21.12,P1,Rio Ave,Benfica,Rio Ave – Benfica,P1,🔴 Tier 3 — Yüksek risk,Korner 11.5 Üst,0.41374109404407505,2.09,-0.13528111344788318,korner,True,,,2026-12-21 21:45,,,,,,kadro
 2026-12-21 20:58,2026-12-21,21.12,P1,Rio Ave,Benfica,Rio Ave – Benfica,P1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),0-2,0.135479187800636,7.29,-0.012356720933363485,piyasa,,,,2026-12-21 21:45,,,,,,kadro
 2026-12-21 20:58,2026-12-21,21.12,P1,Rio Ave,Benfica,Rio Ave – Benfica,P1,💎 Değeri pozitif olanlar,2.5 Alt,0.3295347878436874,3.89,0.281890324711944,piyasa,,,,2026-12-21 21:45,,,,,,kadro
+2026-12-21 22:11,2026-12-21,21.12,E0,Chelsea,Aston Villa,Chelsea – Aston Villa,E0,🟢 Tier 1 — Düşük risk,ÇŞ 1-X,0.7291974938018374,1.2,-0.12496300743779509,piyasa,False,,,2026-12-21 23:00,,,,,,kadro
+2026-12-21 22:11,2026-12-21,21.12,SP1,Ath Bilbao,Betis,Athletic Bilbao – Real Betis,SP1,🟡 Tier 2 — Orta risk,MS 1,0.5021591116984783,1.78,-0.10615678117670868,piyasa,False,,,2026-12-21 23:00,,,,,,kadro
+2026-12-21 22:11,2026-12-21,21.12,E0,Chelsea,Aston Villa,Chelsea – Aston Villa,E0,🔴 Tier 3 — Yüksek risk,MS 1,0.4822935168319662,1.86,-0.1029340586925428,piyasa,True,,,2026-12-21 23:00,,,,,,kadro
+2026-12-21 22:11,2026-12-21,21.12,SP1,Ath Bilbao,Betis,Athletic Bilbao – Real Betis,SP1,🔴 Tier 3 — Yüksek risk,MS 1 & 2.5 Üst,0.33129367490327893,2.45,-0.18833049648696654,piyasa,True,,,2026-12-21 23:00,,,,,,kadro
+2026-12-21 22:11,2026-12-21,21.12,E0,Chelsea,Aston Villa,Chelsea – Aston Villa,E0,🟣 Tier 4 — Çok yüksek risk,MS 1 & 2.5 Üst,0.34426495175955824,2.55,-0.12212437301312651,piyasa,True,,,2026-12-21 23:00,,,,,,kadro
+2026-12-21 22:11,2026-12-21,21.12,SP1,Ath Bilbao,Betis,Athletic Bilbao – Real Betis,SP1,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.2605347565169275,3.1,-0.19234225479752476,piyasa,True,,,2026-12-21 23:00,,,,,,kadro
+2026-12-21 22:11,2026-12-21,21.12,SP1,Ath Bilbao,Betis,Athletic Bilbao – Real Betis,SP1,🟢 Tier 1 — Düşük risk,En çok korner 1,0.7256840818646236,1.36,-0.013069648664111755,korner,False,,,2026-12-21 23:00,,,,,,kadro
+2026-12-21 22:11,2026-12-21,21.12,E0,Chelsea,Aston Villa,Chelsea – Aston Villa,E0,🟡 Tier 2 — Orta risk,Korner 10.5 Alt,0.5648131460104597,1.61,-0.09065083492315973,korner,False,,,2026-12-21 23:00,,,,,,kadro
+2026-12-21 22:11,2026-12-21,21.12,E0,Chelsea,Aston Villa,Chelsea – Aston Villa,E0,🔴 Tier 3 — Yüksek risk,Korner 9.5 Alt,0.46335748645672237,2.03,-0.05938430249285365,korner,True,,,2026-12-21 23:00,,,,,,kadro
+2026-12-21 22:11,2026-12-21,21.12,SP1,Ath Bilbao,Betis,Athletic Bilbao – Real Betis,SP1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.11298364567177756,7.57,-0.1447138022646438,piyasa,,,,2026-12-21 23:00,,,,,,kadro
+2026-12-21 22:11,2026-12-21,21.12,E0,Chelsea,Aston Villa,Chelsea – Aston Villa,E0,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.09425657078298814,7.74,-0.2704541421396718,piyasa,,,,2026-12-21 23:00,,,,,,kadro
