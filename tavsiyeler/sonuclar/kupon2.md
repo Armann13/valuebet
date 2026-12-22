@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**57/135 tuttu** (isabet %42, beklenen %52) · -19.80 birim · 5 tahmin sonuç bekliyor
+**57/135 tuttu** (isabet %42, beklenen %52) · -19.80 birim · 7 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 22.12 13:28 gönderilen kupon · 2 maç, oran 4,29
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 22.12 21:45 Braga – A. de Viseu  · MS 1 & 2.5 Üst · @1.88
+- ⏳ 22.12 23:45 Sporting Lizbon – Estoril Praia · MS 1 & KG Var · @2.28
 
 ## 21.12 13:50 gönderilen kupon · 2 maç, oran 4,00
 

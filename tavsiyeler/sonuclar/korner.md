@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1565/3003 tuttu** (isabet %52, beklenen %58) · -512.17 birim · 126 tahmin sonuç bekliyor
+**1565/3003 tuttu** (isabet %52, beklenen %58) · -512.17 birim · 128 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -12,6 +12,8 @@
 
 - ⏳ 🟡 Korner 9.5 Alt · @1.65
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @2.12
+- ⏳ 🟢 Korner 11.5 Alt · @1.22
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.43
 
 **23:45 · Sporting Lizbon – Estoril Praia**
 

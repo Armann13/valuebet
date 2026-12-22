@@ -2,9 +2,35 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**406/1560 tuttu** (isabet %26, beklenen %27) · -260.50 birim · 79 tahmin sonuç bekliyor
+**406/1560 tuttu** (isabet %26, beklenen %27) · -260.50 birim · 85 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 23.12.2026 Çarşamba
+
+**21:00 · Olympiacos – AEK Athens**
+
+- ⏳ ↳ MS 1 & KG Var · @3.44
+
+**22:30 · Arbroath – Inverness**
+
+- ⏳ ↳ MS 2 & KG Var · @3.19
+
+**22:45 · Elgin City – Forfar**
+
+- ⏳ ↳ MS 1 & KG Var · @2.72
+
+**22:45 · Stranraer – Annan Athletic**
+
+- ⏳ ↳ MS 1 & KG Var · @2.68
+
+**22:45 · Ayr United – G. Morton**
+
+- ⏳ ↳ MS 1 & KG Var · @3.13
+
+**22:45 · Alloa – East Fife**
+
+- ⏳ ↳ MS 1 & KG Var · @3.34
 
 ## 22.12.2026 Salı
 

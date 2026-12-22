@@ -2,9 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**25/173 tuttu** (isabet %14, beklenen %16) · -37.63 birim · 9 tahmin sonuç bekliyor
+**25/173 tuttu** (isabet %14, beklenen %16) · -37.63 birim · 12 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 23.12.2026 Çarşamba
+
+**21:00 · Olympiacos – AEK Athens**
+
+- ⏳ 2-1 · @6.50
+
+**22:30 · Arbroath – Inverness**
+
+- ⏳ 1-2 · @6.34
+
+**22:45 · Ayr United – G. Morton**
+
+- ⏳ 2-1 · @6.29
 
 ## 22.12.2026 Salı
 

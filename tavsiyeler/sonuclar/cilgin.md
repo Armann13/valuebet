@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**30/317 tuttu** (isabet %9, beklenen %11) · +205.54 birim · 89 tahmin sonuç bekliyor
+**30/317 tuttu** (isabet %9, beklenen %11) · +205.54 birim · 93 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 22.12 13:28 gönderilen kupon · 4 maç, oran 246.069,14
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 22.12 21:45 Braga – A. de Viseu  · İY/MS 2/1 · @21.50
+- ⏳ 22.12 23:45 Sporting Lizbon – Estoril Praia · İY/MS 2/1 · @21.45
+- ⏳ 23.12 22:30 Arbroath – Inverness · İY/MS 1/2 · @22.90
+- ⏳ 23.12 22:45 Ayr United – G. Morton · İY/MS 2/1 · @23.30
 
 ## 21.12 13:50 gönderilen kupon · 4 maç, oran 273.572,01
 
