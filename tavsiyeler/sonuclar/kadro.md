@@ -6,12 +6,29 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3211 | 3194 | 1560 | -442.67 |
-| sonra | 2591 | 2576 | 1235 | -363.86 |
+| önce | 3221 | 3194 | 1560 | -442.67 |
+| sonra | 2599 | 2576 | 1235 | -363.86 |
 
-Değişen tahmin: 724 (716 sonuçlandı: eski 502, yeni 384 tuttu).
+Değişen tahmin: 726 (716 sonuçlandı: eski 502, yeni 384 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
+
+## 22.12 · Mansfield – Leyton Orient
+
+Kadro mesajı: 22.12 22:07
+
+- 🟡 Tier 2: ⏳ 2.5 Üst @1.43 → ⏳ 2.5 Üst @1.50 (aynı)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.53 → ⏳ MS 1 & 2.5 Üst @2.68 (aynı)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.19 → ⏳ MS 1 & KG Var @3.40 (aynı)
+
+## 22.12 · Braga – A. de Viseu 
+
+Kadro mesajı: 22.12 21:25
+
+- 🟢 Tier 1: ⏳ MS 1 @1.27, ⏳ Korner 11.5 Alt @1.22 → ⏳ MS 1 @1.30, ⏳ Korner 11.5 Alt @1.22 (aynı)
+- 🟡 Tier 2: ⏳ Korner 9.5 Alt @1.65, ⏳ Korner 10.5 Alt @1.43 → ⏳ MS 1 & 2.5 Üst @1.80, ⏳ Korner 10.5 Alt @1.43 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @1.88, ⏳ Korner 8.5 Alt @2.12 → ⏳ MS 1 & KG Var @2.61 (değişti)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @2.92 → — (kalktı)
 
 ## 21.12 · Famalicao – Porto
 
