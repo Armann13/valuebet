@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1136/1611 tuttu** (isabet %71, beklenen %73) · -204.07 birim · 103 tahmin sonuç bekliyor
+**1137/1613 tuttu** (isabet %70, beklenen %73) · -204.80 birim · 103 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -16,12 +16,14 @@
 
 **21:45 · Braga – A. de Viseu **
 
-- ⏳ MS 1 · @1.27
-- ⏳ Korner 11.5 Alt · @1.22
+- ✅ MS 1 · @1.27 · 3-2
+- ❌ Korner 11.5 Alt · @1.22 · korner 10-5
 
 **23:45 · Sporting Lizbon – Estoril Praia**
 
 - ⏳ MS 1 & 2.5 Üst · @1.36
+- ⏳ 2.5 Üst · @1.21
+- ⏳ Korner 12.5 Alt · @1.20
 
 ## 21.12.2026 Pazartesi
 

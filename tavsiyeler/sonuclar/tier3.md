@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**917/2432 tuttu** (isabet %38, beklenen %40) · -376.65 birim · 117 tahmin sonuç bekliyor
+**918/2434 tuttu** (isabet %38, beklenen %40) · -376.77 birim · 115 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -40,8 +40,8 @@
 
 **21:45 · Braga – A. de Viseu **
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.88
-- ⏳ ↳ Korner 8.5 Alt · @2.12
+- ✅ ↳ MS 1 & 2.5 Üst · @1.88 · 3-2
+- ❌ ↳ Korner 8.5 Alt · @2.12 · korner 10-5
 
 **22:45 · Mansfield – Leyton Orient**
 
