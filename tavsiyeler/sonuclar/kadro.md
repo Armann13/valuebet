@@ -6,10 +6,10 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3211 | 3178 | 1552 | -442.33 |
-| sonra | 2591 | 2564 | 1229 | -364.19 |
+| önce | 3211 | 3194 | 1560 | -442.67 |
+| sonra | 2591 | 2576 | 1235 | -363.86 |
 
-Değişen tahmin: 724 (713 sonuçlandı: eski 500, yeni 382 tuttu).
+Değişen tahmin: 724 (716 sonuçlandı: eski 502, yeni 384 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
 
@@ -17,26 +17,26 @@ Değişen tahmin: 724 (713 sonuçlandı: eski 500, yeni 382 tuttu).
 
 Kadro mesajı: 21.12 22:53
 
-- 🟡 Tier 2: ⏳ 2.5 Alt @1.78, ⏳ Korner 9.5 Alt @1.58 → ⏳ 2.5 Alt @2.00, ⏳ Korner 9.5 Alt @1.63 (aynı)
-- 🔴 Tier 3: ⏳ Korner 8.5 Alt @1.99 → ⏳ Korner 8.5 Alt @2.09 (aynı)
+- 🟡 Tier 2: ❌ 2.5 Alt @1.78, ❌ Korner 9.5 Alt @1.58 → ❌ 2.5 Alt @2.00, ❌ Korner 9.5 Alt @1.63 (aynı)
+- 🔴 Tier 3: ❌ Korner 8.5 Alt @1.99 → ❌ Korner 8.5 Alt @2.09 (aynı)
 
 ## 21.12 · Athletic Bilbao – Real Betis
 
 Kadro mesajı: 21.12 22:11
 
-- 🟢 Tier 1: ⏳ En çok korner 1 @1.50 → ⏳ En çok korner 1 @1.36 (aynı)
-- 🟡 Tier 2: ⏳ 2.5 Üst @1.53, ⏳ MS 1 @1.73 → ⏳ MS 1 @1.78 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.54 → ⏳ MS 1 & 2.5 Üst @2.45 (aynı)
-- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.31 → ⏳ MS 1 & KG Var @3.10 (aynı)
+- 🟢 Tier 1: ✅ En çok korner 1 @1.50 → ✅ En çok korner 1 @1.36 (aynı)
+- 🟡 Tier 2: ✅ 2.5 Üst @1.53, ✅ MS 1 @1.73 → ✅ MS 1 @1.78 (değişti)
+- 🔴 Tier 3: ✅ MS 1 & 2.5 Üst @2.54 → ✅ MS 1 & 2.5 Üst @2.45 (aynı)
+- 🟣 Tier 4: ✅ MS 1 & KG Var @3.31 → ✅ MS 1 & KG Var @3.10 (aynı)
 
 ## 21.12 · Chelsea – Aston Villa
 
 Kadro mesajı: 21.12 22:11
 
-- 🟢 Tier 1: ⏳ ÇŞ 1-X @1.21 → ⏳ ÇŞ 1-X @1.20 (aynı)
-- 🟡 Tier 2: ⏳ En çok korner 1 @1.46, ⏳ 2.5 Üst @1.41, ⏳ Korner 10.5 Alt @1.59 → ⏳ Korner 10.5 Alt @1.61 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 @1.86, ⏳ Korner 9.5 Alt @2.00 → ⏳ MS 1 @1.86, ⏳ Korner 9.5 Alt @2.03 (aynı)
-- 🟣 Tier 4: ⏳ MS 1 & 2.5 Üst @2.52, ⏳ MS 1 & KG Var @3.13 → ⏳ MS 1 & 2.5 Üst @2.55 (değişti)
+- 🟢 Tier 1: ❌ ÇŞ 1-X @1.21 → ❌ ÇŞ 1-X @1.20 (aynı)
+- 🟡 Tier 2: ✅ En çok korner 1 @1.46, ❌ 2.5 Üst @1.41, ✅ Korner 10.5 Alt @1.59 → ✅ Korner 10.5 Alt @1.61 (değişti)
+- 🔴 Tier 3: ❌ MS 1 @1.86, ✅ Korner 9.5 Alt @2.00 → ❌ MS 1 @1.86, ✅ Korner 9.5 Alt @2.03 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & 2.5 Üst @2.52, ❌ MS 1 & KG Var @3.13 → ❌ MS 1 & 2.5 Üst @2.55 (değişti)
 
 ## 21.12 · Rio Ave – Benfica
 

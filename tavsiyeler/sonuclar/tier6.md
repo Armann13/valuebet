@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**225/2076 tuttu** (isabet %11, beklenen %11) · -429.22 birim · 82 tahmin sonuç bekliyor
+**226/2078 tuttu** (isabet %11, beklenen %11) · -423.85 birim · 80 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -32,11 +32,11 @@
 
 **23:00 · Athletic Bilbao – Real Betis**
 
-- ⏳ 2-1 · @7.37
+- ✅ 2-1 · @7.37 · 2-1
 
 **23:00 · Chelsea – Aston Villa**
 
-- ⏳ 2-1 · @7.77
+- ❌ 2-1 · @7.77 · 0-2
 
 ## 20.12.2026 Pazar
 

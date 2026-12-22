@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**915/2428 tuttu** (isabet %38, beklenen %40) · -377.19 birim · 114 tahmin sonuç bekliyor
+**917/2432 tuttu** (isabet %38, beklenen %40) · -376.65 birim · 110 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -39,16 +39,16 @@
 
 **23:00 · Chelsea – Aston Villa**
 
-- ⏳ ↳ MS 1 · @1.86
-- ⏳ ↳ Korner 9.5 Alt · @2.00
+- ❌ ↳ MS 1 · @1.86 · 0-2
+- ✅ ↳ Korner 9.5 Alt · @2.00 · korner 8-0
 
 **23:00 · Athletic Bilbao – Real Betis**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.54
+- ✅ ↳ MS 1 & 2.5 Üst · @2.54 · 2-1
 
 **23:45 · Famalicao – Porto**
 
-- ⏳ ↳ Korner 8.5 Alt · @1.99
+- ❌ ↳ Korner 8.5 Alt · @1.99 · korner 0-12
 
 ## 20.12.2026 Pazar
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1135/1609 tuttu** (isabet %71, beklenen %73) · -203.57 birim · 103 tahmin sonuç bekliyor
+**1136/1611 tuttu** (isabet %71, beklenen %73) · -204.07 birim · 101 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -24,11 +24,11 @@
 
 **23:00 · Chelsea – Aston Villa**
 
-- ⏳ ÇŞ 1-X · @1.21
+- ❌ ÇŞ 1-X · @1.21 · 0-2
 
 **23:00 · Athletic Bilbao – Real Betis**
 
-- ⏳ En çok korner 1 · @1.50
+- ✅ En çok korner 1 · @1.50 · korner 5-3
 
 ## 20.12.2026 Pazar
 

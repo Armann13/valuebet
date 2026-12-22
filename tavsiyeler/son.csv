@@ -1,84 +1,60 @@
 maç,lig,tarih,saat,baslama,gün,mbs,kaynak,hg,ag,div,home,away,tahmin,p,odd,değer,gerçek_değer,sıra,merdiven,seviye
-Trabzonspor – Kocaelispor,T1,21.12,,,2026-12-21,,piyasa,,,T1,Trabzonspor,Kocaelispor,ÇŞ 1-2,0.8120803123552406,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Famalicao – Porto,P1,21.12,,,2026-12-21,,piyasa,,,P1,Famalicao,Porto,ÇŞ 1-2,0.8086666826919418,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Ath Bilbao – Betis,SP1,21.12,,,2026-12-21,,piyasa,,,SP1,Ath Bilbao,Betis,ÇŞ 1-2,0.7589729903242531,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Chelsea – Aston Villa,E0,21.12,,,2026-12-21,,piyasa,,,E0,Chelsea,Aston Villa,ÇŞ 1-2,0.7530960230301288,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1.0,oran,,,P1,Sp Braga,Academico Viseu,MS 1,0.74254096313769,1.27,-0.05697297681513369,False,0.0,False,🟢 Tier 1 — Düşük risk
-Stranraer – Annan Athletic,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC3,Stranraer,Annan Athletic,MS 1,0.725414935183953,1.28,-0.07146888296454024,False,0.0,False,🟢 Tier 1 — Düşük risk
-Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1.0,oran,,,P1,Sp Lisbon,Estoril,MS 1 & 2.5 Üst,0.7232140924249536,1.35,-0.02366097522631261,False,0.0,False,🟢 Tier 1 — Düşük risk
-Celta B – Eldense,SP2,21.12,,,2026-12-21,,piyasa,,,SP2,Celta B,Eldense,ÇŞ 1-2,0.7178148704581209,,,False,0.0,False,🟢 Tier 1 — Düşük risk
-Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1.0,korner,,,P1,Sp Braga,Academico Viseu,Korner 11.5 Alt,0.7385581276041584,1.21,-0.10634466559896838,False,0.0,False,🟢 Tier 1 — Düşük risk
-Famalicao – Porto,P1,21.12,,,2026-12-21,,piyasa,,,P1,Famalicao,Porto,MS 2,0.6875092169229606,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Rio Ave – Benfica,P1,21.12,,,2026-12-21,,piyasa,,,P1,Rio Ave,Benfica,2.5 Üst,0.6704652121563126,,,False,0.0,False,🟡 Tier 2 — Orta risk
-Trabzonspor – Kocaelispor,T1,21.12,,,2026-12-21,,piyasa,,,T1,Trabzonspor,Kocaelispor,MS 1,0.658483442447537,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC1,Ayr,Morton,MS 1,0.6262318047156992,1.45,-0.09196388316223625,False,0.0,False,🟡 Tier 2 — Orta risk
-Mansfield – Leyton Orient,E2,22.12,22:45,2026-12-22 22:45,2026-12-22,2.0,oran,,,E2,Mansfield,Leyton Orient,2.5 Üst,0.6040906791874742,1.43,-0.13615032876191202,False,0.0,False,🟡 Tier 2 — Orta risk
-Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,oran,,,SC1,Arbroath,Inverness C,MS 2,0.5880387233210149,1.53,-0.10030075331884714,False,0.0,False,🟡 Tier 2 — Orta risk
-Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC3,Elgin,Forfar,2.5 Üst,0.5878250718847476,1.46,-0.14177539504826842,False,0.0,False,🟡 Tier 2 — Orta risk
-Ross County – Montrose,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,model,,,SC2,Ross County,Montrose,KG Var,0.5438443048137522,1.85,0.006111963905441664,False,0.0,False,🟡 Tier 2 — Orta risk
-Olympiacos – AEK Athens,G1,23.12,21:00,2026-12-23 21:00,2026-12-23,3.0,oran,,,G1,Olympiakos,AEK,MS 1,0.5385257734791653,1.65,-0.11143247375937726,False,0.0,False,🟡 Tier 2 — Orta risk
-Alloa – East Fife,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC2,Alloa,East Fife,2.5 Alt,0.5063502882588203,1.63,-0.17464903013812294,False,0.0,False,🟡 Tier 2 — Orta risk
-Stranraer – Annan Athletic,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC3,Stranraer,Annan Athletic,MS 1 & 2.5 Üst,0.5022418825165071,1.82,-0.08591977381995697,False,0.0,True,🟡 Tier 2 — Orta risk
-Ath Bilbao – Betis,SP1,21.12,,,2026-12-21,,piyasa,,,SP1,Ath Bilbao,Betis,MS 1,0.5021591116984783,,,False,0.0,True,🟡 Tier 2 — Orta risk
-Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1.0,korner,,,P1,Sp Braga,Academico Viseu,Korner 10.5 Alt,0.653205679964963,1.4,-0.08551204804905177,False,0.0,True,🟡 Tier 2 — Orta risk
-Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1.0,korner,,,P1,Sp Lisbon,Estoril,Korner 9.5 Alt,0.5118058517545889,1.77,-0.09410364239437763,False,0.0,False,🟡 Tier 2 — Orta risk
-Chelsea – Aston Villa,E0,21.12,,,2026-12-21,,piyasa,,,E0,Chelsea,Aston Villa,MS 1,0.4822935168319662,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1.0,oran,,,P1,Sp Braga,Academico Viseu,MS 1 & 2.5 Üst,0.47480502688496673,1.88,-0.10736654945626256,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Trabzonspor – Kocaelispor,T1,21.12,,,2026-12-21,,piyasa,,,T1,Trabzonspor,Kocaelispor,MS 1 & 2.5 Üst,0.4535883971306383,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC3,Elgin,Forfar,MS 1 & 2.5 Üst,0.4451573306645894,1.98,-0.11858848528411303,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1.0,oran,,,P1,Sp Lisbon,Estoril,MS 1 & KG Var,0.4368038241971338,2.26,-0.012823357314477701,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Ross County – Montrose,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,model,,,SC2,Ross County,Montrose,MS 1 & KG Var,0.42260948329304127,2.2,-0.07025913675530915,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC1,Ayr,Morton,MS 1 & 2.5 Üst,0.39031839633039717,2.2,-0.14129952807312618,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Famalicao – Porto,P1,21.12,,,2026-12-21,,piyasa,,,P1,Famalicao,Porto,MS 2 & 2.5 Üst,0.3791126045549704,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Rio Ave – Benfica,P1,21.12,,,2026-12-21,,piyasa,,,P1,Rio Ave,Benfica,MS 2 & KG Var,0.37577976833385635,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,oran,,,SC1,Arbroath,Inverness C,MS 2 & 2.5 Üst,0.36568331803093523,2.32,-0.15161470216823036,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Celta B – Eldense,SP2,21.12,,,2026-12-21,,piyasa,,,SP2,Celta B,Eldense,MS 1,0.36035356324352286,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Mansfield – Leyton Orient,E2,22.12,22:45,2026-12-22 22:45,2026-12-22,2.0,oran,,,E2,Mansfield,Leyton Orient,MS 1 & 2.5 Üst,0.34211835232290866,2.53,-0.1344405686230412,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Ath Bilbao – Betis,SP1,21.12,,,2026-12-21,,piyasa,,,SP1,Ath Bilbao,Betis,MS 1 & 2.5 Üst,0.33129367490327893,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Olympiacos – AEK Athens,G1,23.12,21:00,2026-12-23 21:00,2026-12-23,3.0,oran,,,G1,Olympiakos,AEK,MS 1 & 2.5 Üst,0.3285295812463686,2.59,-0.14910838457190534,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Stranraer – Annan Athletic,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC3,Stranraer,Annan Athletic,MS 1 & KG Var,0.30348462306526364,2.68,-0.1866612101850934,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1.0,korner,,,P1,Sp Braga,Academico Viseu,Korner 8.5 Alt,0.4480799990398364,2.19,-0.018704802102758267,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1.0,korner,,,P1,Sp Lisbon,Estoril,Korner 8.5 Alt,0.40714869521002905,2.31,-0.05948651406483285,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Chelsea – Aston Villa,E0,21.12,,,2026-12-21,,piyasa,,,E0,Chelsea,Aston Villa,MS 1 & 2.5 Üst,0.34426495175955824,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1.0,oran,,,P1,Sp Braga,Academico Viseu,MS 1 & KG Var,0.3417070382918225,2.92,-0.0022154481878784438,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC3,Elgin,Forfar,MS 1 & KG Var,0.33648747658924655,2.8,-0.057835065550109754,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Trabzonspor – Kocaelispor,T1,21.12,,,2026-12-21,,piyasa,,,T1,Trabzonspor,Kocaelispor,MS 1 & KG Var,0.30772492106051164,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,oran,,,SC1,Arbroath,Inverness C,MS 2 & KG Var,0.2926259317577066,3.16,-0.07530205564564707,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC1,Ayr,Morton,MS 1 & KG Var,0.2872566764493719,3.08,-0.11524943653593445,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Mansfield – Leyton Orient,E2,22.12,22:45,2026-12-22 22:45,2026-12-22,2.0,oran,,,E2,Mansfield,Leyton Orient,MS 1 & KG Var,0.2710929972188828,3.19,-0.1352133388717639,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Famalicao – Porto,P1,21.12,,,2026-12-21,,piyasa,,,P1,Famalicao,Porto,MS 2 & KG Var,0.2653703020358812,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Ath Bilbao – Betis,SP1,21.12,,,2026-12-21,,piyasa,,,SP1,Ath Bilbao,Betis,MS 1 & KG Var,0.2605347565169275,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Olympiacos – AEK Athens,G1,23.12,21:00,2026-12-23 21:00,2026-12-23,3.0,oran,,,G1,Olympiakos,AEK,MS 1 & KG Var,0.25092833923643804,3.44,-0.13680651302665314,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Celta B – Eldense,SP2,21.12,,,2026-12-21,,piyasa,,,SP2,Celta B,Eldense,MS 1 & 2.5 Üst,0.21458299817344137,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1.0,korner,,,P1,Sp Braga,Academico Viseu,Korner 7.5 Alt,0.3396075789995612,3.0,0.01882273699868353,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1.0,korner,,,P1,Sp Lisbon,Estoril,Korner 7.5 Alt,0.30370541623243685,3.19,-0.031179722218526496,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,oran,,,SC1,Arbroath,Inverness C,1-2,0.15669151236960344,6.31,-0.011276556947802385,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1.0,oran,,,P1,Sp Braga,Academico Viseu,2-1,0.13812102189875655,7.22,-0.002766221890977749,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Trabzonspor – Kocaelispor,T1,21.12,,,2026-12-21,,piyasa,,,T1,Trabzonspor,Kocaelispor,2-1,0.1357852874738184,,,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Olympiacos – AEK Athens,G1,23.12,21:00,2026-12-23 21:00,2026-12-23,3.0,oran,,,G1,Olympiakos,AEK,2-1,0.13194946309930786,6.5,-0.14232848985449897,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Mansfield – Leyton Orient,E2,22.12,22:45,2026-12-22 22:45,2026-12-22,2.0,oran,,,E2,Mansfield,Leyton Orient,2-1,0.12441933433762166,6.68,-0.16887884662468733,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC1,Ayr,Morton,2-1,0.1231991539095186,6.3,-0.22384533037003285,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,oran,,,SC1,Arbroath,Inverness C,1-2,0.15669151236960344,6.31,-0.011276556947802385,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1.0,oran,,,P1,Sp Braga,Academico Viseu,2-1,0.13812102189875655,7.22,-0.002766221890977749,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Trabzonspor – Kocaelispor,T1,21.12,,,2026-12-21,,piyasa,,,T1,Trabzonspor,Kocaelispor,2-1,0.1357852874738184,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Olympiacos – AEK Athens,G1,23.12,21:00,2026-12-23 21:00,2026-12-23,3.0,oran,,,G1,Olympiakos,AEK,2-1,0.13194946309930786,6.5,-0.14232848985449897,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Mansfield – Leyton Orient,E2,22.12,22:45,2026-12-22 22:45,2026-12-22,2.0,oran,,,E2,Mansfield,Leyton Orient,2-1,0.12441933433762166,6.68,-0.16887884662468733,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC1,Ayr,Morton,2-1,0.1231991539095186,6.3,-0.22384533037003285,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Famalicao – Porto,P1,21.12,,,2026-12-21,,piyasa,,,P1,Famalicao,Porto,1-2,0.11765606524877986,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Ath Bilbao – Betis,SP1,21.12,,,2026-12-21,,piyasa,,,SP1,Ath Bilbao,Betis,2-1,0.11298364567177756,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Rio Ave – Benfica,P1,21.12,,,2026-12-21,,piyasa,,,P1,Rio Ave,Benfica,1-2,0.10461575330035089,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1.0,oran,,,P1,Sp Lisbon,Estoril,2-1,0.1017940519029551,8.38,-0.14696584505323618,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Chelsea – Aston Villa,E0,21.12,,,2026-12-21,,piyasa,,,E0,Chelsea,Aston Villa,2-1,0.09425657078298814,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Celta B – Eldense,SP2,21.12,,,2026-12-21,,piyasa,,,SP2,Celta B,Eldense,2-1,0.07353676700445619,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1.0,oran,,,P1,Sp Braga,Academico Viseu,MS 1 & KG Var,0.3417070382918225,2.92,-0.0022154481878784438,False,,,3️⃣ 3'lü kupon
-Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1.0,oran,,,P1,Sp Lisbon,Estoril,MS 1 & KG Var,0.4368038241971338,2.26,-0.012823357314477701,False,,,3️⃣ 3'lü kupon
-Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC3,Elgin,Forfar,MS 1 & KG Var,0.33648747658924655,2.8,-0.057835065550109754,False,,,3️⃣ 3'lü kupon
-Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1.0,oran,,,P1,Sp Braga,Academico Viseu,MS 1 & KG Var,0.3417070382918225,2.92,-0.0022154481878784438,False,,,📌 Kupon adayları
-Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1.0,oran,,,P1,Sp Lisbon,Estoril,MS 1 & KG Var,0.4368038241971338,2.26,-0.012823357314477701,False,,,📌 Kupon adayları
-Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC3,Elgin,Forfar,MS 1 & KG Var,0.33648747658924655,2.8,-0.057835065550109754,False,,,📌 Kupon adayları
-Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,oran,,,SC1,Arbroath,Inverness C,MS 2 & KG Var,0.2926259317577066,3.16,-0.07530205564564707,False,,,📌 Kupon adayları
-Stranraer – Annan Athletic,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC3,Stranraer,Annan Athletic,MS 1 & 2.5 Üst,0.5022418825165071,1.82,-0.08591977381995697,False,,,📌 Kupon adayları
-Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,oran,,,SC1,Arbroath,Inverness C,İY/MS 1/2,0.049741277861044826,22.9,0.1390752630179264,False,,,🎲 Çılgın kupon
-Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1.0,oran,,,P1,Sp Braga,Academico Viseu,İY/MS 2/1,0.048421185703892214,22.9,0.10884515261913164,False,,,🎲 Çılgın kupon
-Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1.0,oran,,,P1,Sp Lisbon,Estoril,İY/MS 2/1,0.050672758699966056,21.1,0.06919520856928374,False,,,🎲 Çılgın kupon
-Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC1,Ayr,Morton,İY/MS 2/1,0.04148816716581577,22.9,-0.04992097190281897,False,,,🎲 Çılgın kupon
+Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1,oran,,,P1,Sp Braga,Academico Viseu,MS 1,0.74254096313769,1.27,-0.05697297681513369,False,0.0,False,🟢 Tier 1 — Düşük risk
+Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1,oran,,,P1,Sp Lisbon,Estoril,MS 1 & 2.5 Üst,0.7232116161236538,1.35,-0.02366431823306725,False,0.0,False,🟢 Tier 1 — Düşük risk
+Stranraer – Annan Athletic,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC3,Stranraer,Annan Athletic,MS 1,0.7179307338648591,1.29,-0.07386935331433175,False,0.0,False,🟢 Tier 1 — Düşük risk
+Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1,korner,,,P1,Sp Braga,Academico Viseu,Korner 11.5 Alt,0.7385524895811661,1.21,-0.10635148760678903,False,0.0,False,🟢 Tier 1 — Düşük risk
+Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC1,Ayr,Morton,MS 1,0.6262318047156992,1.45,-0.09196388316223625,False,0.0,False,🟡 Tier 2 — Orta risk
+Mansfield – Leyton Orient,E2,22.12,22:45,2026-12-22 22:45,2026-12-22,2,oran,,,E2,Mansfield,Leyton Orient,2.5 Üst,0.6040906791874741,1.43,-0.13615032876191213,False,0.0,False,🟡 Tier 2 — Orta risk
+Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3,oran,,,SC1,Arbroath,Inverness C,MS 2,0.5880387233210149,1.53,-0.10030075331884714,False,0.0,False,🟡 Tier 2 — Orta risk
+Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC3,Elgin,Forfar,2.5 Üst,0.5878250718847476,1.46,-0.14177539504826842,False,0.0,False,🟡 Tier 2 — Orta risk
+Ross County – Montrose,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3,model,,,SC2,Ross County,Montrose,KG Var,0.5438443048137522,1.82,-0.010203365238970918,False,0.0,False,🟡 Tier 2 — Orta risk
+Alloa – East Fife,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC2,Alloa,East Fife,MS 1,0.5426217656367992,1.64,-0.11010030435564933,False,0.0,False,🟡 Tier 2 — Orta risk
+Olympiacos – AEK Athens,G1,23.12,21:00,2026-12-23 21:00,2026-12-23,3,oran,,,G1,Olympiakos,AEK,MS 1,0.5385257734791653,1.65,-0.11143247375937726,False,0.0,False,🟡 Tier 2 — Orta risk
+Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1,korner,,,P1,Sp Braga,Academico Viseu,Korner 10.5 Alt,0.6531987835206396,1.4,-0.08552170307110452,False,0.0,True,🟡 Tier 2 — Orta risk
+Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1,korner,,,P1,Sp Lisbon,Estoril,Korner 9.5 Alt,0.5117917345851832,1.8,-0.07877487774667014,False,0.0,False,🟡 Tier 2 — Orta risk
+Stranraer – Annan Athletic,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC3,Stranraer,Annan Athletic,MS 1 & 2.5 Üst,0.49815052739469323,1.84,-0.08340302959376444,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1,oran,,,P1,Sp Braga,Academico Viseu,MS 1 & 2.5 Üst,0.47480292539721286,1.88,-0.10737050025323991,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC3,Elgin,Forfar,MS 1 & 2.5 Üst,0.4451573306645894,1.98,-0.11858848528411303,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1,oran,,,P1,Sp Lisbon,Estoril,MS 1 & KG Var,0.43681900738347695,2.26,-0.012789043313342185,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Ross County – Montrose,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3,model,,,SC2,Ross County,Montrose,MS 1 & KG Var,0.42260948329304127,2.17,-0.08293742125410053,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC1,Ayr,Morton,MS 1 & 2.5 Üst,0.39031839633039717,2.2,-0.14129952807312618,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3,oran,,,SC1,Arbroath,Inverness C,MS 2 & 2.5 Üst,0.36568331803093523,2.32,-0.15161470216823036,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Mansfield – Leyton Orient,E2,22.12,22:45,2026-12-22 22:45,2026-12-22,2,oran,,,E2,Mansfield,Leyton Orient,MS 1 & 2.5 Üst,0.3421129547259478,2.53,-0.1344542245433521,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Alloa – East Fife,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC2,Alloa,East Fife,MS 1 & 2.5 Üst,0.340626289384246,2.53,-0.13821548785785764,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Olympiacos – AEK Athens,G1,23.12,21:00,2026-12-23 21:00,2026-12-23,3,oran,,,G1,Olympiakos,AEK,MS 1 & 2.5 Üst,0.3285295812463686,2.59,-0.14910838457190534,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1,korner,,,P1,Sp Braga,Academico Viseu,Korner 8.5 Alt,0.44807161503202997,2.19,-0.018723163079854444,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1,korner,,,P1,Sp Lisbon,Estoril,Korner 8.5 Alt,0.40713482545075286,2.37,-0.035090463681715645,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1,oran,,,P1,Sp Braga,Academico Viseu,MS 1 & KG Var,0.341714096750827,2.92,-0.0021948374875851995,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC3,Elgin,Forfar,MS 1 & KG Var,0.33648747658924655,2.8,-0.057835065550109754,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Stranraer – Annan Athletic,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC3,Stranraer,Annan Athletic,MS 1 & KG Var,0.30101238128258234,2.68,-0.19328681816267923,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3,oran,,,SC1,Arbroath,Inverness C,MS 2 & KG Var,0.2926259317577066,3.16,-0.07530205564564707,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC1,Ayr,Morton,MS 1 & KG Var,0.2872566764493719,3.08,-0.11524943653593445,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Mansfield – Leyton Orient,E2,22.12,22:45,2026-12-22 22:45,2026-12-22,2,oran,,,E2,Mansfield,Leyton Orient,MS 1 & KG Var,0.2710941147763125,3.19,-0.13520977386356314,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Alloa – East Fife,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC2,Alloa,East Fife,MS 1 & KG Var,0.2518785787533449,3.34,-0.158725546963828,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Olympiacos – AEK Athens,G1,23.12,21:00,2026-12-23 21:00,2026-12-23,3,oran,,,G1,Olympiakos,AEK,MS 1 & KG Var,0.25092833923643804,3.44,-0.13680651302665314,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1,korner,,,P1,Sp Braga,Academico Viseu,Korner 7.5 Alt,0.3395993978158719,3.0,0.018798193447615574,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1,korner,,,P1,Sp Lisbon,Estoril,Korner 7.5 Alt,0.30369282960155275,3.28,-0.0038875189069070837,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3,oran,,,SC1,Arbroath,Inverness C,1-2,0.15669151236960344,6.31,-0.011276556947802385,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1,oran,,,P1,Sp Braga,Academico Viseu,2-1,0.1381252393941573,7.22,-0.0027357715741843647,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Olympiacos – AEK Athens,G1,23.12,21:00,2026-12-23 21:00,2026-12-23,3,oran,,,G1,Olympiakos,AEK,2-1,0.13194946309930786,6.5,-0.14232848985449897,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Mansfield – Leyton Orient,E2,22.12,22:45,2026-12-22 22:45,2026-12-22,2,oran,,,E2,Mansfield,Leyton Orient,2-1,0.12440285447314513,6.68,-0.1689889321193906,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC1,Ayr,Morton,2-1,0.1231991539095186,6.3,-0.22384533037003285,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1,oran,,,P1,Sp Lisbon,Estoril,2-1,0.10182519013552975,8.38,-0.14670490666426061,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3,oran,,,SC1,Arbroath,Inverness C,1-2,0.15669151236960344,6.31,-0.011276556947802385,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1,oran,,,P1,Sp Braga,Academico Viseu,2-1,0.1381252393941573,7.22,-0.0027357715741843647,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Olympiacos – AEK Athens,G1,23.12,21:00,2026-12-23 21:00,2026-12-23,3,oran,,,G1,Olympiakos,AEK,2-1,0.13194946309930786,6.5,-0.14232848985449897,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Mansfield – Leyton Orient,E2,22.12,22:45,2026-12-22 22:45,2026-12-22,2,oran,,,E2,Mansfield,Leyton Orient,2-1,0.12440285447314513,6.68,-0.1689889321193906,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC1,Ayr,Morton,2-1,0.1231991539095186,6.3,-0.22384533037003285,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1,oran,,,P1,Sp Lisbon,Estoril,2-1,0.10182519013552975,8.38,-0.14670490666426061,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1,oran,,,P1,Sp Braga,Academico Viseu,MS 1 & KG Var,0.341714096750827,2.92,-0.0021948374875851995,False,,,3️⃣ 3'lü kupon
+Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1,oran,,,P1,Sp Lisbon,Estoril,MS 1 & KG Var,0.43681900738347695,2.26,-0.012789043313342185,False,,,3️⃣ 3'lü kupon
+Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC3,Elgin,Forfar,MS 1 & KG Var,0.33648747658924655,2.8,-0.057835065550109754,False,,,3️⃣ 3'lü kupon
+Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1,oran,,,P1,Sp Braga,Academico Viseu,MS 1 & KG Var,0.341714096750827,2.92,-0.0021948374875851995,False,,,📌 Kupon adayları
+Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1,oran,,,P1,Sp Lisbon,Estoril,MS 1 & KG Var,0.43681900738347695,2.26,-0.012789043313342185,False,,,📌 Kupon adayları
+Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC3,Elgin,Forfar,MS 1 & KG Var,0.33648747658924655,2.8,-0.057835065550109754,False,,,📌 Kupon adayları
+Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3,oran,,,SC1,Arbroath,Inverness C,MS 2 & KG Var,0.2926259317577066,3.16,-0.07530205564564707,False,,,📌 Kupon adayları
+Stranraer – Annan Athletic,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC3,Stranraer,Annan Athletic,MS 1 & 2.5 Üst,0.49815052739469323,1.84,-0.08340302959376444,False,,,📌 Kupon adayları
+Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3,oran,,,SC1,Arbroath,Inverness C,İY/MS 1/2,0.049741277861044826,22.9,0.1390752630179264,False,,,🎲 Çılgın kupon
+Braga – A. de Viseu ,P1,22.12,21:45,2026-12-22 21:45,2026-12-22,1,oran,,,P1,Sp Braga,Academico Viseu,İY/MS 2/1,0.048422805377114964,22.9,0.10888224313593264,False,,,🎲 Çılgın kupon
+Sporting Lizbon – Estoril Praia,P1,22.12,23:45,2026-12-22 23:45,2026-12-22,1,oran,,,P1,Sp Lisbon,Estoril,İY/MS 2/1,0.050679099102270864,21.1,0.06932899105791535,False,,,🎲 Çılgın kupon
+Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3,oran,,,SC1,Ayr,Morton,İY/MS 2/1,0.04148816716581577,22.9,-0.04992097190281897,False,,,🎲 Çılgın kupon

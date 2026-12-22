@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**25/172 tuttu** (isabet %15, beklenen %16) · -36.63 birim · 10 tahmin sonuç bekliyor
+**25/173 tuttu** (isabet %14, beklenen %16) · -37.63 birim · 9 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -16,7 +16,7 @@
 
 **23:45 · Famalicao – Porto**
 
-- ⏳ 0-1 · @5.48
+- ❌ 0-1 · @5.48 · 3-4
 
 ## 20.12.2026 Pazar
 
