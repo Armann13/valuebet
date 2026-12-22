@@ -16380,3 +16380,9 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-22 13:28,2026-12-22,22.12,P1,Sp Lisbon,Estoril,Sporting Lizbon – Estoril Praia,P1,🎲 Çılgın kupon,İY/MS 2/1,0.05070740245045613,21.45,0.08767378256228398,oran,,,,2026-12-22 23:45,,,,,,
 2026-12-22 13:28,2026-12-22,22.12,P1,Sp Braga,Academico Viseu,Braga – A. de Viseu ,P1,🎲 Çılgın kupon,İY/MS 2/1,0.048915032436363484,21.5,0.05167319738181497,oran,,,,2026-12-22 21:45,,,,,,
 2026-12-22 13:28,2026-12-23,23.12,SC1,Ayr,Morton,Ayr United – G. Morton,SC1,🎲 Çılgın kupon,İY/MS 2/1,0.0410658633250111,23.3,-0.04316538452724128,oran,,,,2026-12-23 22:45,,,,,,
+2026-12-22 21:25,2026-12-22,22.12,P1,Sp Braga,Academico Viseu,Braga – A. de Viseu ,P1,🟢 Tier 1 — Düşük risk,MS 1,0.723283866914885,1.3,-0.059730973010649446,oran,False,,,2026-12-22 21:45,,,,,,kadro
+2026-12-22 21:25,2026-12-22,22.12,P1,Sp Braga,Academico Viseu,Braga – A. de Viseu ,P1,🟡 Tier 2 — Orta risk,MS 1 & 2.5 Üst,0.5116453298888006,1.8,-0.0790384062001589,oran,True,,,2026-12-22 21:45,,,,,,kadro
+2026-12-22 21:25,2026-12-22,22.12,P1,Sp Braga,Academico Viseu,Braga – A. de Viseu ,P1,🔴 Tier 3 — Yüksek risk,MS 1 & KG Var,0.36822945354320424,2.61,-0.03892112625223698,oran,True,,,2026-12-22 21:45,,,,,,kadro
+2026-12-22 21:25,2026-12-22,22.12,P1,Sp Braga,Academico Viseu,Braga – A. de Viseu ,P1,🟢 Tier 1 — Düşük risk,Korner 11.5 Alt,0.7385524895811661,1.22,-0.09896596271097735,korner,False,,,2026-12-22 21:45,,,,,,kadro
+2026-12-22 21:25,2026-12-22,22.12,P1,Sp Braga,Academico Viseu,Braga – A. de Viseu ,P1,🟡 Tier 2 — Orta risk,Korner 10.5 Alt,0.6531987835206396,1.43,-0.06592573956548531,korner,True,,,2026-12-22 21:45,,,,,,kadro
+2026-12-22 21:25,2026-12-22,22.12,P1,Sp Braga,Academico Viseu,Braga – A. de Viseu ,P1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.14884308814371944,7.1,0.05678592582040798,oran,,,,2026-12-22 21:45,,,,,,kadro
