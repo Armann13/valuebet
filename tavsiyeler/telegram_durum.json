@@ -1,5 +1,5 @@
 {
- "son_ozet": "2026-12-21 18",
+ "son_ozet": "2026-12-22 08",
  "gonderilen": [
   "2026-10-04|Castellon – AD Ceuta|2.5 Alt",
   "2026-10-10|Ajax – NEC Nijmegen|2.5 Alt",
@@ -242,11 +242,10 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "kuponlar": [
-  "2️⃣|Espanyol – Getafe:En çok korner 2|Reading – Doncaster:MS 1 & 2.5 Üst",
-  "3️⃣|Blackpool – Luton Town:MS 2 & KG Var|Chesterfield – Exeter City:MS 1 & KG Var|Huddersfield – Stevenage:MS 1 & KG Var",
   "4️⃣|Barnet – Rotherham:MS 1 & KG Var|Dunfermline – Arbroath:MS 1 & KG Var|Mansfield – Stockport:MS 2 & KG Var|Plymouth – Bromley:MS 1 & KG Var",
   "🎲|Benfica – Famalicao:2.5 Alt|Blackpool – Luton Town:İY/MS 1/2|Chesterfield – Exeter City:İY/MS 2/1|Huddersfield – Stevenage:İY/MS 2/1|Mansfield – Stockport:İY/MS 1/2",
   "2️⃣|Barcelona – Atletico Madrid:MS 1 & KG Var|Dundee – Celtic:MS 2 & KG Var",
@@ -344,6 +343,8 @@
   "2️⃣|Celta Vigo B – Club Deportivo Eldense:En çok korner 2|Santa Clara – Vitoria Guimaraes:En çok korner 2",
   "🎲|Castellon – Granada:İY/MS 2/1|Deportivo La Coruna – Real Madrid:İY/MS 1/2|Famalicao – Porto:İY/MS 1/2|Rio Ave – Benfica:İY/MS 1/2",
   "2️⃣|Celta Vigo B – Club Deportivo Eldense:En çok korner 2|Sporting Lizbon – Estoril Praia:MS 1 & KG Var",
-  "🎲|Braga – A. de Viseu :İY/MS 2/1|Famalicao – Porto:İY/MS 1/2|Rio Ave – Benfica:İY/MS 1/2|Sporting Lizbon – Estoril Praia:İY/MS 2/1"
+  "🎲|Braga – A. de Viseu :İY/MS 2/1|Famalicao – Porto:İY/MS 1/2|Rio Ave – Benfica:İY/MS 1/2|Sporting Lizbon – Estoril Praia:İY/MS 2/1",
+  "2️⃣|Braga – A. de Viseu :MS 1 & 2.5 Üst|Sporting Lizbon – Estoril Praia:MS 1 & KG Var",
+  "🎲|Arbroath – Inverness:İY/MS 1/2|Ayr United – G. Morton:İY/MS 2/1|Braga – A. de Viseu :İY/MS 2/1|Sporting Lizbon – Estoril Praia:İY/MS 2/1"
  ]
 }
