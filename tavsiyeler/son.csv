@@ -1,27 +1,28 @@
 maç,lig,tarih,saat,baslama,gün,mbs,kaynak,hg,ag,div,home,away,tahmin,p,odd,değer,gerçek_değer,sıra,merdiven,seviye
-Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC3,Elgin,Forfar,KG Var,0.5902058811875224,1.52,-0.102887060594966,False,0.0,False,🟡 Tier 2 — Orta risk
-Ross County – Montrose,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,model,,,SC2,Ross County,Montrose,KG Var,0.5378735513983074,1.89,0.016581012142800944,False,0.0,False,🟡 Tier 2 — Orta risk
-Stranraer – Annan Athletic,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC3,Stranraer,Annan Athletic,KG Var,0.5299039772180523,1.57,-0.16805075576765793,False,0.0,False,🟡 Tier 2 — Orta risk
-Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,piyasa,,,SC1,Arbroath,Inverness C,MS 2,0.5286439314376976,1.65,-0.12773751312779902,False,0.0,False,🟡 Tier 2 — Orta risk
-Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC1,Ayr,Morton,KG Var,0.5250917927563793,1.61,-0.15460221366222926,False,0.0,False,🟡 Tier 2 — Orta risk
-Olympiacos – AEK Athens,G1,23.12,21:00,2026-12-23 21:00,2026-12-23,3.0,piyasa,,,G1,Olympiakos,AEK,MS 1,0.5111449805349841,1.58,-0.19239093075472502,False,0.0,False,🟡 Tier 2 — Orta risk
-Alloa – East Fife,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC2,Alloa,East Fife,MS 1,0.5072487642654071,1.8,-0.08695222432226724,False,0.0,False,🟡 Tier 2 — Orta risk
-Ross County – Montrose,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,model,,,SC2,Ross County,Montrose,MS 1 & KG Var,0.421079845473083,2.24,-0.05678114614029395,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC3,Elgin,Forfar,MS 1 & KG Var,0.37620160865080354,2.72,0.02326837553018568,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,piyasa,,,SC1,Arbroath,Inverness C,MS 2 & 2.5 Üst,0.3275220776191028,2.53,-0.17136914362366995,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Alloa – East Fife,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC2,Alloa,East Fife,MS 1 & 2.5 Üst,0.3229417649242443,2.92,-0.05701004642120666,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Olympiacos – AEK Athens,G1,23.12,21:00,2026-12-23 21:00,2026-12-23,3.0,piyasa,,,G1,Olympiakos,AEK,MS 1 & 2.5 Üst,0.3145659925051539,2.43,-0.23560463821247601,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Stranraer – Annan Athletic,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC3,Stranraer,Annan Athletic,MS 1 & KG Var,0.30623684426908687,2.69,-0.17622288891615634,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC1,Ayr,Morton,MS 1 & KG Var,0.2541946571177298,3.28,-0.16624152465384623,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,piyasa,,,SC1,Arbroath,Inverness C,MS 2 & KG Var,0.26351738069173686,3.35,-0.11721677468268155,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Alloa – East Fife,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC2,Alloa,East Fife,MS 1 & KG Var,0.24022575500248228,3.8,-0.08714213099056733,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Olympiacos – AEK Athens,G1,23.12,21:00,2026-12-23 21:00,2026-12-23,3.0,piyasa,,,G1,Olympiakos,AEK,MS 1 & KG Var,0.23749260276630155,3.28,-0.221024262926531,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,piyasa,,,SC1,Arbroath,Inverness C,1-2,0.1420491166850421,6.48,-0.07952172388092704,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Olympiacos – AEK Athens,G1,23.12,21:00,2026-12-23 21:00,2026-12-23,3.0,piyasa,,,G1,Olympiakos,AEK,2-1,0.12459367074432878,6.38,-0.2050923806511824,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC1,Ayr,Morton,2-1,0.10899210903868715,6.37,-0.3057202654235628,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,piyasa,,,SC1,Arbroath,Inverness C,1-2,0.1420491166850421,6.48,-0.07952172388092704,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Olympiacos – AEK Athens,G1,23.12,21:00,2026-12-23 21:00,2026-12-23,3.0,piyasa,,,G1,Olympiakos,AEK,2-1,0.12459367074432878,6.38,-0.2050923806511824,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC1,Ayr,Morton,2-1,0.10899210903868715,6.37,-0.3057202654235628,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC3,Elgin,Forfar,MS 1 & KG Var,0.37620160865080354,2.72,0.02326837553018568,False,,,📌 Kupon adayları
-Alloa – East Fife,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC2,Alloa,East Fife,MS 1 & 2.5 Üst,0.3229417649242443,2.92,-0.05701004642120666,False,,,📌 Kupon adayları
-Alloa – East Fife,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC2,Alloa,East Fife,MS 1,0.5072487642654071,1.8,-0.08695222432226724,False,,,📌 Kupon adayları
+Olympiakos – AEK,G1,23.12,,,2026-12-23,,piyasa,,,G1,Olympiakos,AEK,ÇŞ 1-X,0.7769626922673994,,,False,0.0,False,🟢 Tier 1 — Düşük risk
+Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC3,Elgin,Forfar,KG Var,0.6105422273973677,1.49,-0.09029208117792209,False,0.0,False,🟡 Tier 2 — Orta risk
+Ross County – Montrose,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,model,,,SC2,Ross County,Montrose,KG Var,0.5584374238690557,1.84,0.027524859919062505,False,0.0,False,🟡 Tier 2 — Orta risk
+Stranraer – Annan Athletic,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC3,Stranraer,Annan Athletic,KG Var,0.5299039772185427,1.64,-0.13095747736159014,False,0.0,False,🟡 Tier 2 — Orta risk
+Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,piyasa,,,SC1,Arbroath,Inverness C,MS 2,0.5286439314376976,1.64,-0.13302395244217602,False,0.0,False,🟡 Tier 2 — Orta risk
+Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC1,Ayr,Morton,KG Var,0.525091792756867,1.62,-0.1493512957338754,False,0.0,False,🟡 Tier 2 — Orta risk
+Olympiakos – AEK,G1,23.12,,,2026-12-23,,piyasa,,,G1,Olympiakos,AEK,MS 1,0.5111449805349841,,,False,0.0,True,🟡 Tier 2 — Orta risk
+Alloa – East Fife,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC2,Alloa,East Fife,MS 1,0.5072487642654069,1.87,-0.051444810823689124,False,0.0,False,🟡 Tier 2 — Orta risk
+Ross County – Montrose,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,model,,,SC2,Ross County,Montrose,MS 1 & KG Var,0.44675078452415723,2.11,-0.05735584465402832,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC3,Elgin,Forfar,MS 1 & KG Var,0.40744785971187814,2.56,0.04306652086240814,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,piyasa,,,SC1,Arbroath,Inverness C,MS 2 & 2.5 Üst,0.327522077618898,2.5,-0.18119480595275494,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Alloa – East Fife,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC2,Alloa,East Fife,MS 1 & 2.5 Üst,0.32294176492425375,2.98,-0.037633540525723874,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Olympiakos – AEK,G1,23.12,,,2026-12-23,,piyasa,,,G1,Olympiakos,AEK,MS 1 & 2.5 Üst,0.3145659925051539,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Stranraer – Annan Athletic,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC3,Stranraer,Annan Athletic,MS 1 & KG Var,0.30623684426948716,2.63,-0.19459709957124882,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC1,Ayr,Morton,MS 1 & KG Var,0.25419465711787587,3.19,-0.18911904379397604,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,piyasa,,,SC1,Arbroath,Inverness C,MS 2 & KG Var,0.2635173806920834,3.34,-0.11985194848844138,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Alloa – East Fife,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC2,Alloa,East Fife,MS 1 & KG Var,0.2402257550024542,3.81,-0.08473987344064948,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Olympiakos – AEK,G1,23.12,,,2026-12-23,,piyasa,,,G1,Olympiakos,AEK,MS 1 & KG Var,0.23749260276630177,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,piyasa,,,SC1,Arbroath,Inverness C,1-2,0.14204911668501397,6.48,-0.07952172388110945,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Olympiakos – AEK,G1,23.12,,,2026-12-23,,piyasa,,,G1,Olympiakos,AEK,2-1,0.12459367074432916,,,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC1,Ayr,Morton,2-1,0.1089921090383294,6.35,-0.30790010760660835,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Arbroath – Inverness,SC1,23.12,22:30,2026-12-23 22:30,2026-12-23,3.0,piyasa,,,SC1,Arbroath,Inverness C,1-2,0.14204911668501397,6.48,-0.07952172388110945,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Olympiakos – AEK,G1,23.12,,,2026-12-23,,piyasa,,,G1,Olympiakos,AEK,2-1,0.12459367074432916,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Ayr United – G. Morton,SC1,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC1,Ayr,Morton,2-1,0.1089921090383294,6.35,-0.30790010760660835,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Elgin City – Forfar,SC3,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,oran,,,SC3,Elgin,Forfar,MS 1 & KG Var,0.40744785971187814,2.56,0.04306652086240814,False,,,📌 Kupon adayları
+Alloa – East Fife,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC2,Alloa,East Fife,MS 1 & 2.5 Üst,0.32294176492425375,2.98,-0.037633540525723874,False,,,📌 Kupon adayları
+Alloa – East Fife,SC2,23.12,22:45,2026-12-23 22:45,2026-12-23,3.0,piyasa,,,SC2,Alloa,East Fife,MS 1,0.5072487642654069,1.87,-0.051444810823689124,False,,,📌 Kupon adayları

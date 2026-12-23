@@ -6,12 +6,36 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3221 | 3208 | 1564 | -447.88 |
-| sonra | 2599 | 2588 | 1239 | -367.26 |
+| önce | 3230 | 3208 | 1564 | -447.88 |
+| sonra | 2607 | 2588 | 1239 | -367.26 |
 
-Değişen tahmin: 726 (720 sonuçlandı: eski 504, yeni 387 tuttu).
+Değişen tahmin: 728 (720 sonuçlandı: eski 504, yeni 387 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
+
+## 23.12 · Ayr United – G. Morton
+
+Kadro mesajı: 23.12 22:02
+
+- 🟡 Tier 2: ⏳ MS 1 @1.45 → ⏳ KG Var @1.62 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.23 → ⏳ MS 1 & KG Var @3.19 (değişti)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.13 → — (kalktı)
+
+## 23.12 · Arbroath – Inverness
+
+Kadro mesajı: 23.12 21:50
+
+- 🟡 Tier 2: ⏳ MS 2 @1.56 → ⏳ MS 2 @1.64 (aynı)
+- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @2.37 → ⏳ MS 2 & 2.5 Üst @2.50 (aynı)
+- 🟣 Tier 4: ⏳ MS 2 & KG Var @3.19 → ⏳ MS 2 & KG Var @3.34 (aynı)
+
+## 23.12 · Olympiacos – AEK Athens
+
+Kadro mesajı: 23.12 20:20
+
+- 🟡 Tier 2: ⏳ MS 1 @1.65 → ⏳ MS 1 @1.58 (aynı)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.59 → ⏳ MS 1 & 2.5 Üst @2.39 (aynı)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.44 → ⏳ MS 1 & KG Var @3.23 (aynı)
 
 ## 22.12 · Mansfield – Leyton Orient
 
