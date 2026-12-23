@@ -16399,3 +16399,7 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-22 22:27,2026-12-23,23.12,G1,Olympiakos,AEK,Olympiacos – AEK Athens,G1,🎲 Çılgın kupon,İY/MS 2/1,0.037759523186677316,24.2,-0.08621953888240896,oran,,,,2026-12-23 21:00,,,,,,
 2026-12-23 13:21,2026-12-23,23.12,SC3,Elgin,Forfar,Elgin City – Forfar,SC3,🟡 Tier 2 — Orta risk,KG Var,0.5902058811875059,1.52,-0.10288706059499098,oran,False,,,2026-12-23 22:45,,,,,,
 2026-12-23 13:21,2026-12-23,23.12,SC3,Stranraer,Annan Athletic,Stranraer – Annan Athletic,SC3,🟡 Tier 2 — Orta risk,KG Var,0.5299039772185427,1.61,-0.14685459667814627,piyasa,False,,,2026-12-23 22:45,,,,,,
+2026-12-23 20:20,2026-12-23,23.12,G1,Olympiakos,AEK,Olympiacos – AEK Athens,G1,🟡 Tier 2 — Orta risk,MS 1,0.5111449805349841,1.58,-0.19239093075472502,piyasa,False,,,2026-12-23 21:00,,,,,,kadro
+2026-12-23 20:20,2026-12-23,23.12,G1,Olympiakos,AEK,Olympiacos – AEK Athens,G1,🔴 Tier 3 — Yüksek risk,MS 1 & 2.5 Üst,0.3145659925051539,2.39,-0.24818727791268214,piyasa,True,,,2026-12-23 21:00,,,,,,kadro
+2026-12-23 20:20,2026-12-23,23.12,G1,Olympiakos,AEK,Olympiacos – AEK Athens,G1,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.23749260276630177,3.23,-0.23289889306484524,piyasa,True,,,2026-12-23 21:00,,,,,,kadro
+2026-12-23 20:20,2026-12-23,23.12,G1,Olympiakos,AEK,Olympiacos – AEK Athens,G1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.12459367074432916,6.38,-0.20509238065117996,piyasa,,,,2026-12-23 21:00,,,,,,kadro
