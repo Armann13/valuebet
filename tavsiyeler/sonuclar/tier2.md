@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1705/3163 tuttu** (isabet %54, beklenen %58) · -500.29 birim · 108 tahmin sonuç bekliyor
+**1705/3163 tuttu** (isabet %54, beklenen %58) · -500.29 birim · 110 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -23,6 +23,7 @@
 **22:45 · Elgin City – Forfar**
 
 - ⏳ 2.5 Üst · @1.43
+- ⏳ KG Var · @1.52
 
 **22:45 · Ross County – Montrose**
 
@@ -31,6 +32,10 @@
 **22:45 · Alloa – East Fife**
 
 - ⏳ MS 1 · @1.64
+
+**22:45 · Stranraer – Annan Athletic**
+
+- ⏳ KG Var · @1.61
 
 ## 22.12.2026 Salı
 

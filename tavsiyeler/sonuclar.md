@@ -1,6 +1,6 @@
 # Tavsiye sonuçları
 
-Son güncelleme: 23.12.2026 10:21. Telegram mesajına giren tahminler (ilk gönderildiği andaki olasılık ve İddaa oranıyla; 29.10'dan beri Telegram'da kuponlar ve 💎 gösteriliyor, Tier'lar tam raporda ve aynı ölçütle burada izleniyor). Kâr/zarar: her tahmine tek başına 1 birim (kombine / MBS hesaba katılmaz). **Beklenen** = tahminlerin ortalama olasılığı; gerçek isabet buna yakınsa olasılıklar doğru demektir. Kâr isabetten değil fiyattan gelir: 💎 dışındaki tahminlerin İddaa fiyatı adil fiyatın altındadır, uzun vadede zarar beklenir.
+Son güncelleme: 23.12.2026 14:26. Telegram mesajına giren tahminler (ilk gönderildiği andaki olasılık ve İddaa oranıyla; 29.10'dan beri Telegram'da kuponlar ve 💎 gösteriliyor, Tier'lar tam raporda ve aynı ölçütle burada izleniyor). Kâr/zarar: her tahmine tek başına 1 birim (kombine / MBS hesaba katılmaz). **Beklenen** = tahminlerin ortalama olasılığı; gerçek isabet buna yakınsa olasılıklar doğru demektir. Kâr isabetten değil fiyattan gelir: 💎 dışındaki tahminlerin İddaa fiyatı adil fiyatın altındadır, uzun vadede zarar beklenir.
 
 ## Tüm zamanlar
 
@@ -9,7 +9,7 @@ Son güncelleme: 23.12.2026 10:21. Telegram mesajına giren tahminler (ilk gönd
 | seviye | tahmin | sonuçlanan | tutan | isabet | beklenen | kâr/zarar (birim) | ROI |
 |---|---|---|---|---|---|---|---|
 | [🟢 Tier 1](sonuclar/tier1.md) | 1716 | 1621 | 1145 | %71 | %73 | -202.91 | %-13 |
-| [🟡 Tier 2](sonuclar/tier2.md) | 3271 | 3163 | 1705 | %54 | %58 | -500.29 | %-16 |
+| [🟡 Tier 2](sonuclar/tier2.md) | 3273 | 3163 | 1705 | %54 | %58 | -500.29 | %-16 |
 | [🔴 Tier 3](sonuclar/tier3.md) | 2549 | 2455 | 927 | %38 | %40 | -377.73 | %-15 |
 | [🟣 Tier 4](sonuclar/tier4.md) | 1645 | 1581 | 412 | %26 | %27 | -262.80 | %-17 |
 | [⚡ Tier 5](sonuclar/tier5.md) | 185 | 174 | 25 | %14 | %16 | -38.63 | %-22 |
@@ -521,4 +521,4 @@ Değişen tahmin: 726 (720 sonuçlandı: eski 504, yeni 387 tuttu).
 | 21.12.2026 | 42 | 42 | 10 | %24 | %38 | -17.77 |
 | 20.12.2026 | 310 | 302 | 128 | %42 | %41 | -22.57 |
 | 22.12.2026 | 28 | 13 | 4 | %31 | %45 | -5.05 |
-| 23.12.2026 | 28 | 0 | 0 | — | — | — |
+| 23.12.2026 | 30 | 0 | 0 | — | — | — |
