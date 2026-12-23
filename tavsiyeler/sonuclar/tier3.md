@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**927/2455 tuttu** (isabet %38, beklenen %40) · -377.73 birim · 94 tahmin sonuç bekliyor
+**927/2456 tuttu** (isabet %38, beklenen %40) · -378.73 birim · 93 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,7 +10,7 @@
 
 **21:00 · Olympiacos – AEK Athens**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.59
+- ❌ ↳ MS 1 & 2.5 Üst · @2.59 · 1-1
 
 **22:30 · Arbroath – Inverness**
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1705/3163 tuttu** (isabet %54, beklenen %58) · -500.29 birim · 110 tahmin sonuç bekliyor
+**1705/3164 tuttu** (isabet %54, beklenen %58) · -501.29 birim · 110 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,7 +10,7 @@
 
 **21:00 · Olympiacos – AEK Athens**
 
-- ⏳ MS 1 · @1.65
+- ❌ MS 1 · @1.65 · 1-1
 
 **22:30 · Arbroath – Inverness**
 
@@ -19,6 +19,7 @@
 **22:45 · Ayr United – G. Morton**
 
 - ⏳ MS 1 · @1.45
+- ⏳ KG Var · @1.62
 
 **22:45 · Elgin City – Forfar**
 

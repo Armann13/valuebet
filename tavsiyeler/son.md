@@ -8,45 +8,60 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 
 ## 🟢 Tier 1 — Düşük risk
 
+• Ross County – Montrose (SC2, 23.12): **MS 1** — olasılık %83, adil oran 1.21, İddaa oranı yok _(sadece model)_
+• Ayr – Morton (SC1, 23.12): **ÇŞ 1-X** — olasılık %82, adil oran 1.23, İddaa oranı yok
+• Stranraer – Annan Athletic (SC3, 23.12): **ÇŞ 1-2** — olasılık %80, adil oran 1.26, İddaa oranı yok
+• Arbroath – Inverness C (SC1, 23.12): **ÇŞ X-2** — olasılık %78, adil oran 1.28, İddaa oranı yok
 • Olympiakos – AEK (G1, 23.12): **ÇŞ 1-X** — olasılık %78, adil oran 1.29, İddaa oranı yok
+• Alloa – East Fife (SC2, 23.12): **ÇŞ 1-X** — olasılık %77, adil oran 1.30, İddaa oranı yok
+• Elgin – Forfar (SC3, 23.12): **ÇŞ 1-2** — olasılık %73, adil oran 1.37, İddaa oranı yok _(sadece model)_
 
 ## 🟡 Tier 2 — Orta risk
 
-• Elgin City – Forfar (SC3, 23.12 22:45): **KG Var** — olasılık %61, adil oran 1.64, İddaa 1.49 (değer -9%), MBS 3 _(İddaa oranına ayarlı)_
-• Ross County – Montrose (SC2, 23.12 22:45): **KG Var** — olasılık %56, adil oran 1.79, İddaa 1.84 (değer +3%), MBS 3 _(sadece model)_
-• Stranraer – Annan Athletic (SC3, 23.12 22:45): **KG Var** — olasılık %53, adil oran 1.89, İddaa 1.64 (değer -13%), MBS 3
-• Arbroath – Inverness (SC1, 23.12 22:30): **MS 2** — olasılık %53, adil oran 1.89, İddaa 1.64 (değer -13%), MBS 3
-• Ayr United – G. Morton (SC1, 23.12 22:45): **KG Var** — olasılık %53, adil oran 1.90, İddaa 1.62 (değer -15%), MBS 3
+• ↳ Ross County – Montrose (SC2, 23.12): **MS 1 & 2.5 Üst** — olasılık %66, adil oran 1.51, İddaa oranı yok _(sadece model)_
+• ↳ Stranraer – Annan Athletic (SC3, 23.12): **MS 1** — olasılık %65, adil oran 1.54, İddaa oranı yok
+• ↳ Ayr – Morton (SC1, 23.12): **MS 1** — olasılık %56, adil oran 1.78, İddaa oranı yok
+• ↳ Arbroath – Inverness C (SC1, 23.12): **MS 2** — olasılık %53, adil oran 1.89, İddaa oranı yok
 • ↳ Olympiakos – AEK (G1, 23.12): **MS 1** — olasılık %51, adil oran 1.96, İddaa oranı yok
-• Alloa – East Fife (SC2, 23.12 22:45): **MS 1** — olasılık %51, adil oran 1.97, İddaa 1.87 (değer -5%), MBS 3
+• ↳ Alloa – East Fife (SC2, 23.12): **MS 1** — olasılık %51, adil oran 1.97, İddaa oranı yok
 
 ## 🔴 Tier 3 — Yüksek risk
 
-• ↳ Ross County – Montrose (SC2, 23.12 22:45): **MS 1 & KG Var** — olasılık %45, adil oran 2.24, İddaa 2.11 (değer -6%), MBS 3 _(sadece model)_
-• ↳ Elgin City – Forfar (SC3, 23.12 22:45): **MS 1 & KG Var** — olasılık %41, adil oran 2.45, İddaa 2.56 (değer +4%), MBS 3 _(İddaa oranına ayarlı)_
-• ↳ Arbroath – Inverness (SC1, 23.12 22:30): **MS 2 & 2.5 Üst** — olasılık %33, adil oran 3.05, İddaa 2.50 (değer -18%), MBS 3
-• ↳ Alloa – East Fife (SC2, 23.12 22:45): **MS 1 & 2.5 Üst** — olasılık %32, adil oran 3.10, İddaa 2.98 (değer -4%), MBS 3
+• ↳ Stranraer – Annan Athletic (SC3, 23.12): **MS 1 & 2.5 Üst** — olasılık %43, adil oran 2.31, İddaa oranı yok
+• ↳ Elgin – Forfar (SC3, 23.12): **MS 2** — olasılık %40, adil oran 2.49, İddaa oranı yok _(sadece model)_
+• ↳ Ross County – Montrose (SC2, 23.12): **MS 1 & KG Var** — olasılık %38, adil oran 2.64, İddaa oranı yok _(sadece model)_
+• ↳ Ayr – Morton (SC1, 23.12): **MS 1 & 2.5 Üst** — olasılık %35, adil oran 2.88, İddaa oranı yok
+• ↳ Arbroath – Inverness C (SC1, 23.12): **MS 2 & 2.5 Üst** — olasılık %33, adil oran 3.05, İddaa oranı yok
+• ↳ Alloa – East Fife (SC2, 23.12): **MS 1 & 2.5 Üst** — olasılık %32, adil oran 3.10, İddaa oranı yok
 • ↳ Olympiakos – AEK (G1, 23.12): **MS 1 & 2.5 Üst** — olasılık %31, adil oran 3.18, İddaa oranı yok
-• ↳ Stranraer – Annan Athletic (SC3, 23.12 22:45): **MS 1 & KG Var** — olasılık %31, adil oran 3.27, İddaa 2.63 (değer -19%), MBS 3
-• ↳ Ayr United – G. Morton (SC1, 23.12 22:45): **MS 1 & KG Var** — olasılık %25, adil oran 3.93, İddaa 3.19 (değer -19%), MBS 3
 
 ## 🟣 Tier 4 — Çok yüksek risk
 
-• ↳ Arbroath – Inverness (SC1, 23.12 22:30): **MS 2 & KG Var** — olasılık %26, adil oran 3.79, İddaa 3.34 (değer -12%), MBS 3
-• ↳ Alloa – East Fife (SC2, 23.12 22:45): **MS 1 & KG Var** — olasılık %24, adil oran 4.16, İddaa 3.81 (değer -8%), MBS 3
+• ↳ Stranraer – Annan Athletic (SC3, 23.12): **MS 1 & KG Var** — olasılık %31, adil oran 3.27, İddaa oranı yok
+• ↳ Arbroath – Inverness C (SC1, 23.12): **MS 2 & KG Var** — olasılık %26, adil oran 3.79, İddaa oranı yok
+• ↳ Ayr – Morton (SC1, 23.12): **MS 1 & KG Var** — olasılık %25, adil oran 3.93, İddaa oranı yok
+• ↳ Elgin – Forfar (SC3, 23.12): **MS 2 & 2.5 Üst** — olasılık %24, adil oran 4.10, İddaa oranı yok _(sadece model)_
+• ↳ Alloa – East Fife (SC2, 23.12): **MS 1 & KG Var** — olasılık %24, adil oran 4.16, İddaa oranı yok
 • ↳ Olympiakos – AEK (G1, 23.12): **MS 1 & KG Var** — olasılık %24, adil oran 4.21, İddaa oranı yok
 
 ## ⚡ Tier 5 — Aşırı risk (kısa kesin skor)
 
-• Arbroath – Inverness (SC1, 23.12 22:30): **1-2** — olasılık %14, adil oran 7.04, İddaa 6.48 (değer -8%), MBS 3
+• Arbroath – Inverness C (SC1, 23.12): **1-2** — olasılık %14, adil oran 7.04, İddaa oranı yok
 • Olympiakos – AEK (G1, 23.12): **2-1** — olasılık %12, adil oran 8.03, İddaa oranı yok
-• Ayr United – G. Morton (SC1, 23.12 22:45): **2-1** — olasılık %11, adil oran 9.17, İddaa 6.35 (değer -31%), MBS 3
+• Stranraer – Annan Athletic (SC3, 23.12): **2-1** — olasılık %12, adil oran 8.10, İddaa oranı yok
+• Ayr – Morton (SC1, 23.12): **2-1** — olasılık %11, adil oran 9.17, İddaa oranı yok
+• Alloa – East Fife (SC2, 23.12): **2-1** — olasılık %11, adil oran 9.33, İddaa oranı yok
+• Elgin – Forfar (SC3, 23.12): **1-2** — olasılık %9, adil oran 11.45, İddaa oranı yok _(sadece model)_
 
 ## 🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 
-• Arbroath – Inverness (SC1, 23.12 22:30): **1-2** — olasılık %14, adil oran 7.04, İddaa 6.48 (değer -8%), MBS 3
+• Arbroath – Inverness C (SC1, 23.12): **1-2** — olasılık %14, adil oran 7.04, İddaa oranı yok
 • Olympiakos – AEK (G1, 23.12): **2-1** — olasılık %12, adil oran 8.03, İddaa oranı yok
-• Ayr United – G. Morton (SC1, 23.12 22:45): **2-1** — olasılık %11, adil oran 9.17, İddaa 6.35 (değer -31%), MBS 3
+• Stranraer – Annan Athletic (SC3, 23.12): **2-1** — olasılık %12, adil oran 8.10, İddaa oranı yok
+• Ayr – Morton (SC1, 23.12): **2-1** — olasılık %11, adil oran 9.17, İddaa oranı yok
+• Alloa – East Fife (SC2, 23.12): **2-1** — olasılık %11, adil oran 9.33, İddaa oranı yok
+• Elgin – Forfar (SC3, 23.12): **1-2** — olasılık %9, adil oran 11.45, İddaa oranı yok _(sadece model)_
+• Ross County – Montrose (SC2, 23.12): **3-1** — olasılık %8, adil oran 12.63, İddaa oranı yok _(sadece model)_
 
 ## 2️⃣ 2'li kupon
 
@@ -64,9 +79,7 @@ Bugün ve yarın 2.20-3.50 oranlı, değeri yeterli 4 farklı maç yok.
 
 Kuponlara girebilecek tüm ayaklar (oran 1.60+; MS, MS & 2.5 Üst, MS & KG Var, en çok korner; değer %-10 ile %+20 arası), en değerliden. Kendi kuponunu kurmak için.
 
-• Elgin City – Forfar (SC3, 23.12 22:45): **MS 1 & KG Var** — olasılık %41, adil oran 2.45, İddaa 2.56 (değer +4%), MBS 3 _(İddaa oranına ayarlı)_
-• Alloa – East Fife (SC2, 23.12 22:45): **MS 1 & 2.5 Üst** — olasılık %32, adil oran 3.10, İddaa 2.98 (değer -4%), MBS 3
-• Alloa – East Fife (SC2, 23.12 22:45): **MS 1** — olasılık %51, adil oran 1.97, İddaa 1.87 (değer -5%), MBS 3
+Uygun ayak yok.
 
 ## 💎 Değeri pozitif olanlar (risk seviyesinden bağımsız)
 

@@ -6,8 +6,8 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3230 | 3208 | 1564 | -447.88 |
-| sonra | 2607 | 2588 | 1239 | -367.26 |
+| önce | 3231 | 3211 | 1564 | -450.88 |
+| sonra | 2607 | 2591 | 1239 | -370.26 |
 
 Değişen tahmin: 728 (720 sonuçlandı: eski 504, yeni 387 tuttu).
 
@@ -17,7 +17,7 @@ Değişen tahmin: 728 (720 sonuçlandı: eski 504, yeni 387 tuttu).
 
 Kadro mesajı: 23.12 22:02
 
-- 🟡 Tier 2: ⏳ MS 1 @1.45 → ⏳ KG Var @1.62 (değişti)
+- 🟡 Tier 2: ⏳ MS 1 @1.45, ⏳ KG Var @1.62 → ⏳ KG Var @1.62 (değişti)
 - 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.23 → ⏳ MS 1 & KG Var @3.19 (değişti)
 - 🟣 Tier 4: ⏳ MS 1 & KG Var @3.13 → — (kalktı)
 
@@ -33,9 +33,9 @@ Kadro mesajı: 23.12 21:50
 
 Kadro mesajı: 23.12 20:20
 
-- 🟡 Tier 2: ⏳ MS 1 @1.65 → ⏳ MS 1 @1.58 (aynı)
-- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.59 → ⏳ MS 1 & 2.5 Üst @2.39 (aynı)
-- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.44 → ⏳ MS 1 & KG Var @3.23 (aynı)
+- 🟡 Tier 2: ❌ MS 1 @1.65 → ❌ MS 1 @1.58 (aynı)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.59 → ❌ MS 1 & 2.5 Üst @2.39 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.44 → ❌ MS 1 & KG Var @3.23 (aynı)
 
 ## 22.12 · Mansfield – Leyton Orient
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**32/339 tuttu** (isabet %9, beklenen %11) · +222.89 birim · 75 tahmin sonuç bekliyor
+**32/340 tuttu** (isabet %9, beklenen %11) · +221.89 birim · 74 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -11,7 +11,7 @@
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ⏳ 22.12 23:45 Sporting Lizbon – Estoril Praia · İY/MS 2/1 · @21.00
-- ⏳ 23.12 21:00 Olympiacos – AEK Athens · İY/MS 2/1 · @24.20
+- ❌ 23.12 21:00 Olympiacos – AEK Athens · İY/MS 2/1 · @24.20
 - ⏳ 23.12 22:30 Arbroath – Inverness · İY/MS 1/2 · @23.30
 - ⏳ 23.12 22:45 Ayr United – G. Morton · İY/MS 2/1 · @23.75
 
