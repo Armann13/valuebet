@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1692/3141 tuttu** (isabet %54, beklenen %58) · -498.12 birim · 130 tahmin sonuç bekliyor
+**1705/3163 tuttu** (isabet %54, beklenen %58) · -500.29 birim · 108 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -41,7 +41,7 @@
 
 **22:45 · Mansfield – Leyton Orient**
 
-- ⏳ 2.5 Üst · @1.43
+- ❌ 2.5 Üst · @1.43 · 1-1
 
 **23:45 · Sporting Lizbon – Estoril Praia**
 
@@ -62,7 +62,7 @@
 
 **22:30 · Celta Vigo B – Club Deportivo Eldense**
 
-- ⏳ En çok korner 2 · @1.78
+- ❌ En çok korner 2 · @1.78 · korner 4-4
 
 **23:00 · Athletic Bilbao – Real Betis**
 
@@ -273,7 +273,7 @@
 
 **20:30 · S.Gijon – Leganes**
 
-- ⏳ ↳ Korner 10.5 Alt · @1.50
+- ✅ ↳ Korner 10.5 Alt · @1.50 · korner 1-4
 
 **21:00 · CF Estrela – Maritimo**
 
@@ -397,8 +397,8 @@
 
 **16:00 · Başakşehir – Erzurumspor FK**
 
-- ⏳ MS 1 · @1.43
-- ⏳ Korner 9.5 Alt · @1.56
+- ❌ MS 1 · @1.43 · 1-1
+- ✅ Korner 9.5 Alt · @1.56 · korner 5-3
 
 **16:00 · CE Sabadell FC – Las Palmas**
 
@@ -458,8 +458,8 @@
 
 **17:30 · Mainz – Köln**
 
-- ⏳ MS 1 · @1.79
-- ⏳ Korner 10.5 Alt · @1.56
+- ❌ MS 1 · @1.79 · 2-2
+- ❌ Korner 10.5 Alt · @1.56 · korner 10-4
 
 **18:00 · Manchester City – Hull City**
 
@@ -474,8 +474,8 @@
 
 **18:00 · Airdrieonian – Ross County**
 
-- ⏳ MS 2 · @1.42
-- ⏳ KG Var · @1.52
+- ✅ MS 2 · @1.42 · 0-1
+- ❌ KG Var · @1.52 · 0-1
 
 **18:00 · Stockport – MK Dons**
 
@@ -515,7 +515,7 @@
 
 **18:00 · Elgin City – Spartans Edinburgh FC**
 
-- ⏳ KG Var · @1.43
+- ✅ KG Var · @1.43 · 3-3
 
 **18:00 · York City – Crawley Town**
 
@@ -534,8 +534,8 @@
 
 **18:00 · Edinburgh – Stranraer**
 
-- ⏳ MS 2 · @1.62
-- ⏳ KG Var · @1.50
+- ✅ MS 2 · @1.62 · 0-3
+- ❌ KG Var · @1.50 · 0-3
 
 **18:00 · Norwich City – Wolverhampton**
 
@@ -556,8 +556,8 @@
 
 **18:00 · Queen of The South – Peterhead**
 
-- ⏳ 2.5 Üst · @1.56
-- ⏳ KG Var · @1.44
+- ✅ 2.5 Üst · @1.56 · 1-4
+- ✅ KG Var · @1.44 · 1-4
 
 **18:00 · Grimsby Town – Barnet**
 
@@ -594,12 +594,12 @@
 
 **18:00 · Montrose – East Kilbri**
 
-- ⏳ MS 2 & 2.5 Üst · @1.80
-- ⏳ MS 2 · @1.43
+- ✅ MS 2 & 2.5 Üst · @1.80 · 0-6
+- ✅ MS 2 · @1.43 · 0-6
 
 **18:00 · East Fife – Cove Rangers**
 
-- ⏳ 2.5 Alt · @1.62
+- ❌ 2.5 Alt · @1.62 · 0-4
 
 **18:00 · Leyton Orient – Notts County**
 
@@ -640,7 +640,7 @@
 
 **18:00 · Hamilton – Alloa**
 
-- ⏳ KG Var · @1.54
+- ❌ KG Var · @1.54 · 3-0
 
 **18:15 · AD Ceuta – Eibar**
 
@@ -797,8 +797,8 @@
 
 **20:00 · Amed Sportif Faaliyetler – Göztepe**
 
-- ⏳ En çok korner 1 · @1.52
-- ⏳ 2.5 Üst · @1.65
+- ✅ En çok korner 1 · @1.52 · korner 5-4
+- ✅ 2.5 Üst · @1.65 · 3-0
 
 **20:30 · Nürnberg – Osnabruck**
 
@@ -838,8 +838,8 @@
 
 **22:45 · Lecce – Inter**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @1.50
-- ⏳ ↳ Korner 10.5 Alt · @1.40
+- ✅ ↳ MS 2 & 2.5 Üst · @1.50 · 1-5
+- ✅ ↳ Korner 10.5 Alt · @1.40 · korner 8-1
 
 **22:45 · Antwerp – O.H. Leuven**
 

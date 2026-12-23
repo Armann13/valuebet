@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**918/2434 tuttu** (isabet %38, beklenen %40) · -376.77 birim · 115 tahmin sonuç bekliyor
+**927/2455 tuttu** (isabet %38, beklenen %40) · -377.73 birim · 94 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -45,7 +45,7 @@
 
 **22:45 · Mansfield – Leyton Orient**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.53
+- ❌ ↳ MS 1 & 2.5 Üst · @2.53 · 1-1
 
 **23:45 · Sporting Lizbon – Estoril Praia**
 
@@ -65,7 +65,7 @@
 
 **22:30 · Celta Vigo B – Club Deportivo Eldense**
 
-- ⏳ ↳ MS 1 · @2.38
+- ❌ ↳ MS 1 · @2.38 · 1-3
 
 **23:00 · Chelsea – Aston Villa**
 
@@ -164,7 +164,7 @@
 
 **17:00 · US Catanzaro 1929 – SS Arezzo**
 
-- ❌ ↳ İY/MS 1/1 · @2.42
+- ❌ ↳ İY/MS 1/1 · @2.42 · İY 0-1, MS 1-1
 - ✅ ↳ Korner 8.5 Alt · @2.11 · korner 6-2
 
 **17:00 · Wealdstone – Barrow**
@@ -235,7 +235,7 @@
 
 **20:30 · S.Gijon – Leganes**
 
-- ⏳ ↳ MS 1 · @1.80
+- ✅ ↳ MS 1 · @1.80 · 3-0
 
 **20:30 · FC Andorra – Cadiz**
 
@@ -335,7 +335,7 @@
 
 **15:30 · Sutton United – Kidderminster Harriers**
 
-- ❌ ↳ İY/MS 1/1 · @2.64
+- ❌ ↳ İY/MS 1/1 · @2.64 · İY 1-1, MS 1-2
 - ❌ ↳ MS 1 & 2.5 Üst · @2.82 · 1-2
 
 **15:30 · Boston United – Yeovil Town**
@@ -358,8 +358,8 @@
 
 **16:00 · Başakşehir – Erzurumspor FK**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.04
-- ⏳ ↳ Korner 8.5 Alt · @1.97
+- ❌ ↳ MS 1 & 2.5 Üst · @2.04 · 1-1
+- ✅ ↳ Korner 8.5 Alt · @1.97 · korner 5-3
 
 **16:00 · Sevilla – Santander**
 
@@ -368,7 +368,7 @@
 
 **16:00 · CE Sabadell FC – Las Palmas**
 
-- ⏳ ↳ İY/MS 1/1 · @2.66
+- ❌ ↳ İY/MS 1/1 · @2.66 · İY 0-0, MS 2-1
 
 **17:00 · Carrarese Calcio 1908 – AS Avellino 1912**
 
@@ -412,8 +412,8 @@
 
 **17:30 · Mainz – Köln**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.47
-- ⏳ ↳ Korner 9.5 Alt · @1.94
+- ❌ ↳ MS 1 & 2.5 Üst · @2.47 · 2-2
+- ❌ ↳ Korner 9.5 Alt · @1.94 · korner 10-4
 
 **18:00 · P. Thistle – Ayr United**
 
@@ -421,11 +421,11 @@
 
 **18:00 · Hamilton – Alloa**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.87
+- ✅ ↳ MS 1 & 2.5 Üst · @1.87 · 3-0
 
 **18:00 · Airdrieonian – Ross County**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @1.91
+- ❌ ↳ MS 2 & 2.5 Üst · @1.91 · 0-1
 
 **18:00 · Middlesbrough – Portsmouth**
 
@@ -464,7 +464,7 @@
 
 **18:00 · Montrose – East Kilbri**
 
-- ⏳ ↳ MS 2 & KG Var · @2.42
+- ❌ ↳ MS 2 & KG Var · @2.42 · 0-6
 
 **18:00 · Bournemouth – Coventry**
 
@@ -481,12 +481,12 @@
 
 **18:00 · Stenhousemuir – Inverness**
 
-- ❌ ↳ İY/MS 2/2 · @2.12
+- ❌ ↳ İY/MS 2/2 · @2.12 · İY 1-1, MS 2-1
 - ❌ ↳ MS 2 & 2.5 Üst · @2.28 · 2-1
 
 **18:00 · Edinburgh – Stranraer**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.40
+- ✅ ↳ MS 2 & 2.5 Üst · @2.40 · 0-3
 
 **18:00 · Walsall – Shrewsbury**
 
@@ -506,7 +506,7 @@
 
 **18:00 · Leeds United – Fulham**
 
-- ⏳ ↳ İY/MS 1/1 · @2.44
+- ❌ ↳ İY/MS 1/1 · @2.44 · İY 0-0, MS 3-0
 
 **18:00 · Plymouth – Mansfield**
 
@@ -526,8 +526,8 @@
 
 **18:00 · Stirling Alb – Annan Athletic**
 
-- ⏳ MS 1 & 2.5 Üst · @2.84
-- ⏳ MS 1 · @2.03
+- ❌ MS 1 & 2.5 Üst · @2.84 · 2-3
+- ❌ MS 1 · @2.03 · 2-3
 
 **18:00 · Grimsby Town – Barnet**
 
@@ -535,8 +535,8 @@
 
 **18:00 · Kelty Hearts – Clyde Bank**
 
-- ⏳ MS 2 & 2.5 Üst · @2.90
-- ⏳ MS 2 · @2.13
+- ✅ MS 2 & 2.5 Üst · @2.90 · 0-5
+- ✅ MS 2 · @2.13 · 0-5
 
 **18:00 · Rochdale – Bristol Rovers**
 
@@ -544,7 +544,7 @@
 
 **18:00 · Forfar – Dumbarton**
 
-- ⏳ MS 1 & 2.5 Üst · @3.12
+- ❌ MS 1 & 2.5 Üst · @3.12 · 1-3
 
 **18:00 · Reading – Leicester City**
 
@@ -679,14 +679,14 @@
 
 **23:30 · FC Arouca – Casa Pia AC**
 
-- ❌ ↳ İY/MS 1/1 · @2.59
+- ❌ ↳ İY/MS 1/1 · @2.59 · İY 1-1, MS 1-1
 - ❌ ↳ Korner 8.5 Alt · @2.11 · korner 9-3
 
 ## 18.12.2026 Cuma
 
 **20:00 · Amed Sportif Faaliyetler – Göztepe**
 
-- ⏳ ↳ MS 1 · @1.98
+- ✅ ↳ MS 1 · @1.98 · 3-0
 
 **20:00 · Kasımpaşa – Fenerbahçe**
 
@@ -720,7 +720,7 @@
 
 **22:30 · Queen's Park – Raith Rovers**
 
-- ❌ ↳ İY/MS 2/2 · @2.28
+- ❌ ↳ İY/MS 2/2 · @2.28 · İY 1-0, MS 1-1
 
 **22:30 · Hellas Verona – Cremonese**
 
@@ -729,7 +729,7 @@
 
 **22:45 · Lecce – Inter**
 
-- ⏳ ↳ MS 2 & KG Var · @2.27
+- ✅ ↳ MS 2 & KG Var · @2.27 · 1-5
 
 **22:45 · AFC Fylde – Southend**
 
@@ -741,7 +741,7 @@
 
 **23:00 · West Bromwich – Sheffield United**
 
-- ⏳ ↳ İY/MS 1/1 · @2.72
+- ✅ ↳ İY/MS 1/1 · @2.72 · İY 1-0, MS 2-0
 
 ## 17.12.2026 Perşembe
 

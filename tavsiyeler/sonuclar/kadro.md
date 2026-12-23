@@ -6,10 +6,10 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3221 | 3201 | 1563 | -443.60 |
-| sonra | 2599 | 2581 | 1238 | -363.15 |
+| önce | 3221 | 3208 | 1564 | -447.88 |
+| sonra | 2599 | 2588 | 1239 | -367.26 |
 
-Değişen tahmin: 726 (718 sonuçlandı: eski 503, yeni 386 tuttu).
+Değişen tahmin: 726 (720 sonuçlandı: eski 504, yeni 387 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
 
@@ -17,9 +17,9 @@ Değişen tahmin: 726 (718 sonuçlandı: eski 503, yeni 386 tuttu).
 
 Kadro mesajı: 22.12 22:07
 
-- 🟡 Tier 2: ⏳ 2.5 Üst @1.43 → ⏳ 2.5 Üst @1.50 (aynı)
-- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.53 → ⏳ MS 1 & 2.5 Üst @2.68 (aynı)
-- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.19 → ⏳ MS 1 & KG Var @3.40 (aynı)
+- 🟡 Tier 2: ❌ 2.5 Üst @1.43 → ❌ 2.5 Üst @1.50 (aynı)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.53 → ❌ MS 1 & 2.5 Üst @2.68 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.19 → ❌ MS 1 & KG Var @3.40 (aynı)
 
 ## 22.12 · Braga – A. de Viseu 
 
@@ -356,7 +356,7 @@ Kadro mesajı: 19.12 20:05
 - 🟢 Tier 1: ✅ ÇŞ 1-2 @1.21, ❌ Korner 10.5 Alt @1.28 → ❌ Korner 10.5 Alt @1.28 (değişti)
 - 🟡 Tier 2: ❌ Korner 9.5 Alt @1.52, ✅ ÇŞ X-2 @1.40 → ✅ ÇŞ X-2 @1.40, ❌ Korner 9.5 Alt @1.52 (aynı)
 - 🔴 Tier 3: ❌ MS 1 @2.31, ✅ MS 2 @2.74 → ✅ MS 2 @2.69 (değişti)
-- 🟣 Tier 4: ❌ İY/MS 1/1 @3.79, ⏳ İY/MS 2/2 @4.65 → ⏳ İY/MS 2/2 @4.54 (değişti)
+- 🟣 Tier 4: ❌ İY/MS 1/1 @3.79, ❌ İY/MS 2/2 @4.65 → ❌ İY/MS 2/2 @4.54 (değişti)
 
 ## 19.12 · CF Burgos – Girona
 
@@ -617,7 +617,7 @@ Kadro mesajı: 19.12 17:19
 - 🟢 Tier 1: ✅ ÇŞ 1-2 @1.21, ✅ ÇŞ 1-X @1.22 → ✅ ÇŞ 1-X @1.25 (değişti)
 - 🟡 Tier 2: ✅ Korner 9.5 Alt @1.59 → ✅ Korner 9.5 Alt @1.59 (aynı)
 - 🔴 Tier 3: ✅ MS 1 @2.04, ✅ Korner 8.5 Alt @2.02 → ✅ MS 1 @2.19, ✅ Korner 8.5 Alt @2.02 (aynı)
-- 🟣 Tier 4: ⏳ İY/MS 1/1 @3.29 → ⏳ İY/MS 1/1 @3.56 (aynı)
+- 🟣 Tier 4: ❌ İY/MS 1/1 @3.29 → ❌ İY/MS 1/1 @3.56 (aynı)
 
 ## 19.12 · Augsburg – Paderborn
 
@@ -682,7 +682,7 @@ Kadro mesajı: 19.12 17:02
 
 - 🟢 Tier 1: ✅ Korner 11.5 Alt @1.20 → ✅ Korner 11.5 Alt @1.20 (aynı)
 - 🟡 Tier 2: ✅ MS 1 @1.61, ✅ Korner 9.5 Alt @1.69, ✅ Korner 10.5 Alt @1.40 → ✅ MS 1 @1.67, ✅ Korner 9.5 Alt @1.67 (değişti)
-- 🔴 Tier 3: ⏳ İY/MS 1/1 @2.44 → ⏳ İY/MS 1/1 @2.58 (aynı)
+- 🔴 Tier 3: ❌ İY/MS 1/1 @2.44 → ❌ İY/MS 1/1 @2.58 (aynı)
 
 ## 19.12 · Manchester City – Hull City
 
@@ -793,8 +793,8 @@ Kadro mesajı: 18.12 22:01
 
 - 🟢 Tier 1: ✅ ÇŞ 1-2 @1.20 → ✅ ÇŞ 1-2 @1.20 (aynı)
 - 🟡 Tier 2: ✅ MS 1 @1.76, ✅ En çok korner 1 @1.40 → ✅ En çok korner 1 @1.42 (değişti)
-- 🔴 Tier 3: ⏳ İY/MS 1/1 @2.72 → ✅ MS 1 @1.85 (değişti)
-- 🟣 Tier 4: — → ⏳ İY/MS 1/1 @2.89 (yeni)
+- 🔴 Tier 3: ✅ İY/MS 1/1 @2.72 → ✅ MS 1 @1.85 (değişti)
+- 🟣 Tier 4: — → ✅ İY/MS 1/1 @2.89 (yeni)
 
 ## 18.12 · Bayern Münih – Werder Bremen
 

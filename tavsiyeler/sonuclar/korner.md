@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1565/3007 tuttu** (isabet %52, beklenen %58) · -516.17 birim · 126 tahmin sonuç bekliyor
+**1572/3019 tuttu** (isabet %52, beklenen %58) · -517.74 birim · 114 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -36,9 +36,9 @@
 
 **22:30 · Celta Vigo B – Club Deportivo Eldense**
 
-- ⏳ 🟡 En çok korner 2 · @1.78
-- ⏳ 2 En çok korner 2 · @1.78
-- ⏳ 2 En çok korner 2 · @1.78
+- ❌ 🟡 En çok korner 2 · @1.78 · korner 4-4
+- ❌ 2 En çok korner 2 · @1.78 · korner 4-4
+- ❌ 2 En çok korner 2 · @1.78 · korner 4-4
 
 **23:00 · Athletic Bilbao – Real Betis**
 
@@ -210,8 +210,8 @@
 
 **20:30 · S.Gijon – Leganes**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.27
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.50
+- ✅ 🟢 Korner 11.5 Alt · @1.27 · korner 1-4
+- ✅ 🟡 ↳ Korner 10.5 Alt · @1.50 · korner 1-4
 
 **20:30 · Union Saint Gilloise – Club Brugge**
 
@@ -338,8 +338,8 @@
 
 **16:00 · Başakşehir – Erzurumspor FK**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.56
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @1.97
+- ✅ 🟡 Korner 9.5 Alt · @1.56 · korner 5-3
+- ✅ 🔴 ↳ Korner 8.5 Alt · @1.97 · korner 5-3
 
 **17:00 · Benevento – AC Pisa**
 
@@ -390,8 +390,8 @@
 
 **17:30 · Mainz – Köln**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.56
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.94
+- ❌ 🟡 Korner 10.5 Alt · @1.56 · korner 10-4
+- ❌ 🔴 ↳ Korner 9.5 Alt · @1.94 · korner 10-4
 
 **18:00 · Leeds United – Fulham**
 
@@ -561,7 +561,7 @@
 
 **20:00 · Amed Sportif Faaliyetler – Göztepe**
 
-- ⏳ 🟡 En çok korner 1 · @1.52
+- ✅ 🟡 En çok korner 1 · @1.52 · korner 5-4
 
 **20:00 · Kasımpaşa – Fenerbahçe**
 
@@ -609,8 +609,8 @@
 
 **22:45 · Lecce – Inter**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.21
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.40
+- ✅ 🟢 Korner 11.5 Alt · @1.21 · korner 8-1
+- ✅ 🟡 ↳ Korner 10.5 Alt · @1.40 · korner 8-1
 
 **23:00 · West Bromwich – Sheffield United**
 

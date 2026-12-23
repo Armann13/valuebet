@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**58/136 tuttu** (isabet %43, beklenen %52) · -18.92 birim · 6 tahmin sonuç bekliyor
+**58/138 tuttu** (isabet %42, beklenen %52) · -20.92 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -17,15 +17,15 @@ sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 21.12 22:30 Celta Vigo B – Club Deportivo Eldense · En çok korner 2 · @1.78
+- ❌ 21.12 22:30 Celta Vigo B – Club Deportivo Eldense · En çok korner 2 · @1.78 · korner 4-4
 - ⏳ 22.12 23:45 Sporting Lizbon – Estoril Praia · MS 1 & KG Var · @2.25
 
 ## 20.12 22:25 gönderilen kupon · 2 maç, oran 3,10
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/2 maç tuttu
 
 - ❌ 20.12 23:30 Santa Clara – Vitoria Guimaraes · En çok korner 2 · @1.74 · korner 10-7
-- ⏳ 21.12 22:30 Celta Vigo B – Club Deportivo Eldense · En çok korner 2 · @1.78
+- ❌ 21.12 22:30 Celta Vigo B – Club Deportivo Eldense · En çok korner 2 · @1.78 · korner 4-4
 
 ## 19.12 22:12 gönderilen kupon · 2 maç, oran 4,16
 

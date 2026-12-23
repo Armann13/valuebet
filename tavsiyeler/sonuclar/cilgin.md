@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**30/317 tuttu** (isabet %9, beklenen %11) · +205.54 birim · 97 tahmin sonuç bekliyor
+**32/339 tuttu** (isabet %9, beklenen %11) · +222.89 birim · 75 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -28,76 +28,76 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 21.12 21:45 Rio Ave – Benfica · İY/MS 1/2 · @23.30
-- ⏳ 21.12 23:45 Famalicao – Porto · İY/MS 1/2 · @24.65
+- ❌ 21.12 21:45 Rio Ave – Benfica · İY/MS 1/2 · @23.30 · İY 1-2, MS 2-5
+- ❌ 21.12 23:45 Famalicao – Porto · İY/MS 1/2 · @24.65 · İY 1-3, MS 3-4
 - ⏳ 22.12 21:45 Braga – A. de Viseu  · İY/MS 2/1 · @22.90
 - ⏳ 22.12 23:45 Sporting Lizbon – Estoril Praia · İY/MS 2/1 · @20.80
 
 ## 20.12 22:25 gönderilen kupon · 4 maç, oran 226.260,68
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
-- ⏳ 20.12 23:00 Deportivo La Coruna – Real Madrid · İY/MS 1/2 · @19.45
-- ⏳ 20.12 23:00 Castellon – Granada · İY/MS 2/1 · @22.00
-- ⏳ 21.12 21:45 Rio Ave – Benfica · İY/MS 1/2 · @21.85
-- ⏳ 21.12 23:45 Famalicao – Porto · İY/MS 1/2 · @24.20
+- ❌ 20.12 23:00 Deportivo La Coruna – Real Madrid · İY/MS 1/2 · @19.45 · İY 0-1, MS 0-3
+- ❌ 20.12 23:00 Castellon – Granada · İY/MS 2/1 · @22.00 · İY 0-0, MS 1-0
+- ❌ 21.12 21:45 Rio Ave – Benfica · İY/MS 1/2 · @21.85 · İY 1-2, MS 2-5
+- ❌ 21.12 23:45 Famalicao – Porto · İY/MS 1/2 · @24.20 · İY 1-3, MS 3-4
 
 ## 20.12 08:17 gönderilen kupon · 4 maç, oran 293.091,75
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
-- ⏳ 20.12 18:15 Celta Vigo – Atletico Madrid · İY/MS 1/2 · @28.50
-- ⏳ 20.12 18:30 Panathinaikos – POT Iraklis · İY/MS 2/1 · @23.30
-- ⏳ 20.12 23:00 Deportivo La Coruna – Real Madrid · İY/MS 1/2 · @20.20
-- ⏳ 21.12 21:45 Rio Ave – Benfica · İY/MS 1/2 · @21.85
+- ❌ 20.12 18:15 Celta Vigo – Atletico Madrid · İY/MS 1/2 · @28.50 · İY 0-1, MS 0-2
+- ❌ 20.12 18:30 Panathinaikos – POT Iraklis · İY/MS 2/1 · @23.30 · İY 0-0, MS 3-1
+- ❌ 20.12 23:00 Deportivo La Coruna – Real Madrid · İY/MS 1/2 · @20.20 · İY 0-1, MS 0-3
+- ❌ 21.12 21:45 Rio Ave – Benfica · İY/MS 1/2 · @21.85 · İY 1-2, MS 2-5
 
 ## 19.12 22:12 gönderilen kupon · 5 maç, oran 567.764,41
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/5 maç tuttu
 
-- ❌ 19.12 23:00 Utrecht – Heerenveen · İY/MS 1/2 · @24.65
+- ❌ 19.12 23:00 Utrecht – Heerenveen · İY/MS 1/2 · @24.65 · İY 0-0, MS 0-0
 - ❌ 20.12 18:00 Olympiacos – Paneitolikos · 2.5 Alt · @2.49 · 4-0
-- ⏳ 20.12 18:30 Panathinaikos – POT Iraklis · İY/MS 2/1 · @23.30
-- ⏳ 20.12 19:30 Union Berlin – Hoffenheim · İY/MS 1/2 · @19.90
-- ⏳ 20.12 23:00 Deportivo La Coruna – Real Madrid · İY/MS 1/2 · @19.95
+- ❌ 20.12 18:30 Panathinaikos – POT Iraklis · İY/MS 2/1 · @23.30 · İY 0-0, MS 3-1
+- ❌ 20.12 19:30 Union Berlin – Hoffenheim · İY/MS 1/2 · @19.90 · İY 0-3, MS 1-5
+- ❌ 20.12 23:00 Deportivo La Coruna – Real Madrid · İY/MS 1/2 · @19.95 · İY 0-1, MS 0-3
 
 ## 19.12 08:29 gönderilen kupon · 6 maç, oran 2.654.217,83
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/6 maç tuttu
 
-- ⏳ 19.12 13:30 Konyaspor – Eyüpspor · İY/MS 2/1 · @25.50
-- ❌ 19.12 18:00 Stenhousemuir – Inverness · İY/MS 1/2 · @24.65
-- ⏳ 19.12 18:00 Bromley – Bradford · İY/MS 1/2 · @24.65
+- ❌ 19.12 13:30 Konyaspor – Eyüpspor · İY/MS 2/1 · @25.50 · İY 1-0, MS 1-0
+- ❌ 19.12 18:00 Stenhousemuir – Inverness · İY/MS 1/2 · @24.65 · İY 1-1, MS 2-1
+- ❌ 19.12 18:00 Bromley – Bradford · İY/MS 1/2 · @24.65 · İY 0-1, MS 0-1
 - ❌ 19.12 20:30 Leipzig – B. Dortmund · MS 2 · @3.51 · 2-0
 - ❌ 20.12 18:00 Olympiacos – Paneitolikos · 2.5 Alt · @2.49 · 4-0
-- ⏳ 20.12 23:00 Deportivo La Coruna – Real Madrid · İY/MS 1/2 · @19.60
+- ❌ 20.12 23:00 Deportivo La Coruna – Real Madrid · İY/MS 1/2 · @19.60 · İY 0-1, MS 0-3
 
 ## 18.12 20:49 gönderilen kupon · 4 maç, oran 261.942,92
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
-- ⏳ 18.12 22:45 Lecce – Inter · İY/MS 1/2 · @21.10
-- ⏳ 19.12 13:30 Konyaspor – Eyüpspor · İY/MS 2/1 · @25.50
-- ⏳ 19.12 15:30 Barnsley – Huddersfield · İY/MS 1/2 · @19.75
-- ❌ 19.12 18:00 Stenhousemuir – Inverness · İY/MS 1/2 · @24.65
+- ❌ 18.12 22:45 Lecce – Inter · İY/MS 1/2 · @21.10 · İY 0-3, MS 1-5
+- ❌ 19.12 13:30 Konyaspor – Eyüpspor · İY/MS 2/1 · @25.50 · İY 1-0, MS 1-0
+- ✅ 19.12 15:30 Barnsley – Huddersfield · İY/MS 1/2 · @19.75 · İY 2-1, MS 3-4
+- ❌ 19.12 18:00 Stenhousemuir – Inverness · İY/MS 1/2 · @24.65 · İY 1-1, MS 2-1
 
 ## 18.12 12:52 gönderilen kupon · 4 maç, oran 248.249,41
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
-- ❌ 18.12 20:00 Kasımpaşa – Fenerbahçe · İY/MS 1/2 · @20.15
-- ⏳ 19.12 13:30 Konyaspor – Eyüpspor · İY/MS 2/1 · @24.65
-- ⏳ 19.12 15:30 Barnsley – Huddersfield · İY/MS 1/2 · @19.60
-- ❌ 19.12 18:00 Stenhousemuir – Inverness · İY/MS 1/2 · @25.50
+- ❌ 18.12 20:00 Kasımpaşa – Fenerbahçe · İY/MS 1/2 · @20.15 · İY 0-0, MS 0-0
+- ❌ 19.12 13:30 Konyaspor – Eyüpspor · İY/MS 2/1 · @24.65 · İY 1-0, MS 1-0
+- ✅ 19.12 15:30 Barnsley – Huddersfield · İY/MS 1/2 · @19.60 · İY 2-1, MS 3-4
+- ❌ 19.12 18:00 Stenhousemuir – Inverness · İY/MS 1/2 · @25.50 · İY 1-1, MS 2-1
 
 ## 17.12 22:52 gönderilen kupon · 4 maç, oran 164.050,85
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/4 maç tuttu
 
-- ❌ 18.12 20:00 Kasımpaşa – Fenerbahçe · İY/MS 1/2 · @20.10
-- ❌ 18.12 20:30 E. Cottbus – Holstein Kiel · İY/MS 1/2 · @21.30
-- ⏳ 18.12 22:45 Lecce – Inter · İY/MS 1/2 · @19.55
-- ❌ 18.12 22:45 AFC Fylde – Southend · İY/MS 1/2 · @19.60
+- ❌ 18.12 20:00 Kasımpaşa – Fenerbahçe · İY/MS 1/2 · @20.10 · İY 0-0, MS 0-0
+- ❌ 18.12 20:30 E. Cottbus – Holstein Kiel · İY/MS 1/2 · @21.30 · İY 0-0, MS 1-0
+- ❌ 18.12 22:45 Lecce – Inter · İY/MS 1/2 · @19.55 · İY 0-3, MS 1-5
+- ❌ 18.12 22:45 AFC Fylde – Southend · İY/MS 1/2 · @19.60 · İY 0-1, MS 2-1
 
 ## 17.12 09:11 gönderilen kupon · 4 maç, oran 299.742,30
 
@@ -114,7 +114,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ❌ 17.12 23:00 Inter Club De Escaldes – AGF Aarhus · İY/MS 1/2 · @20.55
 - ⏳ 17.12 23:00 Pafos FC – Hearts · İY/MS 1/2 · @27.00
-- ❌ 17.12 23:00 Crewe Alexandra – Salford City · İY/MS 1/2 · @23.30
+- ❌ 17.12 23:00 Crewe Alexandra – Salford City · İY/MS 1/2 · @23.30 · İY 0-1, MS 1-1
 - ❌ 17.12 23:00 Panathinaikos – Brighton · İY/MS 1/2 · @23.30
 
 ## 16.12 09:02 gönderilen kupon · 4 maç, oran 249.242,16
@@ -122,7 +122,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 ❌ 0/4 maç tuttu
 
 - ❌ 16.12 20:00 Atromitos – AEK Athens · İY/MS 1/2 · @22.45 · İY 0-0, MS 0-3
-- ❌ 17.12 23:00 Crewe Alexandra – Salford City · İY/MS 1/2 · @23.30
+- ❌ 17.12 23:00 Crewe Alexandra – Salford City · İY/MS 1/2 · @23.30 · İY 0-1, MS 1-1
 - ❌ 17.12 23:00 Inter Club De Escaldes – AGF Aarhus · İY/MS 1/2 · @20.45
 - ❌ 17.12 23:00 Panathinaikos – Brighton · İY/MS 1/2 · @23.30
 

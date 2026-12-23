@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1137/1613 tuttu** (isabet %70, beklenen %73) · -204.80 birim · 103 tahmin sonuç bekliyor
+**1145/1621 tuttu** (isabet %71, beklenen %73) · -202.91 birim · 95 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -29,7 +29,7 @@
 
 **22:30 · Celta Vigo B – Club Deportivo Eldense**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ✅ ÇŞ 1-2 · @1.20 · 1-3
 
 **23:00 · Chelsea – Aston Villa**
 
@@ -136,8 +136,8 @@
 
 **20:30 · S.Gijon – Leganes**
 
-- ⏳ ÇŞ 1-2 · @1.20
-- ⏳ Korner 11.5 Alt · @1.27
+- ✅ ÇŞ 1-2 · @1.20 · 3-0
+- ✅ Korner 11.5 Alt · @1.27 · korner 1-4
 
 **20:30 · Union Saint Gilloise – Club Brugge**
 
@@ -207,7 +207,7 @@
 
 **17:30 · Mainz – Köln**
 
-- ⏳ ÇŞ 1-X · @1.20
+- ✅ ÇŞ 1-X · @1.20 · 2-2
 
 **18:00 · Bournemouth – Coventry**
 
@@ -242,7 +242,7 @@
 
 **18:00 · Hamilton – Alloa**
 
-- ⏳ MS 1 · @1.31
+- ✅ MS 1 · @1.31 · 3-0
 
 **18:00 · Leeds United – Fulham**
 
@@ -334,7 +334,7 @@
 
 **20:00 · Amed Sportif Faaliyetler – Göztepe**
 
-- ⏳ ÇŞ 1-X · @1.23
+- ✅ ÇŞ 1-X · @1.23 · 3-0
 
 **20:30 · Frosinone – Lazio**
 
@@ -348,8 +348,8 @@
 
 **22:45 · Lecce – Inter**
 
-- ⏳ 2.5 Üst · @1.27
-- ⏳ Korner 11.5 Alt · @1.21
+- ✅ 2.5 Üst · @1.27 · 1-5
+- ✅ Korner 11.5 Alt · @1.21 · korner 8-1
 
 **22:45 · Antwerp – O.H. Leuven**
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**226/2078 tuttu** (isabet %11, beklenen %11) · -423.85 birim · 80 tahmin sonuç bekliyor
+**226/2085 tuttu** (isabet %11, beklenen %11) · -430.85 birim · 73 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,7 +10,7 @@
 
 **22:45 · Mansfield – Leyton Orient**
 
-- ⏳ 2-1 · @6.68
+- ❌ 2-1 · @6.68 · 1-1
 
 **23:45 · Sporting Lizbon – Estoril Praia**
 
@@ -28,7 +28,7 @@
 
 **22:30 · Celta Vigo B – Club Deportivo Eldense**
 
-- ⏳ 2-1 · @8.63
+- ❌ 2-1 · @8.63 · 1-3
 
 **23:00 · Athletic Bilbao – Real Betis**
 
@@ -180,7 +180,7 @@
 
 **20:30 · S.Gijon – Leganes**
 
-- ⏳ 1-0 · @5.88
+- ❌ 1-0 · @5.88 · 3-0
 
 **20:30 · FC Andorra – Cadiz**
 
@@ -312,7 +312,7 @@
 
 **16:00 · Başakşehir – Erzurumspor FK**
 
-- ⏳ 2-1 · @7.08
+- ❌ 2-1 · @7.08 · 1-1
 
 **17:00 · Juve Stabia – Mantova 1911**
 
@@ -354,7 +354,7 @@
 
 **17:30 · Mainz – Köln**
 
-- ⏳ 2-1 · @7.56
+- ❌ 2-1 · @7.56 · 2-2
 
 **18:00 · P. Thistle – Ayr United**
 
@@ -614,7 +614,7 @@
 
 **20:00 · Amed Sportif Faaliyetler – Göztepe**
 
-- ⏳ 2-1 · @7.74
+- ❌ 2-1 · @7.74 · 3-0
 
 **20:30 · E. Cottbus – Holstein Kiel**
 
@@ -642,7 +642,7 @@
 
 **22:45 · Lecce – Inter**
 
-- ⏳ 1-2 · @7.57
+- ❌ 1-2 · @7.57 · 1-5
 
 **22:45 · AFC Fylde – Southend**
 
