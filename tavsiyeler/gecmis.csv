@@ -16403,3 +16403,7 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-23 20:20,2026-12-23,23.12,G1,Olympiakos,AEK,Olympiacos – AEK Athens,G1,🔴 Tier 3 — Yüksek risk,MS 1 & 2.5 Üst,0.3145659925051539,2.39,-0.24818727791268214,piyasa,True,,,2026-12-23 21:00,,,,,,kadro
 2026-12-23 20:20,2026-12-23,23.12,G1,Olympiakos,AEK,Olympiacos – AEK Athens,G1,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.23749260276630177,3.23,-0.23289889306484524,piyasa,True,,,2026-12-23 21:00,,,,,,kadro
 2026-12-23 20:20,2026-12-23,23.12,G1,Olympiakos,AEK,Olympiacos – AEK Athens,G1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.12459367074432916,6.38,-0.20509238065117996,piyasa,,,,2026-12-23 21:00,,,,,,kadro
+2026-12-23 21:50,2026-12-23,23.12,SC1,Arbroath,Inverness C,Arbroath – Inverness,SC1,🟡 Tier 2 — Orta risk,MS 2,0.5286439314376976,1.64,-0.13302395244217602,piyasa,False,,,2026-12-23 22:30,,,,,,kadro
+2026-12-23 21:50,2026-12-23,23.12,SC1,Arbroath,Inverness C,Arbroath – Inverness,SC1,🔴 Tier 3 — Yüksek risk,MS 2 & 2.5 Üst,0.327522077618898,2.5,-0.18119480595275494,piyasa,True,,,2026-12-23 22:30,,,,,,kadro
+2026-12-23 21:50,2026-12-23,23.12,SC1,Arbroath,Inverness C,Arbroath – Inverness,SC1,🟣 Tier 4 — Çok yüksek risk,MS 2 & KG Var,0.2635173806920834,3.34,-0.11985194848844138,piyasa,True,,,2026-12-23 22:30,,,,,,kadro
+2026-12-23 21:50,2026-12-23,23.12,SC1,Arbroath,Inverness C,Arbroath – Inverness,SC1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.14204911668501397,6.48,-0.07952172388110945,piyasa,,,,2026-12-23 22:30,,,,,,kadro
