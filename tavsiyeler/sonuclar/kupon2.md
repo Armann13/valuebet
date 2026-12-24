@@ -2,23 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**58/138 tuttu** (isabet %42, beklenen %52) · -20.92 birim · 4 tahmin sonuç bekliyor
+**60/140 tuttu** (isabet %43, beklenen %52) · -18.39 birim · 2 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 22.12 13:28 gönderilen kupon · 2 maç, oran 4,29
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+✅ TUTTU! 1 birim → 4,29 birim
 
 - ✅ 22.12 21:45 Braga – A. de Viseu  · MS 1 & 2.5 Üst · @1.88 · 3-2
-- ⏳ 22.12 23:45 Sporting Lizbon – Estoril Praia · MS 1 & KG Var · @2.28
+- ✅ 22.12 23:45 Sporting Lizbon – Estoril Praia · MS 1 & KG Var · @2.28 · 3-1
 
 ## 21.12 13:50 gönderilen kupon · 2 maç, oran 4,00
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/2 maç tuttu
 
 - ❌ 21.12 22:30 Celta Vigo B – Club Deportivo Eldense · En çok korner 2 · @1.78 · korner 4-4
-- ⏳ 22.12 23:45 Sporting Lizbon – Estoril Praia · MS 1 & KG Var · @2.25
+- ✅ 22.12 23:45 Sporting Lizbon – Estoril Praia · MS 1 & KG Var · @2.25 · 3-1
 
 ## 20.12 22:25 gönderilen kupon · 2 maç, oran 3,10
 

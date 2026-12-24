@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**226/2085 tuttu** (isabet %11, beklenen %11) · -430.85 birim · 73 tahmin sonuç bekliyor
+**226/2086 tuttu** (isabet %11, beklenen %11) · -431.85 birim · 72 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -14,7 +14,7 @@
 
 **23:45 · Sporting Lizbon – Estoril Praia**
 
-- ⏳ 2-1 · @8.30
+- ❌ 2-1 · @8.30 · 3-1
 
 ## 21.12.2026 Pazartesi
 

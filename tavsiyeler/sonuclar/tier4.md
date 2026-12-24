@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**412/1584 tuttu** (isabet %26, beklenen %27) · -265.80 birim · 61 tahmin sonuç bekliyor
+**412/1587 tuttu** (isabet %26, beklenen %27) · -268.80 birim · 58 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -18,11 +18,11 @@
 
 **22:45 · Elgin City – Forfar**
 
-- ⏳ ↳ MS 1 & KG Var · @2.72
+- ❌ ↳ MS 1 & KG Var · @2.72 · 0-4
 
 **22:45 · Stranraer – Annan Athletic**
 
-- ⏳ ↳ MS 1 & KG Var · @2.68
+- ❌ ↳ MS 1 & KG Var · @2.68 · 2-4
 
 **22:45 · Ayr United – G. Morton**
 
@@ -30,7 +30,7 @@
 
 **22:45 · Alloa – East Fife**
 
-- ⏳ ↳ MS 1 & KG Var · @3.34
+- ❌ ↳ MS 1 & KG Var · @3.34 · 0-1
 
 ## 22.12.2026 Salı
 

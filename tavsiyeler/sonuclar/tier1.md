@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1145/1621 tuttu** (isabet %71, beklenen %73) · -202.91 birim · 95 tahmin sonuç bekliyor
+**1148/1625 tuttu** (isabet %71, beklenen %73) · -203.14 birim · 91 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,7 +10,7 @@
 
 **22:45 · Stranraer – Annan Athletic**
 
-- ⏳ MS 1 · @1.29
+- ❌ MS 1 · @1.29 · 2-4
 
 ## 22.12.2026 Salı
 
@@ -21,9 +21,9 @@
 
 **23:45 · Sporting Lizbon – Estoril Praia**
 
-- ⏳ MS 1 & 2.5 Üst · @1.36
-- ⏳ 2.5 Üst · @1.21
-- ⏳ Korner 12.5 Alt · @1.20
+- ✅ MS 1 & 2.5 Üst · @1.36 · 3-1
+- ✅ 2.5 Üst · @1.21 · 3-1
+- ✅ Korner 12.5 Alt · @1.20 · korner 6-5
 
 ## 21.12.2026 Pazartesi
 

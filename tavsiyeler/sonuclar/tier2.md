@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1707/3167 tuttu** (isabet %54, beklenen %58) · -501.28 birim · 107 tahmin sonuç bekliyor
+**1709/3174 tuttu** (isabet %54, beklenen %58) · -505.24 birim · 100 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -23,20 +23,20 @@
 
 **22:45 · Elgin City – Forfar**
 
-- ⏳ 2.5 Üst · @1.43
-- ⏳ KG Var · @1.52
+- ✅ 2.5 Üst · @1.43 · 0-4
+- ❌ KG Var · @1.52 · 0-4
 
 **22:45 · Ross County – Montrose**
 
-- ⏳ KG Var · @1.82
+- ❌ KG Var · @1.82 · 0-0
 
 **22:45 · Alloa – East Fife**
 
-- ⏳ MS 1 · @1.64
+- ❌ MS 1 · @1.64 · 0-1
 
 **22:45 · Stranraer – Annan Athletic**
 
-- ⏳ KG Var · @1.61
+- ✅ KG Var · @1.61 · 2-4
 
 ## 22.12.2026 Salı
 
@@ -51,8 +51,8 @@
 
 **23:45 · Sporting Lizbon – Estoril Praia**
 
-- ⏳ Korner 9.5 Alt · @1.77
-- ⏳ ↳ Korner 10.5 Alt · @1.65
+- ❌ Korner 9.5 Alt · @1.77 · korner 6-5
+- ❌ ↳ Korner 10.5 Alt · @1.65 · korner 6-5
 
 ## 21.12.2026 Pazartesi
 

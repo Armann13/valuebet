@@ -2,36 +2,36 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**32/340 tuttu** (isabet %9, beklenen %11) · +221.89 birim · 74 tahmin sonuç bekliyor
+**35/349 tuttu** (isabet %10, beklenen %11) · +276.14 birim · 65 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 22.12 22:27 gönderilen kupon · 4 maç, oran 281.225,17
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
-- ⏳ 22.12 23:45 Sporting Lizbon – Estoril Praia · İY/MS 2/1 · @21.00
-- ❌ 23.12 21:00 Olympiacos – AEK Athens · İY/MS 2/1 · @24.20
-- ⏳ 23.12 22:30 Arbroath – Inverness · İY/MS 1/2 · @23.30
-- ⏳ 23.12 22:45 Ayr United – G. Morton · İY/MS 2/1 · @23.75
+- ✅ 22.12 23:45 Sporting Lizbon – Estoril Praia · İY/MS 2/1 · @21.00 · İY 0-1, MS 3-1
+- ❌ 23.12 21:00 Olympiacos – AEK Athens · İY/MS 2/1 · @24.20 · İY 1-0, MS 1-1
+- ❌ 23.12 22:30 Arbroath – Inverness · İY/MS 1/2 · @23.30 · İY 0-0, MS 0-1
+- ❌ 23.12 22:45 Ayr United – G. Morton · İY/MS 2/1 · @23.75 · İY 0-0, MS 1-0
 
 ## 22.12 13:28 gönderilen kupon · 4 maç, oran 246.069,14
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
-- ⏳ 22.12 21:45 Braga – A. de Viseu  · İY/MS 2/1 · @21.50
-- ⏳ 22.12 23:45 Sporting Lizbon – Estoril Praia · İY/MS 2/1 · @21.45
-- ⏳ 23.12 22:30 Arbroath – Inverness · İY/MS 1/2 · @22.90
-- ⏳ 23.12 22:45 Ayr United – G. Morton · İY/MS 2/1 · @23.30
+- ❌ 22.12 21:45 Braga – A. de Viseu  · İY/MS 2/1 · @21.50 · İY 1-0, MS 3-2
+- ✅ 22.12 23:45 Sporting Lizbon – Estoril Praia · İY/MS 2/1 · @21.45 · İY 0-1, MS 3-1
+- ❌ 23.12 22:30 Arbroath – Inverness · İY/MS 1/2 · @22.90 · İY 0-0, MS 0-1
+- ❌ 23.12 22:45 Ayr United – G. Morton · İY/MS 2/1 · @23.30 · İY 0-0, MS 1-0
 
 ## 21.12 13:50 gönderilen kupon · 4 maç, oran 273.572,01
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
 - ❌ 21.12 21:45 Rio Ave – Benfica · İY/MS 1/2 · @23.30 · İY 1-2, MS 2-5
 - ❌ 21.12 23:45 Famalicao – Porto · İY/MS 1/2 · @24.65 · İY 1-3, MS 3-4
-- ⏳ 22.12 21:45 Braga – A. de Viseu  · İY/MS 2/1 · @22.90
-- ⏳ 22.12 23:45 Sporting Lizbon – Estoril Praia · İY/MS 2/1 · @20.80
+- ❌ 22.12 21:45 Braga – A. de Viseu  · İY/MS 2/1 · @22.90 · İY 1-0, MS 3-2
+- ✅ 22.12 23:45 Sporting Lizbon – Estoril Praia · İY/MS 2/1 · @20.80 · İY 0-1, MS 3-1
 
 ## 20.12 22:25 gönderilen kupon · 4 maç, oran 226.260,68
 
