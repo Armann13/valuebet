@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**927/2456 tuttu** (isabet %38, beklenen %40) · -378.73 birim · 93 tahmin sonuç bekliyor
+**927/2458 tuttu** (isabet %38, beklenen %40) · -380.73 birim · 91 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -14,7 +14,7 @@
 
 **22:30 · Arbroath – Inverness**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.37
+- ❌ ↳ MS 2 & 2.5 Üst · @2.37 · 0-1
 
 **22:45 · Stranraer – Annan Athletic**
 
@@ -30,7 +30,7 @@
 
 **22:45 · Ayr United – G. Morton**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.23
+- ❌ ↳ MS 1 & 2.5 Üst · @2.23 · 1-0
 
 **22:45 · Alloa – East Fife**
 

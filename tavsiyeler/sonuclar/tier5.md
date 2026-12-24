@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**25/175 tuttu** (isabet %14, beklenen %16) · -39.63 birim · 10 tahmin sonuç bekliyor
+**25/177 tuttu** (isabet %14, beklenen %16) · -41.63 birim · 8 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -14,11 +14,11 @@
 
 **22:30 · Arbroath – Inverness**
 
-- ⏳ 1-2 · @6.34
+- ❌ 1-2 · @6.34 · 0-1
 
 **22:45 · Ayr United – G. Morton**
 
-- ⏳ 2-1 · @6.29
+- ❌ 2-1 · @6.29 · 1-0
 
 ## 22.12.2026 Salı
 

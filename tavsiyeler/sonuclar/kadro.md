@@ -6,10 +6,10 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3231 | 3211 | 1564 | -450.88 |
-| sonra | 2607 | 2591 | 1239 | -370.26 |
+| önce | 3231 | 3218 | 1566 | -454.87 |
+| sonra | 2607 | 2596 | 1240 | -373.62 |
 
-Değişen tahmin: 728 (720 sonuçlandı: eski 504, yeni 387 tuttu).
+Değişen tahmin: 728 (722 sonuçlandı: eski 505, yeni 387 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
 
@@ -17,17 +17,17 @@ Değişen tahmin: 728 (720 sonuçlandı: eski 504, yeni 387 tuttu).
 
 Kadro mesajı: 23.12 22:02
 
-- 🟡 Tier 2: ⏳ MS 1 @1.45, ⏳ KG Var @1.62 → ⏳ KG Var @1.62 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.23 → ⏳ MS 1 & KG Var @3.19 (değişti)
-- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.13 → — (kalktı)
+- 🟡 Tier 2: ✅ MS 1 @1.45, ❌ KG Var @1.62 → ❌ KG Var @1.62 (değişti)
+- 🔴 Tier 3: ❌ MS 1 & 2.5 Üst @2.23 → ❌ MS 1 & KG Var @3.19 (değişti)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.13 → — (kalktı)
 
 ## 23.12 · Arbroath – Inverness
 
 Kadro mesajı: 23.12 21:50
 
-- 🟡 Tier 2: ⏳ MS 2 @1.56 → ⏳ MS 2 @1.64 (aynı)
-- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @2.37 → ⏳ MS 2 & 2.5 Üst @2.50 (aynı)
-- 🟣 Tier 4: ⏳ MS 2 & KG Var @3.19 → ⏳ MS 2 & KG Var @3.34 (aynı)
+- 🟡 Tier 2: ✅ MS 2 @1.56 → ✅ MS 2 @1.64 (aynı)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @2.37 → ❌ MS 2 & 2.5 Üst @2.50 (aynı)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @3.19 → ❌ MS 2 & KG Var @3.34 (aynı)
 
 ## 23.12 · Olympiacos – AEK Athens
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**412/1582 tuttu** (isabet %26, beklenen %27) · -263.80 birim · 63 tahmin sonuç bekliyor
+**412/1584 tuttu** (isabet %26, beklenen %27) · -265.80 birim · 61 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -14,7 +14,7 @@
 
 **22:30 · Arbroath – Inverness**
 
-- ⏳ ↳ MS 2 & KG Var · @3.19
+- ❌ ↳ MS 2 & KG Var · @3.19 · 0-1
 
 **22:45 · Elgin City – Forfar**
 
@@ -26,7 +26,7 @@
 
 **22:45 · Ayr United – G. Morton**
 
-- ⏳ ↳ MS 1 & KG Var · @3.13
+- ❌ ↳ MS 1 & KG Var · @3.13 · 1-0
 
 **22:45 · Alloa – East Fife**
 
