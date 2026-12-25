@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1148/1625 tuttu** (isabet %71, beklenen %73) · -203.14 birim · 111 tahmin sonuç bekliyor
+**1148/1625 tuttu** (isabet %71, beklenen %73) · -203.14 birim · 113 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -77,9 +77,14 @@
 
 - ⏳ Korner 12.5 Alt · @1.28
 
+**18:00 · Barnet – Colchester**
+
+- ⏳ MS 1 · @1.29
+
 **20:30 · Hull City – Liverpool**
 
 - ⏳ En çok korner 2 · @1.23
+- ⏳ MS 2 · @1.33
 
 **22:45 · Standard Liege – Union Saint Gilloise**
 

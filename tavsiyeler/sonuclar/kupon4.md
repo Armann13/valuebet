@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**85/276 tuttu** (isabet %31, beklenen %37) · -45.10 birim · 8 tahmin sonuç bekliyor
+**85/276 tuttu** (isabet %31, beklenen %37) · -45.10 birim · 12 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 25.12 21:51 gönderilen kupon · 4 maç, oran 33,69
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 26.12 15:30 Sheffield United – Middlesbrough · En çok korner 1 · @2.21
+- ⏳ 26.12 18:00 Gateshead – Carlisle · MS 2 & KG Var · @2.28
+- ⏳ 26.12 18:00 Ipswich Town – Brentford · En çok korner 1 · @2.33
+- ⏳ 26.12 18:00 Wolverhampton – Swansea City · MS 1 & KG Var · @2.87
 
 ## 25.12 13:48 gönderilen kupon · 4 maç, oran 35,87
 

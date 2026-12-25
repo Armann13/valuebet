@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**85/216 tuttu** (isabet %39, beklenen %40) · +5.28 birim · 6 tahmin sonuç bekliyor
+**85/216 tuttu** (isabet %39, beklenen %40) · +5.28 birim · 9 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 25.12 21:51 gönderilen kupon · 3 maç, oran 12,62
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 26.12 18:00 Luton Town – Bromley · MS 1 & KG Var · @2.21
+- ⏳ 26.12 18:00 Huddersfield – Blackpool · MS 1 & KG Var · @2.40
+- ⏳ 26.12 19:15 AS Avellino 1912 – Juve Stabia · En çok korner 2 · @2.38
 
 ## 25.12 13:48 gönderilen kupon · 3 maç, oran 11,99
 

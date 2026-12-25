@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1573/3023 tuttu** (isabet %52, beklenen %58) · -520.54 birim · 156 tahmin sonuç bekliyor
+**1573/3023 tuttu** (isabet %52, beklenen %58) · -520.54 birim · 160 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -17,6 +17,7 @@
 
 - ⏳ 🟡 Korner 9.5 Üst · @1.47
 - ⏳ 🔴 ↳ Korner 10.5 Üst · @1.80
+- ⏳ 4 En çok korner 1 · @2.21
 - ⏳ 4 En çok korner 1 · @2.21
 
 **15:30 · Aston Villa – Leeds United**
@@ -38,6 +39,7 @@
 - ⏳ 🟢 Korner 11.5 Alt · @1.22
 - ⏳ 🟡 ↳ Korner 10.5 Alt · @1.42
 - ⏳ 4 En çok korner 1 · @2.35
+- ⏳ 4 En çok korner 1 · @2.33
 
 **18:00 · Wolverhampton – Swansea City**
 
@@ -89,6 +91,7 @@
 
 - ⏳ 🟡 Korner 11.5 Alt · @1.56
 - ⏳ 🔴 ↳ Korner 10.5 Alt · @1.92
+- ⏳ 🟡 En çok korner 1 · @1.41
 
 **18:00 · Portsmouth – Watford**
 
@@ -104,6 +107,7 @@
 
 - ⏳ 🟡 Korner 9.5 Alt · @1.65
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @2.12
+- ⏳ 3 En çok korner 2 · @2.38
 - ⏳ 3 En çok korner 2 · @2.38
 
 **20:15 · O.H. Leuven – Westerlo**

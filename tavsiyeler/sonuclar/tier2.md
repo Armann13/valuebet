@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1709/3174 tuttu** (isabet %54, beklenen %58) · -505.24 birim · 184 tahmin sonuç bekliyor
+**1709/3174 tuttu** (isabet %54, beklenen %58) · -505.24 birim · 187 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -41,6 +41,7 @@
 **18:00 · Chesterfield – Northampton**
 
 - ⏳ MS 1 · @1.40
+- ⏳ 2.5 Üst · @1.51
 
 **18:00 · Leicester City – Wimbledon**
 
@@ -204,6 +205,7 @@
 **18:00 · Hamilton – Airdrieonian**
 
 - ⏳ MS 1 · @1.70
+- ⏳ 2.5 Alt · @1.63
 
 **18:00 · Charlton – Southampton**
 
@@ -263,6 +265,7 @@
 **18:00 · Cardiff City – Millwall**
 
 - ⏳ Korner 11.5 Alt · @1.56
+- ⏳ En çok korner 1 · @1.41
 
 **19:15 · AS Avellino 1912 – Juve Stabia**
 
