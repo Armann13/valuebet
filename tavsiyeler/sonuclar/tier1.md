@@ -2,9 +2,88 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1148/1625 tuttu** (isabet %71, beklenen %73) · -203.14 birim · 91 tahmin sonuç bekliyor
+**1148/1625 tuttu** (isabet %71, beklenen %73) · -203.14 birim · 111 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 26.12.2026 Cumartesi
+
+**15:30 · Club Brugge – Charleroi**
+
+- ⏳ MS 1 · @1.21
+
+**15:30 · Aston Villa – Leeds United**
+
+- ⏳ ÇŞ 1-X · @1.21
+
+**15:30 · Sheffield United – Middlesbrough**
+
+- ⏳ ÇŞ X-2 · @1.21
+
+**18:00 · Huddersfield – Blackpool**
+
+- ⏳ MS 1 · @1.20
+
+**18:00 · Southend – Hornchurch**
+
+- ⏳ MS 1 · @1.21
+
+**18:00 · Luton Town – Bromley**
+
+- ⏳ 2.5 Üst · @1.23
+
+**18:00 · Preston – Derby County**
+
+- ⏳ ÇŞ 1-2 · @1.20
+- ⏳ Korner 12.5 Alt · @1.25
+
+**18:00 · Leicester City – Wimbledon**
+
+- ⏳ 2.5 Üst · @1.27
+
+**18:00 · Gateshead – Carlisle**
+
+- ⏳ 2.5 Üst · @1.27
+
+**18:00 · Cardiff City – Millwall**
+
+- ⏳ 2.5 Üst · @1.30
+
+**18:00 · East Kilbri – Queen of The South**
+
+- ⏳ MS 1 & 2.5 Üst · @1.38
+
+**18:00 · Stoke City – Wrexham**
+
+- ⏳ ÇŞ 1-2 · @1.23
+
+**18:00 · Everton – Sunderland**
+
+- ⏳ Korner 11.5 Alt · @1.21
+
+**18:00 · Ipswich Town – Brentford**
+
+- ⏳ Korner 11.5 Alt · @1.22
+
+**18:00 · Wolverhampton – Swansea City**
+
+- ⏳ En çok korner 1 · @1.24
+
+**18:00 · West Ham – Norwich City**
+
+- ⏳ En çok korner 1 · @1.27
+
+**18:00 · Charlton – Southampton**
+
+- ⏳ Korner 12.5 Alt · @1.28
+
+**20:30 · Hull City – Liverpool**
+
+- ⏳ En çok korner 2 · @1.23
+
+**22:45 · Standard Liege – Union Saint Gilloise**
+
+- ⏳ Korner 11.5 Alt · @1.26
 
 ## 23.12.2026 Çarşamba
 

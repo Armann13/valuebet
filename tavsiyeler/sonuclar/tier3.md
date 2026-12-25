@@ -2,9 +2,282 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**928/2464 tuttu** (isabet %38, beklenen %40) · -384.48 birim · 85 tahmin sonuç bekliyor
+**928/2464 tuttu** (isabet %38, beklenen %40) · -384.48 birim · 161 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 26.12.2026 Cumartesi
+
+**15:30 · Aston Villa – Leeds United**
+
+- ⏳ ↳ MS 1 · @1.98
+
+**15:30 · Sheffield United – Middlesbrough**
+
+- ⏳ ↳ MS 2 · @1.98
+- ⏳ ↳ Korner 10.5 Üst · @1.80
+
+**15:30 · Club Brugge – Charleroi**
+
+- ⏳ ↳ MS 1 & KG Var · @2.19
+- ⏳ ↳ Korner 9.5 Alt · @2.15
+
+**15:30 · Aldershot – Woking**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.34
+
+**15:30 · Eastleigh – Worthing**
+
+- ⏳ MS 2 & 2.5 Üst · @2.70
+
+**15:30 · Bolton – Burnley**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.98
+- ⏳ ↳ Korner 9.5 Alt · @1.82
+
+**18:00 · Boreham Wood – Wealdstone**
+
+- ⏳ ↳ MS 1 & KG Var · @2.02
+
+**18:00 · Luton Town – Bromley**
+
+- ⏳ ↳ MS 1 & KG Var · @2.21
+
+**18:00 · Barnet – Colchester**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.91
+
+**18:00 · Wolverhampton – Swansea City**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.01
+
+**18:00 · Stoke City – Wrexham**
+
+- ⏳ ↳ MS 1 · @2.02
+
+**18:00 · Ipswich Town – Brentford**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.09
+
+**18:00 · Gateshead – Carlisle**
+
+- ⏳ ↳ MS 2 & KG Var · @2.28
+
+**18:00 · Dumbarton – Clyde Bank**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.12
+
+**18:00 · Chesterfield – Northampton**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.08
+
+**18:00 · West Ham – Norwich City**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.18
+
+**18:00 · Huddersfield – Blackpool**
+
+- ⏳ ↳ MS 1 & KG Var · @2.39
+
+**18:00 · Queens Park Rangers – Bristol City**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.16
+- ⏳ ↳ Korner 9.5 Alt · @2.01
+
+**18:00 · Leicester City – Wimbledon**
+
+- ⏳ ↳ MS 1 & KG Var · @2.28
+
+**18:00 · Preston – Derby County**
+
+- ⏳ ↳ MS 1 · @2.19
+
+**18:00 · Solihull Moors – Tamworth**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.21
+
+**18:00 · Barrow – AFC Fylde**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.33
+
+**18:00 · Southend – Hornchurch**
+
+- ⏳ ↳ MS 1 & KG Var · @2.41
+
+**18:00 · Spartans Edinburgh FC – Edinburgh**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.33
+
+**18:00 · Cardiff City – Millwall**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.46
+- ⏳ ↳ Korner 10.5 Alt · @1.92
+
+**18:00 · Oxford – Plymouth**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.42
+
+**18:00 · Hartlepool – Boston United**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.44
+
+**18:00 · P. Thistle – Queen's Park**
+
+- ⏳ ↳ MS 1 & KG Var · @2.53
+
+**18:00 · Dunfermline – Raith Rovers**
+
+- ⏳ ↳ İY/MS 1/1 · @2.25
+
+**18:00 · MK Dons – Leyton Orient**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.40
+
+**18:00 · Charlton – Southampton**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.57
+
+**18:00 · Rotherham – Rochdale**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.53
+
+**18:00 · Harrogate – Halifax Town**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.57
+
+**18:00 · Fulham – Brighton**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.60
+
+**18:00 · Fleetwood – Crewe Alexandra**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.56
+
+**18:00 · Cheltenham – Port Vale**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.55
+
+**18:00 · Burton Albion – Sheffield Wednesday**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.64
+
+**18:00 · Livingston – Stenhousemuir**
+
+- ⏳ ↳ MS 1 & KG Var · @2.82
+
+**18:00 · Everton – Sunderland**
+
+- ⏳ ↳ İY/MS 1/1 · @2.59
+
+**18:00 · Hamilton – Airdrieonian**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.71
+
+**18:00 · Kidderminster Harriers – Forest Green**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.78
+
+**18:00 · Cove Rangers – Peterhead**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.80
+
+**18:00 · Notts County – Cambridge**
+
+- ⏳ ↳ İY/MS 1/1 · @2.65
+
+**18:00 · Yeovil Town – Sutton United**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.79
+
+**18:00 · Tranmere – Accrington**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.75
+
+**18:00 · Blackburn Rovers – Birmingham**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.86
+- ⏳ ↳ Korner 9.5 Alt · @1.82
+
+**18:00 · Portsmouth – Watford**
+
+- ⏳ ↳ İY/MS 1/1 · @2.71
+- ⏳ ↳ Korner 10.5 Üst · @2.10
+
+**18:00 · Doncaster – Wigan Athletic**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.87
+
+**18:00 · Salford City – Grimsby Town**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.90
+
+**18:00 · Stevenage – Reading**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.85
+
+**18:00 · Peterborough – Wycombe**
+
+- ⏳ MS 2 & 2.5 Üst · @2.96
+
+**18:00 · Lincoln City – West Bromwich**
+
+- ⏳ ↳ İY/MS 2/2 · @2.78
+
+**18:00 · Scunthorpe – Altrincham**
+
+- ⏳ MS 1 & 2.5 Üst · @3.04
+
+**18:00 · Bradford – Stockport**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.97
+
+**18:00 · Oldham – York City**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.05
+
+**18:00 · Tottenham – Bournemouth**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.08
+
+**18:00 · Kelty Hearts – Stirling Alb**
+
+- ⏳ ↳ MS 2 · @2.86
+
+**18:00 · Mansfield – Barnsley**
+
+- ⏳ ↳ MS 2 · @2.91
+
+**18:00 · Crawley Town – Gillingham**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.19
+
+**18:00 · Kortrijk – Cercle Brugge**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.31
+- ⏳ ↳ Korner 9.5 Alt · @1.81
+
+**19:15 · AS Avellino 1912 – Juve Stabia**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.58
+- ⏳ ↳ Korner 8.5 Alt · @2.12
+
+**20:15 · O.H. Leuven – Westerlo**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.46
+- ⏳ ↳ Korner 11.5 Üst · @2.01
+
+**20:30 · Hull City – Liverpool**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @1.89
+
+**22:45 · Standard Liege – Union Saint Gilloise**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @1.95
+
+**23:00 · Newcastle United – Manchester City**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.30
+- ⏳ ↳ Korner 9.5 Alt · @1.90
 
 ## 23.12.2026 Çarşamba
 

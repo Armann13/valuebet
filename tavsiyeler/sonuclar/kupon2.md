@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**60/140 tuttu** (isabet %43, beklenen %52) · -18.39 birim · 2 tahmin sonuç bekliyor
+**60/140 tuttu** (isabet %43, beklenen %52) · -18.39 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 25.12 13:48 gönderilen kupon · 2 maç, oran 3,51
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 26.12 18:00 Fulham – Brighton · En çok korner 1 · @2.04
+- ⏳ 26.12 18:00 Stoke City – Wrexham · En çok korner 1 · @1.72
 
 ## 22.12 13:28 gönderilen kupon · 2 maç, oran 4,29
 

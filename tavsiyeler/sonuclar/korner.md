@@ -2,9 +2,132 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1573/3023 tuttu** (isabet %52, beklenen %58) · -520.54 birim · 110 tahmin sonuç bekliyor
+**1573/3023 tuttu** (isabet %52, beklenen %58) · -520.54 birim · 156 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 26.12.2026 Cumartesi
+
+**15:30 · Bolton – Burnley**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.48
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.82
+
+**15:30 · Sheffield United – Middlesbrough**
+
+- ⏳ 🟡 Korner 9.5 Üst · @1.47
+- ⏳ 🔴 ↳ Korner 10.5 Üst · @1.80
+- ⏳ 4 En çok korner 1 · @2.21
+
+**15:30 · Aston Villa – Leeds United**
+
+- ⏳ 🟡 En çok korner 1 · @1.59
+
+**15:30 · Club Brugge – Charleroi**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.69
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.15
+
+**18:00 · Everton – Sunderland**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.21
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.40
+
+**18:00 · Ipswich Town – Brentford**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.22
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.42
+- ⏳ 4 En çok korner 1 · @2.35
+
+**18:00 · Wolverhampton – Swansea City**
+
+- ⏳ 🟢 En çok korner 1 · @1.24
+
+**18:00 · Preston – Derby County**
+
+- ⏳ 🟢 Korner 12.5 Alt · @1.25
+- ⏳ 🟡 ↳ Korner 11.5 Alt · @1.46
+
+**18:00 · West Ham – Norwich City**
+
+- ⏳ 🟢 En çok korner 1 · @1.27
+
+**18:00 · Charlton – Southampton**
+
+- ⏳ 🟢 Korner 12.5 Alt · @1.28
+- ⏳ 🟡 ↳ Korner 11.5 Alt · @1.50
+
+**18:00 · Lincoln City – West Bromwich**
+
+- ⏳ 🟡 En çok korner 2 · @1.44
+
+**18:00 · Stoke City – Wrexham**
+
+- ⏳ 🟡 En çok korner 1 · @1.72
+- ⏳ 2 En çok korner 1 · @1.72
+
+**18:00 · Blackburn Rovers – Birmingham**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.48
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.82
+
+**18:00 · Tottenham – Bournemouth**
+
+- ⏳ 🟡 En çok korner 1 · @1.53
+
+**18:00 · Kortrijk – Cercle Brugge**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.47
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.81
+
+**18:00 · Queens Park Rangers – Bristol City**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.60
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.01
+
+**18:00 · Cardiff City – Millwall**
+
+- ⏳ 🟡 Korner 11.5 Alt · @1.56
+- ⏳ 🔴 ↳ Korner 10.5 Alt · @1.92
+
+**18:00 · Portsmouth – Watford**
+
+- ⏳ 🟡 Korner 9.5 Üst · @1.65
+- ⏳ 🔴 ↳ Korner 10.5 Üst · @2.10
+
+**18:00 · Fulham – Brighton**
+
+- ⏳ 🟡 En çok korner 1 · @2.04
+- ⏳ 2 En çok korner 1 · @2.04
+
+**19:15 · AS Avellino 1912 – Juve Stabia**
+
+- ⏳ 🟡 Korner 9.5 Alt · @1.65
+- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.12
+- ⏳ 3 En çok korner 2 · @2.38
+
+**20:15 · O.H. Leuven – Westerlo**
+
+- ⏳ 🟡 Korner 10.5 Üst · @1.62
+- ⏳ 🔴 ↳ Korner 11.5 Üst · @2.01
+
+**20:30 · Hull City – Liverpool**
+
+- ⏳ 🟢 En çok korner 2 · @1.23
+
+**22:45 · Standard Liege – Union Saint Gilloise**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.26
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.48
+
+**22:45 · RAAL La Louviere – SK Beveren**
+
+- ⏳ 🟡 En çok korner 2 · @1.85
+
+**23:00 · Newcastle United – Manchester City**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.53
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.90
 
 ## 22.12.2026 Salı
 
