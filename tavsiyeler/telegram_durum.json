@@ -1,5 +1,5 @@
 {
- "son_ozet": "2026-12-25 18",
+ "son_ozet": "2026-12-26 08",
  "gonderilen": [
   "2026-10-04|Castellon – AD Ceuta|2.5 Alt",
   "2026-10-10|Ajax – NEC Nijmegen|2.5 Alt",
@@ -163,6 +163,7 @@
   "2026-12-20|Ofi Crete – PAE PS Kalamata|MS 1 & KG Var",
   "2026-12-20|Olympiacos – Paneitolikos|2.5 Alt",
   "2026-12-21|Rio Ave – Benfica|2.5 Alt",
+  "2026-12-26|Hull City – Liverpool|2.5 Alt",
   "2026-12-27|KRC Genk – Lommel SK|2.5 Alt"
  ],
  "sonuc_gonderilen": [
@@ -249,10 +250,6 @@
   "2026-12-23"
  ],
  "kuponlar": [
-  "4️⃣|Arminia Bielefeld – Dynamo Dresden:MS 1 & KG Var|Telstar – Groningen:MS 2 & KG Var|Tottenham – Fulham:MS 1 & KG Var|Toulouse – Paris Saint Germain:MS 2 & KG Var",
-  "🎲|Bologna – AS Roma:İY/MS 1/2|Telstar – Groningen:İY/MS 1/2|Tottenham – Fulham:İY/MS 2/1|Toulouse – Paris Saint Germain:İY/MS 1/2",
-  "2️⃣|E. Cottbus – Osnabruck:En çok korner 1|Padova – LR Vicenza Virtus:En çok korner 2",
-  "3️⃣|AC Monza – Como 1907:En çok korner 1|Charlton – Birmingham:En çok korner 1|Middlesbrough – Derby County:MS 1 & KG Var",
   "4️⃣|Amed Sportif Faaliyetler – Alanyaspor:En çok korner 2|Bologna – AS Roma:En çok korner 1|Paris – Le Mans:En çok korner 2|Villarreal – Real Sociedad:En çok korner 2",
   "🎲|G. Morton – Inverness:İY/MS 1/2|Middlesbrough – Derby County:İY/MS 2/1|Toulouse – Paris Saint Germain:İY/MS 1/2|Willem II – Feyenoord:İY/MS 1/2",
   "2️⃣|Hannover 96 – Hertha Berlin:En çok korner 1|Padova – LR Vicenza Virtus:En çok korner 2",
@@ -348,6 +345,10 @@
   "4️⃣|Huddersfield – Blackpool:MS 1 & KG Var|Ipswich Town – Brentford:En çok korner 1|Sheffield United – Middlesbrough:En çok korner 1|Wolverhampton – Swansea City:MS 1 & KG Var",
   "🎲|Gateshead – Carlisle:İY/MS 1/2|Huddersfield – Blackpool:İY/MS 2/1|Hull City – Liverpool:İY/MS 1/2|Luton Town – Bromley:İY/MS 2/1",
   "3️⃣|AS Avellino 1912 – Juve Stabia:En çok korner 2|Huddersfield – Blackpool:MS 1 & KG Var|Luton Town – Bromley:MS 1 & KG Var",
-  "4️⃣|Gateshead – Carlisle:MS 2 & KG Var|Ipswich Town – Brentford:En çok korner 1|Sheffield United – Middlesbrough:En çok korner 1|Wolverhampton – Swansea City:MS 1 & KG Var"
+  "4️⃣|Gateshead – Carlisle:MS 2 & KG Var|Ipswich Town – Brentford:En çok korner 1|Sheffield United – Middlesbrough:En çok korner 1|Wolverhampton – Swansea City:MS 1 & KG Var",
+  "2️⃣|AS Avellino 1912 – Juve Stabia:En çok korner 2|Fulham – Brighton:En çok korner 1",
+  "3️⃣|KAA Gent – Antwerp:En çok korner 2|SS Arezzo – LR Vicenza Virtus:En çok korner 2|Sheffield United – Middlesbrough:En çok korner 1",
+  "4️⃣|Ipswich Town – Brentford:En çok korner 1|Luton Town – Bromley:MS 1 & KG Var|Preston – Derby County:MS 1|US Catanzaro 1929 – Empoli:En çok korner 2",
+  "🎲|Coventry – Chelsea:İY/MS 1/2|Gateshead – Carlisle:İY/MS 1/2|Huddersfield – Blackpool:İY/MS 2/1|Hull City – Liverpool:2.5 Alt|KRC Genk – Lommel SK:2.5 Alt|Luton Town – Bromley:İY/MS 2/1"
  ]
 }

@@ -2,9 +2,15 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**51/162 tuttu** (isabet %31, beklenen %41) · -42.69 birim
+**51/162 tuttu** (isabet %31, beklenen %41) · -42.69 birim · 1 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 27.12.2026 Pazar
+
+**18:00 · KRC Genk – Lommel SK**
+
+- ⏳ 2.5 Alt · @2.59
 
 ## 21.12.2026 Pazartesi
 
