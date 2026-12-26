@@ -16927,3 +16927,8 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-26 20:46,2026-12-26,26.12,E0,Newcastle,Man City,Newcastle United – Manchester City,E0,🎲 Çılgın kupon,İY/MS 1/2,0.04845217877148693,21.1,0.022340972078374266,piyasa,,,,2026-12-26 23:00,,,,,,
 2026-12-26 20:46,2026-12-27,27.12,B1,Mechelen,Waregem,Mechelen – Zulte Waregem,B1,🎲 Çılgın kupon,İY/MS 1/2,0.03914842896200808,26.0,0.017859153012210083,piyasa,,,,2026-12-27 21:15,,,,,,
 2026-12-26 20:46,2026-12-27,27.12,B1,Genk,Lommel SK,KRC Genk – Lommel SK,B1,🎲 Çılgın kupon,2.5 Alt,0.44010052271971667,2.59,0.13986035384406614,piyasa,,,,2026-12-27 18:00,,,,,,
+2026-12-26 21:55,2026-12-26,26.12,B1,Standard,St. Gilloise,Standard Liege – Union Saint Gilloise,B1,🟡 Tier 2 — Orta risk,KG Var,0.5123880981965384,1.62,-0.1699312809216077,piyasa,False,,,2026-12-26 22:45,,,,,,kadro
+2026-12-26 21:55,2026-12-26,26.12,B1,Standard,St. Gilloise,Standard Liege – Union Saint Gilloise,B1,🔴 Tier 3 — Yüksek risk,MS 2 & KG Var,0.2952505351222253,2.68,-0.20872856587243604,piyasa,True,,,2026-12-26 22:45,,,,,,kadro
+2026-12-26 21:55,2026-12-26,26.12,B1,Standard,St. Gilloise,Standard Liege – Union Saint Gilloise,B1,🟢 Tier 1 — Düşük risk,Korner 11.5 Alt,0.7012613699713659,1.26,-0.11641067383607895,korner,False,,,2026-12-26 22:45,,,,,,kadro
+2026-12-26 21:55,2026-12-26,26.12,B1,Standard,St. Gilloise,Standard Liege – Union Saint Gilloise,B1,🟡 Tier 2 — Orta risk,Korner 10.5 Alt,0.611107887418457,1.48,-0.09556032662068359,korner,True,,,2026-12-26 22:45,,,,,,kadro
+2026-12-26 21:55,2026-12-26,26.12,B1,Standard,St. Gilloise,Standard Liege – Union Saint Gilloise,B1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.1298287721231794,7.17,-0.06912770387680378,piyasa,,,,2026-12-26 22:45,,,,,,kadro
