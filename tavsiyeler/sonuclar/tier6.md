@@ -2,9 +2,79 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**226/2086 tuttu** (isabet %11, beklenen %11) · -431.85 birim · 131 tahmin sonuç bekliyor
+**226/2086 tuttu** (isabet %11, beklenen %11) · -431.85 birim · 154 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 27.12.2026 Pazar
+
+**14:30 · Modena FC – US Palermo**
+
+- ⏳ 2-1 · @8.04
+
+**15:30 · Anderlecht – St. Truidense**
+
+- ⏳ 2-1 · @7.42
+
+**17:00 · Mantova 1911 – Padova**
+
+- ⏳ 2-1 · @7.08
+
+**17:00 · Cremonese – Ascoli**
+
+- ⏳ 1-1 · @5.63
+
+**17:00 · FC Sudtirol – Carrarese Calcio 1908**
+
+- ⏳ 0-0 · @6.64
+
+**17:00 · Coventry – Chelsea**
+
+- ⏳ 1-2 · @7.14
+
+**17:00 · Virtus Entella – Benevento**
+
+- ⏳ 0-1 · @6.11
+
+**17:00 · SS Arezzo – LR Vicenza Virtus**
+
+- ⏳ 1-0 · @5.93
+
+**17:00 · US Catanzaro 1929 – Empoli**
+
+- ⏳ 2-1 · @7.34
+
+**18:00 · KRC Genk – Lommel SK**
+
+- ⏳ 2-1 · @7.37
+
+**18:30 · Santa Clara – CF Estrela**
+
+- ⏳ 1-0 · @6.04
+
+**19:15 · AC Cesena – AC Pisa**
+
+- ⏳ 0-1 · @7.87
+
+**19:30 · Manchester United – Nottingham Forest**
+
+- ⏳ 2-1 · @7.64
+
+**20:30 · KAA Gent – Antwerp**
+
+- ⏳ 2-1 · @7.11
+
+**21:15 · Mechelen – Zulte Waregem**
+
+- ⏳ 1-2 · @8.01
+
+**21:30 · Sampdoria – Hellas Verona**
+
+- ⏳ 1-1 · @5.01
+
+**22:00 · Crystal Palace – Arsenal**
+
+- ⏳ 1-2 · @7.18
 
 ## 26.12.2026 Cumartesi
 
@@ -59,6 +129,7 @@
 **18:00 · P. Thistle – Queen's Park**
 
 - ⏳ 2-1 · @6.71
+- ⏳ 2-0 · @4.81
 
 **18:00 · Livingston – Stenhousemuir**
 
@@ -67,6 +138,7 @@
 **18:00 · Portsmouth – Watford**
 
 - ⏳ 1-0 · @5.77
+- ⏳ 1-1 · @5.40
 
 **18:00 · Chesterfield – Northampton**
 
@@ -187,6 +259,7 @@
 **18:00 · Salford City – Grimsby Town**
 
 - ⏳ 2-1 · @7.07
+- ⏳ 1-0 · @9.33
 
 **18:00 · Bristol Rovers – Walsall**
 
@@ -195,6 +268,7 @@
 **18:00 · Barrow – AFC Fylde**
 
 - ⏳ 2-1 · @6.80
+- ⏳ 1-2 · @9.02
 
 **18:00 · Kortrijk – Cercle Brugge**
 
@@ -211,6 +285,7 @@
 **18:00 · Scunthorpe – Altrincham**
 
 - ⏳ 2-1 · @7.49
+- ⏳ 1-2 · @7.57
 
 **18:00 · Preston – Derby County**
 
@@ -219,6 +294,10 @@
 **18:00 · Mansfield – Barnsley**
 
 - ⏳ 1-2 · @8.93
+
+**18:00 · Notts County – Cambridge**
+
+- ⏳ 1-1 · @4.73
 
 **19:15 · AS Avellino 1912 – Juve Stabia**
 

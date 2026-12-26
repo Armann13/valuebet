@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**25/177 tuttu** (isabet %14, beklenen %16) · -41.63 birim · 13 tahmin sonuç bekliyor
+**25/177 tuttu** (isabet %14, beklenen %16) · -41.63 birim · 14 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -27,6 +27,10 @@
 **18:00 · Notts County – Cambridge**
 
 - ⏳ 1-0 · @4.80
+
+**18:00 · Stoke City – Wrexham**
+
+- ⏳ 1-1 · @5.02
 
 ## 23.12.2026 Çarşamba
 

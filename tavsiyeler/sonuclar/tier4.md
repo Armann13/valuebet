@@ -2,9 +2,51 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**412/1587 tuttu** (isabet %26, beklenen %27) · -268.80 birim · 112 tahmin sonuç bekliyor
+**412/1587 tuttu** (isabet %26, beklenen %27) · -268.80 birim · 127 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 27.12.2026 Pazar
+
+**14:30 · Modena FC – US Palermo**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.22
+
+**15:30 · Anderlecht – St. Truidense**
+
+- ⏳ ↳ MS 1 & KG Var · @2.94
+
+**17:00 · US Catanzaro 1929 – Empoli**
+
+- ⏳ ↳ MS 1 & KG Var · @3.22
+
+**17:00 · Virtus Entella – Benevento**
+
+- ⏳ ↳ İY/MS 2/2 · @3.14
+
+**17:00 · SS Arezzo – LR Vicenza Virtus**
+
+- ⏳ ↳ İY/MS 1/1 · @3.21
+
+**18:00 · KRC Genk – Lommel SK**
+
+- ⏳ ↳ MS 1 & KG Var · @2.31
+
+**19:15 · AC Cesena – AC Pisa**
+
+- ⏳ ↳ İY/MS 2/2 · @3.02
+
+**19:30 · Manchester United – Nottingham Forest**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.61
+
+**20:30 · KAA Gent – Antwerp**
+
+- ⏳ ↳ MS 1 & KG Var · @3.07
+
+**21:15 · Mechelen – Zulte Waregem**
+
+- ⏳ ↳ MS 2 & KG Var · @4.01
 
 ## 26.12.2026 Cumartesi
 
@@ -67,6 +109,7 @@
 **18:00 · Barrow – AFC Fylde**
 
 - ⏳ ↳ MS 1 & KG Var · @2.90
+- ⏳ ↳ MS 2 & 2.5 Üst · @4.09
 
 **18:00 · Spartans Edinburgh FC – Edinburgh**
 
@@ -119,6 +162,7 @@
 **18:00 · Stoke City – Wrexham**
 
 - ⏳ ↳ İY/MS 1/1 · @3.28
+- ⏳ ↳ MS X & KG Var · @4.44
 
 **18:00 · Kidderminster Harriers – Forest Green**
 
@@ -175,6 +219,7 @@
 **18:00 · Scunthorpe – Altrincham**
 
 - ⏳ ↳ MS 1 & KG Var · @3.63
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.11
 
 **18:00 · Oldham – York City**
 
@@ -195,10 +240,15 @@
 **18:00 · Kelty Hearts – Stirling Alb**
 
 - ⏳ ↳ MS 2 & 2.5 Üst · @4.11
+- ⏳ ↳ MS 1 & KG Var · @3.19
 
 **18:00 · Mansfield – Barnsley**
 
 - ⏳ ↳ MS 2 & 2.5 Üst · @4.14
+
+**18:00 · Notts County – Cambridge**
+
+- ⏳ ↳ MS X & KG Var · @4.40
 
 **19:15 · AS Avellino 1912 – Juve Stabia**
 

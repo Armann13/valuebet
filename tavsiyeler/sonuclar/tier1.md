@@ -2,19 +2,65 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1148/1625 tuttu** (isabet %71, beklenen %73) · -203.14 birim · 113 tahmin sonuç bekliyor
+**1148/1625 tuttu** (isabet %71, beklenen %73) · -203.14 birim · 131 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 27.12.2026 Pazar
+
+**14:30 · Modena FC – US Palermo**
+
+- ⏳ ÇŞ 1-X · @1.22
+
+**17:00 · Virtus Entella – Benevento**
+
+- ⏳ ÇŞ 1-2 · @1.22
+
+**17:00 · SS Arezzo – LR Vicenza Virtus**
+
+- ⏳ ÇŞ 1-2 · @1.22
+
+**17:00 · Coventry – Chelsea**
+
+- ⏳ En çok korner 2 · @1.40
+
+**17:00 · US Catanzaro 1929 – Empoli**
+
+- ⏳ Korner 11.5 Alt · @1.25
+
+**17:00 · Mantova 1911 – Padova**
+
+- ⏳ En çok korner 1 · @1.34
+
+**18:00 · KRC Genk – Lommel SK**
+
+- ⏳ MS 1 · @1.24
+- ⏳ Korner 12.5 Alt · @1.26
+
+**19:15 · AC Cesena – AC Pisa**
+
+- ⏳ ÇŞ X-2 · @1.20
+- ⏳ Korner 11.5 Alt · @1.23
+
+**19:30 · Manchester United – Nottingham Forest**
+
+- ⏳ ÇŞ 1-X · @1.20
+
+**22:00 · Crystal Palace – Arsenal**
+
+- ⏳ Korner 11.5 Alt · @1.23
 
 ## 26.12.2026 Cumartesi
 
 **15:30 · Club Brugge – Charleroi**
 
 - ⏳ MS 1 · @1.21
+- ⏳ 2.5 Üst · @1.21
 
 **15:30 · Aston Villa – Leeds United**
 
 - ⏳ ÇŞ 1-X · @1.21
+- ⏳ Korner 11.5 Alt · @1.20
 
 **15:30 · Sheffield United – Middlesbrough**
 
@@ -48,6 +94,7 @@
 **18:00 · Cardiff City – Millwall**
 
 - ⏳ 2.5 Üst · @1.30
+- ⏳ ÇŞ 1-X · @1.21
 
 **18:00 · East Kilbri – Queen of The South**
 
@@ -80,6 +127,18 @@
 **18:00 · Barnet – Colchester**
 
 - ⏳ MS 1 · @1.29
+
+**18:00 · Lincoln City – West Bromwich**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**19:15 · AS Avellino 1912 – Juve Stabia**
+
+- ⏳ Korner 11.5 Alt · @1.20
+
+**20:15 · O.H. Leuven – Westerlo**
+
+- ⏳ ÇŞ 1-X · @1.21
 
 **20:30 · Hull City – Liverpool**
 

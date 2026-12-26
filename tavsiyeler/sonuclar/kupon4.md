@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**85/276 tuttu** (isabet %31, beklenen %37) · -45.10 birim · 12 tahmin sonuç bekliyor
+**85/276 tuttu** (isabet %31, beklenen %37) · -45.10 birim · 16 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 26.12 13:17 gönderilen kupon · 4 maç, oran 31,62
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 26.12 18:00 Ipswich Town – Brentford · En çok korner 1 · @2.33
+- ⏳ 26.12 18:00 Preston – Derby County · MS 1 · @2.42
+- ⏳ 26.12 18:00 Luton Town – Bromley · MS 1 & KG Var · @2.27
+- ⏳ 27.12 17:00 US Catanzaro 1929 – Empoli · En çok korner 2 · @2.47
 
 ## 25.12 21:51 gönderilen kupon · 4 maç, oran 33,69
 

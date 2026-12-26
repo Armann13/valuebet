@@ -2,9 +2,20 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**35/349 tuttu** (isabet %10, beklenen %11) · +276.14 birim · 69 tahmin sonuç bekliyor
+**35/349 tuttu** (isabet %10, beklenen %11) · +276.14 birim · 75 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 26.12 13:17 gönderilen kupon · 6 maç, oran 1.165.849,83
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 26.12 18:00 Gateshead – Carlisle · İY/MS 1/2 · @19.45
+- ⏳ 26.12 18:00 Luton Town – Bromley · İY/MS 2/1 · @20.35
+- ⏳ 26.12 18:00 Huddersfield – Blackpool · İY/MS 2/1 · @21.45
+- ⏳ 26.12 20:30 Hull City – Liverpool · 2.5 Alt · @2.58
+- ⏳ 27.12 17:00 Coventry – Chelsea · İY/MS 1/2 · @20.55
+- ⏳ 27.12 18:00 KRC Genk – Lommel SK · 2.5 Alt · @2.59
 
 ## 25.12 13:48 gönderilen kupon · 4 maç, oran 161.896,91
 

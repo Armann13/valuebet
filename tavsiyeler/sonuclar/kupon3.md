@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**85/216 tuttu** (isabet %39, beklenen %40) · +5.28 birim · 9 tahmin sonuç bekliyor
+**85/216 tuttu** (isabet %39, beklenen %40) · +5.28 birim · 12 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 26.12 13:17 gönderilen kupon · 3 maç, oran 13,70
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 26.12 15:30 Sheffield United – Middlesbrough · En çok korner 1 · @2.21
+- ⏳ 27.12 17:00 SS Arezzo – LR Vicenza Virtus · En çok korner 2 · @2.19
+- ⏳ 27.12 20:30 KAA Gent – Antwerp · En çok korner 2 · @2.83
 
 ## 25.12 21:51 gönderilen kupon · 3 maç, oran 12,62
 

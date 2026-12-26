@@ -2,9 +2,88 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1709/3174 tuttu** (isabet %54, beklenen %58) · -505.24 birim · 187 tahmin sonuç bekliyor
+**1709/3174 tuttu** (isabet %54, beklenen %58) · -505.24 birim · 241 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 27.12.2026 Pazar
+
+**14:30 · Modena FC – US Palermo**
+
+- ⏳ En çok korner 1 · @1.60
+
+**15:30 · Anderlecht – St. Truidense**
+
+- ⏳ MS 1 · @1.68
+- ⏳ Korner 10.5 Alt · @1.53
+
+**17:00 · Coventry – Chelsea**
+
+- ⏳ KG Var · @1.46
+
+**17:00 · US Catanzaro 1929 – Empoli**
+
+- ⏳ MS 1 · @1.65
+- ⏳ ↳ Korner 10.5 Alt · @1.46
+
+**17:00 · Mantova 1911 – Padova**
+
+- ⏳ KG Var · @1.61
+
+**17:00 · Cremonese – Ascoli**
+
+- ⏳ 2.5 Alt · @1.87
+- ⏳ Korner 8.5 Üst · @1.50
+
+**17:00 · FC Sudtirol – Carrarese Calcio 1908**
+
+- ⏳ KG Yok · @1.71
+- ⏳ Korner 9.5 Alt · @1.57
+
+**17:00 · SS Arezzo – LR Vicenza Virtus**
+
+- ⏳ Korner 8.5 Üst · @1.51
+
+**17:00 · Virtus Entella – Benevento**
+
+- ⏳ Korner 8.5 Üst · @1.58
+
+**18:00 · KRC Genk – Lommel SK**
+
+- ⏳ ↳ Korner 11.5 Alt · @1.47
+
+**18:30 · Santa Clara – CF Estrela**
+
+- ⏳ KG Yok · @1.73
+- ⏳ En çok korner 1 · @1.43
+
+**19:15 · AC Cesena – AC Pisa**
+
+- ⏳ ↳ Korner 10.5 Alt · @1.44
+
+**19:30 · Manchester United – Nottingham Forest**
+
+- ⏳ En çok korner 1 · @1.43
+
+**20:30 · KAA Gent – Antwerp**
+
+- ⏳ MS 1 · @1.48
+- ⏳ Korner 9.5 Alt · @1.69
+
+**21:15 · Mechelen – Zulte Waregem**
+
+- ⏳ 2.5 Üst · @1.61
+- ⏳ Korner 10.5 Alt · @1.59
+
+**21:30 · Sampdoria – Hellas Verona**
+
+- ⏳ 2.5 Alt · @1.58
+- ⏳ Korner 9.5 Alt · @1.65
+
+**22:00 · Crystal Palace – Arsenal**
+
+- ⏳ KG Var · @1.65
+- ⏳ ↳ Korner 10.5 Alt · @1.44
 
 ## 26.12.2026 Cumartesi
 
@@ -29,6 +108,7 @@
 **15:30 · Aston Villa – Leeds United**
 
 - ⏳ En çok korner 1 · @1.59
+- ⏳ ↳ Korner 9.5 Alt · @1.68
 
 **18:00 · Boreham Wood – Wealdstone**
 
@@ -37,24 +117,29 @@
 **18:00 · Luton Town – Bromley**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @1.40
+- ⏳ KG Var · @1.64
 
 **18:00 · Chesterfield – Northampton**
 
 - ⏳ MS 1 · @1.40
 - ⏳ 2.5 Üst · @1.51
+- ⏳ KG Var · @1.61
 
 **18:00 · Leicester City – Wimbledon**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @1.48
+- ⏳ KG Var · @1.52
 
 **18:00 · Queens Park Rangers – Bristol City**
 
 - ⏳ MS 1 · @1.49
 - ⏳ Korner 10.5 Alt · @1.60
+- ⏳ KG Var · @1.56
 
 **18:00 · Dunfermline – Raith Rovers**
 
 - ⏳ MS 1 · @1.47
+- ⏳ 2.5 Alt · @1.50
 
 **18:00 · Ipswich Town – Brentford**
 
@@ -64,6 +149,7 @@
 **18:00 · Gateshead – Carlisle**
 
 - ⏳ ↳ MS 2 & 2.5 Üst · @1.54
+- ⏳ KG Var · @1.50
 
 **18:00 · Harrogate – Halifax Town**
 
@@ -72,6 +158,7 @@
 **18:00 · Barnet – Colchester**
 
 - ⏳ 2.5 Üst · @1.44
+- ⏳ KG Var · @1.56
 
 **18:00 · Oldham – York City**
 
@@ -80,6 +167,7 @@
 **18:00 · P. Thistle – Queen's Park**
 
 - ⏳ MS 1 & 2.5 Üst · @1.53
+- ⏳ KG Yok · @1.52
 
 **18:00 · Salford City – Grimsby Town**
 
@@ -88,10 +176,12 @@
 **18:00 · Wolverhampton – Swansea City**
 
 - ⏳ 2.5 Üst · @1.50
+- ⏳ MS 1 · @1.41
 
 **18:00 · West Ham – Norwich City**
 
 - ⏳ MS 1 · @1.56
+- ⏳ KG Var · @1.47
 
 **18:00 · Kortrijk – Cercle Brugge**
 
@@ -109,6 +199,7 @@
 **18:00 · Huddersfield – Blackpool**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @1.61
+- ⏳ KG Var · @1.67
 
 **18:00 · Southend – Hornchurch**
 
@@ -130,10 +221,12 @@
 
 - ⏳ 2.5 Üst · @1.57
 - ⏳ En çok korner 1 · @1.53
+- ⏳ Korner 9.5 Üst · @1.43
 
 **18:00 · MK Dons – Leyton Orient**
 
 - ⏳ MS 1 · @1.63
+- ⏳ KG Var · @1.41
 
 **18:00 · Solihull Moors – Tamworth**
 
@@ -147,6 +240,7 @@
 
 - ⏳ MS 1 · @1.69
 - ⏳ ↳ Korner 10.5 Alt · @1.40
+- ⏳ ↳ Korner 9.5 Alt · @1.69
 
 **18:00 · Exeter City – Newport**
 
@@ -156,6 +250,7 @@
 
 - ⏳ MS 2 · @1.70
 - ⏳ En çok korner 1 · @2.04
+- ⏳ KG Var · @1.57
 
 **18:00 · Spartans Edinburgh FC – Edinburgh**
 
@@ -164,6 +259,7 @@
 **18:00 · Cheltenham – Port Vale**
 
 - ⏳ MS 2 · @1.66
+- ⏳ KG Var · @1.50
 
 **18:00 · Blackburn Rovers – Birmingham**
 
@@ -173,10 +269,12 @@
 **18:00 · Notts County – Cambridge**
 
 - ⏳ MS 1 · @1.66
+- ⏳ ÇŞ X-2 · @1.53
 
 **18:00 · Tranmere – Accrington**
 
 - ⏳ 2.5 Üst · @1.58
+- ⏳ KG Var · @1.44
 
 **18:00 · Oxford – Plymouth**
 
@@ -201,11 +299,13 @@
 **18:00 · Rotherham – Rochdale**
 
 - ⏳ MS 1 · @1.70
+- ⏳ 2.5 Üst · @1.50
 
 **18:00 · Hamilton – Airdrieonian**
 
 - ⏳ MS 1 · @1.70
 - ⏳ 2.5 Alt · @1.63
+- ⏳ 2.5 Üst · @1.66
 
 **18:00 · Charlton – Southampton**
 
@@ -220,6 +320,7 @@
 
 - ⏳ MS 1 · @1.75
 - ⏳ Korner 9.5 Üst · @1.65
+- ⏳ 2.5 Alt · @1.60
 
 **18:00 · Bradford – Stockport**
 
@@ -232,10 +333,12 @@
 **18:00 · Kelty Hearts – Stirling Alb**
 
 - ⏳ ÇŞ X-2 · @1.48
+- ⏳ 2.5 Üst · @1.40
 
 **18:00 · Livingston – Stenhousemuir**
 
 - ⏳ MS 1 & 2.5 Üst · @1.72
+- ⏳ 2.5 Üst · @1.52
 
 **18:00 · Lincoln City – West Bromwich**
 
@@ -249,6 +352,7 @@
 **18:00 · Barrow – AFC Fylde**
 
 - ⏳ MS 1 · @1.75
+- ⏳ ÇŞ X-2 · @1.51
 
 **18:00 · Mansfield – Barnsley**
 
@@ -261,6 +365,7 @@
 **18:00 · Stoke City – Wrexham**
 
 - ⏳ En çok korner 1 · @1.72
+- ⏳ ÇŞ X-2 · @1.49
 
 **18:00 · Cardiff City – Millwall**
 
@@ -280,6 +385,7 @@
 **20:30 · Hull City – Liverpool**
 
 - ⏳ 2.5 Üst · @1.42
+- ⏳ KG Var · @1.43
 
 **22:45 · Standard Liege – Union Saint Gilloise**
 
@@ -295,6 +401,7 @@
 
 - ⏳ MS 2 · @1.68
 - ⏳ Korner 10.5 Alt · @1.53
+- ⏳ En çok korner 2 · @1.63
 
 ## 23.12.2026 Çarşamba
 
