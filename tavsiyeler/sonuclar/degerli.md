@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**51/163 tuttu** (isabet %31, beklenen %41) · -43.69 birim · 2 tahmin sonuç bekliyor
+**52/164 tuttu** (isabet %32, beklenen %41) · -42.11 birim · 1 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -20,7 +20,7 @@
 
 **20:30 · Hull City – Liverpool**
 
-- ⏳ 2.5 Alt · @2.58
+- ✅ 2.5 Alt · @2.58 · 1-1
 
 ## 21.12.2026 Pazartesi
 

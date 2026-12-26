@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**419/1632 tuttu** (isabet %26, beklenen %27) · -290.80 birim · 82 tahmin sonuç bekliyor
+**419/1635 tuttu** (isabet %26, beklenen %27) · -293.80 birim · 81 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -39,6 +39,7 @@
 **19:30 · Manchester United – Nottingham Forest**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @2.61
+- ⏳ ↳ MS 1 & KG Var · @3.28
 
 **20:30 · KAA Gent – Antwerp**
 
@@ -252,15 +253,15 @@
 
 **19:15 · AS Avellino 1912 – Juve Stabia**
 
-- ⏳ ↳ MS 1 & KG Var · @3.41
+- ❌ ↳ MS 1 & KG Var · @3.41 · 6-0
 
 **20:15 · O.H. Leuven – Westerlo**
 
-- ⏳ ↳ MS 1 & KG Var · @3.12
+- ❌ ↳ MS 1 & KG Var · @3.12 · 0-0
 
 **20:30 · Hull City – Liverpool**
 
-- ⏳ ↳ MS 2 & KG Var · @2.68
+- ❌ ↳ MS 2 & KG Var · @2.68 · 1-1
 
 **22:45 · Standard Liege – Union Saint Gilloise**
 
@@ -269,6 +270,7 @@
 **22:45 · RAAL La Louviere – SK Beveren**
 
 - ⏳ ↳ MS 2 & 2.5 Üst · @3.50
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.98
 
 **23:00 · Newcastle United – Manchester City**
 

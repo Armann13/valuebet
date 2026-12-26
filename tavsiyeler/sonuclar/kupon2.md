@@ -2,16 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**61/143 tuttu** (isabet %43, beklenen %52) · -19.67 birim · 3 tahmin sonuç bekliyor
+**62/144 tuttu** (isabet %43, beklenen %52) · -18.29 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
-## 26.12 13:17 gönderilen kupon · 2 maç, oran 4,90
+## 26.12 20:46 gönderilen kupon · 2 maç, oran 5,41
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
+- ⏳ 27.12 17:00 SS Arezzo – LR Vicenza Virtus · En çok korner 2 · @2.19
+- ⏳ 27.12 17:00 US Catanzaro 1929 – Empoli · En çok korner 2 · @2.47
+
+## 26.12 13:17 gönderilen kupon · 2 maç, oran 4,90
+
+❌ 1/2 maç tuttu
+
 - ❌ 26.12 18:00 Fulham – Brighton · En çok korner 1 · @2.06 · korner 4-11
-- ⏳ 26.12 19:15 AS Avellino 1912 – Juve Stabia · En çok korner 2 · @2.38
+- ✅ 26.12 19:15 AS Avellino 1912 – Juve Stabia · En çok korner 2 · @2.38 · korner 3-5
 
 ## 25.12 13:48 gönderilen kupon · 2 maç, oran 3,51
 

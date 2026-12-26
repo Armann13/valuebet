@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1595/3069 tuttu** (isabet %52, beklenen %58) · -531.07 birim · 157 tahmin sonuç bekliyor
+**1602/3078 tuttu** (isabet %52, beklenen %58) · -526.73 birim · 152 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -16,6 +16,7 @@
 
 - ⏳ 🟡 Korner 10.5 Alt · @1.53
 - ⏳ 🔴 ↳ Korner 9.5 Alt · @1.91
+- ⏳ 3 En çok korner 2 · @2.58
 
 **17:00 · Coventry – Chelsea**
 
@@ -26,6 +27,7 @@
 - ⏳ 🟢 Korner 11.5 Alt · @1.25
 - ⏳ 🟡 ↳ Korner 10.5 Alt · @1.46
 - ⏳ 4 En çok korner 2 · @2.47
+- ⏳ 2 En çok korner 2 · @2.47
 
 **17:00 · Mantova 1911 – Padova**
 
@@ -36,6 +38,7 @@
 - ⏳ 🟡 Korner 8.5 Üst · @1.51
 - ⏳ 🔴 ↳ Korner 9.5 Üst · @1.91
 - ⏳ 3 En çok korner 2 · @2.19
+- ⏳ 2 En çok korner 2 · @2.19
 
 **17:00 · Cremonese – Ascoli**
 
@@ -75,6 +78,7 @@
 - ⏳ 🟡 Korner 9.5 Alt · @1.69
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @2.18
 - ⏳ 3 En çok korner 2 · @2.83
+- ⏳ 3 En çok korner 2 · @2.90
 
 **21:15 · Mechelen – Zulte Waregem**
 
@@ -198,21 +202,21 @@
 
 **19:15 · AS Avellino 1912 – Juve Stabia**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.65
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.12
-- ⏳ 3 En çok korner 2 · @2.38
-- ⏳ 3 En çok korner 2 · @2.38
-- ⏳ 🟢 Korner 11.5 Alt · @1.20
-- ⏳ 2 En çok korner 2 · @2.38
+- ✅ 🟡 Korner 9.5 Alt · @1.65 · korner 3-5
+- ✅ 🔴 ↳ Korner 8.5 Alt · @2.12 · korner 3-5
+- ✅ 3 En çok korner 2 · @2.38 · korner 3-5
+- ✅ 3 En çok korner 2 · @2.38 · korner 3-5
+- ✅ 🟢 Korner 11.5 Alt · @1.20 · korner 3-5
+- ✅ 2 En çok korner 2 · @2.38 · korner 3-5
 
 **20:15 · O.H. Leuven – Westerlo**
 
-- ⏳ 🟡 Korner 10.5 Üst · @1.62
-- ⏳ 🔴 ↳ Korner 11.5 Üst · @2.01
+- ❌ 🟡 Korner 10.5 Üst · @1.62 · korner 6-4
+- ❌ 🔴 ↳ Korner 11.5 Üst · @2.01 · korner 6-4
 
 **20:30 · Hull City – Liverpool**
 
-- ⏳ 🟢 En çok korner 2 · @1.23
+- ✅ 🟢 En çok korner 2 · @1.23 · korner 2-8
 
 **22:45 · Standard Liege – Union Saint Gilloise**
 

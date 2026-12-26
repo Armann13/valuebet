@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1161/1647 tuttu** (isabet %70, beklenen %73) · -209.00 birim · 109 tahmin sonuç bekliyor
+**1164/1651 tuttu** (isabet %71, beklenen %73) · -209.36 birim · 105 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -134,16 +134,16 @@
 
 **19:15 · AS Avellino 1912 – Juve Stabia**
 
-- ⏳ Korner 11.5 Alt · @1.20
+- ✅ Korner 11.5 Alt · @1.20 · korner 3-5
 
 **20:15 · O.H. Leuven – Westerlo**
 
-- ⏳ ÇŞ 1-X · @1.21
+- ✅ ÇŞ 1-X · @1.21 · 0-0
 
 **20:30 · Hull City – Liverpool**
 
-- ⏳ En çok korner 2 · @1.23
-- ⏳ MS 2 · @1.33
+- ✅ En çok korner 2 · @1.23 · korner 2-8
+- ❌ MS 2 · @1.33 · 1-1
 
 **22:45 · Standard Liege – Union Saint Gilloise**
 
