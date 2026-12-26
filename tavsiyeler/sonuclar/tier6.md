@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**226/2086 tuttu** (isabet %11, beklenen %11) · -431.85 birim · 154 tahmin sonuç bekliyor
+**229/2143 tuttu** (isabet %11, beklenen %11) · -467.89 birim · 97 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -80,190 +80,190 @@
 
 **15:30 · Club Brugge – Charleroi**
 
-- ⏳ 2-1 · @7.56
+- ❌ 2-1 · @7.56 · 2-2
 
 **15:30 · Aldershot – Woking**
 
-- ⏳ 1-2 · @6.52
+- ✅ 1-2 · @6.52 · 1-2
 
 **15:30 · Bolton – Burnley**
 
-- ⏳ 2-1 · @8.04
+- ✅ 2-1 · @8.04 · 2-1
 
 **15:30 · Sheffield United – Middlesbrough**
 
-- ⏳ 1-2 · @7.81
+- ❌ 1-2 · @7.81 · 1-0
 
 **15:30 · Aston Villa – Leeds United**
 
-- ⏳ 2-1 · @7.80
+- ❌ 2-1 · @7.80 · 2-0
 
 **15:30 · Eastleigh – Worthing**
 
-- ⏳ 1-2 · @7.12
+- ❌ 1-2 · @7.12 · 1-0
 
 **18:00 · Lincoln City – West Bromwich**
 
-- ⏳ 0-1 · @5.47
+- ❌ 0-1 · @5.47 · 0-0
 
 **18:00 · Stoke City – Wrexham**
 
-- ⏳ 1-0 · @5.07
+- ❌ 1-0 · @5.07 · 1-2
 
 **18:00 · Barnet – Colchester**
 
-- ⏳ 2-1 · @6.23
+- ❌ 2-1 · @6.23 · 2-0
 
 **18:00 · Everton – Sunderland**
 
-- ⏳ 1-0 · @5.52
+- ❌ 1-0 · @5.52 · 0-2
 
 **18:00 · Gateshead – Carlisle**
 
-- ⏳ 1-2 · @6.48
+- ❌ 1-2 · @6.48 · 2-3
 
 **18:00 · Wolverhampton – Swansea City**
 
-- ⏳ 2-1 · @7.07
+- ❌ 2-1 · @7.07 · 2-2
 
 **18:00 · P. Thistle – Queen's Park**
 
-- ⏳ 2-1 · @6.71
-- ⏳ 2-0 · @4.81
+- ❌ 2-1 · @6.71 · 3-1
+- ❌ 2-0 · @4.81 · 3-1
 
 **18:00 · Livingston – Stenhousemuir**
 
-- ⏳ 2-1 · @6.55
+- ❌ 2-1 · @6.55 · 3-2
 
 **18:00 · Portsmouth – Watford**
 
-- ⏳ 1-0 · @5.77
-- ⏳ 1-1 · @5.40
+- ❌ 1-0 · @5.77 · 4-4
+- ❌ 1-1 · @5.40 · 4-4
 
 **18:00 · Chesterfield – Northampton**
 
-- ⏳ 2-1 · @6.26
+- ❌ 2-1 · @6.26 · 3-0
 
 **18:00 · Queens Park Rangers – Bristol City**
 
-- ⏳ 2-1 · @7.12
+- ❌ 2-1 · @7.12 · 1-1
 
 **18:00 · Stevenage – Reading**
 
-- ⏳ 1-2 · @6.71
+- ❌ 1-2 · @6.71 · 0-3
 
 **18:00 · Cardiff City – Millwall**
 
-- ⏳ 2-1 · @8.03
+- ❌ 2-1 · @8.03 · 0-1
 
 **18:00 · Southend – Hornchurch**
 
-- ⏳ 2-1 · @6.40
+- ✅ 2-1 · @6.40 · 2-1
 
 **18:00 · Blackburn Rovers – Birmingham**
 
-- ⏳ 1-2 · @7.61
+- ❌ 1-2 · @7.61 · 0-2
 
 **18:00 · MK Dons – Leyton Orient**
 
-- ⏳ 2-1 · @6.46
+- ❌ 2-1 · @6.46 · 3-1
 
 **18:00 · Fleetwood – Crewe Alexandra**
 
-- ⏳ 2-1 · @6.51
+- ❌ 2-1 · @6.51 · 1-1
 
 **18:00 · Fulham – Brighton**
 
-- ⏳ 1-2 · @7.35
+- ❌ 1-2 · @7.35 · 0-4
 
 **18:00 · Burton Albion – Sheffield Wednesday**
 
-- ⏳ 1-2 · @6.71
+- ❌ 1-2 · @6.71 · 1-1
 
 **18:00 · Hartlepool – Boston United**
 
-- ⏳ 2-1 · @6.52
+- ❌ 2-1 · @6.52 · 3-1
 
 **18:00 · Cheltenham – Port Vale**
 
-- ⏳ 1-2 · @6.51
+- ❌ 1-2 · @6.51 · 1-1
 
 **18:00 · Exeter City – Newport**
 
-- ⏳ 0-1 · @6.12
+- ❌ 0-1 · @6.12 · 0-2
 
 **18:00 · Solihull Moors – Tamworth**
 
-- ⏳ 2-1 · @6.64
+- ❌ 2-1 · @6.64 · 3-1
 
 **18:00 · Charlton – Southampton**
 
-- ⏳ 1-2 · @7.40
+- ❌ 1-2 · @7.40 · 2-1
 
 **18:00 · Rotherham – Rochdale**
 
-- ⏳ 2-1 · @6.53
+- ❌ 2-1 · @6.53 · 2-3
 
 **18:00 · Shrewsbury – Swindon Town**
 
-- ⏳ 2-1 · @6.67
+- ❌ 2-1 · @6.67 · 0-1
 
 **18:00 · Doncaster – Wigan Athletic**
 
-- ⏳ 2-1 · @6.81
+- ❌ 2-1 · @6.81 · 2-0
 
 **18:00 · Kidderminster Harriers – Forest Green**
 
-- ⏳ 1-2 · @6.81
+- ❌ 1-2 · @6.81 · 0-4
 
 **18:00 · Bradford – Stockport**
 
-- ⏳ 1-2 · @6.84
+- ❌ 1-2 · @6.84 · 0-2
 
 **18:00 · Boreham Wood – Wealdstone**
 
-- ⏳ 2-1 · @6.84
+- ❌ 2-1 · @6.84 · 2-2
 
 **18:00 · Ipswich Town – Brentford**
 
-- ⏳ 1-2 · @7.17
+- ❌ 1-2 · @7.17 · 0-0
 
 **18:00 · Tranmere – Accrington**
 
-- ⏳ 2-1 · @6.68
+- ❌ 2-1 · @6.68 · 3-0
 
 **18:00 · Oldham – York City**
 
-- ⏳ 1-2 · @7.24
+- ❌ 1-2 · @7.24 · 5-1
 
 **18:00 · Harrogate – Halifax Town**
 
-- ⏳ 2-1 · @6.66
+- ❌ 2-1 · @6.66 · 1-3
 
 **18:00 · West Ham – Norwich City**
 
-- ⏳ 2-1 · @7.20
+- ❌ 2-1 · @7.20 · 1-1
 
 **18:00 · Oxford – Plymouth**
 
-- ⏳ 2-1 · @6.56
+- ❌ 2-1 · @6.56 · 0-2
 
 **18:00 · Crawley Town – Gillingham**
 
-- ⏳ 1-2 · @7.08
+- ❌ 1-2 · @7.08 · 2-2
 
 **18:00 · Tottenham – Bournemouth**
 
-- ⏳ 2-1 · @7.91
+- ❌ 2-1 · @7.91 · 1-0
 
 **18:00 · Salford City – Grimsby Town**
 
-- ⏳ 2-1 · @7.07
-- ⏳ 1-0 · @9.33
+- ❌ 2-1 · @7.07 · 1-1
+- ❌ 1-0 · @9.33 · 1-1
 
 **18:00 · Bristol Rovers – Walsall**
 
-- ⏳ 2-1 · @7.35
+- ❌ 2-1 · @7.35 · 1-2
 
 **18:00 · Barrow – AFC Fylde**
 
@@ -272,32 +272,32 @@
 
 **18:00 · Kortrijk – Cercle Brugge**
 
-- ⏳ 2-1 · @8.25
+- ❌ 2-1 · @8.25 · 0-1
 
 **18:00 · Yeovil Town – Sutton United**
 
-- ⏳ 2-1 · @6.68
+- ❌ 2-1 · @6.68 · 3-0
 
 **18:00 · Peterborough – Wycombe**
 
-- ⏳ 1-2 · @7.31
+- ❌ 1-2 · @7.31 · 2-1
 
 **18:00 · Scunthorpe – Altrincham**
 
-- ⏳ 2-1 · @7.49
-- ⏳ 1-2 · @7.57
+- ❌ 2-1 · @7.49 · 0-3
+- ❌ 1-2 · @7.57 · 0-3
 
 **18:00 · Preston – Derby County**
 
-- ⏳ 2-1 · @8.25
+- ❌ 2-1 · @8.25 · 1-1
 
 **18:00 · Mansfield – Barnsley**
 
-- ⏳ 1-2 · @8.93
+- ❌ 1-2 · @8.93 · 1-3
 
 **18:00 · Notts County – Cambridge**
 
-- ⏳ 1-1 · @4.73
+- ❌ 1-1 · @4.73 · 2-0
 
 **19:15 · AS Avellino 1912 – Juve Stabia**
 

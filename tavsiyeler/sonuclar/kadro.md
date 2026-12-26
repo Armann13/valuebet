@@ -6,12 +6,39 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3231 | 3218 | 1566 | -454.87 |
-| sonra | 2607 | 2596 | 1240 | -373.62 |
+| önce | 3249 | 3218 | 1566 | -454.87 |
+| sonra | 2621 | 2596 | 1240 | -373.62 |
 
-Değişen tahmin: 728 (722 sonuçlandı: eski 505, yeni 387 tuttu).
+Değişen tahmin: 733 (722 sonuçlandı: eski 505, yeni 387 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
+
+## 26.12 · Hull City – Liverpool
+
+Kadro mesajı: 26.12 19:33
+
+- 🟢 Tier 1: ⏳ En çok korner 2 @1.23, ⏳ MS 2 @1.33 → ⏳ En çok korner 2 @1.25 (değişti)
+- 🟡 Tier 2: ⏳ 2.5 Üst @1.42, ⏳ KG Var @1.43 → ⏳ MS 2 @1.43 (değişti)
+- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @1.89 → ⏳ MS 2 & 2.5 Üst @1.93 (aynı)
+- 🟣 Tier 4: ⏳ MS 2 & KG Var @2.68 → ⏳ MS 2 & KG Var @2.61 (aynı)
+
+## 26.12 · O.H. Leuven – Westerlo
+
+Kadro mesajı: 26.12 19:33
+
+- 🟢 Tier 1: ⏳ ÇŞ 1-X @1.21 → — (kalktı)
+- 🟡 Tier 2: ⏳ MS 1 @1.78, ⏳ Korner 10.5 Üst @1.62 → ⏳ 2.5 Üst @1.40, ⏳ Korner 10.5 Üst @1.62 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.46, ⏳ Korner 11.5 Üst @2.01 → ⏳ MS 1 & 2.5 Üst @2.45, ⏳ Korner 11.5 Üst @2.01 (aynı)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.12 → ⏳ MS 1 & KG Var @3.09 (aynı)
+
+## 26.12 · AS Avellino 1912 – Juve Stabia
+
+Kadro mesajı: 26.12 18:40
+
+- 🟢 Tier 1: ⏳ Korner 11.5 Alt @1.20 → ⏳ Korner 11.5 Alt @1.20 (aynı)
+- 🟡 Tier 2: ⏳ MS 1 @1.71, ⏳ Korner 9.5 Alt @1.65 → ⏳ 2.5 Üst @1.62, ⏳ Korner 9.5 Alt @1.69 (değişti)
+- 🔴 Tier 3: ⏳ MS 1 & 2.5 Üst @2.58, ⏳ Korner 8.5 Alt @2.12 → ⏳ MS 1 & 2.5 Üst @2.52 (değişti)
+- 🟣 Tier 4: ⏳ MS 1 & KG Var @3.41 → ⏳ MS 1 & KG Var @3.38 (aynı)
 
 ## 23.12 · Ayr United – G. Morton
 

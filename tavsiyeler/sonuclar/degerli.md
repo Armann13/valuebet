@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**51/162 tuttu** (isabet %31, beklenen %41) · -42.69 birim · 2 tahmin sonuç bekliyor
+**51/163 tuttu** (isabet %31, beklenen %41) · -43.69 birim · 2 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -13,6 +13,10 @@
 - ⏳ 2.5 Alt · @2.59
 
 ## 26.12.2026 Cumartesi
+
+**18:00 · Notts County – Cambridge**
+
+- ❌ MS 1 & 2.5 Üst · @3.77 · 2-0
 
 **20:30 · Hull City – Liverpool**
 

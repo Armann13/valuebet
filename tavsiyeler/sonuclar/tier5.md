@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**25/177 tuttu** (isabet %14, beklenen %16) · -41.63 birim · 14 tahmin sonuç bekliyor
+**26/183 tuttu** (isabet %14, beklenen %16) · -43.10 birim · 8 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,27 +10,27 @@
 
 **18:00 · Dunfermline – Raith Rovers**
 
-- ⏳ 1-0 · @4.53
+- ✅ 1-0 · @4.53 · 1-0
 
 **18:00 · Luton Town – Bromley**
 
-- ⏳ 2-1 · @6.87
+- ❌ 2-1 · @6.87 · 5-0
 
 **18:00 · Huddersfield – Blackpool**
 
-- ⏳ 2-1 · @6.39
+- ❌ 2-1 · @6.39 · 1-1
 
 **18:00 · Leicester City – Wimbledon**
 
-- ⏳ 2-1 · @6.63
+- ❌ 2-1 · @6.63 · 4-1
 
 **18:00 · Notts County – Cambridge**
 
-- ⏳ 1-0 · @4.80
+- ❌ 1-0 · @4.80 · 2-0
 
 **18:00 · Stoke City – Wrexham**
 
-- ⏳ 1-1 · @5.02
+- ❌ 1-1 · @5.02 · 1-2
 
 ## 23.12.2026 Çarşamba
 

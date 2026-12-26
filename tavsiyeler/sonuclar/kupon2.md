@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**60/140 tuttu** (isabet %43, beklenen %52) · -18.39 birim · 6 tahmin sonuç bekliyor
+**61/143 tuttu** (isabet %43, beklenen %52) · -19.67 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,15 +10,15 @@
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 26.12 18:00 Fulham – Brighton · En çok korner 1 · @2.06
+- ❌ 26.12 18:00 Fulham – Brighton · En çok korner 1 · @2.06 · korner 4-11
 - ⏳ 26.12 19:15 AS Avellino 1912 – Juve Stabia · En çok korner 2 · @2.38
 
 ## 25.12 13:48 gönderilen kupon · 2 maç, oran 3,51
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/2 maç tuttu
 
-- ⏳ 26.12 18:00 Fulham – Brighton · En çok korner 1 · @2.04
-- ⏳ 26.12 18:00 Stoke City – Wrexham · En çok korner 1 · @1.72
+- ❌ 26.12 18:00 Fulham – Brighton · En çok korner 1 · @2.04 · korner 4-11
+- ✅ 26.12 18:00 Stoke City – Wrexham · En çok korner 1 · @1.72 · korner 7-1
 
 ## 22.12 13:28 gönderilen kupon · 2 maç, oran 4,29
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**85/276 tuttu** (isabet %31, beklenen %37) · -45.10 birim · 16 tahmin sonuç bekliyor
+**88/287 tuttu** (isabet %31, beklenen %37) · -49.40 birim · 5 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,28 +10,28 @@
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 26.12 18:00 Ipswich Town – Brentford · En çok korner 1 · @2.33
-- ⏳ 26.12 18:00 Preston – Derby County · MS 1 · @2.42
-- ⏳ 26.12 18:00 Luton Town – Bromley · MS 1 & KG Var · @2.27
+- ❌ 26.12 18:00 Ipswich Town – Brentford · En çok korner 1 · @2.33 · korner 2-3
+- ❌ 26.12 18:00 Preston – Derby County · MS 1 · @2.42 · 1-1
+- ❌ 26.12 18:00 Luton Town – Bromley · MS 1 & KG Var · @2.27 · 5-0
 - ⏳ 27.12 17:00 US Catanzaro 1929 – Empoli · En çok korner 2 · @2.47
 
 ## 25.12 21:51 gönderilen kupon · 4 maç, oran 33,69
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 2/4 maç tuttu
 
-- ⏳ 26.12 15:30 Sheffield United – Middlesbrough · En çok korner 1 · @2.21
-- ⏳ 26.12 18:00 Gateshead – Carlisle · MS 2 & KG Var · @2.28
-- ⏳ 26.12 18:00 Ipswich Town – Brentford · En çok korner 1 · @2.33
-- ⏳ 26.12 18:00 Wolverhampton – Swansea City · MS 1 & KG Var · @2.87
+- ✅ 26.12 15:30 Sheffield United – Middlesbrough · En çok korner 1 · @2.21 · korner 4-3
+- ✅ 26.12 18:00 Gateshead – Carlisle · MS 2 & KG Var · @2.28 · 2-3
+- ❌ 26.12 18:00 Ipswich Town – Brentford · En çok korner 1 · @2.33 · korner 2-3
+- ❌ 26.12 18:00 Wolverhampton – Swansea City · MS 1 & KG Var · @2.87 · 2-2
 
 ## 25.12 13:48 gönderilen kupon · 4 maç, oran 35,87
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
-- ⏳ 26.12 15:30 Sheffield United – Middlesbrough · En çok korner 1 · @2.21
-- ⏳ 26.12 18:00 Huddersfield – Blackpool · MS 1 & KG Var · @2.39
-- ⏳ 26.12 18:00 Ipswich Town – Brentford · En çok korner 1 · @2.35
-- ⏳ 26.12 18:00 Wolverhampton – Swansea City · MS 1 & KG Var · @2.89
+- ✅ 26.12 15:30 Sheffield United – Middlesbrough · En çok korner 1 · @2.21 · korner 4-3
+- ❌ 26.12 18:00 Huddersfield – Blackpool · MS 1 & KG Var · @2.39 · 1-1
+- ❌ 26.12 18:00 Ipswich Town – Brentford · En çok korner 1 · @2.35 · korner 2-3
+- ❌ 26.12 18:00 Wolverhampton – Swansea City · MS 1 & KG Var · @2.89 · 2-2
 
 ## 20.12 08:17 gönderilen kupon · 4 maç, oran 65,72
 

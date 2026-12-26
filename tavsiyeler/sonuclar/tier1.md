@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1148/1625 tuttu** (isabet %71, beklenen %73) · -203.14 birim · 131 tahmin sonuç bekliyor
+**1161/1647 tuttu** (isabet %70, beklenen %73) · -209.00 birim · 109 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -54,47 +54,47 @@
 
 **15:30 · Club Brugge – Charleroi**
 
-- ⏳ MS 1 · @1.21
-- ⏳ 2.5 Üst · @1.21
+- ❌ MS 1 · @1.21 · 2-2
+- ✅ 2.5 Üst · @1.21 · 2-2
 
 **15:30 · Aston Villa – Leeds United**
 
-- ⏳ ÇŞ 1-X · @1.21
-- ⏳ Korner 11.5 Alt · @1.20
+- ✅ ÇŞ 1-X · @1.21 · 2-0
+- ✅ Korner 11.5 Alt · @1.20 · korner 5-5
 
 **15:30 · Sheffield United – Middlesbrough**
 
-- ⏳ ÇŞ X-2 · @1.21
+- ❌ ÇŞ X-2 · @1.21 · 1-0
 
 **18:00 · Huddersfield – Blackpool**
 
-- ⏳ MS 1 · @1.20
+- ❌ MS 1 · @1.20 · 1-1
 
 **18:00 · Southend – Hornchurch**
 
-- ⏳ MS 1 · @1.21
+- ✅ MS 1 · @1.21 · 2-1
 
 **18:00 · Luton Town – Bromley**
 
-- ⏳ 2.5 Üst · @1.23
+- ✅ 2.5 Üst · @1.23 · 5-0
 
 **18:00 · Preston – Derby County**
 
-- ⏳ ÇŞ 1-2 · @1.20
-- ⏳ Korner 12.5 Alt · @1.25
+- ❌ ÇŞ 1-2 · @1.20 · 1-1
+- ✅ Korner 12.5 Alt · @1.25 · korner 6-2
 
 **18:00 · Leicester City – Wimbledon**
 
-- ⏳ 2.5 Üst · @1.27
+- ✅ 2.5 Üst · @1.27 · 4-1
 
 **18:00 · Gateshead – Carlisle**
 
-- ⏳ 2.5 Üst · @1.27
+- ✅ 2.5 Üst · @1.27 · 2-3
 
 **18:00 · Cardiff City – Millwall**
 
-- ⏳ 2.5 Üst · @1.30
-- ⏳ ÇŞ 1-X · @1.21
+- ❌ 2.5 Üst · @1.30 · 0-1
+- ❌ ÇŞ 1-X · @1.21 · 0-1
 
 **18:00 · East Kilbri – Queen of The South**
 
@@ -102,35 +102,35 @@
 
 **18:00 · Stoke City – Wrexham**
 
-- ⏳ ÇŞ 1-2 · @1.23
+- ✅ ÇŞ 1-2 · @1.23 · 1-2
 
 **18:00 · Everton – Sunderland**
 
-- ⏳ Korner 11.5 Alt · @1.21
+- ❌ Korner 11.5 Alt · @1.21 · korner 11-4
 
 **18:00 · Ipswich Town – Brentford**
 
-- ⏳ Korner 11.5 Alt · @1.22
+- ✅ Korner 11.5 Alt · @1.22 · korner 2-3
 
 **18:00 · Wolverhampton – Swansea City**
 
-- ⏳ En çok korner 1 · @1.24
+- ❌ En çok korner 1 · @1.24 · korner 4-4
 
 **18:00 · West Ham – Norwich City**
 
-- ⏳ En çok korner 1 · @1.27
+- ✅ En çok korner 1 · @1.27 · korner 8-3
 
 **18:00 · Charlton – Southampton**
 
-- ⏳ Korner 12.5 Alt · @1.28
+- ✅ Korner 12.5 Alt · @1.28 · korner 3-7
 
 **18:00 · Barnet – Colchester**
 
-- ⏳ MS 1 · @1.29
+- ✅ MS 1 · @1.29 · 2-0
 
 **18:00 · Lincoln City – West Bromwich**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ❌ ÇŞ 1-2 · @1.20 · 0-0
 
 **19:15 · AS Avellino 1912 – Juve Stabia**
 

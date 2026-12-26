@@ -2,15 +2,15 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**85/216 tuttu** (isabet %39, beklenen %40) · +5.28 birim · 12 tahmin sonuç bekliyor
+**87/221 tuttu** (isabet %39, beklenen %40) · +4.77 birim · 7 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 26.12 13:17 gönderilen kupon · 3 maç, oran 13,70
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
-- ⏳ 26.12 15:30 Sheffield United – Middlesbrough · En çok korner 1 · @2.21
+- ✅ 26.12 15:30 Sheffield United – Middlesbrough · En çok korner 1 · @2.21 · korner 4-3
 - ⏳ 27.12 17:00 SS Arezzo – LR Vicenza Virtus · En çok korner 2 · @2.19
 - ⏳ 27.12 20:30 KAA Gent – Antwerp · En çok korner 2 · @2.83
 
@@ -18,16 +18,16 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 26.12 18:00 Luton Town – Bromley · MS 1 & KG Var · @2.21
-- ⏳ 26.12 18:00 Huddersfield – Blackpool · MS 1 & KG Var · @2.40
+- ❌ 26.12 18:00 Luton Town – Bromley · MS 1 & KG Var · @2.21 · 5-0
+- ❌ 26.12 18:00 Huddersfield – Blackpool · MS 1 & KG Var · @2.40 · 1-1
 - ⏳ 26.12 19:15 AS Avellino 1912 – Juve Stabia · En çok korner 2 · @2.38
 
 ## 25.12 13:48 gönderilen kupon · 3 maç, oran 11,99
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
-- ⏳ 26.12 18:00 Luton Town – Bromley · MS 1 & KG Var · @2.21
-- ⏳ 26.12 18:00 Gateshead – Carlisle · MS 2 & KG Var · @2.28
+- ❌ 26.12 18:00 Luton Town – Bromley · MS 1 & KG Var · @2.21 · 5-0
+- ✅ 26.12 18:00 Gateshead – Carlisle · MS 2 & KG Var · @2.28 · 2-3
 - ⏳ 26.12 19:15 AS Avellino 1912 – Juve Stabia · En çok korner 2 · @2.38
 
 ## 20.12 08:17 gönderilen kupon · 3 maç, oran 17,35
