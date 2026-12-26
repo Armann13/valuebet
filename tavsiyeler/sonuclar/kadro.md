@@ -6,10 +6,10 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3266 | 3236 | 1574 | -459.74 |
-| sonra | 2635 | 2610 | 1245 | -379.34 |
+| önce | 3266 | 3253 | 1580 | -464.87 |
+| sonra | 2635 | 2624 | 1251 | -381.46 |
 
-Değişen tahmin: 738 (727 sonuçlandı: eski 509, yeni 390 tuttu).
+Değişen tahmin: 738 (732 sonuçlandı: eski 512, yeni 392 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
 
@@ -17,27 +17,27 @@ Değişen tahmin: 738 (727 sonuçlandı: eski 509, yeni 390 tuttu).
 
 Kadro mesajı: 26.12 22:29
 
-- 🟢 Tier 1: — → ⏳ Korner 11.5 Alt @1.21 (yeni)
-- 🟡 Tier 2: ⏳ 2.5 Üst @1.65, ⏳ En çok korner 2 @1.85, ⏳ ÇŞ 1-X @1.40 → ⏳ ÇŞ 1-X @1.40, ⏳ Korner 9.5 Alt @1.69 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 @2.56 → ⏳ MS 1 @2.56 (aynı)
-- 🟣 Tier 4: ⏳ MS 2 & 2.5 Üst @3.50, ⏳ MS 1 & 2.5 Üst @3.98 → ⏳ MS 1 & 2.5 Üst @3.93 (değişti)
+- 🟢 Tier 1: — → ✅ Korner 11.5 Alt @1.21 (yeni)
+- 🟡 Tier 2: ❌ 2.5 Üst @1.65, ❌ En çok korner 2 @1.85, ❌ ÇŞ 1-X @1.40 → ❌ ÇŞ 1-X @1.40, ✅ Korner 9.5 Alt @1.69 (değişti)
+- 🔴 Tier 3: ❌ MS 1 @2.56 → ❌ MS 1 @2.56 (aynı)
+- 🟣 Tier 4: ❌ MS 2 & 2.5 Üst @3.50, ❌ MS 1 & 2.5 Üst @3.98 → ❌ MS 1 & 2.5 Üst @3.93 (değişti)
 
 ## 26.12 · Newcastle United – Manchester City
 
 Kadro mesajı: 26.12 22:07
 
-- 🟡 Tier 2: ⏳ MS 2 @1.68, ⏳ Korner 10.5 Alt @1.53, ⏳ En çok korner 2 @1.63 → ⏳ MS 2 @1.76, ⏳ Korner 10.5 Alt @1.63 (değişti)
-- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @2.30, ⏳ Korner 9.5 Alt @1.90 → ⏳ MS 2 & 2.5 Üst @2.46, ⏳ Korner 9.5 Alt @2.05 (aynı)
-- 🟣 Tier 4: ⏳ MS 2 & KG Var @2.93 → ⏳ MS 2 & KG Var @3.13 (aynı)
+- 🟡 Tier 2: ✅ MS 2 @1.68, ✅ Korner 10.5 Alt @1.53, ❌ En çok korner 2 @1.63 → ✅ MS 2 @1.76, ✅ Korner 10.5 Alt @1.63 (değişti)
+- 🔴 Tier 3: ✅ MS 2 & 2.5 Üst @2.30, ❌ Korner 9.5 Alt @1.90 → ✅ MS 2 & 2.5 Üst @2.46, ❌ Korner 9.5 Alt @2.05 (aynı)
+- 🟣 Tier 4: ✅ MS 2 & KG Var @2.93 → ✅ MS 2 & KG Var @3.13 (aynı)
 
 ## 26.12 · Standard Liege – Union Saint Gilloise
 
 Kadro mesajı: 26.12 21:55
 
-- 🟢 Tier 1: ⏳ Korner 11.5 Alt @1.26 → ⏳ Korner 11.5 Alt @1.26 (aynı)
-- 🟡 Tier 2: ⏳ 2.5 Üst @1.48, ⏳ Korner 10.5 Alt @1.48 → ⏳ KG Var @1.62, ⏳ Korner 10.5 Alt @1.48 (değişti)
-- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @1.95 → ⏳ MS 2 & KG Var @2.68 (değişti)
-- 🟣 Tier 4: ⏳ MS 2 & KG Var @2.81 → — (kalktı)
+- 🟢 Tier 1: ❌ Korner 11.5 Alt @1.26 → ❌ Korner 11.5 Alt @1.26 (aynı)
+- 🟡 Tier 2: ✅ 2.5 Üst @1.48, ❌ Korner 10.5 Alt @1.48 → ❌ KG Var @1.62, ❌ Korner 10.5 Alt @1.48 (değişti)
+- 🔴 Tier 3: ✅ MS 2 & 2.5 Üst @1.95 → ❌ MS 2 & KG Var @2.68 (değişti)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @2.81 → — (kalktı)
 
 ## 26.12 · Hull City – Liverpool
 

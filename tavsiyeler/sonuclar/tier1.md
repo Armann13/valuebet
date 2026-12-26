@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1164/1651 tuttu** (isabet %71, beklenen %73) · -209.36 birim · 105 tahmin sonuç bekliyor
+**1164/1652 tuttu** (isabet %70, beklenen %73) · -210.36 birim · 104 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -147,7 +147,7 @@
 
 **22:45 · Standard Liege – Union Saint Gilloise**
 
-- ⏳ Korner 11.5 Alt · @1.26
+- ❌ Korner 11.5 Alt · @1.26 · korner 2-13
 
 ## 23.12.2026 Çarşamba
 

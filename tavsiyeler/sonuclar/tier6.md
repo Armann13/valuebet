@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**229/2146 tuttu** (isabet %11, beklenen %11) · -470.89 birim · 95 tahmin sonuç bekliyor
+**230/2150 tuttu** (isabet %11, beklenen %11) · -467.45 birim · 91 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -313,16 +313,16 @@
 
 **22:45 · Standard Liege – Union Saint Gilloise**
 
-- ⏳ 1-2 · @7.08
+- ❌ 1-2 · @7.08 · 0-3
 
 **22:45 · RAAL La Louviere – SK Beveren**
 
-- ⏳ 1-2 · @8.25
-- ⏳ 2-1 · @8.98
+- ❌ 1-2 · @8.25 · 0-1
+- ❌ 2-1 · @8.98 · 0-1
 
 **23:00 · Newcastle United – Manchester City**
 
-- ⏳ 1-2 · @7.44
+- ✅ 1-2 · @7.44 · 1-2
 
 ## 22.12.2026 Salı
 
