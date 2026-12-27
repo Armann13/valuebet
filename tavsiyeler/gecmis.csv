@@ -17029,3 +17029,8 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-27 19:40,2026-12-27,27.12,B1,Gent,Antwerp,KAA Gent – Antwerp,B1,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.5011657118303291,1.7,-0.14801828988844057,korner,False,,,2026-12-27 20:30,,,,,,kadro
 2026-12-27 19:40,2026-12-27,27.12,B1,Gent,Antwerp,KAA Gent – Antwerp,B1,🔴 Tier 3 — Yüksek risk,Korner 8.5 Alt,0.39454802585747184,2.18,-0.13988530363071128,korner,True,,,2026-12-27 20:30,,,,,,kadro
 2026-12-27 19:40,2026-12-27,27.12,B1,Gent,Antwerp,KAA Gent – Antwerp,B1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.1097949508681642,7.08,-0.22265174785339747,piyasa,,,,2026-12-27 20:30,,,,,,kadro
+2026-12-27 20:33,2026-12-27,27.12,B1,Mechelen,Waregem,Mechelen – Zulte Waregem,B1,🟡 Tier 2 — Orta risk,2.5 Üst,0.5827481636266333,1.65,-0.03846553001605513,piyasa,False,,,2026-12-27 21:15,,,,,,kadro
+2026-12-27 20:33,2026-12-27,27.12,B1,Mechelen,Waregem,Mechelen – Zulte Waregem,B1,🔴 Tier 3 — Yüksek risk,MS 2 & 2.5 Üst,0.2733901569307676,3.26,-0.10874808840569761,piyasa,True,,,2026-12-27 21:15,,,,,,kadro
+2026-12-27 20:33,2026-12-27,27.12,B1,Mechelen,Waregem,Mechelen – Zulte Waregem,B1,🟣 Tier 4 — Çok yüksek risk,MS 2 & KG Var,0.22876144642990312,4.08,-0.06665329856599522,piyasa,True,,,2026-12-27 21:15,,,,,,kadro
+2026-12-27 20:33,2026-12-27,27.12,B1,Mechelen,Waregem,Mechelen – Zulte Waregem,B1,🟡 Tier 2 — Orta risk,En çok korner 1,0.6021820426428632,1.65,-0.006399629639275761,korner,False,,,2026-12-27 21:15,,,,,,kadro
+2026-12-27 20:33,2026-12-27,27.12,B1,Mechelen,Waregem,Mechelen – Zulte Waregem,B1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.09323615131261288,7.99,-0.2550431510122231,piyasa,,,,2026-12-27 21:15,,,,,,kadro
