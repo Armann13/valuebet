@@ -17011,3 +17011,8 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-27 08:59,2026-12-28,28.12,P1,Porto,Uniao Madeira,Porto – N. Madeira,P1,🎲 Çılgın kupon,İY/MS 2/1,0.044599421206106965,24.65,0.09937573273053668,model,,,,2026-12-28 23:45,,,,,,
 2026-12-27 08:59,2026-12-27,27.12,B1,Genk,Lommel SK,KRC Genk – Lommel SK,B1,🎲 Çılgın kupon,2.5 Alt,0.44013520507190707,2.6,0.14435153318695848,piyasa,,,,2026-12-27 18:00,,,,,,
 2026-12-27 08:59,2026-12-27,27.12,I2,Cremonese,Ascoli,Cremonese – Ascoli,I2,🎲 Çılgın kupon,2.5 Alt,0.5254751945063537,1.91,0.0036576215071355556,piyasa,,,,2026-12-27 17:00,,,,,,
+2026-12-27 18:35,2026-12-27,27.12,E0,Man United,Nott'm Forest,Manchester United – Nottingham Forest,E0,🟡 Tier 2 — Orta risk,2.5 Üst,0.5897709821587545,1.43,-0.15662749551298116,piyasa,False,,,2026-12-27 19:30,,,,,,kadro
+2026-12-27 18:35,2026-12-27,27.12,E0,Man United,Nott'm Forest,Manchester United – Nottingham Forest,E0,🔴 Tier 3 — Yüksek risk,MS 1 & 2.5 Üst,0.32719932021560655,2.54,-0.16891372665235938,piyasa,True,,,2026-12-27 19:30,,,,,,kadro
+2026-12-27 18:35,2026-12-27,27.12,E0,Man United,Nott'm Forest,Manchester United – Nottingham Forest,E0,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.26038502125351143,3.21,-0.16416408177622832,piyasa,True,,,2026-12-27 19:30,,,,,,kadro
+2026-12-27 18:35,2026-12-27,27.12,E0,Man United,Nott'm Forest,Manchester United – Nottingham Forest,E0,🟡 Tier 2 — Orta risk,En çok korner 1,0.6253418835325927,1.43,-0.10576110654839255,korner,False,,,2026-12-27 19:30,,,,,,kadro
+2026-12-27 18:35,2026-12-27,27.12,E0,Man United,Nott'm Forest,Manchester United – Nottingham Forest,E0,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.10469805870790848,7.62,-0.20220079264573743,piyasa,,,,2026-12-27 19:30,,,,,,kadro
