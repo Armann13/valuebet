@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1779/3301 tuttu** (isabet %54, beklenen %58) · -523.98 birim · 129 tahmin sonuç bekliyor
+**1779/3301 tuttu** (isabet %54, beklenen %58) · -523.98 birim · 130 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -23,6 +23,7 @@
 **18:00 · Hornchurch – Boreham Wood**
 
 - ⏳ KG Var · @1.44
+- ⏳ MS 2 · @1.41
 
 **18:00 · Tamworth – Kidderminster Harriers**
 

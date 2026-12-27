@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**962/2558 tuttu** (isabet %38, beklenen %40) · -399.42 birim · 112 tahmin sonuç bekliyor
+**962/2558 tuttu** (isabet %38, beklenen %40) · -399.42 birim · 113 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -27,6 +27,7 @@
 **18:00 · Hornchurch – Boreham Wood**
 
 - ⏳ ↳ MS 2 & KG Var · @2.57
+- ⏳ ↳ MS 2 & 2.5 Üst · @1.95
 
 **18:00 · Sutton United – Southend**
 

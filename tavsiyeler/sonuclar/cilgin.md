@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**40/357 tuttu** (isabet %11, beklenen %11) · +280.41 birim · 78 tahmin sonuç bekliyor
+**40/357 tuttu** (isabet %11, beklenen %11) · +280.41 birim · 82 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 27.12 22:55 gönderilen kupon · 4 maç, oran 196.422,31
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 28.12 18:00 AFC Fylde – Gateshead · İY/MS 2/1 · @18.55
+- ⏳ 28.12 18:00 Carlisle – Hartlepool · İY/MS 2/1 · @20.65
+- ⏳ 28.12 18:00 Halifax Town – Scunthorpe · İY/MS 2/1 · @19.35
+- ⏳ 28.12 23:45 Porto – N. Madeira · İY/MS 2/1 · @26.50
 
 ## 27.12 08:59 gönderilen kupon · 6 maç, oran 1.064.069,11
 

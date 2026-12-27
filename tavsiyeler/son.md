@@ -210,4 +210,4 @@ Uzun vadede kâr beklentisi olan tek grup bu: oran, keskin piyasanın (Pinnacle 
 • Carlisle – Hartlepool (EC, 28.12 18:00): **İY/MS 2/1** — olasılık %5, adil oran 18.90, İddaa 20.65 (değer +9%), MBS 3 _(İddaa oranına ayarlı)_
 • Halifax Town – Scunthorpe (EC, 28.12 18:00): **İY/MS 2/1** — olasılık %5, adil oran 18.24, İddaa 19.35 (değer +6%), MBS 3 _(İddaa oranına ayarlı)_
 
-Toplam oran **196.422,31**, tutma olasılığı yaklaşık 1/120.603. Piyango gibidir; ayaklar İddaa oranına göre en değerli dönüşlerden (dönüş olasılıkları geçmiş maçlara göre düzeltilmiş) seçildi.
+Toplam oran **196.422,31**, tutma olasılığı yaklaşık 1/120.613. Piyango gibidir; ayaklar İddaa oranına göre en değerli dönüşlerden (dönüş olasılıkları geçmiş maçlara göre düzeltilmiş) seçildi.
