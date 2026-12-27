@@ -2,15 +2,62 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1763/3279 tuttu** (isabet %54, beklenen %58) · -526.98 birim · 138 tahmin sonuç bekliyor
+**1764/3280 tuttu** (isabet %54, beklenen %58) · -526.38 birim · 150 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 28.12.2026 Pazartesi
+
+**18:00 · Halifax Town – Scunthorpe**
+
+- ⏳ MS 1 · @1.42
+
+**18:00 · AFC Fylde – Gateshead**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.50
+
+**18:00 · Altrincham – Barrow**
+
+- ⏳ 2.5 Üst · @1.44
+
+**18:00 · Hornchurch – Boreham Wood**
+
+- ⏳ KG Var · @1.44
+
+**18:00 · Tamworth – Kidderminster Harriers**
+
+- ⏳ 2.5 Üst · @1.50
+
+**18:00 · Carlisle – Hartlepool**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.67
+
+**18:00 · Worthing – Aldershot**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.72
+
+**18:00 · Sutton United – Southend**
+
+- ⏳ MS 2 · @1.69
+
+**21:00 · Maritimo – Braga**
+
+- ⏳ 2.5 Üst · @1.68
+- ⏳ Korner 8.5 Alt · @1.59
+
+**21:45 · Gil Vicente – FC Arouca**
+
+- ⏳ En çok korner 1 · @1.43
+
+**23:45 · Porto – N. Madeira**
+
+- ⏳ ↳ Korner 10.5 Alt · @1.65
 
 ## 27.12.2026 Pazar
 
 **14:30 · Modena FC – US Palermo**
 
-- ⏳ En çok korner 1 · @1.60
+- ✅ En çok korner 1 · @1.60 · korner 3-1
 
 **15:30 · Anderlecht – St. Truidense**
 
@@ -56,6 +103,7 @@
 
 - ⏳ KG Yok · @1.73
 - ⏳ En çok korner 1 · @1.43
+- ⏳ 2.5 Alt · @1.57
 
 **19:15 · AC Cesena – AC Pisa**
 

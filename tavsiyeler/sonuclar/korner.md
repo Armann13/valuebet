@@ -2,15 +2,32 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1603/3084 tuttu** (isabet %52, beklenen %58) · -531.20 birim · 146 tahmin sonuç bekliyor
+**1604/3085 tuttu** (isabet %52, beklenen %58) · -530.60 birim · 152 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 28.12.2026 Pazartesi
+
+**21:00 · Maritimo – Braga**
+
+- ⏳ 🟡 Korner 8.5 Alt · @1.59
+- ⏳ 🔴 ↳ Korner 7.5 Alt · @2.06
+- ⏳ 4 En çok korner 1 · @3.01
+
+**21:45 · Gil Vicente – FC Arouca**
+
+- ⏳ 🟡 En çok korner 1 · @1.43
+
+**23:45 · Porto – N. Madeira**
+
+- ⏳ 🟢 Korner 12.5 Alt · @1.20
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.65
 
 ## 27.12.2026 Pazar
 
 **14:30 · Modena FC – US Palermo**
 
-- ⏳ 🟡 En çok korner 1 · @1.60
+- ✅ 🟡 En çok korner 1 · @1.60 · korner 3-1
 
 **15:30 · Anderlecht – St. Truidense**
 
@@ -78,6 +95,7 @@
 - ⏳ 🟡 Korner 9.5 Alt · @1.69
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @2.18
 - ⏳ 3 En çok korner 2 · @2.83
+- ⏳ 3 En çok korner 2 · @2.90
 - ⏳ 3 En çok korner 2 · @2.90
 
 **21:15 · Mechelen – Zulte Waregem**

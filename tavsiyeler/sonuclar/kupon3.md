@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**89/223 tuttu** (isabet %40, beklenen %40) · +7.53 birim · 8 tahmin sonuç bekliyor
+**89/223 tuttu** (isabet %40, beklenen %40) · +7.53 birim · 11 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 27.12 08:59 gönderilen kupon · 3 maç, oran 18,75
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 27.12 17:00 Coventry – Chelsea · MS 2 & KG Var · @3.05
+- ⏳ 27.12 20:30 KAA Gent – Antwerp · En çok korner 2 · @2.90
+- ⏳ 28.12 18:00 AFC Fylde – Gateshead · MS 1 & KG Var · @2.12
 
 ## 26.12 20:46 gönderilen kupon · 3 maç, oran 20,65
 

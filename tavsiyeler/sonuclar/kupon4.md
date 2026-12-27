@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**88/287 tuttu** (isabet %31, beklenen %37) · -49.40 birim · 5 tahmin sonuç bekliyor
+**88/287 tuttu** (isabet %31, beklenen %37) · -49.40 birim · 9 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 27.12 08:59 gönderilen kupon · 4 maç, oran 42,04
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 28.12 18:00 Carlisle – Hartlepool · MS 1 & KG Var · @2.49
+- ⏳ 28.12 18:00 Worthing – Aldershot · MS 1 & KG Var · @2.28
+- ⏳ 28.12 18:00 Halifax Town – Scunthorpe · MS 1 & KG Var · @2.46
+- ⏳ 28.12 21:00 Maritimo – Braga · En çok korner 1 · @3.01
 
 ## 26.12 13:17 gönderilen kupon · 4 maç, oran 31,62
 

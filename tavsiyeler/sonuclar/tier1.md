@@ -2,15 +2,38 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1164/1652 tuttu** (isabet %70, beklenen %73) · -210.36 birim · 104 tahmin sonuç bekliyor
+**1165/1653 tuttu** (isabet %70, beklenen %73) · -210.14 birim · 109 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 28.12.2026 Pazartesi
+
+**18:00 · AFC Fylde – Gateshead**
+
+- ⏳ MS 1 · @1.20
+
+**18:00 · Carlisle – Hartlepool**
+
+- ⏳ MS 1 · @1.21
+
+**18:00 · Worthing – Aldershot**
+
+- ⏳ 2.5 Üst · @1.22
+
+**21:45 · Gil Vicente – FC Arouca**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**23:45 · Porto – N. Madeira**
+
+- ⏳ 2.5 Üst · @1.21
+- ⏳ Korner 12.5 Alt · @1.20
 
 ## 27.12.2026 Pazar
 
 **14:30 · Modena FC – US Palermo**
 
-- ⏳ ÇŞ 1-X · @1.22
+- ✅ ÇŞ 1-X · @1.22 · 1-1
 
 **17:00 · Virtus Entella – Benevento**
 

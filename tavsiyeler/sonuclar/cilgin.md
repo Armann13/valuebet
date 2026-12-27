@@ -2,9 +2,20 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**36/353 tuttu** (isabet %10, beklenen %11) · +274.72 birim · 76 tahmin sonuç bekliyor
+**36/353 tuttu** (isabet %10, beklenen %11) · +274.72 birim · 82 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 27.12 08:59 gönderilen kupon · 6 maç, oran 1.064.069,11
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 27.12 17:00 Coventry – Chelsea · İY/MS 1/2 · @22.00
+- ⏳ 27.12 17:00 Cremonese – Ascoli · 2.5 Alt · @1.91
+- ⏳ 27.12 18:00 KRC Genk – Lommel SK · 2.5 Alt · @2.60
+- ⏳ 27.12 22:00 Crystal Palace – Arsenal · İY/MS 1/2 · @21.30
+- ⏳ 28.12 18:00 AFC Fylde – Gateshead · İY/MS 2/1 · @18.55
+- ⏳ 28.12 23:45 Porto – N. Madeira · İY/MS 2/1 · @24.65
 
 ## 26.12 20:46 gönderilen kupon · 5 maç, oran 614.638,12
 

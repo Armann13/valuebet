@@ -2,9 +2,27 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**26/183 tuttu** (isabet %14, beklenen %16) · -43.10 birim · 8 tahmin sonuç bekliyor
+**26/183 tuttu** (isabet %14, beklenen %16) · -43.10 birim · 12 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 28.12.2026 Pazartesi
+
+**18:00 · AFC Fylde – Gateshead**
+
+- ⏳ 2-1 · @6.67
+
+**18:00 · Halifax Town – Scunthorpe**
+
+- ⏳ 2-1 · @6.41
+
+**18:00 · Carlisle – Hartlepool**
+
+- ⏳ 2-1 · @6.35
+
+**21:45 · Gil Vicente – FC Arouca**
+
+- ⏳ 1-0 · @5.98
 
 ## 26.12.2026 Cumartesi
 

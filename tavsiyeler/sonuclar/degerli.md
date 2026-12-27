@@ -2,11 +2,20 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**52/164 tuttu** (isabet %32, beklenen %41) · -42.11 birim · 1 tahmin sonuç bekliyor
+**52/164 tuttu** (isabet %32, beklenen %41) · -42.11 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 27.12.2026 Pazar
+
+**17:00 · Coventry – Chelsea**
+
+- ⏳ MS 2 & KG Var · @3.05
+
+**17:00 · Cremonese – Ascoli**
+
+- ⏳ 2.5 Alt · @1.91
+- ⏳ KG Yok · @2.04
 
 **18:00 · KRC Genk – Lommel SK**
 

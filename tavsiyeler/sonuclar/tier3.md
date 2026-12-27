@@ -2,15 +2,66 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**954/2541 tuttu** (isabet %38, beklenen %40) · -399.08 birim · 116 tahmin sonuç bekliyor
+**954/2542 tuttu** (isabet %38, beklenen %40) · -400.08 birim · 128 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 28.12.2026 Pazartesi
+
+**18:00 · Halifax Town – Scunthorpe**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @1.86
+
+**18:00 · AFC Fylde – Gateshead**
+
+- ⏳ ↳ MS 1 & KG Var · @2.12
+
+**18:00 · Worthing – Aldershot**
+
+- ⏳ ↳ MS 1 & KG Var · @2.28
+
+**18:00 · Carlisle – Hartlepool**
+
+- ⏳ ↳ MS 1 & KG Var · @2.49
+
+**18:00 · Hornchurch – Boreham Wood**
+
+- ⏳ ↳ MS 2 & KG Var · @2.57
+
+**18:00 · Sutton United – Southend**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.53
+
+**18:00 · Woking – Yeovil Town**
+
+- ⏳ MS 1 & 2.5 Üst · @2.68
+
+**18:00 · Altrincham – Barrow**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.11
+
+**18:00 · Tamworth – Kidderminster Harriers**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.19
+
+**21:00 · Maritimo – Braga**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.34
+- ⏳ ↳ Korner 7.5 Alt · @2.06
+
+**21:45 · Gil Vicente – FC Arouca**
+
+- ⏳ ↳ MS 1 · @1.87
+
+**23:45 · Porto – N. Madeira**
+
+- ⏳ ↳ MS 1 & KG Var · @2.47
 
 ## 27.12.2026 Pazar
 
 **14:30 · Modena FC – US Palermo**
 
-- ⏳ ↳ MS 1 · @2.07
+- ❌ ↳ MS 1 · @2.07 · 1-1
 
 **15:30 · Anderlecht – St. Truidense**
 

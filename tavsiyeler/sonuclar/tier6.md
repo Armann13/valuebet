@@ -2,15 +2,49 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**230/2150 tuttu** (isabet %11, beklenen %11) · -467.45 birim · 91 tahmin sonuç bekliyor
+**230/2151 tuttu** (isabet %11, beklenen %11) · -468.45 birim · 98 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 28.12.2026 Pazartesi
+
+**18:00 · Worthing – Aldershot**
+
+- ⏳ 2-1 · @6.59
+
+**18:00 · Hornchurch – Boreham Wood**
+
+- ⏳ 1-2 · @6.28
+
+**18:00 · Sutton United – Southend**
+
+- ⏳ 1-2 · @6.50
+
+**18:00 · Woking – Yeovil Town**
+
+- ⏳ 2-1 · @7.13
+
+**18:00 · Altrincham – Barrow**
+
+- ⏳ 1-2 · @7.31
+
+**18:00 · Tamworth – Kidderminster Harriers**
+
+- ⏳ 2-1 · @7.24
+
+**21:00 · Maritimo – Braga**
+
+- ⏳ 1-2 · @7.19
+
+**23:45 · Porto – N. Madeira**
+
+- ⏳ 2-1 · @9.86
 
 ## 27.12.2026 Pazar
 
 **14:30 · Modena FC – US Palermo**
 
-- ⏳ 2-1 · @8.04
+- ❌ 2-1 · @8.04 · 1-1
 
 **15:30 · Anderlecht – St. Truidense**
 
