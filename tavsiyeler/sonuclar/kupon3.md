@@ -2,33 +2,33 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**89/223 tuttu** (isabet %40, beklenen %40) · +7.53 birim · 11 tahmin sonuç bekliyor
+**91/230 tuttu** (isabet %40, beklenen %40) · +6.34 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 27.12 08:59 gönderilen kupon · 3 maç, oran 18,75
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
-- ⏳ 27.12 17:00 Coventry – Chelsea · MS 2 & KG Var · @3.05
-- ⏳ 27.12 20:30 KAA Gent – Antwerp · En çok korner 2 · @2.90
+- ✅ 27.12 17:00 Coventry – Chelsea · MS 2 & KG Var · @3.05 · 1-3
+- ❌ 27.12 20:30 KAA Gent – Antwerp · En çok korner 2 · @2.90 · korner 6-0
 - ⏳ 28.12 18:00 AFC Fylde – Gateshead · MS 1 & KG Var · @2.12
 
 ## 26.12 20:46 gönderilen kupon · 3 maç, oran 20,65
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/3 maç tuttu
 
-- ⏳ 27.12 15:30 Anderlecht – St. Truidense · En çok korner 2 · @2.58
-- ⏳ 27.12 17:00 Coventry – Chelsea · MS 2 & KG Var · @2.76
-- ⏳ 27.12 20:30 KAA Gent – Antwerp · En çok korner 2 · @2.90
+- ❌ 27.12 15:30 Anderlecht – St. Truidense · En çok korner 2 · @2.58 · korner 5-4
+- ✅ 27.12 17:00 Coventry – Chelsea · MS 2 & KG Var · @2.76 · 1-3
+- ❌ 27.12 20:30 KAA Gent – Antwerp · En çok korner 2 · @2.90 · korner 6-0
 
 ## 26.12 13:17 gönderilen kupon · 3 maç, oran 13,70
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 1/3 maç tuttu
 
 - ✅ 26.12 15:30 Sheffield United – Middlesbrough · En çok korner 1 · @2.21 · korner 4-3
-- ⏳ 27.12 17:00 SS Arezzo – LR Vicenza Virtus · En çok korner 2 · @2.19
-- ⏳ 27.12 20:30 KAA Gent – Antwerp · En çok korner 2 · @2.83
+- ❌ 27.12 17:00 SS Arezzo – LR Vicenza Virtus · En çok korner 2 · @2.19 · korner 5-5
+- ❌ 27.12 20:30 KAA Gent – Antwerp · En çok korner 2 · @2.83 · korner 6-0
 
 ## 25.12 21:51 gönderilen kupon · 3 maç, oran 12,62
 

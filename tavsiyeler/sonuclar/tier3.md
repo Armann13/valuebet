@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**954/2542 tuttu** (isabet %38, beklenen %40) · -400.08 birim · 128 tahmin sonuç bekliyor
+**962/2558 tuttu** (isabet %38, beklenen %40) · -399.42 birim · 112 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -65,55 +65,55 @@
 
 **15:30 · Anderlecht – St. Truidense**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.30
-- ⏳ ↳ Korner 9.5 Alt · @1.91
+- ❌ ↳ MS 1 & 2.5 Üst · @2.30 · 2-2
+- ✅ ↳ Korner 9.5 Alt · @1.91 · korner 5-4
 
 **17:00 · Virtus Entella – Benevento**
 
-- ⏳ ↳ MS 2 · @1.99
-- ⏳ ↳ Korner 9.5 Üst · @2.02
+- ❌ ↳ MS 2 · @1.99 · 1-0
+- ❌ ↳ Korner 9.5 Üst · @2.02 · korner 4-5
 
 **17:00 · SS Arezzo – LR Vicenza Virtus**
 
-- ⏳ ↳ MS 1 · @2.02
-- ⏳ ↳ Korner 9.5 Üst · @1.91
+- ❌ ↳ MS 1 · @2.02 · 1-1
+- ✅ ↳ Korner 9.5 Üst · @1.91 · korner 5-5
 
 **17:00 · US Catanzaro 1929 – Empoli**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.42
+- ❌ ↳ MS 1 & 2.5 Üst · @2.42 · 0-0
 
 **17:00 · Coventry – Chelsea**
 
-- ⏳ ↳ MS 2 & KG Var · @2.76
+- ✅ ↳ MS 2 & KG Var · @2.76 · 1-3
 
 **17:00 · Mantova 1911 – Padova**
 
-- ⏳ ↳ MS 1 & KG Var · @2.84
+- ❌ ↳ MS 1 & KG Var · @2.84 · 1-0
 
 **17:00 · Cremonese – Ascoli**
 
-- ⏳ ↳ Korner 9.5 Üst · @1.88
+- ✅ ↳ Korner 9.5 Üst · @1.88 · korner 10-5
 
 **17:00 · FC Sudtirol – Carrarese Calcio 1908**
 
-- ⏳ ↳ Korner 8.5 Alt · @1.97
+- ✅ ↳ Korner 8.5 Alt · @1.97 · korner 1-4
 
 **18:00 · KRC Genk – Lommel SK**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.60
+- ❌ ↳ MS 1 & 2.5 Üst · @1.60 · 0-1
 
 **19:15 · AC Cesena – AC Pisa**
 
-- ⏳ ↳ MS 2 · @1.95
+- ❌ ↳ MS 2 · @1.95 · 2-0
 
 **19:30 · Manchester United – Nottingham Forest**
 
-- ⏳ ↳ MS 1 · @1.86
+- ✅ ↳ MS 1 · @1.86 · 2-0
 
 **20:30 · KAA Gent – Antwerp**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.19
-- ⏳ ↳ Korner 8.5 Alt · @2.18
+- ✅ ↳ MS 1 & 2.5 Üst · @2.19 · 3-0
+- ✅ ↳ Korner 8.5 Alt · @2.18 · korner 6-0
 
 **21:15 · Mechelen – Zulte Waregem**
 

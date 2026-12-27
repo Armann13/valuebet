@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**420/1640 tuttu** (isabet %26, beklenen %27) · -295.87 birim · 83 tahmin sonuç bekliyor
+**420/1649 tuttu** (isabet %25, beklenen %27) · -304.87 birim · 74 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -44,36 +44,36 @@
 
 **15:30 · Anderlecht – St. Truidense**
 
-- ⏳ ↳ MS 1 & KG Var · @2.94
+- ❌ ↳ MS 1 & KG Var · @2.94 · 2-2
 
 **17:00 · US Catanzaro 1929 – Empoli**
 
-- ⏳ ↳ MS 1 & KG Var · @3.22
+- ❌ ↳ MS 1 & KG Var · @3.22 · 0-0
 
 **17:00 · Virtus Entella – Benevento**
 
-- ⏳ ↳ İY/MS 2/2 · @3.14
+- ❌ ↳ İY/MS 2/2 · @3.14
 
 **17:00 · SS Arezzo – LR Vicenza Virtus**
 
-- ⏳ ↳ İY/MS 1/1 · @3.21
+- ❌ ↳ İY/MS 1/1 · @3.21
 
 **18:00 · KRC Genk – Lommel SK**
 
-- ⏳ ↳ MS 1 & KG Var · @2.31
+- ❌ ↳ MS 1 & KG Var · @2.31 · 0-1
 
 **19:15 · AC Cesena – AC Pisa**
 
-- ⏳ ↳ İY/MS 2/2 · @3.02
+- ❌ ↳ İY/MS 2/2 · @3.02
 
 **19:30 · Manchester United – Nottingham Forest**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.61
-- ⏳ ↳ MS 1 & KG Var · @3.28
+- ❌ ↳ MS 1 & 2.5 Üst · @2.61 · 2-0
+- ❌ ↳ MS 1 & KG Var · @3.28 · 2-0
 
 **20:30 · KAA Gent – Antwerp**
 
-- ⏳ ↳ MS 1 & KG Var · @3.07
+- ❌ ↳ MS 1 & KG Var · @3.07 · 3-0
 
 **21:15 · Mechelen – Zulte Waregem**
 

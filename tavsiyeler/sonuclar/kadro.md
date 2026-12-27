@@ -6,12 +6,61 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3266 | 3253 | 1580 | -464.87 |
-| sonra | 2635 | 2624 | 1251 | -381.46 |
+| önce | 3294 | 3269 | 1589 | -466.17 |
+| sonra | 2660 | 2638 | 1258 | -383.78 |
 
-Değişen tahmin: 738 (732 sonuçlandı: eski 512, yeni 392 tuttu).
+Değişen tahmin: 742 (734 sonuçlandı: eski 513, yeni 392 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
+
+## 27.12 · Crystal Palace – Arsenal
+
+Kadro mesajı: 27.12 21:07
+
+- 🟢 Tier 1: ⏳ Korner 11.5 Alt @1.23 → ⏳ Korner 11.5 Alt @1.24 (aynı)
+- 🟡 Tier 2: ⏳ KG Var @1.65, ⏳ Korner 10.5 Alt @1.44 → ⏳ KG Var @1.68, ⏳ Korner 10.5 Alt @1.44 (aynı)
+- 🔴 Tier 3: ⏳ MS 2 & KG Var @2.64 → ⏳ MS 2 & KG Var @2.84 (aynı)
+
+## 27.12 · Sampdoria – Hellas Verona
+
+Kadro mesajı: 27.12 20:45
+
+- 🟡 Tier 2: ⏳ 2.5 Alt @1.58, ⏳ Korner 9.5 Alt @1.65 → ⏳ 2.5 Alt @1.55, ⏳ Korner 9.5 Alt @1.65 (aynı)
+- 🔴 Tier 3: ⏳ Korner 8.5 Alt @2.10 → ⏳ Korner 8.5 Alt @2.10 (aynı)
+
+## 27.12 · Mechelen – Zulte Waregem
+
+Kadro mesajı: 27.12 20:33
+
+- 🟡 Tier 2: ⏳ 2.5 Üst @1.61, ⏳ Korner 10.5 Alt @1.59 → ⏳ 2.5 Üst @1.65, ⏳ En çok korner 1 @1.65 (değişti)
+- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @3.23, ⏳ Korner 9.5 Alt @1.99 → ⏳ MS 2 & 2.5 Üst @3.26 (değişti)
+- 🟣 Tier 4: ⏳ MS 2 & KG Var @4.01 → ⏳ MS 2 & KG Var @4.08 (aynı)
+
+## 27.12 · KAA Gent – Antwerp
+
+Kadro mesajı: 27.12 19:40
+
+- 🟡 Tier 2: ✅ MS 1 @1.48, ✅ Korner 9.5 Alt @1.69 → ✅ MS 1 @1.46, ✅ Korner 9.5 Alt @1.70 (aynı)
+- 🔴 Tier 3: ✅ MS 1 & 2.5 Üst @2.19, ✅ Korner 8.5 Alt @2.18 → ✅ MS 1 & 2.5 Üst @2.13, ✅ Korner 8.5 Alt @2.18 (aynı)
+- 🟣 Tier 4: ❌ MS 1 & KG Var @3.07 → ❌ MS 1 & KG Var @2.97 (aynı)
+
+## 27.12 · AC Cesena – AC Pisa
+
+Kadro mesajı: 27.12 18:47
+
+- 🟢 Tier 1: ❌ ÇŞ X-2 @1.20, ✅ Korner 11.5 Alt @1.23 → ❌ ÇŞ X-2 @1.28, ✅ Korner 11.5 Alt @1.28 (aynı)
+- 🟡 Tier 2: ✅ Korner 10.5 Alt @1.44 → ✅ Korner 10.5 Alt @1.50 (aynı)
+- 🔴 Tier 3: ❌ MS 2 @1.95 → ❌ MS 2 @2.24 (aynı)
+- 🟣 Tier 4: ❌ İY/MS 2/2 @3.02 → ❌ İY/MS 2/2 @3.55 (aynı)
+
+## 27.12 · Manchester United – Nottingham Forest
+
+Kadro mesajı: 27.12 18:35
+
+- 🟢 Tier 1: ✅ ÇŞ 1-X @1.20 → — (kalktı)
+- 🟡 Tier 2: ✅ En çok korner 1 @1.43, ❌ 2.5 Üst @1.45 → ❌ 2.5 Üst @1.43, ✅ En çok korner 1 @1.43 (aynı)
+- 🔴 Tier 3: ✅ MS 1 @1.86 → ❌ MS 1 & 2.5 Üst @2.54 (değişti)
+- 🟣 Tier 4: ❌ MS 1 & 2.5 Üst @2.61, ❌ MS 1 & KG Var @3.28 → ❌ MS 1 & KG Var @3.21 (değişti)
 
 ## 26.12 · RAAL La Louviere – SK Beveren
 

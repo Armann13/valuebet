@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1764/3280 tuttu** (isabet %54, beklenen %58) · -526.38 birim · 150 tahmin sonuç bekliyor
+**1779/3301 tuttu** (isabet %54, beklenen %58) · -523.98 birim · 129 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -61,63 +61,63 @@
 
 **15:30 · Anderlecht – St. Truidense**
 
-- ⏳ MS 1 · @1.68
-- ⏳ Korner 10.5 Alt · @1.53
+- ❌ MS 1 · @1.68 · 2-2
+- ✅ Korner 10.5 Alt · @1.53 · korner 5-4
 
 **17:00 · Coventry – Chelsea**
 
-- ⏳ KG Var · @1.46
+- ✅ KG Var · @1.46 · 1-3
 
 **17:00 · US Catanzaro 1929 – Empoli**
 
-- ⏳ MS 1 · @1.65
-- ⏳ ↳ Korner 10.5 Alt · @1.46
+- ❌ MS 1 · @1.65 · 0-0
+- ❌ ↳ Korner 10.5 Alt · @1.46 · korner 7-8
 
 **17:00 · Mantova 1911 – Padova**
 
-- ⏳ KG Var · @1.61
+- ❌ KG Var · @1.61 · 1-0
 
 **17:00 · Cremonese – Ascoli**
 
-- ⏳ 2.5 Alt · @1.87
-- ⏳ Korner 8.5 Üst · @1.50
+- ✅ 2.5 Alt · @1.87 · 1-1
+- ✅ Korner 8.5 Üst · @1.50 · korner 10-5
 
 **17:00 · FC Sudtirol – Carrarese Calcio 1908**
 
-- ⏳ KG Yok · @1.71
-- ⏳ Korner 9.5 Alt · @1.57
+- ✅ KG Yok · @1.71 · 0-3
+- ✅ Korner 9.5 Alt · @1.57 · korner 1-4
 
 **17:00 · SS Arezzo – LR Vicenza Virtus**
 
-- ⏳ Korner 8.5 Üst · @1.51
+- ✅ Korner 8.5 Üst · @1.51 · korner 5-5
 
 **17:00 · Virtus Entella – Benevento**
 
-- ⏳ Korner 8.5 Üst · @1.58
+- ✅ Korner 8.5 Üst · @1.58 · korner 4-5
 
 **18:00 · KRC Genk – Lommel SK**
 
-- ⏳ ↳ Korner 11.5 Alt · @1.47
+- ✅ ↳ Korner 11.5 Alt · @1.47 · korner 10-1
 
 **18:30 · Santa Clara – CF Estrela**
 
-- ⏳ KG Yok · @1.73
-- ⏳ En çok korner 1 · @1.43
-- ⏳ 2.5 Alt · @1.57
+- ✅ KG Yok · @1.73 · 4-0
+- ✅ En çok korner 1 · @1.43 · korner 6-2
+- ❌ 2.5 Alt · @1.57 · 4-0
 
 **19:15 · AC Cesena – AC Pisa**
 
-- ⏳ ↳ Korner 10.5 Alt · @1.44
+- ✅ ↳ Korner 10.5 Alt · @1.44 · korner 4-4
 
 **19:30 · Manchester United – Nottingham Forest**
 
-- ⏳ En çok korner 1 · @1.43
-- ⏳ 2.5 Üst · @1.45
+- ✅ En çok korner 1 · @1.43 · korner 7-2
+- ❌ 2.5 Üst · @1.45 · 2-0
 
 **20:30 · KAA Gent – Antwerp**
 
-- ⏳ MS 1 · @1.48
-- ⏳ Korner 9.5 Alt · @1.69
+- ✅ MS 1 · @1.48 · 3-0
+- ✅ Korner 9.5 Alt · @1.69 · korner 6-0
 
 **21:15 · Mechelen – Zulte Waregem**
 

@@ -2,16 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**62/144 tuttu** (isabet %43, beklenen %52) · -18.29 birim · 4 tahmin sonuç bekliyor
+**63/146 tuttu** (isabet %43, beklenen %52) · -17.82 birim · 2 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 26.12 20:46 gönderilen kupon · 2 maç, oran 5,41
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/2 maç tuttu
 
-- ⏳ 27.12 17:00 SS Arezzo – LR Vicenza Virtus · En çok korner 2 · @2.19
-- ⏳ 27.12 17:00 US Catanzaro 1929 – Empoli · En çok korner 2 · @2.47
+- ❌ 27.12 17:00 SS Arezzo – LR Vicenza Virtus · En çok korner 2 · @2.19 · korner 5-5
+- ✅ 27.12 17:00 US Catanzaro 1929 – Empoli · En çok korner 2 · @2.47 · korner 7-8
 
 ## 26.12 13:17 gönderilen kupon · 2 maç, oran 4,90
 

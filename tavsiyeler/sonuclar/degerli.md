@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**52/164 tuttu** (isabet %32, beklenen %41) · -42.11 birim · 4 tahmin sonuç bekliyor
+**55/168 tuttu** (isabet %33, beklenen %41) · -38.56 birim
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,16 +10,16 @@
 
 **17:00 · Coventry – Chelsea**
 
-- ⏳ MS 2 & KG Var · @3.05
+- ✅ MS 2 & KG Var · @3.05 · 1-3
 
 **17:00 · Cremonese – Ascoli**
 
-- ⏳ 2.5 Alt · @1.91
-- ⏳ KG Yok · @2.04
+- ✅ 2.5 Alt · @1.91 · 1-1
+- ❌ KG Yok · @2.04 · 1-1
 
 **18:00 · KRC Genk – Lommel SK**
 
-- ⏳ 2.5 Alt · @2.59
+- ✅ 2.5 Alt · @2.59 · 0-1
 
 ## 26.12.2026 Cumartesi
 

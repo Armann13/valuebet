@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1165/1653 tuttu** (isabet %70, beklenen %73) · -210.14 birim · 109 tahmin sonuç bekliyor
+**1170/1663 tuttu** (isabet %70, beklenen %73) · -213.89 birim · 99 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -37,37 +37,37 @@
 
 **17:00 · Virtus Entella – Benevento**
 
-- ⏳ ÇŞ 1-2 · @1.22
+- ✅ ÇŞ 1-2 · @1.22 · 1-0
 
 **17:00 · SS Arezzo – LR Vicenza Virtus**
 
-- ⏳ ÇŞ 1-2 · @1.22
+- ❌ ÇŞ 1-2 · @1.22 · 1-1
 
 **17:00 · Coventry – Chelsea**
 
-- ⏳ En çok korner 2 · @1.40
+- ❌ En çok korner 2 · @1.40 · korner 5-1
 
 **17:00 · US Catanzaro 1929 – Empoli**
 
-- ⏳ Korner 11.5 Alt · @1.25
+- ❌ Korner 11.5 Alt · @1.25 · korner 7-8
 
 **17:00 · Mantova 1911 – Padova**
 
-- ⏳ En çok korner 1 · @1.34
+- ✅ En çok korner 1 · @1.34 · korner 7-4
 
 **18:00 · KRC Genk – Lommel SK**
 
-- ⏳ MS 1 · @1.24
-- ⏳ Korner 12.5 Alt · @1.26
+- ❌ MS 1 · @1.24 · 0-1
+- ✅ Korner 12.5 Alt · @1.26 · korner 10-1
 
 **19:15 · AC Cesena – AC Pisa**
 
-- ⏳ ÇŞ X-2 · @1.20
-- ⏳ Korner 11.5 Alt · @1.23
+- ❌ ÇŞ X-2 · @1.20 · 2-0
+- ✅ Korner 11.5 Alt · @1.23 · korner 4-4
 
 **19:30 · Manchester United – Nottingham Forest**
 
-- ⏳ ÇŞ 1-X · @1.20
+- ✅ ÇŞ 1-X · @1.20 · 2-0
 
 **22:00 · Crystal Palace – Arsenal**
 

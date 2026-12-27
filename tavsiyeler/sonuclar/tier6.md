@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**230/2151 tuttu** (isabet %11, beklenen %11) · -468.45 birim · 98 tahmin sonuç bekliyor
+**231/2164 tuttu** (isabet %11, beklenen %11) · -475.82 birim · 85 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -48,55 +48,55 @@
 
 **15:30 · Anderlecht – St. Truidense**
 
-- ⏳ 2-1 · @7.42
+- ❌ 2-1 · @7.42 · 2-2
 
 **17:00 · Mantova 1911 – Padova**
 
-- ⏳ 2-1 · @7.08
+- ❌ 2-1 · @7.08 · 1-0
 
 **17:00 · Cremonese – Ascoli**
 
-- ⏳ 1-1 · @5.63
+- ✅ 1-1 · @5.63 · 1-1
 
 **17:00 · FC Sudtirol – Carrarese Calcio 1908**
 
-- ⏳ 0-0 · @6.64
+- ❌ 0-0 · @6.64 · 0-3
 
 **17:00 · Coventry – Chelsea**
 
-- ⏳ 1-2 · @7.14
+- ❌ 1-2 · @7.14 · 1-3
 
 **17:00 · Virtus Entella – Benevento**
 
-- ⏳ 0-1 · @6.11
+- ❌ 0-1 · @6.11 · 1-0
 
 **17:00 · SS Arezzo – LR Vicenza Virtus**
 
-- ⏳ 1-0 · @5.93
+- ❌ 1-0 · @5.93 · 1-1
 
 **17:00 · US Catanzaro 1929 – Empoli**
 
-- ⏳ 2-1 · @7.34
+- ❌ 2-1 · @7.34 · 0-0
 
 **18:00 · KRC Genk – Lommel SK**
 
-- ⏳ 2-1 · @7.37
+- ❌ 2-1 · @7.37 · 0-1
 
 **18:30 · Santa Clara – CF Estrela**
 
-- ⏳ 1-0 · @6.04
+- ❌ 1-0 · @6.04 · 4-0
 
 **19:15 · AC Cesena – AC Pisa**
 
-- ⏳ 0-1 · @7.87
+- ❌ 0-1 · @7.87 · 2-0
 
 **19:30 · Manchester United – Nottingham Forest**
 
-- ⏳ 2-1 · @7.64
+- ❌ 2-1 · @7.64 · 2-0
 
 **20:30 · KAA Gent – Antwerp**
 
-- ⏳ 2-1 · @7.11
+- ❌ 2-1 · @7.11 · 3-0
 
 **21:15 · Mechelen – Zulte Waregem**
 
