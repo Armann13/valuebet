@@ -17016,3 +17016,10 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-27 18:35,2026-12-27,27.12,E0,Man United,Nott'm Forest,Manchester United – Nottingham Forest,E0,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.26038502125351143,3.21,-0.16416408177622832,piyasa,True,,,2026-12-27 19:30,,,,,,kadro
 2026-12-27 18:35,2026-12-27,27.12,E0,Man United,Nott'm Forest,Manchester United – Nottingham Forest,E0,🟡 Tier 2 — Orta risk,En çok korner 1,0.6253418835325927,1.43,-0.10576110654839255,korner,False,,,2026-12-27 19:30,,,,,,kadro
 2026-12-27 18:35,2026-12-27,27.12,E0,Man United,Nott'm Forest,Manchester United – Nottingham Forest,E0,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.10469805870790848,7.62,-0.20220079264573743,piyasa,,,,2026-12-27 19:30,,,,,,kadro
+2026-12-27 18:47,2026-12-27,27.12,I2,Cesena,Pisa,AC Cesena – AC Pisa,I2,🟢 Tier 1 — Düşük risk,ÇŞ X-2,0.7144353004552667,1.28,-0.08552281541725859,piyasa,False,,,2026-12-27 19:15,,,,,,kadro
+2026-12-27 18:47,2026-12-27,27.12,I2,Cesena,Pisa,AC Cesena – AC Pisa,I2,🔴 Tier 3 — Yüksek risk,MS 2,0.4499428964688625,2.24,0.007872088090252083,piyasa,True,,,2026-12-27 19:15,,,,,,kadro
+2026-12-27 18:47,2026-12-27,27.12,I2,Cesena,Pisa,AC Cesena – AC Pisa,I2,🟣 Tier 4 — Çok yüksek risk,İY/MS 2/2,0.25489538634425557,3.55,-0.09512137847789282,piyasa,True,,,2026-12-27 19:15,,,,,,kadro
+2026-12-27 18:47,2026-12-27,27.12,I2,Cesena,Pisa,AC Cesena – AC Pisa,I2,🟢 Tier 1 — Düşük risk,Korner 11.5 Alt,0.7342694223567278,1.28,-0.060135139383388436,korner,False,,,2026-12-27 19:15,,,,,,kadro
+2026-12-27 18:47,2026-12-27,27.12,I2,Cesena,Pisa,AC Cesena – AC Pisa,I2,🟡 Tier 2 — Orta risk,Korner 10.5 Alt,0.646503464307046,1.5,-0.030244803539431042,korner,True,,,2026-12-27 19:15,,,,,,kadro
+2026-12-27 18:47,2026-12-27,27.12,I2,Cesena,Pisa,AC Cesena – AC Pisa,I2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),0-1,0.11624530119814978,8.4,-0.02353946993554179,piyasa,,,,2026-12-27 19:15,,,,,,kadro
+2026-12-27 18:47,2026-12-27,27.12,I2,Cesena,Pisa,AC Cesena – AC Pisa,I2,💎 Değeri pozitif olanlar,MS 2,0.4499428964688625,2.24,0.007872088090252083,piyasa,,,,2026-12-27 19:15,,,,,,kadro
