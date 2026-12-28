@@ -2,17 +2,26 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**40/360 tuttu** (isabet %11, beklenen %11) · +277.41 birim · 79 tahmin sonuç bekliyor
+**42/364 tuttu** (isabet %12, beklenen %11) · +312.36 birim · 79 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 28.12 14:49 gönderilen kupon · 4 maç, oran 220.634,70
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 28.12 18:00 AFC Fylde – Gateshead · İY/MS 2/1 · @18.50
+- ⏳ 28.12 23:45 Porto – N. Madeira · İY/MS 2/1 · @26.00
+- ⏳ 29.12 22:45 Watford – Wolverhampton · İY/MS 1/2 · @22.00
+- ⏳ 29.12 22:45 Wimbledon – Luton Town · İY/MS 1/2 · @20.85
 
 ## 27.12 22:55 gönderilen kupon · 4 maç, oran 196.422,31
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ⏳ 28.12 18:00 AFC Fylde – Gateshead · İY/MS 2/1 · @18.55
-- ⏳ 28.12 18:00 Carlisle – Hartlepool · İY/MS 2/1 · @20.65
-- ⏳ 28.12 18:00 Halifax Town – Scunthorpe · İY/MS 2/1 · @19.35
+- ❌ 28.12 18:00 Carlisle – Hartlepool · İY/MS 2/1 · @20.65
+- ❌ 28.12 18:00 Halifax Town – Scunthorpe · İY/MS 2/1 · @19.35
 - ⏳ 28.12 23:45 Porto – N. Madeira · İY/MS 2/1 · @26.50
 
 ## 27.12 08:59 gönderilen kupon · 6 maç, oran 1.064.069,11
@@ -38,9 +47,9 @@ sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
 ## 26.12 13:17 gönderilen kupon · 6 maç, oran 1.165.849,83
 
-sonuç bekleniyor (2 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (3 maç tuttu, diğerleri ⏳)
 
-- ⏳ 26.12 18:00 Gateshead – Carlisle · İY/MS 1/2 · @19.45
+- ✅ 26.12 18:00 Gateshead – Carlisle · İY/MS 1/2 · @19.45 · İY 2-1, MS 2-3
 - ⏳ 26.12 18:00 Luton Town – Bromley · İY/MS 2/1 · @20.35
 - ❌ 26.12 18:00 Huddersfield – Blackpool · İY/MS 2/1 · @21.45
 - ✅ 26.12 20:30 Hull City – Liverpool · 2.5 Alt · @2.58 · 1-1
@@ -49,9 +58,9 @@ sonuç bekleniyor (2 maç tuttu, diğerleri ⏳)
 
 ## 25.12 13:48 gönderilen kupon · 4 maç, oran 161.896,91
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
-- ⏳ 26.12 18:00 Gateshead – Carlisle · İY/MS 1/2 · @19.50
+- ✅ 26.12 18:00 Gateshead – Carlisle · İY/MS 1/2 · @19.50 · İY 2-1, MS 2-3
 - ⏳ 26.12 18:00 Luton Town – Bromley · İY/MS 2/1 · @20.10
 - ❌ 26.12 18:00 Huddersfield – Blackpool · İY/MS 2/1 · @20.10
 - ❌ 26.12 20:30 Hull City – Liverpool · İY/MS 1/2 · @20.55

@@ -2,35 +2,193 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**231/2167 tuttu** (isabet %11, beklenen %11) · -478.82 birim · 82 tahmin sonuç bekliyor
+**232/2173 tuttu** (isabet %11, beklenen %11) · -477.69 birim · 115 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 29.12.2026 Salı
+
+**21:45 · Casa Pia AC – Famalicao**
+
+- ⏳ 0-1 · @6.52
+
+**22:00 · Forest Green – Solihull Moors**
+
+- ⏳ 2-1 · @6.47
+
+**22:30 · Hull City – Leeds United**
+
+- ⏳ 0-1 · @5.65
+
+**22:30 · Tottenham – Brighton**
+
+- ⏳ 1-2 · @8.30
+
+**22:45 · Barnsley – Burton Albion**
+
+- ⏳ 2-1 · @6.42
+
+**22:45 · Rochdale – Salford City**
+
+- ⏳ 1-2 · @6.59
+
+**22:45 · Leyton Orient – Leicester City**
+
+- ⏳ 1-2 · @6.67
+
+**22:45 · Norwich City – Charlton**
+
+- ⏳ 2-1 · @7.15
+
+**22:45 · Newport – Shrewsbury**
+
+- ⏳ 1-0 · @5.23
+
+**22:45 · Grimsby Town – Oldham**
+
+- ⏳ 2-1 · @6.28
+
+**22:45 · Blackpool – Bradford**
+
+- ⏳ 1-2 · @6.63
+
+**22:45 · Cambridge – Doncaster**
+
+- ⏳ 1-0 · @5.48
+
+**22:45 · Millwall – Portsmouth**
+
+- ⏳ 1-0 · @6.08
+
+**22:45 · Wigan Athletic – Notts County**
+
+- ⏳ 0-1 · @5.81
+
+**22:45 · Middlesbrough – Bolton**
+
+- ⏳ 2-1 · @7.35
+
+**22:45 · Wycombe – Stevenage**
+
+- ⏳ 2-1 · @6.51
+
+**22:45 · Bristol City – Stoke City**
+
+- ⏳ 0-1 · @6.49
+
+**22:45 · Wealdstone – Eastleigh**
+
+- ⏳ 2-1 · @6.39
+
+**22:45 · Bromley – Oxford**
+
+- ⏳ 1-2 · @6.30
+
+**22:45 · Swindon Town – Exeter City**
+
+- ⏳ 1-1 · @4.78
+
+**22:45 · Sheffield Wednesday – Mansfield**
+
+- ⏳ 2-1 · @6.79
+
+**22:45 · Colchester – Crawley Town**
+
+- ⏳ 2-1 · @6.39
+
+**22:45 · Derby County – Sheffield United**
+
+- ⏳ 0-1 · @6.74
+
+**22:45 · Boston United – Harrogate**
+
+- ⏳ 1-2 · @6.50
+
+**22:45 · Accrington – Rotherham**
+
+- ⏳ 2-1 · @6.64
+
+**22:45 · Northampton – Cheltenham**
+
+- ⏳ 2-1 · @6.59
+
+**22:45 · Gillingham – Barnet**
+
+- ⏳ 1-2 · @6.72
+
+**22:45 · Stockport – Huddersfield**
+
+- ⏳ 2-1 · @6.71
+
+**22:45 · York City – Fleetwood**
+
+- ⏳ 2-1 · @6.71
+
+**22:45 · Swansea City – Queens Park Rangers**
+
+- ⏳ 2-1 · @7.88
+
+**22:45 · Walsall – Chesterfield**
+
+- ⏳ 2-1 · @7.47
+
+**22:45 · Plymouth – MK Dons**
+
+- ⏳ 2-1 · @7.08
+
+**22:45 · Crewe Alexandra – Tranmere**
+
+- ⏳ 2-1 · @7.27
+
+**22:45 · Burnley – Lincoln City**
+
+- ⏳ 2-1 · @7.96
+
+**23:00 · Reading – Peterborough**
+
+- ⏳ 2-1 · @6.40
+
+**23:00 · Birmingham – Cardiff City**
+
+- ⏳ 2-1 · @7.66
+
+**23:15 · Everton – Manchester City**
+
+- ⏳ 1-2 · @7.10
+
+**23:15 · Southampton – West Ham**
+
+- ⏳ 1-2 · @8.37
+
+**23:45 · Benfica – Sporting Lizbon**
+
+- ⏳ 2-1 · @7.21
 
 ## 28.12.2026 Pazartesi
 
 **18:00 · Worthing – Aldershot**
 
-- ⏳ 2-1 · @6.59
+- ❌ 2-1 · @6.59 · 3-1
 
 **18:00 · Hornchurch – Boreham Wood**
 
-- ⏳ 1-2 · @6.28
+- ❌ 1-2 · @6.28 · 0-3
 
 **18:00 · Sutton United – Southend**
 
-- ⏳ 1-2 · @6.50
+- ❌ 1-2 · @6.50 · 0-3
 
 **18:00 · Woking – Yeovil Town**
 
-- ⏳ 2-1 · @7.13
+- ✅ 2-1 · @7.13 · 2-1
 
 **18:00 · Altrincham – Barrow**
 
-- ⏳ 1-2 · @7.31
+- ❌ 1-2 · @7.31 · 1-1
 
 **18:00 · Tamworth – Kidderminster Harriers**
 
-- ⏳ 2-1 · @7.24
+- ❌ 2-1 · @7.24 · 2-6
 
 **21:00 · Maritimo – Braga**
 

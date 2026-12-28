@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**63/146 tuttu** (isabet %43, beklenen %52) · -17.82 birim · 2 tahmin sonuç bekliyor
+**63/146 tuttu** (isabet %43, beklenen %52) · -17.82 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 28.12 14:49 gönderilen kupon · 2 maç, oran 3,71
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 29.12 22:45 Bristol City – Stoke City · En çok korner 1 · @1.92
+- ⏳ 29.12 22:45 Derby County – Sheffield United · En çok korner 1 · @1.93
 
 ## 26.12 20:46 gönderilen kupon · 2 maç, oran 5,41
 

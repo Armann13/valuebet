@@ -2,9 +2,96 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1627/3121 tuttu** (isabet %52, beklenen %58) · -528.57 birim · 116 tahmin sonuç bekliyor
+**1627/3121 tuttu** (isabet %52, beklenen %58) · -528.57 birim · 153 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 29.12.2026 Salı
+
+**21:00 · Wrexham – Blackburn Rovers**
+
+- ⏳ 🟡 Korner 9.5 Alt · @1.77
+- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.30
+- ⏳ 3 En çok korner 2 · @2.76
+
+**21:45 · Casa Pia AC – Famalicao**
+
+- ⏳ 🟡 En çok korner 2 · @1.60
+
+**22:30 · Hull City – Leeds United**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.23
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.43
+
+**22:30 · Tottenham – Brighton**
+
+- ⏳ 🟡 En çok korner 1 · @1.58
+
+**22:45 · Burnley – Lincoln City**
+
+- ⏳ 🟢 En çok korner 1 · @1.44
+
+**22:45 · Swansea City – Queens Park Rangers**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.27
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.50
+
+**22:45 · Watford – Wolverhampton**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.53
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.90
+- ⏳ 4 En çok korner 1 · @3.21
+
+**22:45 · West Bromwich – Preston**
+
+- ⏳ 🟡 Korner 11.5 Alt · @1.48
+- ⏳ 🔴 ↳ Korner 10.5 Alt · @1.81
+
+**22:45 · Norwich City – Charlton**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.62
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.03
+
+**22:45 · Derby County – Sheffield United**
+
+- ⏳ 🟡 Korner 9.5 Üst · @1.52
+- ⏳ 🔴 ↳ Korner 10.5 Üst · @1.89
+- ⏳ 2 En çok korner 1 · @1.93
+
+**22:45 · Bristol City – Stoke City**
+
+- ⏳ 🟡 En çok korner 1 · @1.92
+- ⏳ 2 En çok korner 1 · @1.92
+
+**22:45 · Middlesbrough – Bolton**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.73
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.21
+
+**22:45 · Millwall – Portsmouth**
+
+- ⏳ 🟡 Korner 10.5 Üst · @1.65
+- ⏳ 🔴 ↳ Korner 11.5 Üst · @2.07
+
+**23:00 · Birmingham – Cardiff City**
+
+- ⏳ 🟢 Korner 12.5 Alt · @1.21
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.66
+
+**23:15 · Southampton – West Ham**
+
+- ⏳ 🟡 Korner 11.5 Alt · @1.43
+- ⏳ 🔴 ↳ Korner 10.5 Alt · @1.74
+
+**23:15 · Everton – Manchester City**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.61
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.03
+
+**23:45 · Benfica – Sporting Lizbon**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.20
+- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.67
 
 ## 28.12.2026 Pazartesi
 
@@ -13,6 +100,9 @@
 - ⏳ 🟡 Korner 8.5 Alt · @1.59
 - ⏳ 🔴 ↳ Korner 7.5 Alt · @2.06
 - ⏳ 4 En çok korner 1 · @3.01
+- ⏳ 🟢 Korner 10.5 Alt · @1.21
+- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.42
+- ⏳ 4 En çok korner 1 · @3.09
 
 **21:45 · Gil Vicente – FC Arouca**
 

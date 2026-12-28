@@ -2,25 +2,33 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**91/230 tuttu** (isabet %40, beklenen %40) · +6.34 birim · 7 tahmin sonuç bekliyor
+**94/234 tuttu** (isabet %40, beklenen %40) · +8.70 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
+## 28.12 14:49 gönderilen kupon · 3 maç, oran 18,26
+
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+
+- ✅ 28.12 18:00 AFC Fylde – Gateshead · MS 1 & KG Var · @2.12 · 2-1
+- ⏳ 29.12 21:00 Wrexham – Blackburn Rovers · En çok korner 2 · @2.76
+- ⏳ 29.12 22:45 West Bromwich – Preston · MS 1 & KG Var · @3.12
+
 ## 27.12 22:55 gönderilen kupon · 3 maç, oran 12,77
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
-- ⏳ 28.12 18:00 AFC Fylde – Gateshead · MS 1 & KG Var · @2.12
-- ⏳ 28.12 18:00 Carlisle – Hartlepool · MS 1 & KG Var · @2.49
+- ✅ 28.12 18:00 AFC Fylde – Gateshead · MS 1 & KG Var · @2.12 · 2-1
+- ❌ 28.12 18:00 Carlisle – Hartlepool · MS 1 & KG Var · @2.49 · 1-2
 - ⏳ 28.12 21:00 Maritimo – Braga · MS 2 & 2.5 Üst · @2.42
 
 ## 27.12 08:59 gönderilen kupon · 3 maç, oran 18,75
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 2/3 maç tuttu
 
 - ✅ 27.12 17:00 Coventry – Chelsea · MS 2 & KG Var · @3.05 · 1-3
 - ❌ 27.12 20:30 KAA Gent – Antwerp · En çok korner 2 · @2.90 · korner 6-0
-- ⏳ 28.12 18:00 AFC Fylde – Gateshead · MS 1 & KG Var · @2.12
+- ✅ 28.12 18:00 AFC Fylde – Gateshead · MS 1 & KG Var · @2.12 · 2-1
 
 ## 26.12 20:46 gönderilen kupon · 3 maç, oran 20,65
 

@@ -2,23 +2,84 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1171/1664 tuttu** (isabet %70, beklenen %73) · -213.66 birim · 98 tahmin sonuç bekliyor
+**1175/1669 tuttu** (isabet %70, beklenen %73) · -213.77 birim · 110 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 29.12.2026 Salı
+
+**21:45 · Casa Pia AC – Famalicao**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**22:30 · Tottenham – Brighton**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**22:30 · Hull City – Leeds United**
+
+- ⏳ Korner 11.5 Alt · @1.23
+
+**22:45 · West Bromwich – Preston**
+
+- ⏳ MS 1 · @1.22
+
+**22:45 · Middlesbrough – Bolton**
+
+- ⏳ MS 1 · @1.24
+
+**22:45 · Derby County – Sheffield United**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**22:45 · Bristol City – Stoke City**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**22:45 · Burnley – Lincoln City**
+
+- ⏳ ÇŞ 1-X · @1.23
+- ⏳ En çok korner 1 · @1.44
+
+**22:45 · Swansea City – Queens Park Rangers**
+
+- ⏳ Korner 11.5 Alt · @1.27
+
+**23:00 · Birmingham – Cardiff City**
+
+- ⏳ 2.5 Üst · @1.29
+- ⏳ Korner 12.5 Alt · @1.21
+
+**23:00 · Reading – Peterborough**
+
+- ⏳ MS 1 · @1.31
+
+**23:45 · Benfica – Sporting Lizbon**
+
+- ⏳ Korner 11.5 Alt · @1.20
 
 ## 28.12.2026 Pazartesi
 
 **18:00 · AFC Fylde – Gateshead**
 
-- ⏳ MS 1 · @1.20
+- ✅ MS 1 · @1.20 · 2-1
+- ✅ 2.5 Üst · @1.20 · 2-1
 
 **18:00 · Carlisle – Hartlepool**
 
-- ⏳ MS 1 · @1.21
+- ❌ MS 1 · @1.21 · 1-2
 
 **18:00 · Worthing – Aldershot**
 
-- ⏳ 2.5 Üst · @1.22
+- ✅ 2.5 Üst · @1.22 · 3-1
+
+**18:00 · Halifax Town – Scunthorpe**
+
+- ✅ 2.5 Üst · @1.27 · 1-2
+
+**21:00 · Maritimo – Braga**
+
+- ⏳ Korner 10.5 Alt · @1.21
 
 **21:45 · Gil Vicente – FC Arouca**
 
