@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**42/364 tuttu** (isabet %12, beklenen %11) · +312.36 birim · 79 tahmin sonuç bekliyor
+**42/364 tuttu** (isabet %12, beklenen %11) · +312.36 birim · 83 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 28.12 20:19 gönderilen kupon · 4 maç, oran 260.172,97
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 28.12 23:45 Porto – N. Madeira · İY/MS 2/1 · @27.00
+- ⏳ 29.12 22:45 Watford – Wolverhampton · İY/MS 1/2 · @21.80
+- ⏳ 29.12 22:45 Wimbledon – Luton Town · İY/MS 1/2 · @20.85
+- ⏳ 29.12 23:15 Everton – Manchester City · İY/MS 1/2 · @21.20
 
 ## 28.12 14:49 gönderilen kupon · 4 maç, oran 220.634,70
 

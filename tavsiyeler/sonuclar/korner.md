@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1627/3121 tuttu** (isabet %52, beklenen %58) · -528.57 birim · 153 tahmin sonuç bekliyor
+**1634/3128 tuttu** (isabet %52, beklenen %58) · -521.76 birim · 148 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -12,6 +12,7 @@
 
 - ⏳ 🟡 Korner 9.5 Alt · @1.77
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @2.30
+- ⏳ 3 En çok korner 2 · @2.76
 - ⏳ 3 En çok korner 2 · @2.76
 
 **21:45 · Casa Pia AC – Famalicao**
@@ -97,21 +98,22 @@
 
 **21:00 · Maritimo – Braga**
 
-- ⏳ 🟡 Korner 8.5 Alt · @1.59
-- ⏳ 🔴 ↳ Korner 7.5 Alt · @2.06
-- ⏳ 4 En çok korner 1 · @3.01
-- ⏳ 🟢 Korner 10.5 Alt · @1.21
-- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.42
-- ⏳ 4 En çok korner 1 · @3.09
+- ✅ 🟡 Korner 8.5 Alt · @1.59 · korner 4-3
+- ✅ 🔴 ↳ Korner 7.5 Alt · @2.06 · korner 4-3
+- ✅ 4 En çok korner 1 · @3.01 · korner 4-3
+- ✅ 🟢 Korner 10.5 Alt · @1.21 · korner 4-3
+- ✅ 🟡 ↳ Korner 9.5 Alt · @1.42 · korner 4-3
+- ✅ 4 En çok korner 1 · @3.09 · korner 4-3
 
 **21:45 · Gil Vicente – FC Arouca**
 
-- ⏳ 🟡 En çok korner 1 · @1.43
+- ✅ 🟡 En çok korner 1 · @1.43 · korner 8-4
 
 **23:45 · Porto – N. Madeira**
 
 - ⏳ 🟢 Korner 12.5 Alt · @1.20
 - ⏳ 🟡 ↳ Korner 10.5 Alt · @1.65
+- ⏳ 🟡 ↳ Korner 11.5 Alt · @1.40
 
 ## 27.12.2026 Pazar
 

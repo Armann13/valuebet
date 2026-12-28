@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1788/3316 tuttu** (isabet %54, beklenen %58) · -524.87 birim · 170 tahmin sonuç bekliyor
+**1791/3321 tuttu** (isabet %54, beklenen %58) · -525.43 birim · 170 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -113,10 +113,12 @@
 
 - ⏳ KG Var · @1.66
 - ⏳ Korner 10.5 Alt · @1.53
+- ⏳ 2.5 Üst · @1.50
 
 **22:45 · Boston United – Harrogate**
 
 - ⏳ MS 2 · @1.67
+- ⏳ KG Var · @1.44
 
 **22:45 · Swindon Town – Exeter City**
 
@@ -138,6 +140,7 @@
 **22:45 · Northampton – Cheltenham**
 
 - ⏳ MS 1 · @1.72
+- ⏳ 2.5 Üst · @1.63
 
 **22:45 · Wigan Athletic – Notts County**
 
@@ -154,6 +157,7 @@
 **22:45 · Blackpool – Bradford**
 
 - ⏳ 2.5 Üst · @1.65
+- ⏳ 2.5 Alt · @1.63
 
 **22:45 · West Bromwich – Preston**
 
@@ -227,18 +231,19 @@
 
 **21:00 · Maritimo – Braga**
 
-- ⏳ 2.5 Üst · @1.68
-- ⏳ Korner 8.5 Alt · @1.59
-- ⏳ KG Var · @1.66
-- ⏳ ↳ Korner 9.5 Alt · @1.42
+- ❌ 2.5 Üst · @1.68 · 0-2
+- ✅ Korner 8.5 Alt · @1.59 · korner 4-3
+- ❌ KG Var · @1.66 · 0-2
+- ✅ ↳ Korner 9.5 Alt · @1.42 · korner 4-3
 
 **21:45 · Gil Vicente – FC Arouca**
 
-- ⏳ En çok korner 1 · @1.43
+- ✅ En çok korner 1 · @1.43 · korner 8-4
 
 **23:45 · Porto – N. Madeira**
 
 - ⏳ ↳ Korner 10.5 Alt · @1.65
+- ⏳ ↳ Korner 11.5 Alt · @1.40
 
 ## 27.12.2026 Pazar
 

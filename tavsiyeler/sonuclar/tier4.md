@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**421/1655 tuttu** (isabet %25, beklenen %27) · -307.64 birim · 100 tahmin sonuç bekliyor
+**421/1657 tuttu** (isabet %25, beklenen %27) · -309.64 birim · 98 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -160,11 +160,11 @@
 
 **21:00 · Maritimo – Braga**
 
-- ⏳ ↳ MS 2 & KG Var · @3.34
+- ❌ ↳ MS 2 & KG Var · @3.34 · 0-2
 
 **21:45 · Gil Vicente – FC Arouca**
 
-- ⏳ ↳ İY/MS 1/1 · @2.93
+- ❌ ↳ İY/MS 1/1 · @2.93
 
 ## 27.12.2026 Pazar
 

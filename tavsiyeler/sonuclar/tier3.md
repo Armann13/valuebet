@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**967/2572 tuttu** (isabet %38, beklenen %40) · -401.86 birim · 148 tahmin sonuç bekliyor
+**968/2575 tuttu** (isabet %38, beklenen %40) · -402.80 birim · 146 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -97,6 +97,7 @@
 
 - ⏳ ↳ MS 2 & KG Var · @2.92
 - ⏳ ↳ Korner 9.5 Alt · @1.90
+- ⏳ ↳ MS 2 & 2.5 Üst · @1.99
 
 **22:45 · Port Vale – Bristol Rovers**
 
@@ -221,12 +222,12 @@
 
 **21:00 · Maritimo – Braga**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.34
-- ⏳ ↳ Korner 7.5 Alt · @2.06
+- ❌ ↳ MS 2 & 2.5 Üst · @2.34 · 0-2
+- ✅ ↳ Korner 7.5 Alt · @2.06 · korner 4-3
 
 **21:45 · Gil Vicente – FC Arouca**
 
-- ⏳ ↳ MS 1 · @1.87
+- ❌ ↳ MS 1 · @1.87 · 1-1
 
 **23:45 · Porto – N. Madeira**
 

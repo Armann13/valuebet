@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**232/2173 tuttu** (isabet %11, beklenen %11) · -477.69 birim · 115 tahmin sonuç bekliyor
+**232/2174 tuttu** (isabet %11, beklenen %11) · -478.69 birim · 115 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -51,6 +51,7 @@
 **22:45 · Blackpool – Bradford**
 
 - ⏳ 1-2 · @6.63
+- ⏳ 0-1 · @5.77
 
 **22:45 · Cambridge – Doncaster**
 
@@ -192,7 +193,7 @@
 
 **21:00 · Maritimo – Braga**
 
-- ⏳ 1-2 · @7.19
+- ❌ 1-2 · @7.19 · 0-2
 
 **23:45 · Porto – N. Madeira**
 

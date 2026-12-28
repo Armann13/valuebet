@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1175/1669 tuttu** (isabet %70, beklenen %73) · -213.77 birim · 110 tahmin sonuç bekliyor
+**1176/1671 tuttu** (isabet %70, beklenen %73) · -214.56 birim · 108 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -79,11 +79,11 @@
 
 **21:00 · Maritimo – Braga**
 
-- ⏳ Korner 10.5 Alt · @1.21
+- ✅ Korner 10.5 Alt · @1.21 · korner 4-3
 
 **21:45 · Gil Vicente – FC Arouca**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ❌ ÇŞ 1-2 · @1.20 · 1-1
 
 **23:45 · Porto – N. Madeira**
 
