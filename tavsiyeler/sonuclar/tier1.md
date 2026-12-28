@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1170/1663 tuttu** (isabet %70, beklenen %73) · -213.89 birim · 99 tahmin sonuç bekliyor
+**1171/1664 tuttu** (isabet %70, beklenen %73) · -213.66 birim · 98 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -71,7 +71,7 @@
 
 **22:00 · Crystal Palace – Arsenal**
 
-- ⏳ Korner 11.5 Alt · @1.23
+- ✅ Korner 11.5 Alt · @1.23 · korner 1-9
 
 ## 26.12.2026 Cumartesi
 

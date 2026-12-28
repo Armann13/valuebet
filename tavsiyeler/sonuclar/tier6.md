@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**231/2164 tuttu** (isabet %11, beklenen %11) · -475.82 birim · 85 tahmin sonuç bekliyor
+**231/2167 tuttu** (isabet %11, beklenen %11) · -478.82 birim · 82 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -100,15 +100,15 @@
 
 **21:15 · Mechelen – Zulte Waregem**
 
-- ⏳ 1-2 · @8.01
+- ❌ 1-2 · @8.01 · 2-1
 
 **21:30 · Sampdoria – Hellas Verona**
 
-- ⏳ 1-1 · @5.01
+- ❌ 1-1 · @5.01 · 2-3
 
 **22:00 · Crystal Palace – Arsenal**
 
-- ⏳ 1-2 · @7.18
+- ❌ 1-2 · @7.18 · 1-1
 
 ## 26.12.2026 Cumartesi
 

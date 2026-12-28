@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**962/2558 tuttu** (isabet %38, beklenen %40) · -399.42 birim · 113 tahmin sonuç bekliyor
+**962/2562 tuttu** (isabet %38, beklenen %40) · -403.42 birim · 109 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -118,16 +118,16 @@
 
 **21:15 · Mechelen – Zulte Waregem**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.23
-- ⏳ ↳ Korner 9.5 Alt · @1.99
+- ❌ ↳ MS 2 & 2.5 Üst · @3.23 · 2-1
+- ❌ ↳ Korner 9.5 Alt · @1.99 · korner 5-5
 
 **21:30 · Sampdoria – Hellas Verona**
 
-- ⏳ ↳ Korner 8.5 Alt · @2.10
+- ❌ ↳ Korner 8.5 Alt · @2.10 · korner 6-8
 
 **22:00 · Crystal Palace – Arsenal**
 
-- ⏳ ↳ MS 2 & KG Var · @2.64
+- ❌ ↳ MS 2 & KG Var · @2.64 · 1-1
 
 ## 26.12.2026 Cumartesi
 

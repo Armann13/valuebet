@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**420/1649 tuttu** (isabet %25, beklenen %27) · -304.87 birim · 74 tahmin sonuç bekliyor
+**420/1650 tuttu** (isabet %25, beklenen %27) · -305.87 birim · 73 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -77,7 +77,7 @@
 
 **21:15 · Mechelen – Zulte Waregem**
 
-- ⏳ ↳ MS 2 & KG Var · @4.01
+- ❌ ↳ MS 2 & KG Var · @4.01 · 2-1
 
 ## 26.12.2026 Cumartesi
 

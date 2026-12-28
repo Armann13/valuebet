@@ -6,10 +6,10 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3294 | 3269 | 1589 | -466.17 |
-| sonra | 2660 | 2638 | 1258 | -383.78 |
+| önce | 3294 | 3281 | 1594 | -470.65 |
+| sonra | 2660 | 2649 | 1262 | -388.77 |
 
-Değişen tahmin: 742 (734 sonuçlandı: eski 513, yeni 392 tuttu).
+Değişen tahmin: 742 (736 sonuçlandı: eski 514, yeni 393 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
 
@@ -17,24 +17,24 @@ Değişen tahmin: 742 (734 sonuçlandı: eski 513, yeni 392 tuttu).
 
 Kadro mesajı: 27.12 21:07
 
-- 🟢 Tier 1: ⏳ Korner 11.5 Alt @1.23 → ⏳ Korner 11.5 Alt @1.24 (aynı)
-- 🟡 Tier 2: ⏳ KG Var @1.65, ⏳ Korner 10.5 Alt @1.44 → ⏳ KG Var @1.68, ⏳ Korner 10.5 Alt @1.44 (aynı)
-- 🔴 Tier 3: ⏳ MS 2 & KG Var @2.64 → ⏳ MS 2 & KG Var @2.84 (aynı)
+- 🟢 Tier 1: ✅ Korner 11.5 Alt @1.23 → ✅ Korner 11.5 Alt @1.24 (aynı)
+- 🟡 Tier 2: ✅ KG Var @1.65, ✅ Korner 10.5 Alt @1.44 → ✅ KG Var @1.68, ✅ Korner 10.5 Alt @1.44 (aynı)
+- 🔴 Tier 3: ❌ MS 2 & KG Var @2.64 → ❌ MS 2 & KG Var @2.84 (aynı)
 
 ## 27.12 · Sampdoria – Hellas Verona
 
 Kadro mesajı: 27.12 20:45
 
-- 🟡 Tier 2: ⏳ 2.5 Alt @1.58, ⏳ Korner 9.5 Alt @1.65 → ⏳ 2.5 Alt @1.55, ⏳ Korner 9.5 Alt @1.65 (aynı)
-- 🔴 Tier 3: ⏳ Korner 8.5 Alt @2.10 → ⏳ Korner 8.5 Alt @2.10 (aynı)
+- 🟡 Tier 2: ❌ 2.5 Alt @1.58, ❌ Korner 9.5 Alt @1.65 → ❌ 2.5 Alt @1.55, ❌ Korner 9.5 Alt @1.65 (aynı)
+- 🔴 Tier 3: ❌ Korner 8.5 Alt @2.10 → ❌ Korner 8.5 Alt @2.10 (aynı)
 
 ## 27.12 · Mechelen – Zulte Waregem
 
 Kadro mesajı: 27.12 20:33
 
-- 🟡 Tier 2: ⏳ 2.5 Üst @1.61, ⏳ Korner 10.5 Alt @1.59 → ⏳ 2.5 Üst @1.65, ⏳ En çok korner 1 @1.65 (değişti)
-- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @3.23, ⏳ Korner 9.5 Alt @1.99 → ⏳ MS 2 & 2.5 Üst @3.26 (değişti)
-- 🟣 Tier 4: ⏳ MS 2 & KG Var @4.01 → ⏳ MS 2 & KG Var @4.08 (aynı)
+- 🟡 Tier 2: ✅ 2.5 Üst @1.61, ✅ Korner 10.5 Alt @1.59 → ✅ 2.5 Üst @1.65, ❌ En çok korner 1 @1.65 (değişti)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @3.23, ❌ Korner 9.5 Alt @1.99 → ❌ MS 2 & 2.5 Üst @3.26 (değişti)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @4.01 → ❌ MS 2 & KG Var @4.08 (aynı)
 
 ## 27.12 · KAA Gent – Antwerp
 
