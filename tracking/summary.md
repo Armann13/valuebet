@@ -1,6 +1,6 @@
 # Canlı takip (kağıt üzerinde)
 
-Son kayıt: 2026-12-25 22:41 UTC. Model: dc-v3 (birleşik + yeni gelen + motivasyon + xG 0.25, ridge 4/16). Bahisler B365 oranıyla, 1 birim.
+Son kayıt: 2026-12-28 15:53 UTC. Model: dc-v3 (birleşik + yeni gelen + motivasyon + xG 0.25, ridge 4/16). Bahisler B365 oranıyla, 1 birim.
 Az veriyle sonuçlar çok gürültülüdür; asıl ölçüt birkaç yüz maçtan sonra anlam kazanır.
 
 ## Tahmin kalitesi
@@ -13,7 +13,7 @@ Az veriyle sonuçlar çok gürültülüdür; asıl ölçüt birkaç yüz maçtan
 | E1 | 138 | 126 | +0.0273 ± 0.0287 (n=126) | +0.0159 ± 0.0235 (n=126) |
 | E2 | 117 | 104 | +0.0370 ± 0.0349 (n=104) | +0.0030 ± 0.0330 (n=104) |
 | E3 | 127 | 115 | +0.0227 ± 0.0355 (n=115) | -0.0000 ± 0.0292 (n=115) |
-| EC | 119 | 105 | +0.0329 ± 0.0295 (n=105) | +0.0195 ± 0.0239 (n=104) |
+| EC | 122 | 116 | +0.0354 ± 0.0272 (n=116) | +0.0240 ± 0.0220 (n=115) |
 | F1 | 70 | 70 | +0.0014 ± 0.0381 (n=70) | +0.0269 ± 0.0255 (n=70) |
 | F2 | 30 | 30 | +0.0479 ± 0.0664 (n=30) | +0.0006 ± 0.0438 (n=30) |
 | G1 | 70 | 70 | +0.0958 ± 0.0423 (n=70) | +0.0222 ± 0.0395 (n=70) |
@@ -28,12 +28,12 @@ Az veriyle sonuçlar çok gürültülüdür; asıl ölçüt birkaç yüz maçtan
 | SP1 | 94 | 94 | +0.0586 ± 0.0328 (n=94) | +0.0170 ± 0.0282 (n=94) |
 | SP2 | 125 | 125 | +0.0357 ± 0.0286 (n=125) | +0.0038 ± 0.0210 (n=125) |
 | T1 | 79 | 79 | +0.0654 ± 0.0409 (n=79) | -0.0235 ± 0.0605 (n=79) |
-| toplam | 1909 | 1814 | +0.0319 ± 0.0083 (n=1814) | +0.0116 ± 0.0068 (n=1813) |
+| toplam | 1912 | 1825 | +0.0321 ± 0.0083 (n=1825) | +0.0120 ± 0.0068 (n=1824) |
 
 ## Kağıt bahisler
 | kural | bahis | açık | sonuçlanan | ort. oran | ROI_% | CLV_ort_% | CLV ±GA_% | CLV>0_% |
 |---|---|---|---|---|---|---|---|---|
-| Model | 2135 | 116 | 2019 | 3.09 | -14.85 | -7.63 | 0.38 | 16.69 |
+| Model | 2136 | 108 | 2028 | 3.09 | -15.22 | -7.62 | 0.38 | 16.72 |
 | Keskin açılış adil fiyatı (model yok) | 14 | 0 | 14 | 3.29 | -18.36 | -1.45 | 3.74 | 42.86 |
 | Model + keskin piyasa onayı (predict'teki VALUE kuralı) | 23 | 2 | 21 | 4.35 | -34.29 | -1.29 | 4.10 | 47.62 |
 
@@ -43,9 +43,9 @@ Kurallar backtest'tekiyle aynı (bkz. reports/backtest_summary.md → Strateji k
 
 | grup | sonuç sayısı | maç | ort. oran | CLV ilk oran_% | ±GA_% | CLV son oran_% | CLV>0_% | ROI_% |
 |---|---|---|---|---|---|---|---|---|
-| Tüm İddaa fiyatları | 10539 | 2122 | 2.62 | -14.94 | 0.15 | -14.99 | 1.68 | -15.92 |
+| Tüm İddaa fiyatları | 10594 | 2133 | 2.62 | -14.96 | 0.15 | -15.01 | 1.67 | -15.99 |
 | İddaa > keskin açılış adil fiyatı | 9 | 8 | 2.87 | -0.93 | 6.02 | -14.27 | 33.33 | -71.78 |
-| Model edge ≥ %3 (onaysız) | 1156 | 810 | 4.25 | -17.99 | 0.64 | -18.16 | 3.72 | -29.32 |
+| Model edge ≥ %3 (onaysız) | 1159 | 813 | 4.25 | -17.99 | 0.63 | -18.15 | 3.71 | -29.51 |
 | Model edge + keskin onay (VALUE) | 4 | 4 | 2.93 | 3.00 | 10.83 | -11.77 | 50.00 | -36.50 |
 
-Sonuçlanmamış (açık) maç: 417. 'İlk oran' = İddaa'da ilk görülen, 'son oran' = başlamadan önceki son kayıt. Oran = `odd` (ekrandaki; `wodd` ayrıca kayıtlı). Ayrıntı: tracking/iddaa_clv.csv
+Sonuçlanmamış (açık) maç: 467. 'İlk oran' = İddaa'da ilk görülen, 'son oran' = başlamadan önceki son kayıt. Oran = `odd` (ekrandaki; `wodd` ayrıca kayıtlı). Ayrıntı: tracking/iddaa_clv.csv
