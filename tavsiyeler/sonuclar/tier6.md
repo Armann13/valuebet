@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**232/2174 tuttu** (isabet %11, beklenen %11) · -478.69 birim · 131 tahmin sonuç bekliyor
+**235/2218 tuttu** (isabet %11, beklenen %11) · -503.46 birim · 87 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -44,155 +44,155 @@
 
 **21:45 · Casa Pia AC – Famalicao**
 
-- ⏳ 0-1 · @6.52
+- ❌ 0-1 · @6.52 · 2-2
 
 **22:00 · Forest Green – Solihull Moors**
 
-- ⏳ 2-1 · @6.47
+- ❌ 2-1 · @6.47 · 6-0
 
 **22:30 · Hull City – Leeds United**
 
-- ⏳ 0-1 · @5.65
+- ❌ 0-1 · @5.65 · 0-5
 
 **22:30 · Tottenham – Brighton**
 
-- ⏳ 1-2 · @8.30
+- ❌ 1-2 · @8.30 · 1-1
 
 **22:45 · Barnsley – Burton Albion**
 
-- ⏳ 2-1 · @6.42
+- ❌ 2-1 · @6.42 · 4-1
 
 **22:45 · Rochdale – Salford City**
 
-- ⏳ 1-2 · @6.59
+- ❌ 1-2 · @6.59 · 0-0
 
 **22:45 · Leyton Orient – Leicester City**
 
-- ⏳ 1-2 · @6.67
+- ❌ 1-2 · @6.67 · 1-1
 
 **22:45 · Norwich City – Charlton**
 
-- ⏳ 2-1 · @7.15
+- ❌ 2-1 · @7.15 · 1-0
 
 **22:45 · Newport – Shrewsbury**
 
-- ⏳ 1-0 · @5.23
+- ❌ 1-0 · @5.23 · 0-0
 
 **22:45 · Grimsby Town – Oldham**
 
-- ⏳ 2-1 · @6.28
+- ✅ 2-1 · @6.28 · 2-1
 
 **22:45 · Blackpool – Bradford**
 
-- ⏳ 1-2 · @6.63
-- ⏳ 0-1 · @5.77
+- ❌ 1-2 · @6.63 · 0-3
+- ❌ 0-1 · @5.77 · 0-3
 
 **22:45 · Cambridge – Doncaster**
 
-- ⏳ 1-0 · @5.48
-- ⏳ 1-1 · @4.76
+- ✅ 1-0 · @5.48 · 1-0
+- ❌ 1-1 · @4.76 · 1-0
 
 **22:45 · Millwall – Portsmouth**
 
-- ⏳ 1-0 · @6.08
+- ❌ 1-0 · @6.08 · 4-2
 
 **22:45 · Wigan Athletic – Notts County**
 
-- ⏳ 0-1 · @5.81
+- ❌ 0-1 · @5.81 · 1-1
 
 **22:45 · Middlesbrough – Bolton**
 
-- ⏳ 2-1 · @7.35
+- ❌ 2-1 · @7.35 · 3-2
 
 **22:45 · Wycombe – Stevenage**
 
-- ⏳ 2-1 · @6.51
+- ❌ 2-1 · @6.51 · 4-0
 
 **22:45 · Bristol City – Stoke City**
 
-- ⏳ 0-1 · @6.49
+- ❌ 0-1 · @6.49 · 0-3
 
 **22:45 · Wealdstone – Eastleigh**
 
-- ⏳ 2-1 · @6.39
+- ❌ 2-1 · @6.39 · 1-1
 
 **22:45 · Bromley – Oxford**
 
-- ⏳ 1-2 · @6.30
+- ❌ 1-2 · @6.30 · 2-1
 
 **22:45 · Swindon Town – Exeter City**
 
-- ⏳ 1-1 · @4.78
-- ⏳ 1-0 · @6.12
+- ❌ 1-1 · @4.78 · 0-1
+- ❌ 1-0 · @6.12 · 0-1
 
 **22:45 · Sheffield Wednesday – Mansfield**
 
-- ⏳ 2-1 · @6.79
+- ❌ 2-1 · @6.79 · 5-0
 
 **22:45 · Colchester – Crawley Town**
 
-- ⏳ 2-1 · @6.39
+- ❌ 2-1 · @6.39 · 3-0
 
 **22:45 · Derby County – Sheffield United**
 
-- ⏳ 0-1 · @6.74
+- ❌ 0-1 · @6.74 · 2-2
 
 **22:45 · Boston United – Harrogate**
 
-- ⏳ 1-2 · @6.50
+- ❌ 1-2 · @6.50 · 0-3
 
 **22:45 · Accrington – Rotherham**
 
-- ⏳ 2-1 · @6.64
-- ⏳ 1-1 · @4.83
+- ❌ 2-1 · @6.64 · 3-3
+- ❌ 1-1 · @4.83 · 3-3
 
 **22:45 · Northampton – Cheltenham**
 
-- ⏳ 2-1 · @6.59
-- ⏳ 1-1 · @4.81
+- ❌ 2-1 · @6.59 · 1-0
+- ❌ 1-1 · @4.81 · 1-0
 
 **22:45 · Gillingham – Barnet**
 
-- ⏳ 1-2 · @6.72
+- ❌ 1-2 · @6.72 · 3-1
 
 **22:45 · Stockport – Huddersfield**
 
-- ⏳ 2-1 · @6.71
+- ❌ 2-1 · @6.71 · 1-1
 
 **22:45 · York City – Fleetwood**
 
-- ⏳ 2-1 · @6.71
-- ⏳ 1-2 · @8.63
+- ❌ 2-1 · @6.71 · 2-2
+- ❌ 1-2 · @8.63 · 2-2
 
 **22:45 · Swansea City – Queens Park Rangers**
 
-- ⏳ 2-1 · @7.88
+- ❌ 2-1 · @7.88 · 2-2
 
 **22:45 · Walsall – Chesterfield**
 
-- ⏳ 2-1 · @7.47
+- ✅ 2-1 · @7.47 · 2-1
 
 **22:45 · Plymouth – MK Dons**
 
-- ⏳ 2-1 · @7.08
+- ❌ 2-1 · @7.08 · 1-2
 
 **22:45 · Crewe Alexandra – Tranmere**
 
-- ⏳ 2-1 · @7.27
-- ⏳ 1-2 · @7.22
+- ❌ 2-1 · @7.27 · 1-0
+- ❌ 1-2 · @7.22 · 1-0
 
 **22:45 · Burnley – Lincoln City**
 
-- ⏳ 2-1 · @7.96
-- ⏳ 1-1 · @5.32
+- ❌ 2-1 · @7.96 · 1-0
+- ❌ 1-1 · @5.32 · 1-0
 
 **23:00 · Reading – Peterborough**
 
-- ⏳ 2-1 · @6.40
+- ❌ 2-1 · @6.40 · 1-2
 
 **23:00 · Birmingham – Cardiff City**
 
-- ⏳ 2-1 · @7.66
+- ❌ 2-1 · @7.66 · 3-4
 
 **23:15 · Everton – Manchester City**
 

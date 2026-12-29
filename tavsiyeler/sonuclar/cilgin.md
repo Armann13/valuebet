@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**42/364 tuttu** (isabet %12, beklenen %11) · +312.36 birim · 91 tahmin sonuç bekliyor
+**42/367 tuttu** (isabet %11, beklenen %11) · +309.36 birim · 88 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -11,7 +11,7 @@
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ⏳ 29.12 22:45 Wimbledon – Luton Town · İY/MS 1/2 · @20.15
-- ⏳ 29.12 22:45 Leyton Orient – Leicester City · İY/MS 1/2 · @20.30
+- ❌ 29.12 22:45 Leyton Orient – Leicester City · İY/MS 1/2 · @20.30
 - ⏳ 29.12 23:15 Everton – Manchester City · İY/MS 1/2 · @20.75
 - ⏳ 30.12 23:15 Ipswich Town – Chelsea · İY/MS 1/2 · @20.95
 
@@ -29,7 +29,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ⏳ 28.12 23:45 Porto – N. Madeira · İY/MS 2/1 · @27.00
-- ⏳ 29.12 22:45 Watford – Wolverhampton · İY/MS 1/2 · @21.80
+- ❌ 29.12 22:45 Watford – Wolverhampton · İY/MS 1/2 · @21.80
 - ⏳ 29.12 22:45 Wimbledon – Luton Town · İY/MS 1/2 · @20.85
 - ⏳ 29.12 23:15 Everton – Manchester City · İY/MS 1/2 · @21.20
 
@@ -39,7 +39,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ⏳ 28.12 18:00 AFC Fylde – Gateshead · İY/MS 2/1 · @18.50
 - ⏳ 28.12 23:45 Porto – N. Madeira · İY/MS 2/1 · @26.00
-- ⏳ 29.12 22:45 Watford – Wolverhampton · İY/MS 1/2 · @22.00
+- ❌ 29.12 22:45 Watford – Wolverhampton · İY/MS 1/2 · @22.00
 - ⏳ 29.12 22:45 Wimbledon – Luton Town · İY/MS 1/2 · @20.85
 
 ## 27.12 22:55 gönderilen kupon · 4 maç, oran 196.422,31

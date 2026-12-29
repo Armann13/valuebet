@@ -1,319 +1,93 @@
 maç,lig,tarih,saat,baslama,gün,mbs,kaynak,hg,ag,div,home,away,tahmin,p,odd,değer,gerçek_değer,sıra,merdiven,seviye
-Birmingham – Cardiff City,E1,29.12,23:00,2026-12-29 23:00,2026-12-29,1.0,oran,,,E1,Birmingham,Cardiff,2.5 Üst,0.7683275803167906,1.21,-0.07032362781668344,False,0.0,False,🟢 Tier 1 — Düşük risk
-West Bromwich – Preston,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,West Brom,Preston,MS 1,0.7495094348035196,1.26,-0.05561811214756529,False,0.0,False,🟢 Tier 1 — Düşük risk
-Wimbledon – Luton Town,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,AFC Wimbledon,Luton,MS 2,0.739043123515377,1.26,-0.06880566437062496,False,0.0,False,🟢 Tier 1 — Düşük risk
-Middlesbrough – Bolton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Middlesbrough,Bolton,MS 1,0.7373962098946364,1.28,-0.05613285133486545,False,0.0,False,🟢 Tier 1 — Düşük risk
-Estoril Praia – Alverca FC,P1,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,P1,Estoril,Alverca,ÇŞ 1-2,0.7301964405348969,1.2,-0.12376427135812385,False,0.0,False,🟢 Tier 1 — Düşük risk
-Burnley – Lincoln City,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Burnley,Lincoln,ÇŞ 1-2,0.727115072601112,1.2,-0.1274619128786657,False,0.0,False,🟢 Tier 1 — Düşük risk
-Derby County – Sheffield United,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Derby,Sheffield United,ÇŞ 1-2,0.7257711572337069,1.2,-0.12907461131955178,False,0.0,False,🟢 Tier 1 — Düşük risk
-Bristol City – Stoke City,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Bristol City,Stoke,ÇŞ 1-2,0.7257099035844994,1.2,-0.12914811569860074,False,0.0,False,🟢 Tier 1 — Düşük risk
-Casa Pia AC – Famalicao,P1,29.12,21:45,2026-12-29 21:45,2026-12-29,1.0,oran,,,P1,Casa Pia,Famalicao,ÇŞ 1-2,0.713868571395893,1.21,-0.13621902861096946,False,0.0,False,🟢 Tier 1 — Düşük risk
-Burnley – Lincoln City,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Burnley,Lincoln,En çok korner 1,0.7800822028028424,1.44,0.12331837203609286,False,0.0,False,🟢 Tier 1 — Düşük risk
-Benfica – Sporting Lizbon,P1,29.12,23:45,2026-12-29 23:45,2026-12-29,1.0,korner,,,P1,Benfica,Sp Lisbon,Korner 11.5 Alt,0.7710388911618027,1.2,-0.07475333060583678,False,0.0,False,🟢 Tier 1 — Düşük risk
-Norwich City – Charlton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Norwich,Charlton,Korner 12.5 Alt,0.7439690730851387,1.21,-0.09979742156698224,False,0.0,False,🟢 Tier 1 — Düşük risk
-Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,E0,Aston Villa,Liverpool,Korner 12.5 Alt,0.7369630335778056,1.24,-0.0861658383635211,False,0.0,False,🟢 Tier 1 — Düşük risk
-Birmingham – Cardiff City,E1,29.12,23:00,2026-12-29 23:00,2026-12-29,1.0,korner,,,E1,Birmingham,Cardiff,Korner 12.5 Alt,0.7307004907688641,1.24,-0.09393139144660845,False,0.0,False,🟢 Tier 1 — Düşük risk
-Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Fulham,Arsenal,Korner 11.5 Alt,0.7287315296660444,1.21,-0.11823484910408633,False,0.0,False,🟢 Tier 1 — Düşük risk
-Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Coventry,Brentford,Korner 11.5 Alt,0.7155466000788291,1.21,-0.13418861390461678,False,0.0,False,🟢 Tier 1 — Düşük risk
-Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Man United,Sunderland,En çok korner 1,0.712327186379047,1.26,-0.10246774516240076,False,0.0,False,🟢 Tier 1 — Düşük risk
-Hull City – Leeds United,E0,29.12,22:30,2026-12-29 22:30,2026-12-29,1.0,korner,,,E0,Hull,Leeds,Korner 11.5 Alt,0.7120346626912262,1.2,-0.14555840477052862,False,0.0,False,🟢 Tier 1 — Düşük risk
-Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,E0,Ipswich,Chelsea,En çok korner 2,0.7009209986636149,1.39,-0.025719811857575325,False,0.0,False,🟢 Tier 1 — Düşük risk
-Swansea City – Queens Park Rangers,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Swansea,QPR,Korner 11.5 Alt,0.7001799245797626,1.27,-0.11077149578370149,False,0.0,False,🟢 Tier 1 — Düşük risk
-Millwall – Portsmouth,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Millwall,Portsmouth,Korner 8.5 Üst,0.7001158833086468,1.22,-0.14585862236345093,False,0.0,False,🟢 Tier 1 — Düşük risk
-Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Man United,Sunderland,MS 1,0.6547137540208685,1.42,-0.07030646929036677,False,0.0,False,🟡 Tier 2 — Orta risk
-Everton – Manchester City,E0,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,oran,,,E0,Everton,Man City,MS 2,0.6446014556953314,1.44,-0.07177390379872273,False,0.0,False,🟡 Tier 2 — Orta risk
-Bromley – Oxford,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Bromley,Oxford,MS 2,0.6374508096065852,1.43,-0.08844534226258327,False,0.0,False,🟡 Tier 2 — Orta risk
-Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Ipswich,Chelsea,MS 2,0.6305787480931392,1.47,-0.07304924030308546,False,0.0,False,🟡 Tier 2 — Orta risk
-Reading – Peterborough,E2,29.12,23:00,2026-12-29 23:00,2026-12-29,2.0,oran,,,E2,Reading,Peterboro,2.5 Üst,0.6158290140817397,1.41,-0.13168109014474705,False,0.0,False,🟡 Tier 2 — Orta risk
-Southampton – West Ham,E1,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,oran,,,E1,Southampton,West Ham,2.5 Üst,0.6104138447075949,1.46,-0.10879578672691148,False,0.0,False,🟡 Tier 2 — Orta risk
-Watford – Wolverhampton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Watford,Wolves,MS 2,0.6063363819913504,1.52,-0.07836869937314739,False,0.0,False,🟡 Tier 2 — Orta risk
-Plymouth – MK Dons,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Plymouth,Milton Keynes Dons,2.5 Üst,0.6040906791874742,1.43,-0.13615032876191202,False,0.0,False,🟡 Tier 2 — Orta risk
-Benfica – Sporting Lizbon,P1,29.12,23:45,2026-12-29 23:45,2026-12-29,1.0,oran,,,P1,Benfica,Sp Lisbon,MS 1,0.6019277226688754,1.53,-0.0790505843166206,False,0.0,False,🟡 Tier 2 — Orta risk
-Grimsby Town – Oldham,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Grimsby,Oldham,MS 1,0.601432670972184,1.5,-0.097850993541724,False,0.0,False,🟡 Tier 2 — Orta risk
-Norwich City – Charlton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Norwich,Charlton,2.5 Üst,0.5999701166914686,1.48,-0.11204422729662644,False,0.0,False,🟡 Tier 2 — Orta risk
-Crystal Palace – Bournemouth,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Crystal Palace,Bournemouth,2.5 Üst,0.5959388494361724,1.49,-0.11205111434010318,False,0.0,False,🟡 Tier 2 — Orta risk
-Crewe Alexandra – Tranmere,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Crewe,Tranmere,2.5 Üst,0.5892334713301131,1.46,-0.13971913185803497,False,0.0,False,🟡 Tier 2 — Orta risk
-Stockport – Huddersfield,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Stockport,Huddersfield,2.5 Üst,0.5833801058545477,1.47,-0.14243124439381494,False,0.0,False,🟡 Tier 2 — Orta risk
-Forest Green – Solihull Moors,EC,29.12,22:00,2026-12-29 22:00,2026-12-29,3.0,piyasa,,,EC,Forest Green,Solihull,MS 1,0.5774861181054878,1.52,-0.12222110047965862,False,0.0,False,🟡 Tier 2 — Orta risk
-Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Coventry,Brentford,MS 2,0.5762079404813818,1.59,-0.08382937463460294,False,0.0,False,🟡 Tier 2 — Orta risk
-Boston United – Harrogate,EC,29.12,22:45,2026-12-29 22:45,2026-12-29,3.0,piyasa,,,EC,Boston Utd,Harrogate,KG Var,0.5698020411235107,1.45,-0.17378704037090942,False,0.0,False,🟡 Tier 2 — Orta risk
-Tottenham – Brighton,E0,29.12,22:30,2026-12-29 22:30,2026-12-29,1.0,oran,,,E0,Tottenham,Brighton,2.5 Üst,0.5671563575380347,1.55,-0.12090764581604618,False,0.0,False,🟡 Tier 2 — Orta risk
-Wycombe – Stevenage,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Wycombe,Stevenage,MS 1,0.5670722120795554,1.58,-0.10402590491430241,False,0.0,False,🟡 Tier 2 — Orta risk
-Hull City – Leeds United,E0,29.12,22:30,2026-12-29 22:30,2026-12-29,1.0,oran,,,E0,Hull,Leeds,MS 2,0.5636711287666422,1.62,-0.0868527713980396,False,0.0,False,🟡 Tier 2 — Orta risk
-Leyton Orient – Leicester City,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Leyton Orient,Leicester,MS 2,0.5622886162801719,1.59,-0.10596110011452664,False,0.0,False,🟡 Tier 2 — Orta risk
-Port Vale – Bristol Rovers,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Port Vale,Bristol Rvs,MS 1,0.561686666118855,1.59,-0.10691820087102055,False,0.0,False,🟡 Tier 2 — Orta risk
-Middlesbrough – Bolton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Middlesbrough,Bolton,MS 1 & 2.5 Üst,0.5572832662801706,1.69,-0.058191279986511746,False,0.0,True,🟡 Tier 2 — Orta risk
-Gillingham – Barnet,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Gillingham,Barnet,2.5 Üst,0.5568989635331096,1.52,-0.15351357542967337,False,0.0,False,🟡 Tier 2 — Orta risk
-Wrexham – Blackburn Rovers,E1,29.12,21:00,2026-12-29 21:00,2026-12-29,1.0,oran,,,E1,Wrexham,Blackburn,MS 1,0.5565475774816337,1.64,-0.08726197293012072,False,0.0,False,🟡 Tier 2 — Orta risk
-Wealdstone – Eastleigh,EC,29.12,22:45,2026-12-29 22:45,2026-12-29,3.0,piyasa,,,EC,Wealdstone,Eastleigh,MS 1,0.5559399975736145,1.58,-0.12161480383368917,False,0.0,False,🟡 Tier 2 — Orta risk
-Cambridge – Doncaster,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Cambridge,Doncaster,2.5 Alt,0.5508940436362714,1.53,-0.15713211323650478,False,0.0,False,🟡 Tier 2 — Orta risk
-Millwall – Portsmouth,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Millwall,Portsmouth,MS 1,0.5480410531306426,1.66,-0.09025185180313344,False,0.0,False,🟡 Tier 2 — Orta risk
-Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Fulham,Arsenal,2.5 Üst,0.5473093971314446,1.59,-0.1297780585610031,False,0.0,False,🟡 Tier 2 — Orta risk
-Wimbledon – Luton Town,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,AFC Wimbledon,Luton,MS 2 & 2.5 Üst,0.5457760591851739,1.68,-0.08309622056890786,False,0.0,True,🟡 Tier 2 — Orta risk
-Rochdale – Salford City,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Rochdale,Salford,MS 2,0.5305249139418958,1.67,-0.11402339371703396,False,0.0,False,🟡 Tier 2 — Orta risk
-Blackpool – Bradford,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Blackpool,Bradford,MS 2,0.5269915318318819,1.68,-0.11465422652243851,False,0.0,False,🟡 Tier 2 — Orta risk
-Wigan Athletic – Notts County,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Wigan,Notts County,KG Yok,0.5269085566544627,1.65,-0.1306008815201366,False,0.0,False,🟡 Tier 2 — Orta risk
-Newcastle United – Nottingham Forest,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Newcastle,Nott'm Forest,2.5 Üst,0.5244181168166523,1.65,-0.13471010725252375,False,0.0,False,🟡 Tier 2 — Orta risk
-York City – Fleetwood,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,York,Fleetwood Town,ÇŞ X-2,0.5204795091424318,1.46,-0.24009991665204955,False,0.0,False,🟡 Tier 2 — Orta risk
-Newport – Shrewsbury,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Newport County,Shrewsbury,MS 1,0.520245946399897,1.7,-0.11558189112017514,False,0.0,False,🟡 Tier 2 — Orta risk
-Accrington – Rotherham,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Accrington,Rotherham,MS 1,0.5173867679395622,1.71,-0.11526862682334871,False,0.0,False,🟡 Tier 2 — Orta risk
-Northampton – Cheltenham,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Northampton,Cheltenham,2.5 Alt,0.5148288019361713,1.61,-0.17112562888276417,False,0.0,False,🟡 Tier 2 — Orta risk
-Swansea City – Queens Park Rangers,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Swansea,QPR,MS 1,0.5104492486464481,1.77,-0.09650482989578679,False,0.0,False,🟡 Tier 2 — Orta risk
-Swindon Town – Exeter City,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Swindon,Exeter,KG Yok,0.5029812371918335,1.71,-0.13990208440196472,False,0.0,False,🟡 Tier 2 — Orta risk
-Colchester – Crawley Town,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Colchester,Crawley Town,MS 1,0.502458593707799,1.75,-0.12069746101135181,False,0.0,False,🟡 Tier 2 — Orta risk
-Newcastle United – Nottingham Forest,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Newcastle,Nott'm Forest,En çok korner 1,0.6591472861332356,1.43,-0.05741938082947318,False,0.0,False,🟡 Tier 2 — Orta risk
-Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,E0,Aston Villa,Liverpool,Korner 11.5 Alt,0.654870583135019,1.44,-0.05698636028557269,False,0.0,True,🟡 Tier 2 — Orta risk
-Birmingham – Cardiff City,E1,29.12,23:00,2026-12-29 23:00,2026-12-29,1.0,korner,,,E1,Birmingham,Cardiff,Korner 11.5 Alt,0.648201197749491,1.43,-0.0730722872182279,False,0.0,True,🟡 Tier 2 — Orta risk
-Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Fulham,Arsenal,Korner 10.5 Alt,0.6404720290145013,1.4,-0.10333915937969829,False,0.0,True,🟡 Tier 2 — Orta risk
-Tottenham – Brighton,E0,29.12,22:30,2026-12-29 22:30,2026-12-29,1.0,korner,,,E0,Tottenham,Brighton,En çok korner 1,0.6334174088097587,1.72,0.08947794315278501,False,0.0,False,🟡 Tier 2 — Orta risk
-Crystal Palace – Bournemouth,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Crystal Palace,Bournemouth,En çok korner 2,0.6328522468396112,1.42,-0.10134980948775218,False,0.0,False,🟡 Tier 2 — Orta risk
-Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Coventry,Brentford,Korner 10.5 Alt,0.6258617089112055,1.42,-0.1112763733460882,False,0.0,True,🟡 Tier 2 — Orta risk
-Swansea City – Queens Park Rangers,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Swansea,QPR,Korner 10.5 Alt,0.6091664031789192,1.5,-0.08625039523162115,False,0.0,True,🟡 Tier 2 — Orta risk
-Wrexham – Blackburn Rovers,E1,29.12,21:00,2026-12-29 21:00,2026-12-29,1.0,korner,,,E1,Wrexham,Blackburn,Korner 8.5 Üst,0.6037417544112379,1.41,-0.14872412628015463,False,0.0,False,🟡 Tier 2 — Orta risk
-Millwall – Portsmouth,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Millwall,Portsmouth,Korner 9.5 Üst,0.6027006047466071,1.43,-0.13813813521235185,False,0.0,True,🟡 Tier 2 — Orta risk
-Benfica – Sporting Lizbon,P1,29.12,23:45,2026-12-29 23:45,2026-12-29,1.0,korner,,,P1,Benfica,Sp Lisbon,Korner 9.5 Alt,0.5906879412055506,1.67,-0.013551138186730594,False,0.0,True,🟡 Tier 2 — Orta risk
-Watford – Wolverhampton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Watford,Wolves,Korner 10.5 Alt,0.585927054480655,1.55,-0.09181306555498481,False,0.0,False,🟡 Tier 2 — Orta risk
-West Bromwich – Preston,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,West Brom,Preston,Korner 11.5 Alt,0.585492311833042,1.43,-0.16274599407875,False,0.0,False,🟡 Tier 2 — Orta risk
-Estoril Praia – Alverca FC,P1,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,P1,Estoril,Alverca,Korner 9.5 Alt,0.5839837609158653,1.62,-0.053946307316298125,False,0.0,False,🟡 Tier 2 — Orta risk
-Norwich City – Charlton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Norwich,Charlton,Korner 10.5 Alt,0.5714872720815789,1.66,-0.05133112834457909,False,0.0,True,🟡 Tier 2 — Orta risk
-Casa Pia AC – Famalicao,P1,29.12,21:45,2026-12-29 21:45,2026-12-29,1.0,korner,,,P1,Casa Pia,Famalicao,En çok korner 2,0.5696195820568942,1.8,0.02531524770240967,False,0.0,False,🟡 Tier 2 — Orta risk
-Everton – Manchester City,E0,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,korner,,,E0,Everton,Man City,Korner 10.5 Alt,0.5652060826277986,1.61,-0.09001820696924423,False,0.0,False,🟡 Tier 2 — Orta risk
-Derby County – Sheffield United,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Derby,Sheffield United,Korner 9.5 Üst,0.5586548456473318,1.52,-0.15084463461605568,False,0.0,False,🟡 Tier 2 — Orta risk
-Bristol City – Stoke City,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Bristol City,Stoke,En çok korner 1,0.5532820360938221,1.97,0.08996561110482948,False,0.0,False,🟡 Tier 2 — Orta risk
-Hull City – Leeds United,E0,29.12,22:30,2026-12-29 22:30,2026-12-29,1.0,korner,,,E0,Hull,Leeds,Korner 9.5 Alt,0.5224008989576098,1.68,-0.12236648975121567,False,0.0,True,🟡 Tier 2 — Orta risk
-Southampton – West Ham,E1,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,korner,,,E1,Southampton,West Ham,Korner 10.5 Üst,0.515555893086707,1.63,-0.15964389426866765,False,0.0,False,🟡 Tier 2 — Orta risk
-Middlesbrough – Bolton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Middlesbrough,Bolton,Korner 10.5 Alt,0.5081200887862103,1.73,-0.12095224639985624,False,0.0,False,🟡 Tier 2 — Orta risk
-Reading – Peterborough,E2,29.12,23:00,2026-12-29 23:00,2026-12-29,2.0,oran,,,E2,Reading,Peterboro,MS 1 & 2.5 Üst,0.4782891266823763,1.87,-0.1055993331039563,False,0.0,True,🔴 Tier 3 — Yüksek risk
-West Bromwich – Preston,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,West Brom,Preston,MS 1 & 2.5 Üst,0.47432044228913856,1.89,-0.10353436407352823,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Norwich City – Charlton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Norwich,Charlton,MS 1 & 2.5 Üst,0.46129864073050153,1.99,-0.08201570494630195,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Everton – Manchester City,E0,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,oran,,,E0,Everton,Man City,MS 2 & 2.5 Üst,0.46110468492748974,1.98,-0.08701272384357028,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Derby County – Sheffield United,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Derby,Sheffield United,MS 2,0.44165641535619815,2.01,-0.11227060513404186,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Grimsby Town – Oldham,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Grimsby,Oldham,MS 1 & 2.5 Üst,0.4397139614734073,2.07,-0.08979209975004698,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Ipswich,Chelsea,MS 2 & 2.5 Üst,0.43954775964118115,2.06,-0.09453161513916686,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Man United,Sunderland,MS 1 & 2.5 Üst,0.4387705574779709,2.06,-0.09613265159537998,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Fulham,Arsenal,MS 2 & 2.5 Üst,0.43692260555436657,2.04,-0.10867788466909223,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Forest Green – Solihull Moors,EC,29.12,22:00,2026-12-29 22:00,2026-12-29,3.0,piyasa,,,EC,Forest Green,Solihull,MS 1 & 2.5 Üst,0.43275505464150654,1.98,-0.1431449918098171,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Birmingham – Cardiff City,E1,29.12,23:00,2026-12-29 23:00,2026-12-29,1.0,oran,,,E1,Birmingham,Cardiff,MS 1 & 2.5 Üst,0.43256265719231524,2.18,-0.05701340732075266,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Leyton Orient – Leicester City,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Leyton Orient,Leicester,MS 2 & 2.5 Üst,0.4289180726686598,2.09,-0.10356122812250113,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Bromley – Oxford,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Bromley,Oxford,MS 2 & 2.5 Üst,0.4282410761894563,2.07,-0.11354097228782556,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Bristol City – Stoke City,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Bristol City,Stoke,MS 2,0.4196443886148289,2.1,-0.11874678390885929,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Benfica – Sporting Lizbon,P1,29.12,23:45,2026-12-29 23:45,2026-12-29,1.0,oran,,,P1,Benfica,Sp Lisbon,MS 1 & 2.5 Üst,0.4187076124166196,2.14,-0.10396570942843408,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Wimbledon – Luton Town,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,AFC Wimbledon,Luton,MS 2 & KG Var,0.40773634805617487,2.4,-0.021432764665180404,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Burnley – Lincoln City,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Burnley,Lincoln,MS 1,0.40676288795490667,2.16,-0.12139216201740155,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Coventry,Brentford,MS 2 & 2.5 Üst,0.4067565405076008,2.23,-0.0929329146680502,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Watford – Wolverhampton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Watford,Wolves,MS 2 & 2.5 Üst,0.39569210026050633,2.25,-0.10969277441386072,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Barnsley – Burton Albion,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Barnsley,Burton,MS 1 & KG Var,0.3930415640502484,2.47,-0.029187336795886365,False,0.0,False,🔴 Tier 3 — Yüksek risk
-Casa Pia AC – Famalicao,P1,29.12,21:45,2026-12-29 21:45,2026-12-29,1.0,oran,,,P1,Casa Pia,Famalicao,MS 2,0.39199385719493113,2.23,-0.1258536984553036,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Rochdale – Salford City,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Rochdale,Salford,MS 2 & 2.5 Üst,0.38512249449773034,2.3,-0.11421826265522028,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Middlesbrough – Bolton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Middlesbrough,Bolton,MS 1 & KG Var,0.3751460172554666,2.43,-0.08839517806921615,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Forest Green – Solihull,EC,29.12,,,2026-12-29,,piyasa,,,EC,Forest Green,Solihull,ÇŞ 1-2,0.7964525542516995,,,False,0.0,False,🟢 Tier 1 — Düşük risk
+Wealdstone – Eastleigh,EC,29.12,,,2026-12-29,,piyasa,,,EC,Wealdstone,Eastleigh,ÇŞ 1-X,0.7835159043297698,,,False,0.0,False,🟢 Tier 1 — Düşük risk
+Boston Utd – Harrogate,EC,29.12,,,2026-12-29,,piyasa,,,EC,Boston Utd,Harrogate,ÇŞ X-2,0.7476360394391682,,,False,0.0,False,🟢 Tier 1 — Düşük risk
+Estoril Praia – Alverca FC,P1,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,P1,Estoril,Alverca,ÇŞ 1-2,0.7301964405348967,1.2,-0.12376427135812396,False,0.0,False,🟢 Tier 1 — Düşük risk
+Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Aston Villa,Liverpool,2.5 Üst,0.7043615318728321,1.3,-0.08433000856531825,False,0.0,False,🟢 Tier 1 — Düşük risk
+Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,E0,Aston Villa,Liverpool,Korner 12.5 Alt,0.7366423378302942,1.24,-0.0865635010904352,False,0.0,False,🟢 Tier 1 — Düşük risk
+Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Fulham,Arsenal,Korner 11.5 Alt,0.7286135069687237,1.21,-0.11837765656784427,False,0.0,False,🟢 Tier 1 — Düşük risk
+Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Coventry,Brentford,Korner 11.5 Alt,0.7155536580293174,1.21,-0.134180073784526,False,0.0,False,🟢 Tier 1 — Düşük risk
+Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Man United,Sunderland,En çok korner 1,0.7118456730078238,1.26,-0.10307445201014209,False,0.0,False,🟢 Tier 1 — Düşük risk
+Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,E0,Ipswich,Chelsea,En çok korner 2,0.7033934455105978,1.39,-0.02228311074026912,False,0.0,False,🟢 Tier 1 — Düşük risk
+Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Man United,Sunderland,MS 1,0.6554387441834902,1.42,-0.06927698325944387,False,0.0,False,🟡 Tier 2 — Orta risk
+Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Ipswich,Chelsea,MS 2,0.6297364690850163,1.47,-0.07428739044502597,False,0.0,False,🟡 Tier 2 — Orta risk
+Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Coventry,Brentford,MS 2,0.5853940779452014,1.57,-0.0809312976260338,False,0.0,False,🟡 Tier 2 — Orta risk
+Forest Green – Solihull,EC,29.12,,,2026-12-29,,piyasa,,,EC,Forest Green,Solihull,MS 1,0.5774861181054878,,,False,0.0,True,🟡 Tier 2 — Orta risk
+Wealdstone – Eastleigh,EC,29.12,,,2026-12-29,,piyasa,,,EC,Wealdstone,Eastleigh,MS 1,0.5559399975736145,,,False,0.0,True,🟡 Tier 2 — Orta risk
+Newcastle United – Nottingham Forest,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Newcastle,Nott'm Forest,2.5 Üst,0.5396200006808677,1.61,-0.13121179890380297,False,0.0,False,🟡 Tier 2 — Orta risk
+Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Fulham,Arsenal,2.5 Üst,0.5380271408876123,1.61,-0.13377630317094413,False,0.0,False,🟡 Tier 2 — Orta risk
+Crystal Palace – Bournemouth,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Crystal Palace,Bournemouth,MS 2,0.5136597507281696,1.76,-0.09595883871842148,False,0.0,False,🟡 Tier 2 — Orta risk
+Newcastle United – Nottingham Forest,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Newcastle,Nott'm Forest,En çok korner 1,0.6583814148221615,1.43,-0.05851457680430905,False,0.0,False,🟡 Tier 2 — Orta risk
+Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,E0,Aston Villa,Liverpool,Korner 11.5 Alt,0.6545173094040713,1.44,-0.057495074458137396,False,0.0,True,🟡 Tier 2 — Orta risk
+Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Fulham,Arsenal,Korner 10.5 Alt,0.6403432539046654,1.4,-0.10351944453346851,False,0.0,True,🟡 Tier 2 — Orta risk
+Crystal Palace – Bournemouth,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Crystal Palace,Bournemouth,En çok korner 2,0.634073820420911,1.42,-0.09961517500230643,False,0.0,False,🟡 Tier 2 — Orta risk
+Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Coventry,Brentford,Korner 10.5 Alt,0.6258722834703936,1.42,-0.11126135747204113,False,0.0,True,🟡 Tier 2 — Orta risk
+Estoril Praia – Alverca FC,P1,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,P1,Estoril,Alverca,Korner 9.5 Alt,0.5857171765954394,1.65,-0.03356665861752495,False,0.0,False,🟡 Tier 2 — Orta risk
+Boston Utd – Harrogate,EC,29.12,,,2026-12-29,,piyasa,,,EC,Boston Utd,Harrogate,MS 2,0.49154297822946996,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Man United,Sunderland,MS 1 & 2.5 Üst,0.43941005224805807,2.05,-0.09920939289148101,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Ipswich,Chelsea,MS 2 & 2.5 Üst,0.4390419889848398,2.07,-0.09118308280138165,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Forest Green – Solihull,EC,29.12,,,2026-12-29,,piyasa,,,EC,Forest Green,Solihull,MS 1 & 2.5 Üst,0.43275505464150654,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Fulham,Arsenal,MS 2 & 2.5 Üst,0.428183658833543,2.07,-0.11365982621456605,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Coventry,Brentford,MS 2 & 2.5 Üst,0.4142090904379664,2.18,-0.09702418284523318,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Estoril Praia – Alverca FC,P1,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,P1,Estoril,Alverca,MS 1,0.3750431276383434,2.31,-0.13365037515542666,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Wealdstone – Eastleigh,EC,29.12,22:45,2026-12-29 22:45,2026-12-29,3.0,piyasa,,,EC,Wealdstone,Eastleigh,MS 1 & 2.5 Üst,0.3748631681313306,2.22,-0.167803766748446,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Swansea City – Queens Park Rangers,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Swansea,QPR,MS 1 & 2.5 Üst,0.35720238884593625,2.52,-0.09984998010824064,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Crystal Palace – Bournemouth,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Crystal Palace,Bournemouth,MS 2 & 2.5 Üst,0.33954483773045235,2.6,-0.11718342190082387,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Hull City – Leeds United,E0,29.12,22:30,2026-12-29 22:30,2026-12-29,1.0,oran,,,E0,Hull,Leeds,İY/MS 2/2,0.33476894367172233,2.45,-0.17981608800428028,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Stockport – Huddersfield,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Stockport,Huddersfield,MS 1 & 2.5 Üst,0.33136839657804146,2.61,-0.1351284849313118,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Wycombe – Stevenage,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Wycombe,Stevenage,MS 1 & 2.5 Üst,0.3307321809639765,2.52,-0.1665549039707792,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Port Vale – Bristol Rovers,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Port Vale,Bristol Rvs,İY/MS 1/1,0.3306639437617493,2.49,-0.1766467800332442,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Gillingham – Barnet,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Gillingham,Barnet,MS 2 & 2.5 Üst,0.32181118879256165,2.66,-0.14398223781178598,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Wrexham – Blackburn Rovers,E1,29.12,21:00,2026-12-29 21:00,2026-12-29,1.0,oran,,,E1,Wrexham,Blackburn,İY/MS 1/1,0.32085710174401677,2.5,-0.1978572456399581,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Millwall – Portsmouth,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Millwall,Portsmouth,İY/MS 1/1,0.31763302557009665,2.55,-0.1900357847962536,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Accrington – Rotherham,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Accrington,Rotherham,MS 1 & 2.5 Üst,0.3124304485196711,2.67,-0.1658107024524782,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Blackpool – Bradford,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Blackpool,Bradford,MS 2 & 2.5 Üst,0.31008495198662794,2.67,-0.17207317819570345,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Sheffield Wednesday – Mansfield,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Sheffield Weds,Mansfield,MS 1 & 2.5 Üst,0.3052158987064207,2.86,-0.12708252969963685,False,0.0,False,🔴 Tier 3 — Yüksek risk
-Colchester – Crawley Town,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Colchester,Crawley Town,MS 1 & 2.5 Üst,0.3023609795414037,2.81,-0.15036564748865566,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Newport – Shrewsbury,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Newport County,Shrewsbury,İY/MS 1/1,0.30222251988270044,2.69,-0.1870214215155358,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Aston Villa,Liverpool,MS 2 & 2.5 Üst,0.3006371823517854,2.97,-0.10710756841519731,False,0.0,False,🔴 Tier 3 — Yüksek risk
-Newcastle United – Nottingham Forest,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Newcastle,Nott'm Forest,MS 1 & 2.5 Üst,0.29420850654732666,2.97,-0.12620073555443978,False,0.0,True,🔴 Tier 3 — Yüksek risk
-York City – Fleetwood,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,York,Fleetwood Town,MS 2,0.28510937790477453,2.78,-0.20739592942472684,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Walsall – Chesterfield,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Walsall,Chesterfield,MS 1 & 2.5 Üst,0.27879680042952504,3.06,-0.14688179068565332,False,0.0,False,🔴 Tier 3 — Yüksek risk
-Plymouth – MK Dons,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Plymouth,Milton Keynes Dons,MS 1 & 2.5 Üst,0.27817107222588316,3.07,-0.14601480826653868,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Tottenham – Brighton,E0,29.12,22:30,2026-12-29 22:30,2026-12-29,1.0,oran,,,E0,Tottenham,Brighton,MS 2 & 2.5 Üst,0.2771303792652342,3.16,-0.1242680015218599,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Crewe Alexandra – Tranmere,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Crewe,Tranmere,MS 2 & 2.5 Üst,0.266565193269272,3.08,-0.1789792047306421,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Southampton – West Ham,E1,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,oran,,,E1,Southampton,West Ham,MS 1 & 2.5 Üst,0.2658595719287885,3.28,-0.1279806040735737,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Wrexham – Blackburn Rovers,E1,29.12,21:00,2026-12-29 21:00,2026-12-29,1.0,korner,,,E1,Wrexham,Blackburn,Korner 9.5 Üst,0.49701307605235756,1.73,-0.1401673784294214,False,0.0,True,🔴 Tier 3 — Yüksek risk
-West Bromwich – Preston,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,West Brom,Preston,Korner 10.5 Alt,0.49154105796649905,1.72,-0.15454938029762166,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Watford – Wolverhampton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Watford,Wolves,Korner 9.5 Alt,0.4840683046698977,1.93,-0.06574817198709748,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Benfica – Sporting Lizbon,P1,29.12,23:45,2026-12-29 23:45,2026-12-29,1.0,korner,,,P1,Benfica,Sp Lisbon,Korner 8.5 Alt,0.4819757017979357,2.16,0.041067515883541184,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Estoril Praia – Alverca FC,P1,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,P1,Estoril,Alverca,Korner 8.5 Alt,0.47473709480650517,2.07,-0.017294213750534415,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Norwich City – Charlton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Norwich,Charlton,Korner 9.5 Alt,0.4708288619911867,2.1,-0.011259389818507937,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Everton – Manchester City,E0,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,korner,,,E0,Everton,Man City,Korner 9.5 Alt,0.4642178168380491,2.02,-0.062280009987140894,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,E0,Aston Villa,Liverpool,Korner 9.5 Alt,0.45931126273239253,2.24,0.028857228520559275,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Derby County – Sheffield United,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Derby,Sheffield United,Korner 10.5 Üst,0.4572340835722353,1.89,-0.13582758204847534,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Birmingham – Cardiff City,E1,29.12,23:00,2026-12-29 23:00,2026-12-29,1.0,korner,,,E1,Birmingham,Cardiff,Korner 9.5 Alt,0.45297173759979825,2.23,0.010126974847550096,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Fulham,Arsenal,Korner 8.5 Alt,0.43137944973577935,2.19,-0.05527900507864325,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Southampton – West Ham,E1,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,korner,,,E1,Southampton,West Ham,Korner 11.5 Üst,0.4198113670082089,2.02,-0.15198103864341794,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Coventry,Brentford,Korner 8.5 Alt,0.4166357831980625,2.24,-0.06673584563633994,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Hull City – Leeds United,E0,29.12,22:30,2026-12-29 22:30,2026-12-29,1.0,korner,,,E0,Hull,Leeds,Korner 8.5 Alt,0.4155696985366055,2.16,-0.10236945116093199,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Middlesbrough – Bolton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Middlesbrough,Bolton,Korner 9.5 Alt,0.4088844208155009,2.21,-0.096365429997743,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Millwall – Portsmouth,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Millwall,Portsmouth,Korner 11.5 Üst,0.4075230683496326,2.23,-0.0912235575803193,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Swansea City – Queens Park Rangers,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Swansea,QPR,Korner 8.5 Alt,0.4004404151396178,2.42,-0.03093419536212494,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Reading – Peterborough,E2,29.12,23:00,2026-12-29 23:00,2026-12-29,2.0,oran,,,E2,Reading,Peterboro,MS 1 & KG Var,0.35097195182583596,2.65,-0.06992432766153478,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Everton – Manchester City,E0,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,oran,,,E0,Everton,Man City,MS 2 & KG Var,0.3472763735130481,2.72,-0.05540826404450916,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Ipswich,Chelsea,MS 2 & KG Var,0.34182870918476227,2.82,-0.036043040098970414,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Leyton Orient – Leicester City,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Leyton Orient,Leicester,MS 2 & KG Var,0.3407000952404598,2.68,-0.08692374475556763,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Benfica – Sporting Lizbon,P1,29.12,23:45,2026-12-29 23:45,2026-12-29,1.0,oran,,,P1,Benfica,Sp Lisbon,MS 1 & KG Var,0.3383982096347406,2.87,-0.02879713834829445,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-West Bromwich – Preston,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,West Brom,Preston,MS 1 & KG Var,0.33296823474478343,2.95,-0.017743707502888784,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Man United,Sunderland,MS 1 & KG Var,0.32473737334231556,2.9,-0.05826161730728485,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Birmingham – Cardiff City,E1,29.12,23:00,2026-12-29 23:00,2026-12-29,1.0,oran,,,E1,Birmingham,Cardiff,MS 1 & KG Var,0.322840674205686,2.66,-0.14124380661287517,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Norwich City – Charlton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Norwich,Charlton,MS 1 & KG Var,0.32200187256069557,2.83,-0.08873470065323152,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Grimsby Town – Oldham,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Grimsby,Oldham,MS 1 & KG Var,0.32049619620055675,2.72,-0.12825034633448562,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Coventry,Brentford,MS 2 & KG Var,0.3195134925772108,2.94,-0.06063033182300026,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Forest Green – Solihull Moors,EC,29.12,22:00,2026-12-29 22:00,2026-12-29,3.0,piyasa,,,EC,Forest Green,Solihull,MS 1 & KG Var,0.3171139558497961,2.55,-0.19135941258301992,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Fulham,Arsenal,MS 2 & KG Var,0.3074117652421849,3.06,-0.05931999835891422,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Rochdale – Salford City,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Rochdale,Salford,MS 2 & KG Var,0.30542020800543973,2.92,-0.10817299262411606,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Bromley – Oxford,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Bromley,Oxford,MS 2 & KG Var,0.30464118317856137,2.85,-0.13177262794110012,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Watford – Wolverhampton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Watford,Wolves,MS 2 & KG Var,0.2977164756182544,3.1,-0.07707892558341145,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Wealdstone – Eastleigh,EC,29.12,22:45,2026-12-29 22:45,2026-12-29,3.0,piyasa,,,EC,Wealdstone,Eastleigh,MS 1 & KG Var,0.29671203605733376,2.9,-0.1395350954337321,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Crystal Palace – Bournemouth,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Crystal Palace,Bournemouth,MS 2 & KG Var,0.2762891588387259,3.32,-0.08271999265543006,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Swansea City – Queens Park Rangers,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Swansea,QPR,MS 1 & KG Var,0.27364873605925194,3.22,-0.11885106988920868,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Stockport – Huddersfield,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Stockport,Huddersfield,MS 1 & KG Var,0.2550896688922316,3.31,-0.15565319596671334,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Derby County – Sheffield United,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Derby,Sheffield United,İY/MS 2/2,0.25160234645642443,3.21,-0.1923564678748776,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Wycombe – Stevenage,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Wycombe,Stevenage,MS 1 & KG Var,0.2494788328025924,3.45,-0.1392980268310562,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Gillingham – Barnet,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Gillingham,Barnet,MS 2 & KG Var,0.24925034314672034,3.41,-0.15005632986968365,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Burnley – Lincoln City,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Burnley,Lincoln,MS 1 & 2.5 Üst,0.24906769680801158,3.51,-0.12577238420387937,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Blackpool – Bradford,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Blackpool,Bradford,MS 2 & KG Var,0.24711870172273992,3.52,-0.1301421699359555,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Aston Villa,Liverpool,MS 2 & KG Var,0.2465360777373182,3.51,-0.13465836714201318,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Boston United – Harrogate,EC,29.12,22:45,2026-12-29 22:45,2026-12-29,3.0,piyasa,,,EC,Boston Utd,Harrogate,MS 2 & KG Var,0.24466025679131523,3.21,-0.21464057569987816,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Accrington – Rotherham,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Accrington,Rotherham,MS 1 & KG Var,0.244184381671218,3.51,-0.14291282033402486,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Bristol City – Stoke City,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Bristol City,Stoke,İY/MS 2/2,0.23518248212357182,3.39,-0.2027313856010915,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Sheffield Wednesday – Mansfield,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Sheffield Weds,Mansfield,MS 1 & KG Var,0.23457852658604175,3.44,-0.1930498685440164,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Crewe Alexandra – Tranmere,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Crewe,Tranmere,MS 2 & KG Var,0.23040766067853946,3.74,-0.13827534906226235,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Casa Pia AC – Famalicao,P1,29.12,21:45,2026-12-29 21:45,2026-12-29,1.0,oran,,,P1,Casa Pia,Famalicao,İY/MS 2/2,0.22907769929118488,3.64,-0.16615717458008705,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Estoril Praia – Alverca FC,P1,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,P1,Estoril,Alverca,MS 1 & 2.5 Üst,0.22815580576093,3.7,-0.1558235186845589,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Newcastle United – Nottingham Forest,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Newcastle,Nott'm Forest,MS 1 & KG Var,0.22677448200773526,3.8,-0.13825696837060608,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Walsall – Chesterfield,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Walsall,Chesterfield,MS 1 & KG Var,0.22337903042139945,3.64,-0.186900329266106,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Plymouth – MK Dons,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Plymouth,Milton Keynes Dons,MS 1 & KG Var,0.2197379723969061,3.72,-0.18257474268350926,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Southampton – West Ham,E1,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,oran,,,E1,Southampton,West Ham,MS 1 & KG Var,0.21875688392301043,3.95,-0.1359103085041088,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Colchester – Crawley Town,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Colchester,Crawley Town,MS 1 & KG Var,0.21857037933460835,3.67,-0.19784670784198732,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Tottenham – Brighton,E0,29.12,22:30,2026-12-29 22:30,2026-12-29,1.0,oran,,,E0,Tottenham,Brighton,MS 2 & KG Var,0.21841255134134208,3.9,-0.14819104976876596,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-York City – Fleetwood,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,York,Fleetwood Town,MS 2 & 2.5 Üst,0.19687610178574177,4.04,-0.2046205487856032,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Watford – Wolverhampton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Watford,Wolves,Korner 8.5 Alt,0.3785908999123102,2.54,-0.0383791142227321,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Benfica – Sporting Lizbon,P1,29.12,23:45,2026-12-29 23:45,2026-12-29,1.0,korner,,,P1,Benfica,Sp Lisbon,Korner 7.5 Alt,0.3691346384837152,2.95,0.08894718352695996,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Norwich City – Charlton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Norwich,Charlton,Korner 8.5 Alt,0.36736956440135027,2.82,0.03598217161180761,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Derby County – Sheffield United,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Derby,Sheffield United,Korner 11.5 Üst,0.3625171290991341,2.43,-0.11908337628910415,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Estoril Praia – Alverca FC,P1,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,P1,Estoril,Alverca,Korner 7.5 Alt,0.36197539400537204,2.81,0.017150857155095567,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Everton – Manchester City,E0,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,korner,,,E0,Everton,Man City,Korner 8.5 Alt,0.3609017660985765,2.7,-0.02556523153384338,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,E0,Aston Villa,Liverpool,Korner 8.5 Alt,0.35569275805022804,3.02,0.07419212931168873,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Birmingham – Cardiff City,E1,29.12,23:00,2026-12-29 23:00,2026-12-29,1.0,korner,,,E1,Birmingham,Cardiff,Korner 8.5 Alt,0.35012668303449823,3.01,0.0538813159338396,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Southampton – West Ham,E1,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,korner,,,E1,Southampton,West Ham,Korner 12.5 Üst,0.3319919920347059,2.6,-0.13682082070976453,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Fulham,Arsenal,Korner 7.5 Alt,0.3229120015873681,3.01,-0.028034875222022082,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Millwall – Portsmouth,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Millwall,Portsmouth,Korner 12.5 Üst,0.32045728486526154,2.9,-0.07067387389074153,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Middlesbrough – Bolton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Middlesbrough,Bolton,Korner 8.5 Alt,0.3109020145849074,2.98,-0.07351199653697593,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Coventry,Brentford,Korner 7.5 Alt,0.309753394212009,3.08,-0.04595954582701234,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Hull City – Leeds United,E0,29.12,22:30,2026-12-29 22:30,2026-12-29,1.0,korner,,,E0,Hull,Leeds,Korner 7.5 Alt,0.3096143392726013,2.97,-0.08044541236037406,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Wrexham – Blackburn Rovers,E1,29.12,21:00,2026-12-29 21:00,2026-12-29,1.0,korner,,,E1,Wrexham,Blackburn,Korner 11.5 Üst,0.30387709401297247,2.93,-0.10964011454199063,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-West Bromwich – Preston,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,West Brom,Preston,Korner 8.5 Alt,0.2983898542650779,2.97,-0.11378213283271854,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Swansea City – Queens Park Rangers,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Swansea,QPR,Korner 7.5 Alt,0.29558200332574625,3.38,-0.0009328287589777107,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Wimbledon – Luton Town,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,AFC Wimbledon,Luton,1-2,0.17926295929959993,6.35,0.13831979155245944,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Wrexham – Blackburn Rovers,E1,29.12,21:00,2026-12-29 21:00,2026-12-29,1.0,oran,,,E1,Wrexham,Blackburn,1-0,0.16408297046858517,5.01,-0.1779443179523884,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Barnsley – Burton Albion,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Barnsley,Burton,2-1,0.16041703467588192,6.34,0.017043999845091307,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Leyton Orient – Leicester City,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Leyton Orient,Leicester,1-2,0.15652427040333336,6.64,0.03932115547813342,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-West Bromwich – Preston,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,West Brom,Preston,2-1,0.14978209596305292,7.17,0.07393762805508941,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Rochdale – Salford City,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Rochdale,Salford,1-2,0.14739671438451687,6.55,-0.034551520781414546,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Wimbledon – Luton Town,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,AFC Wimbledon,Luton,1-2,0.17926295929959993,6.35,0.13831979155245944,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Wrexham – Blackburn Rovers,E1,29.12,21:00,2026-12-29 21:00,2026-12-29,1.0,oran,,,E1,Wrexham,Blackburn,1-0,0.16408297046858517,5.01,-0.1779443179523884,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Barnsley – Burton Albion,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Barnsley,Burton,2-1,0.16041703467588192,6.34,0.017043999845091307,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Leyton Orient – Leicester City,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Leyton Orient,Leicester,1-2,0.15652427040333336,6.64,0.03932115547813342,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-West Bromwich – Preston,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,West Brom,Preston,2-1,0.14978209596305292,7.17,0.07393762805508941,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Rochdale – Salford City,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Rochdale,Salford,1-2,0.14739671438451687,6.55,-0.034551520781414546,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Millwall – Portsmouth,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Millwall,Portsmouth,1-0,0.14704846721673873,5.49,-0.1927039149801043,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Grimsby Town – Oldham,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Grimsby,Oldham,2-1,0.1434791398939806,6.34,-0.09034225307216304,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Port Vale – Bristol Rovers,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Port Vale,Bristol Rvs,1-0,0.14332319544759106,4.95,-0.2905501825344242,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Everton – Manchester City,E0,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,oran,,,E0,Everton,Man City,1-2,0.14258628145545046,7.15,0.019491912406470968,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Hull City – Leeds United,E0,29.12,22:30,2026-12-29 22:30,2026-12-29,1.0,oran,,,E0,Hull,Leeds,0-1,0.13836097474580622,5.71,-0.20995883420144645,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Watford – Wolverhampton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Watford,Wolves,1-2,0.13444336931633016,7.13,-0.04141877677456596,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Blackpool – Bradford,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Blackpool,Bradford,1-2,0.13249203937133316,6.49,-0.14012666448004774,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Fulham,Arsenal,1-2,0.13058358509749912,7.1,-0.07285654580775625,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Newport – Shrewsbury,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Newport County,Shrewsbury,1-0,0.130199141855437,5.24,-0.31775649667751016,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Man United,Sunderland,2-1,0.1298828228667591,7.05,-0.08432609878934849,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Wigan Athletic – Notts County,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Wigan,Notts County,0-1,0.1293464488644525,5.55,-0.2821272088022886,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Cambridge – Doncaster,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Cambridge,Doncaster,1-1,0.12836627556915126,4.76,-0.38897652829084006,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Bromley – Oxford,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Bromley,Oxford,1-2,0.1273359611609687,6.26,-0.20287688313233587,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Benfica – Sporting Lizbon,P1,29.12,23:45,2026-12-29 23:45,2026-12-29,1.0,oran,,,P1,Benfica,Sp Lisbon,2-1,0.1253402522030838,7.22,-0.09504337909373495,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Wycombe – Stevenage,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Wycombe,Stevenage,2-1,0.12509869291453524,6.44,-0.19436441763039303,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Norwich City – Charlton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Norwich,Charlton,2-1,0.12346043263192255,7.07,-0.1271347412923075,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Derby County – Sheffield United,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Derby,Sheffield United,0-1,0.1226135529139734,6.21,-0.23856983640422524,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Northampton – Cheltenham,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Northampton,Cheltenham,1-1,0.12255127951397958,4.84,-0.4068518071523388,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Bristol City – Stoke City,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Bristol City,Stoke,0-1,0.12072418121958017,6.49,-0.2165000638849246,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Reading – Peterborough,E2,29.12,23:00,2026-12-29 23:00,2026-12-29,2.0,oran,,,E2,Reading,Peterboro,2-1,0.12064653564888014,6.21,-0.25078501362045436,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Crewe Alexandra – Tranmere,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Crewe,Tranmere,1-2,0.11906125509987577,7.22,-0.14037773817889698,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Swansea City – Queens Park Rangers,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Swansea,QPR,2-1,0.11844440848069297,7.5,-0.11166693639480274,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Birmingham – Cardiff City,E1,29.12,23:00,2026-12-29 23:00,2026-12-29,1.0,oran,,,E1,Birmingham,Cardiff,2-1,0.11630262220124961,8.16,-0.05097060283780319,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Accrington – Rotherham,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Accrington,Rotherham,2-1,0.11593620095189232,6.56,-0.23945852175558646,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Middlesbrough – Bolton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Middlesbrough,Bolton,2-1,0.11499108134250775,7.22,-0.1697643927070941,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Wealdstone – Eastleigh,EC,29.12,22:45,2026-12-29 22:45,2026-12-29,3.0,piyasa,,,EC,Wealdstone,Eastleigh,2-1,0.11373658641353929,6.4,-0.2720858469533485,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Coventry,Brentford,1-2,0.11281426692192602,7.24,-0.18322470748525566,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Gillingham – Barnet,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Gillingham,Barnet,1-2,0.11194815551461063,6.64,-0.25666424738298543,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Crystal Palace – Bournemouth,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Crystal Palace,Bournemouth,1-2,0.11158252758135531,7.52,-0.16089939258820807,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Ipswich,Chelsea,1-2,0.11072606354545744,7.1,-0.21384494882725225,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Casa Pia AC – Famalicao,P1,29.12,21:45,2026-12-29 21:45,2026-12-29,1.0,oran,,,P1,Casa Pia,Famalicao,0-1,0.10877971872346621,6.38,-0.3059853945442855,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Swindon Town – Exeter City,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Swindon,Exeter,1-0,0.10750383965539036,6.14,-0.33992642451590327,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Sheffield Wednesday – Mansfield,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Sheffield Weds,Mansfield,2-1,0.10685181285185233,7.28,-0.222118802438515,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Stockport – Huddersfield,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Stockport,Huddersfield,2-1,0.10312886492454854,6.72,-0.30697402770703386,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Forest Green – Solihull Moors,EC,29.12,22:00,2026-12-29 22:00,2026-12-29,3.0,piyasa,,,EC,Forest Green,Solihull,2-1,0.10130594927266318,6.54,-0.3374590917567828,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Colchester – Crawley Town,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Colchester,Crawley Town,2-1,0.10049157812992585,6.63,-0.3337408369985917,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Boston United – Harrogate,EC,29.12,22:45,2026-12-29 22:45,2026-12-29,3.0,piyasa,,,EC,Boston Utd,Harrogate,1-2,0.10017594402442526,6.49,-0.34985812328148,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Walsall – Chesterfield,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Walsall,Chesterfield,2-1,0.0999356650532875,7.59,-0.24148830224554785,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Tottenham – Brighton,E0,29.12,22:30,2026-12-29 22:30,2026-12-29,1.0,oran,,,E0,Tottenham,Brighton,1-2,0.09869447722908649,8.1,-0.20057473444439944,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Aston Villa,Liverpool,1-2,0.09808232848484026,8.69,-0.14766456546673823,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Newcastle United – Nottingham Forest,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Newcastle,Nott'm Forest,2-1,0.09184210493214584,7.67,-0.29557105517044135,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-York City – Fleetwood,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,York,Fleetwood Town,1-2,0.0892777673065648,8.61,-0.23131842349047715,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Southampton – West Ham,E1,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,oran,,,E1,Southampton,West Ham,2-1,0.08649695901023582,8.4,-0.273425544314019,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Plymouth – MK Dons,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Plymouth,Milton Keynes Dons,2-1,0.08441587430055414,7.27,-0.3862965938349714,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Estoril Praia – Alverca FC,P1,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,P1,Estoril,Alverca,2-1,0.0825087811726022,8.48,-0.30032553565633335,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Burnley – Lincoln City,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Burnley,Lincoln,2-1,0.07189379327578463,8.18,-0.41190877100408174,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Bristol City – Stoke City,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Bristol City,Stoke,En çok korner 1,0.5532820360938221,1.97,0.08996561110482948,False,,,2️⃣ 2'li kupon
-Tottenham – Brighton,E0,29.12,22:30,2026-12-29 22:30,2026-12-29,1.0,korner,,,E0,Tottenham,Brighton,En çok korner 1,0.6334174088097587,1.72,0.08947794315278501,False,,,2️⃣ 2'li kupon
-Watford – Wolverhampton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Watford,Wolves,En çok korner 1,0.35078536868418086,3.02,0.059371813426226216,False,,,3️⃣ 3'lü kupon
-Wrexham – Blackburn Rovers,E1,29.12,21:00,2026-12-29 21:00,2026-12-29,1.0,korner,,,E1,Wrexham,Blackburn,En çok korner 2,0.3788688306741944,2.63,-0.00357497532686879,False,,,3️⃣ 3'lü kupon
-West Bromwich – Preston,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,West Brom,Preston,MS 1 & KG Var,0.33296823474478343,2.95,-0.017743707502888784,False,,,3️⃣ 3'lü kupon
-Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Fulham,Arsenal,En çok korner 1,0.3478884317727464,2.82,-0.018954622400855103,False,,,4️⃣ 4'lü kupon
-Wimbledon – Luton Town,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,AFC Wimbledon,Luton,MS 2 & KG Var,0.40773634805617487,2.4,-0.021432764665180404,False,,,4️⃣ 4'lü kupon
-Benfica – Sporting Lizbon,P1,29.12,23:45,2026-12-29 23:45,2026-12-29,1.0,oran,,,P1,Benfica,Sp Lisbon,MS 1 & KG Var,0.3383982096347406,2.87,-0.02879713834829445,False,,,4️⃣ 4'lü kupon
-Barnsley – Burton Albion,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Barnsley,Burton,MS 1 & KG Var,0.3930415640502484,2.47,-0.029187336795886365,False,,,4️⃣ 4'lü kupon
-Bristol City – Stoke City,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Bristol City,Stoke,En çok korner 1,0.5532820360938221,1.97,0.08996561110482948,False,,,📌 Kupon adayları
-Tottenham – Brighton,E0,29.12,22:30,2026-12-29 22:30,2026-12-29,1.0,korner,,,E0,Tottenham,Brighton,En çok korner 1,0.6334174088097587,1.72,0.08947794315278501,False,,,📌 Kupon adayları
-Watford – Wolverhampton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Watford,Wolves,En çok korner 1,0.35078536868418086,3.02,0.059371813426226216,False,,,📌 Kupon adayları
-Casa Pia AC – Famalicao,P1,29.12,21:45,2026-12-29 21:45,2026-12-29,1.0,korner,,,P1,Casa Pia,Famalicao,En çok korner 2,0.5696195820568942,1.8,0.02531524770240967,False,,,📌 Kupon adayları
-Wrexham – Blackburn Rovers,E1,29.12,21:00,2026-12-29 21:00,2026-12-29,1.0,korner,,,E1,Wrexham,Blackburn,En çok korner 2,0.3788688306741944,2.63,-0.00357497532686879,False,,,📌 Kupon adayları
-West Bromwich – Preston,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,West Brom,Preston,MS 1 & KG Var,0.33296823474478343,2.95,-0.017743707502888784,False,,,📌 Kupon adayları
-Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Fulham,Arsenal,En çok korner 1,0.3478884317727464,2.82,-0.018954622400855103,False,,,📌 Kupon adayları
-Wimbledon – Luton Town,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,AFC Wimbledon,Luton,MS 2 & KG Var,0.40773634805617487,2.4,-0.021432764665180404,False,,,📌 Kupon adayları
-Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,E0,Aston Villa,Liverpool,En çok korner 2,0.5417520318164457,1.8,-0.024846342730397653,False,,,📌 Kupon adayları
-Derby County – Sheffield United,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Derby,Sheffield United,En çok korner 1,0.4885529965134834,1.99,-0.027779536938168037,False,,,📌 Kupon adayları
-Benfica – Sporting Lizbon,P1,29.12,23:45,2026-12-29 23:45,2026-12-29,1.0,oran,,,P1,Benfica,Sp Lisbon,MS 1 & KG Var,0.3383982096347406,2.87,-0.02879713834829445,False,,,📌 Kupon adayları
-Barnsley – Burton Albion,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Barnsley,Burton,MS 1 & KG Var,0.3930415640502484,2.47,-0.029187336795886365,False,,,📌 Kupon adayları
-Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Ipswich,Chelsea,MS 2 & KG Var,0.34182870918476227,2.82,-0.036043040098970414,False,,,📌 Kupon adayları
-Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Coventry,Brentford,En çok korner 1,0.3932499582777598,2.45,-0.03653760221948832,False,,,📌 Kupon adayları
-Millwall – Portsmouth,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,korner,,,E1,Millwall,Portsmouth,En çok korner 2,0.38636152989421974,2.45,-0.05341425175916159,False,,,📌 Kupon adayları
-Everton – Manchester City,E0,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,oran,,,E0,Everton,Man City,MS 2 & KG Var,0.3472763735130481,2.72,-0.05540826404450916,False,,,📌 Kupon adayları
-Birmingham – Cardiff City,E1,29.12,23:00,2026-12-29 23:00,2026-12-29,1.0,oran,,,E1,Birmingham,Cardiff,MS 1 & 2.5 Üst,0.43256265719231524,2.18,-0.05701340732075266,False,,,📌 Kupon adayları
-Middlesbrough – Bolton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Middlesbrough,Bolton,MS 1 & 2.5 Üst,0.5572832662801706,1.69,-0.058191279986511746,False,,,📌 Kupon adayları
-Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Man United,Sunderland,MS 1 & KG Var,0.32473737334231556,2.9,-0.05826161730728485,False,,,📌 Kupon adayları
-Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Fulham,Arsenal,MS 2 & KG Var,0.3074117652421849,3.06,-0.05931999835891422,False,,,📌 Kupon adayları
-Estoril Praia – Alverca FC,P1,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,P1,Estoril,Alverca,En çok korner 1,0.4769854492334533,1.97,-0.06033866501009699,False,,,📌 Kupon adayları
-Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Coventry,Brentford,MS 2 & KG Var,0.3195134925772108,2.94,-0.06063033182300026,False,,,📌 Kupon adayları
-Reading – Peterborough,E2,29.12,23:00,2026-12-29 23:00,2026-12-29,2.0,oran,,,E2,Reading,Peterboro,MS 1 & KG Var,0.35097195182583596,2.65,-0.06992432766153478,False,,,📌 Kupon adayları
-Watford – Wolverhampton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Watford,Wolves,MS 2 & KG Var,0.2977164756182544,3.1,-0.07707892558341145,False,,,📌 Kupon adayları
-Norwich City – Charlton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Norwich,Charlton,MS 1 & 2.5 Üst,0.46129864073050153,1.99,-0.08201570494630195,False,,,📌 Kupon adayları
-Crystal Palace – Bournemouth,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Crystal Palace,Bournemouth,MS 2 & KG Var,0.2762891588387259,3.32,-0.08271999265543006,False,,,📌 Kupon adayları
-Wimbledon – Luton Town,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,AFC Wimbledon,Luton,MS 2 & 2.5 Üst,0.5457760591851739,1.68,-0.08309622056890786,False,,,📌 Kupon adayları
-Hull City – Leeds United,E0,29.12,22:30,2026-12-29 22:30,2026-12-29,1.0,oran,,,E0,Hull,Leeds,MS 2,0.5636711287666422,1.62,-0.0868527713980396,False,,,📌 Kupon adayları
-Leyton Orient – Leicester City,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Leyton Orient,Leicester,MS 2 & KG Var,0.3407000952404598,2.68,-0.08692374475556763,False,,,📌 Kupon adayları
-Everton – Manchester City,E0,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,oran,,,E0,Everton,Man City,MS 2 & 2.5 Üst,0.46110468492748974,1.98,-0.08701272384357028,False,,,📌 Kupon adayları
-Wrexham – Blackburn Rovers,E1,29.12,21:00,2026-12-29 21:00,2026-12-29,1.0,oran,,,E1,Wrexham,Blackburn,MS 1,0.5565475774816337,1.64,-0.08726197293012072,False,,,📌 Kupon adayları
-Middlesbrough – Bolton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Middlesbrough,Bolton,MS 1 & KG Var,0.3751460172554666,2.43,-0.08839517806921615,False,,,📌 Kupon adayları
-Norwich City – Charlton,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Norwich,Charlton,MS 1 & KG Var,0.32200187256069557,2.83,-0.08873470065323152,False,,,📌 Kupon adayları
-Grimsby Town – Oldham,E3,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E3,Grimsby,Oldham,MS 1 & 2.5 Üst,0.4397139614734073,2.07,-0.08979209975004698,False,,,📌 Kupon adayları
-Millwall – Portsmouth,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Millwall,Portsmouth,MS 1,0.5480410531306426,1.66,-0.09025185180313344,False,,,📌 Kupon adayları
-Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Coventry,Brentford,MS 2 & 2.5 Üst,0.4067565405076008,2.23,-0.0929329146680502,False,,,📌 Kupon adayları
-Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Ipswich,Chelsea,MS 2 & 2.5 Üst,0.43954775964118115,2.06,-0.09453161513916686,False,,,📌 Kupon adayları
-Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Man United,Sunderland,MS 1 & 2.5 Üst,0.4387705574779709,2.06,-0.09613265159537998,False,,,📌 Kupon adayları
-Swansea City – Queens Park Rangers,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Swansea,QPR,MS 1,0.5104492486464481,1.77,-0.09650482989578679,False,,,📌 Kupon adayları
-Birmingham – Cardiff City,E1,29.12,23:00,2026-12-29 23:00,2026-12-29,1.0,oran,,,E1,Birmingham,Cardiff,MS 1,0.5132864390985608,1.76,-0.09661586718653303,False,,,📌 Kupon adayları
-Barnsley – Burton Albion,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Barnsley,Burton,MS 1 & 2.5 Üst,0.49290525530518237,1.83,-0.0979833827915162,False,,,📌 Kupon adayları
-Swansea City – Queens Park Rangers,E1,29.12,22:45,2026-12-29 22:45,2026-12-29,1.0,oran,,,E1,Swansea,QPR,MS 1 & 2.5 Üst,0.35720238884593625,2.52,-0.09984998010824064,False,,,📌 Kupon adayları
-Wimbledon – Luton Town,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,AFC Wimbledon,Luton,İY/MS 1/2,0.06558251736759585,19.85,0.30181296974677774,False,,,🎲 Çılgın kupon
-Leyton Orient – Leicester City,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Leyton Orient,Leicester,İY/MS 1/2,0.05666274980237741,20.3,0.15025382098826157,False,,,🎲 Çılgın kupon
-Barnsley – Burton Albion,E2,29.12,22:45,2026-12-29 22:45,2026-12-29,2.0,oran,,,E2,Barnsley,Burton,İY/MS 2/1,0.05875994603645951,19.55,0.14875694501278347,False,,,🎲 Çılgın kupon
-Everton – Manchester City,E0,29.12,23:15,2026-12-29 23:15,2026-12-29,1.0,oran,,,E0,Everton,Man City,İY/MS 1/2,0.055618451907818035,20.65,0.14852103189644228,False,,,🎲 Çılgın kupon
+Wealdstone – Eastleigh,EC,29.12,,,2026-12-29,,piyasa,,,EC,Wealdstone,Eastleigh,MS 1 & 2.5 Üst,0.3748631681313306,,,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Crystal Palace – Bournemouth,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Crystal Palace,Bournemouth,MS 2 & 2.5 Üst,0.34653889553550205,2.54,-0.11979120533982479,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Newcastle United – Nottingham Forest,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Newcastle,Nott'm Forest,MS 1 & 2.5 Üst,0.3057553707397843,2.87,-0.12248208597681898,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Aston Villa,Liverpool,MS 1 & 2.5 Üst,0.2994896034223741,2.97,-0.11051587783554895,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Estoril Praia – Alverca FC,P1,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,P1,Estoril,Alverca,Korner 8.5 Alt,0.47646563370764217,2.12,0.010107143460201362,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,E0,Aston Villa,Liverpool,Korner 9.5 Alt,0.45895053008978615,2.24,0.028049187401121056,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Fulham,Arsenal,Korner 8.5 Alt,0.4312534777296071,2.18,-0.05986741854945643,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Coventry,Brentford,Korner 8.5 Alt,0.4166518002492787,2.24,-0.06669996744161555,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Ipswich,Chelsea,MS 2 & KG Var,0.34143538007135293,2.82,-0.03715222819878483,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Coventry,Brentford,MS 2 & KG Var,0.3253675846930637,2.9,-0.056434004390115255,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Man United,Sunderland,MS 1 & KG Var,0.32521066820762734,2.89,-0.06014116887995691,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Forest Green – Solihull,EC,29.12,,,2026-12-29,,piyasa,,,EC,Forest Green,Solihull,MS 1 & KG Var,0.3171139558497961,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Boston Utd – Harrogate,EC,29.12,,,2026-12-29,,piyasa,,,EC,Boston Utd,Harrogate,MS 2 & 2.5 Üst,0.31464066754574205,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Fulham,Arsenal,MS 2 & KG Var,0.30126318193783225,3.11,-0.06307150417334173,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Wealdstone – Eastleigh,EC,29.12,,,2026-12-29,,piyasa,,,EC,Wealdstone,Eastleigh,MS 1 & KG Var,0.29671203605733376,,,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Crystal Palace – Bournemouth,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Crystal Palace,Bournemouth,MS 2 & KG Var,0.2819802550743299,3.27,-0.0779245659069413,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Aston Villa,Liverpool,MS 1 & KG Var,0.25071119673690573,3.5,-0.12251081142082998,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Newcastle United – Nottingham Forest,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Newcastle,Nott'm Forest,MS 1 & KG Var,0.23567474861385082,3.68,-0.13271692510102895,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Estoril Praia – Alverca FC,P1,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,P1,Estoril,Alverca,MS 1 & 2.5 Üst,0.22801863030570907,3.7,-0.1563310678688764,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Estoril Praia – Alverca FC,P1,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,P1,Estoril,Alverca,Korner 7.5 Alt,0.36356231605506484,2.9,0.05433071655968802,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,E0,Aston Villa,Liverpool,Korner 8.5 Alt,0.35536374926635506,3.03,0.07675216027705578,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Fulham,Arsenal,Korner 7.5 Alt,0.3228013172954055,3.01,-0.028368034940829512,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Coventry,Brentford,Korner 7.5 Alt,0.30976998234619535,3.08,-0.045908454373718266,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Man United,Sunderland,2-1,0.1300721231389216,7.06,-0.08169081063921346,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Fulham,Arsenal,1-2,0.12797176557094178,7.11,-0.09012074679060389,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Coventry,Brentford,1-2,0.11488123788210794,7.23,-0.1694086501123595,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Crystal Palace – Bournemouth,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Crystal Palace,Bournemouth,1-2,0.11388094169701038,7.45,-0.1515869843572727,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Wealdstone – Eastleigh,EC,29.12,,,2026-12-29,,piyasa,,,EC,Wealdstone,Eastleigh,2-1,0.11373658641353929,,,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Ipswich,Chelsea,1-2,0.11059865533416506,7.11,-0.2136435605740864,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Man United,Sunderland,2-1,0.1300721231389216,7.06,-0.08169081063921346,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Fulham,Arsenal,1-2,0.12797176557094178,7.11,-0.09012074679060389,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Coventry,Brentford,1-2,0.11488123788210794,7.23,-0.1694086501123595,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Crystal Palace – Bournemouth,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Crystal Palace,Bournemouth,1-2,0.11388094169701038,7.45,-0.1515869843572727,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Wealdstone – Eastleigh,EC,29.12,,,2026-12-29,,piyasa,,,EC,Wealdstone,Eastleigh,2-1,0.11373658641353929,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Ipswich,Chelsea,1-2,0.11059865533416506,7.11,-0.2136435605740864,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Aston Villa,Liverpool,2-1,0.1035689590052374,8.76,-0.09273591911412038,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Forest Green – Solihull,EC,29.12,,,2026-12-29,,piyasa,,,EC,Forest Green,Solihull,2-1,0.10130594927266318,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Boston Utd – Harrogate,EC,29.12,,,2026-12-29,,piyasa,,,EC,Boston Utd,Harrogate,1-2,0.10017594402442526,,,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Newcastle United – Nottingham Forest,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Newcastle,Nott'm Forest,2-1,0.0954466516709408,7.64,-0.27078758123401236,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Estoril Praia – Alverca FC,P1,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,P1,Estoril,Alverca,2-1,0.08285589578996518,8.48,-0.29738200370109524,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,E0,Aston Villa,Liverpool,En çok korner 2,0.542435447480716,1.79,-0.029040549009518246,False,,,2️⃣ 2'li kupon
+Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Coventry,Brentford,En çok korner 1,0.3915985433627161,2.43,-0.04841553962859979,False,,,2️⃣ 2'li kupon
+Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Fulham,Arsenal,En çok korner 1,0.34739997032682446,2.88,0.0005119145412544324,False,,,3️⃣ 3'lü kupon
+Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Ipswich,Chelsea,MS 2 & KG Var,0.34143538007135293,2.82,-0.03715222819878483,False,,,3️⃣ 3'lü kupon
+Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Man United,Sunderland,MS 1 & KG Var,0.32521066820762734,2.89,-0.06014116887995691,False,,,3️⃣ 3'lü kupon
+Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Fulham,Arsenal,En çok korner 1,0.34739997032682446,2.88,0.0005119145412544324,False,,,📌 Kupon adayları
+Aston Villa – Liverpool,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,korner,,,E0,Aston Villa,Liverpool,En çok korner 2,0.542435447480716,1.79,-0.029040549009518246,False,,,📌 Kupon adayları
+Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Ipswich,Chelsea,MS 2 & KG Var,0.34143538007135293,2.82,-0.03715222819878483,False,,,📌 Kupon adayları
+Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,korner,,,E0,Coventry,Brentford,En çok korner 1,0.3915985433627161,2.43,-0.04841553962859979,False,,,📌 Kupon adayları
+Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Coventry,Brentford,MS 2 & KG Var,0.3253675846930637,2.9,-0.056434004390115255,False,,,📌 Kupon adayları
+Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Man United,Sunderland,MS 1 & KG Var,0.32521066820762734,2.89,-0.06014116887995691,False,,,📌 Kupon adayları
+Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Fulham,Arsenal,MS 2 & KG Var,0.30126318193783225,3.11,-0.06307150417334173,False,,,📌 Kupon adayları
+Crystal Palace – Bournemouth,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Crystal Palace,Bournemouth,MS 2 & KG Var,0.2819802550743299,3.27,-0.0779245659069413,False,,,📌 Kupon adayları
+Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Ipswich,Chelsea,MS 2 & 2.5 Üst,0.4390419889848398,2.07,-0.09118308280138165,False,,,📌 Kupon adayları
+Crystal Palace – Bournemouth,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Crystal Palace,Bournemouth,MS 2,0.5136597507281696,1.76,-0.09595883871842148,False,,,📌 Kupon adayları
+Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Coventry,Brentford,MS 2 & 2.5 Üst,0.4142090904379664,2.18,-0.09702418284523318,False,,,📌 Kupon adayları
+Manchester United – Sunderland,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Man United,Sunderland,MS 1 & 2.5 Üst,0.43941005224805807,2.05,-0.09920939289148101,False,,,📌 Kupon adayları
+Ipswich Town – Chelsea,E0,30.12,23:15,2026-12-30 23:15,2026-12-30,1.0,oran,,,E0,Ipswich,Chelsea,İY/MS 1/2,0.05411917884144926,20.95,0.13379679672836198,False,,,🎲 Çılgın kupon
+Coventry – Brentford,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Coventry,Brentford,İY/MS 1/2,0.05245064630443035,21.1,0.10670863702348043,False,,,🎲 Çılgın kupon
+Fulham – Arsenal,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Fulham,Arsenal,İY/MS 1/2,0.04720828941207796,23.3,0.09995314330141647,False,,,🎲 Çılgın kupon
+Crystal Palace – Bournemouth,E0,30.12,22:30,2026-12-30 22:30,2026-12-30,1.0,oran,,,E0,Crystal Palace,Bournemouth,İY/MS 1/2,0.04721982789836303,22.45,0.060085136318249965,False,,,🎲 Çılgın kupon

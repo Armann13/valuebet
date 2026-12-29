@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1176/1671 tuttu** (isabet %70, beklenen %73) · -214.56 birim · 123 tahmin sonuç bekliyor
+**1190/1690 tuttu** (isabet %70, beklenen %73) · -216.14 birim · 104 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -42,61 +42,61 @@
 
 **21:45 · Casa Pia AC – Famalicao**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ❌ ÇŞ 1-2 · @1.20 · 2-2
 
 **22:30 · Tottenham – Brighton**
 
-- ⏳ ÇŞ 1-2 · @1.20
-- ⏳ ÇŞ X-2 · @1.21
+- ❌ ÇŞ 1-2 · @1.20 · 1-1
+- ✅ ÇŞ X-2 · @1.21 · 1-1
 
 **22:30 · Hull City – Leeds United**
 
-- ⏳ Korner 11.5 Alt · @1.23
+- ✅ Korner 11.5 Alt · @1.23 · korner 2-7
 
 **22:45 · West Bromwich – Preston**
 
-- ⏳ MS 1 · @1.22
+- ❌ MS 1 · @1.22 · 0-6
 
 **22:45 · Middlesbrough – Bolton**
 
-- ⏳ MS 1 · @1.24
+- ✅ MS 1 · @1.24 · 3-2
 
 **22:45 · Derby County – Sheffield United**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ❌ ÇŞ 1-2 · @1.20 · 2-2
 
 **22:45 · Bristol City – Stoke City**
 
-- ⏳ ÇŞ 1-2 · @1.20
+- ✅ ÇŞ 1-2 · @1.20 · 0-3
 
 **22:45 · Burnley – Lincoln City**
 
-- ⏳ ÇŞ 1-X · @1.23
-- ⏳ En çok korner 1 · @1.44
-- ⏳ ÇŞ 1-2 · @1.20
+- ✅ ÇŞ 1-X · @1.23 · 1-0
+- ✅ En çok korner 1 · @1.44 · korner 4-3
+- ✅ ÇŞ 1-2 · @1.20 · 1-0
 
 **22:45 · Swansea City – Queens Park Rangers**
 
-- ⏳ Korner 11.5 Alt · @1.27
-- ⏳ ÇŞ 1-X · @1.20
+- ✅ Korner 11.5 Alt · @1.27 · korner 8-3
+- ✅ ÇŞ 1-X · @1.20 · 2-2
 
 **22:45 · Millwall – Portsmouth**
 
-- ⏳ ÇŞ 1-2 · @1.20
-- ⏳ Korner 8.5 Üst · @1.22
+- ✅ ÇŞ 1-2 · @1.20 · 4-2
+- ✅ Korner 8.5 Üst · @1.22 · korner 4-9
 
 **22:45 · Wimbledon – Luton Town**
 
-- ⏳ MS 2 · @1.28
+- ✅ MS 2 · @1.28 · 1-3
 
 **23:00 · Birmingham – Cardiff City**
 
-- ⏳ 2.5 Üst · @1.29
-- ⏳ Korner 12.5 Alt · @1.21
+- ✅ 2.5 Üst · @1.29 · 3-4
+- ✅ Korner 12.5 Alt · @1.21 · korner 6-2
 
 **23:00 · Reading – Peterborough**
 
-- ⏳ MS 1 · @1.31
+- ❌ MS 1 · @1.31 · 1-2
 
 **23:45 · Benfica – Sporting Lizbon**
 

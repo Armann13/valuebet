@@ -2,30 +2,30 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**63/146 tuttu** (isabet %43, beklenen %52) · -17.82 birim · 8 tahmin sonuç bekliyor
+**66/151 tuttu** (isabet %44, beklenen %52) · -16.92 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 29.12 18:32 gönderilen kupon · 2 maç, oran 3,37
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/2 maç tuttu
 
-- ⏳ 29.12 22:30 Tottenham – Brighton · En çok korner 1 · @1.71
-- ⏳ 29.12 22:45 Bristol City – Stoke City · En çok korner 1 · @1.97
+- ❌ 29.12 22:30 Tottenham – Brighton · En çok korner 1 · @1.71 · korner 3-4
+- ✅ 29.12 22:45 Bristol City – Stoke City · En çok korner 1 · @1.97 · korner 6-4
 
 ## 29.12 10:22 gönderilen kupon · 2 maç, oran 3,62
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
-- ⏳ 29.12 22:45 Bristol City – Stoke City · En çok korner 1 · @2.01
+- ✅ 29.12 22:45 Bristol City – Stoke City · En çok korner 1 · @2.01 · korner 6-4
 - ⏳ 30.12 23:15 Aston Villa – Liverpool · En çok korner 2 · @1.80
 
 ## 28.12 14:49 gönderilen kupon · 2 maç, oran 3,71
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/2 maç tuttu
 
-- ⏳ 29.12 22:45 Bristol City – Stoke City · En çok korner 1 · @1.92
-- ⏳ 29.12 22:45 Derby County – Sheffield United · En çok korner 1 · @1.93
+- ✅ 29.12 22:45 Bristol City – Stoke City · En çok korner 1 · @1.92 · korner 6-4
+- ❌ 29.12 22:45 Derby County – Sheffield United · En çok korner 1 · @1.93 · korner 3-5
 
 ## 26.12 20:46 gönderilen kupon · 2 maç, oran 5,41
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1634/3128 tuttu** (isabet %52, beklenen %58) · -521.76 birim · 179 tahmin sonuç bekliyor
+**1652/3170 tuttu** (isabet %52, beklenen %58) · -535.05 birim · 137 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -52,87 +52,87 @@
 
 **21:00 · Wrexham – Blackburn Rovers**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.77
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.30
-- ⏳ 3 En çok korner 2 · @2.76
-- ⏳ 3 En çok korner 2 · @2.76
-- ⏳ 3 En çok korner 2 · @2.76
-- ⏳ 🟡 Korner 8.5 Üst · @1.41
-- ⏳ 🔴 ↳ Korner 9.5 Üst · @1.73
-- ⏳ 3 En çok korner 2 · @2.63
+- ✅ 🟡 Korner 9.5 Alt · @1.77 · korner 7-2
+- ❌ 🔴 ↳ Korner 8.5 Alt · @2.30 · korner 7-2
+- ❌ 3 En çok korner 2 · @2.76 · korner 7-2
+- ❌ 3 En çok korner 2 · @2.76 · korner 7-2
+- ❌ 3 En çok korner 2 · @2.76 · korner 7-2
+- ✅ 🟡 Korner 8.5 Üst · @1.41 · korner 7-2
+- ❌ 🔴 ↳ Korner 9.5 Üst · @1.73 · korner 7-2
+- ❌ 3 En çok korner 2 · @2.63 · korner 7-2
 
 **21:45 · Casa Pia AC – Famalicao**
 
-- ⏳ 🟡 En çok korner 2 · @1.60
+- ❌ 🟡 En çok korner 2 · @1.60 · korner 14-0
 
 **22:30 · Hull City – Leeds United**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.23
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.43
-- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.67
+- ✅ 🟢 Korner 11.5 Alt · @1.23 · korner 2-7
+- ✅ 🟡 ↳ Korner 10.5 Alt · @1.43 · korner 2-7
+- ✅ 🟡 ↳ Korner 9.5 Alt · @1.67 · korner 2-7
 
 **22:30 · Tottenham – Brighton**
 
-- ⏳ 🟡 En çok korner 1 · @1.58
-- ⏳ 2 En çok korner 1 · @1.71
+- ❌ 🟡 En çok korner 1 · @1.58 · korner 3-4
+- ❌ 2 En çok korner 1 · @1.71 · korner 3-4
 
 **22:45 · Burnley – Lincoln City**
 
-- ⏳ 🟢 En çok korner 1 · @1.44
+- ✅ 🟢 En çok korner 1 · @1.44 · korner 4-3
 
 **22:45 · Swansea City – Queens Park Rangers**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.27
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.50
+- ✅ 🟢 Korner 11.5 Alt · @1.27 · korner 8-3
+- ❌ 🟡 ↳ Korner 10.5 Alt · @1.50 · korner 8-3
 
 **22:45 · Watford – Wolverhampton**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.53
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.90
-- ⏳ 4 En çok korner 1 · @3.21
-- ⏳ 4 En çok korner 1 · @3.38
-- ⏳ 3 En çok korner 1 · @3.02
+- ❌ 🟡 Korner 10.5 Alt · @1.53 · korner 4-8
+- ❌ 🔴 ↳ Korner 9.5 Alt · @1.90 · korner 4-8
+- ❌ 4 En çok korner 1 · @3.21 · korner 4-8
+- ❌ 4 En çok korner 1 · @3.38 · korner 4-8
+- ❌ 3 En çok korner 1 · @3.02 · korner 4-8
 
 **22:45 · West Bromwich – Preston**
 
-- ⏳ 🟡 Korner 11.5 Alt · @1.48
-- ⏳ 🔴 ↳ Korner 10.5 Alt · @1.81
+- ❌ 🟡 Korner 11.5 Alt · @1.48 · korner 8-7
+- ❌ 🔴 ↳ Korner 10.5 Alt · @1.81 · korner 8-7
 
 **22:45 · Norwich City – Charlton**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.62
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.03
+- ❌ 🟡 Korner 10.5 Alt · @1.62 · korner 8-6
+- ❌ 🔴 ↳ Korner 9.5 Alt · @2.03 · korner 8-6
 
 **22:45 · Derby County – Sheffield United**
 
-- ⏳ 🟡 Korner 9.5 Üst · @1.52
-- ⏳ 🔴 ↳ Korner 10.5 Üst · @1.89
-- ⏳ 2 En çok korner 1 · @1.93
+- ❌ 🟡 Korner 9.5 Üst · @1.52 · korner 3-5
+- ❌ 🔴 ↳ Korner 10.5 Üst · @1.89 · korner 3-5
+- ❌ 2 En çok korner 1 · @1.93 · korner 3-5
 
 **22:45 · Bristol City – Stoke City**
 
-- ⏳ 🟡 En çok korner 1 · @1.92
-- ⏳ 2 En çok korner 1 · @1.92
-- ⏳ 2 En çok korner 1 · @2.01
-- ⏳ 2 En çok korner 1 · @1.97
+- ✅ 🟡 En çok korner 1 · @1.92 · korner 6-4
+- ✅ 2 En çok korner 1 · @1.92 · korner 6-4
+- ✅ 2 En çok korner 1 · @2.01 · korner 6-4
+- ✅ 2 En çok korner 1 · @1.97 · korner 6-4
 
 **22:45 · Middlesbrough – Bolton**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.73
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.21
+- ❌ 🟡 Korner 10.5 Alt · @1.73 · korner 5-6
+- ❌ 🔴 ↳ Korner 9.5 Alt · @2.21 · korner 5-6
 
 **22:45 · Millwall – Portsmouth**
 
-- ⏳ 🟡 Korner 10.5 Üst · @1.65
-- ⏳ 🔴 ↳ Korner 11.5 Üst · @2.07
-- ⏳ 🟢 Korner 8.5 Üst · @1.22
-- ⏳ 🟡 ↳ Korner 9.5 Üst · @1.43
+- ✅ 🟡 Korner 10.5 Üst · @1.65 · korner 4-9
+- ✅ 🔴 ↳ Korner 11.5 Üst · @2.07 · korner 4-9
+- ✅ 🟢 Korner 8.5 Üst · @1.22 · korner 4-9
+- ✅ 🟡 ↳ Korner 9.5 Üst · @1.43 · korner 4-9
 
 **23:00 · Birmingham – Cardiff City**
 
-- ⏳ 🟢 Korner 12.5 Alt · @1.21
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.66
-- ⏳ 🟡 ↳ Korner 11.5 Alt · @1.43
+- ✅ 🟢 Korner 12.5 Alt · @1.21 · korner 6-2
+- ✅ 🟡 ↳ Korner 10.5 Alt · @1.66 · korner 6-2
+- ✅ 🟡 ↳ Korner 11.5 Alt · @1.43 · korner 6-2
 
 **23:15 · Southampton – West Ham**
 

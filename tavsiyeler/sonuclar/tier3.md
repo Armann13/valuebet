@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**968/2575 tuttu** (isabet %38, beklenen %40) · -402.80 birim · 163 tahmin sonuç bekliyor
+**983/2624 tuttu** (isabet %37, beklenen %40) · -417.11 birim · 114 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -45,21 +45,21 @@
 
 **21:00 · Wrexham – Blackburn Rovers**
 
-- ⏳ ↳ İY/MS 1/1 · @2.41
-- ⏳ ↳ Korner 8.5 Alt · @2.30
-- ⏳ ↳ Korner 9.5 Üst · @1.73
+- ❌ ↳ İY/MS 1/1 · @2.41
+- ❌ ↳ Korner 8.5 Alt · @2.30 · korner 7-2
+- ❌ ↳ Korner 9.5 Üst · @1.73 · korner 7-2
 
 **21:45 · Casa Pia AC – Famalicao**
 
-- ⏳ ↳ MS 2 · @2.10
+- ❌ ↳ MS 2 · @2.10 · 2-2
 
 **22:00 · Forest Green – Solihull Moors**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.96
+- ✅ ↳ MS 1 & 2.5 Üst · @1.96 · 6-0
 
 **22:30 · Tottenham – Brighton**
 
-- ⏳ ↳ MS 2 · @2.23
+- ❌ ↳ MS 2 · @2.23 · 1-1
 
 **22:30 · Hull City – Leeds United**
 
@@ -67,74 +67,74 @@
 
 **22:45 · Norwich City – Charlton**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.87
-- ⏳ ↳ Korner 9.5 Alt · @2.03
+- ❌ ↳ MS 1 & 2.5 Üst · @1.87 · 1-0
+- ❌ ↳ Korner 9.5 Alt · @2.03 · korner 8-6
 
 **22:45 · Wimbledon – Luton Town**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @1.89
+- ✅ ↳ MS 2 & 2.5 Üst · @1.89 · 1-3
 
 **22:45 · West Bromwich – Preston**
 
-- ⏳ ↳ İY/MS 1/1 · @1.71
-- ⏳ ↳ Korner 10.5 Alt · @1.81
-- ⏳ ↳ MS 1 & 2.5 Üst · @1.92
+- ❌ ↳ İY/MS 1/1 · @1.71
+- ❌ ↳ Korner 10.5 Alt · @1.81 · korner 8-7
+- ❌ ↳ MS 1 & 2.5 Üst · @1.92 · 0-6
 
 **22:45 · Derby County – Sheffield United**
 
-- ⏳ ↳ MS 2 · @2.02
-- ⏳ ↳ Korner 10.5 Üst · @1.89
+- ❌ ↳ MS 2 · @2.02 · 2-2
+- ❌ ↳ Korner 10.5 Üst · @1.89 · korner 3-5
 
 **22:45 · Barnsley – Burton Albion**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.04
+- ✅ ↳ MS 1 & 2.5 Üst · @2.04 · 4-1
 
 **22:45 · Burnley – Lincoln City**
 
-- ⏳ ↳ MS 1 · @2.05
+- ✅ ↳ MS 1 · @2.05 · 1-0
 
 **22:45 · Bristol City – Stoke City**
 
-- ⏳ ↳ MS 2 · @2.10
+- ✅ ↳ MS 2 · @2.10 · 0-3
 
 **22:45 · Bromley – Oxford**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.20
+- ❌ ↳ MS 2 & 2.5 Üst · @2.20 · 2-1
 
 **22:45 · Wealdstone – Eastleigh**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.19
+- ❌ ↳ MS 1 & 2.5 Üst · @2.19 · 1-1
 
 **22:45 · Middlesbrough – Bolton**
 
-- ⏳ ↳ MS 1 & KG Var · @2.34
-- ⏳ ↳ Korner 9.5 Alt · @2.21
+- ✅ ↳ MS 1 & KG Var · @2.34 · 3-2
+- ❌ ↳ Korner 9.5 Alt · @2.21 · korner 5-6
 
 **22:45 · Grimsby Town – Oldham**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.24
+- ✅ ↳ MS 1 & 2.5 Üst · @2.24 · 2-1
 
 **22:45 · Leyton Orient – Leicester City**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.33
+- ❌ ↳ MS 2 & 2.5 Üst · @2.33 · 1-1
 
 **22:45 · Rochdale – Salford City**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.38
+- ❌ ↳ MS 2 & 2.5 Üst · @2.38 · 0-0
 
 **22:45 · Boston United – Harrogate**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.46
+- ✅ ↳ MS 2 & 2.5 Üst · @2.46 · 0-3
 
 **22:45 · Colchester – Crawley Town**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.47
+- ✅ ↳ MS 1 & 2.5 Üst · @2.47 · 3-0
 
 **22:45 · Watford – Wolverhampton**
 
-- ⏳ ↳ MS 2 & KG Var · @2.92
-- ⏳ ↳ Korner 9.5 Alt · @1.90
-- ⏳ ↳ MS 2 & 2.5 Üst · @1.99
+- ❌ ↳ MS 2 & KG Var · @2.92 · 0-0
+- ❌ ↳ Korner 9.5 Alt · @1.90 · korner 4-8
+- ❌ ↳ MS 2 & 2.5 Üst · @1.99 · 0-0
 
 **22:45 · Port Vale – Bristol Rovers**
 
@@ -142,71 +142,71 @@
 
 **22:45 · Sheffield Wednesday – Mansfield**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.61
+- ✅ ↳ MS 1 & 2.5 Üst · @2.61 · 5-0
 
 **22:45 · Stockport – Huddersfield**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.63
+- ❌ ↳ MS 1 & 2.5 Üst · @2.63 · 1-1
 
 **22:45 · Wycombe – Stevenage**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.63
+- ✅ ↳ MS 1 & 2.5 Üst · @2.63 · 4-0
 
 **22:45 · Northampton – Cheltenham**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.72
+- ❌ ↳ MS 1 & 2.5 Üst · @2.72 · 1-0
 
 **22:45 · York City – Fleetwood**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.77
-- ⏳ ↳ MS 2 · @2.78
+- ❌ ↳ MS 1 & 2.5 Üst · @2.77 · 2-2
+- ❌ ↳ MS 2 · @2.78 · 2-2
 
 **22:45 · Gillingham – Barnet**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.82
+- ❌ ↳ MS 2 & 2.5 Üst · @2.82 · 3-1
 
 **22:45 · Swansea City – Queens Park Rangers**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.98
-- ⏳ ↳ MS 1 · @1.90
+- ❌ ↳ MS 1 & 2.5 Üst · @2.98 · 2-2
+- ❌ ↳ MS 1 · @1.90 · 2-2
 
 **22:45 · Blackpool – Bradford**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.79
+- ✅ ↳ MS 2 & 2.5 Üst · @2.79 · 0-3
 
 **22:45 · Newport – Shrewsbury**
 
-- ⏳ ↳ İY/MS 1/1 · @2.76
+- ❌ ↳ İY/MS 1/1 · @2.76
 
 **22:45 · Plymouth – MK Dons**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.93
+- ❌ ↳ MS 1 & 2.5 Üst · @2.93 · 1-2
 
 **22:45 · Accrington – Rotherham**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.80
+- ❌ ↳ MS 1 & 2.5 Üst · @2.80 · 3-3
 
 **22:45 · Walsall – Chesterfield**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.19
+- ✅ ↳ MS 1 & 2.5 Üst · @3.19 · 2-1
 
 **22:45 · Crewe Alexandra – Tranmere**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.29
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.08
+- ❌ ↳ MS 1 & 2.5 Üst · @3.29 · 1-0
+- ❌ ↳ MS 2 & 2.5 Üst · @3.08 · 1-0
 
 **22:45 · Millwall – Portsmouth**
 
-- ⏳ ↳ Korner 11.5 Üst · @2.07
-- ⏳ ↳ MS 1 · @1.85
+- ✅ ↳ Korner 11.5 Üst · @2.07 · korner 4-9
+- ✅ ↳ MS 1 · @1.85 · 4-2
 
 **23:00 · Birmingham – Cardiff City**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.16
+- ❌ ↳ MS 1 & 2.5 Üst · @2.16 · 3-4
 
 **23:00 · Reading – Peterborough**
 
-- ⏳ ↳ MS 1 & KG Var · @2.37
+- ❌ ↳ MS 1 & KG Var · @2.37 · 1-2
 
 **23:15 · Everton – Manchester City**
 

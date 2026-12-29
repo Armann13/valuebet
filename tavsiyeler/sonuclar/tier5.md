@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**27/187 tuttu** (isabet %14, beklenen %16) · -40.43 birim · 14 tahmin sonuç bekliyor
+**28/193 tuttu** (isabet %15, beklenen %16) · -41.45 birim · 8 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,24 +10,24 @@
 
 **21:00 · Wrexham – Blackburn Rovers**
 
-- ⏳ 1-0 · @5.67
+- ❌ 1-0 · @5.67 · 0-1
 
 **22:45 · West Bromwich – Preston**
 
-- ⏳ 1-0 · @5.39
-- ⏳ 2-1 · @7.17
+- ❌ 1-0 · @5.39 · 0-6
+- ❌ 2-1 · @7.17 · 0-6
 
 **22:45 · Wimbledon – Luton Town**
 
-- ⏳ 1-2 · @6.22
+- ❌ 1-2 · @6.22 · 1-3
 
 **22:45 · Watford – Wolverhampton**
 
-- ⏳ 1-2 · @7.08
+- ❌ 1-2 · @7.08 · 0-0
 
 **22:45 · Port Vale – Bristol Rovers**
 
-- ⏳ 1-0 · @4.98
+- ✅ 1-0 · @4.98 · 1-0
 
 ## 28.12.2026 Pazartesi
 
