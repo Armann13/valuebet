@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**42/367 tuttu** (isabet %11, beklenen %11) · +309.36 birim · 88 tahmin sonuç bekliyor
+**42/379 tuttu** (isabet %11, beklenen %11) · +297.36 birim · 76 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -12,7 +12,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ⏳ 29.12 22:45 Wimbledon – Luton Town · İY/MS 1/2 · @20.15
 - ❌ 29.12 22:45 Leyton Orient – Leicester City · İY/MS 1/2 · @20.30
-- ⏳ 29.12 23:15 Everton – Manchester City · İY/MS 1/2 · @20.75
+- ❌ 29.12 23:15 Everton – Manchester City · İY/MS 1/2 · @20.75
 - ⏳ 30.12 23:15 Ipswich Town – Chelsea · İY/MS 1/2 · @20.95
 
 ## 29.12 10:22 gönderilen kupon · 4 maç, oran 179.521,05
@@ -20,7 +20,7 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 - ⏳ 29.12 22:45 Wimbledon – Luton Town · İY/MS 1/2 · @20.75
-- ⏳ 29.12 23:15 Everton – Manchester City · İY/MS 1/2 · @20.70
+- ❌ 29.12 23:15 Everton – Manchester City · İY/MS 1/2 · @20.70
 - ⏳ 29.12 23:45 Benfica – Sporting Lizbon · İY/MS 2/1 · @19.95
 - ⏳ 30.12 23:15 Ipswich Town – Chelsea · İY/MS 1/2 · @20.95
 
@@ -31,13 +31,13 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 - ⏳ 28.12 23:45 Porto – N. Madeira · İY/MS 2/1 · @27.00
 - ❌ 29.12 22:45 Watford – Wolverhampton · İY/MS 1/2 · @21.80
 - ⏳ 29.12 22:45 Wimbledon – Luton Town · İY/MS 1/2 · @20.85
-- ⏳ 29.12 23:15 Everton – Manchester City · İY/MS 1/2 · @21.20
+- ❌ 29.12 23:15 Everton – Manchester City · İY/MS 1/2 · @21.20
 
 ## 28.12 14:49 gönderilen kupon · 4 maç, oran 220.634,70
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 28.12 18:00 AFC Fylde – Gateshead · İY/MS 2/1 · @18.50
+- ❌ 28.12 18:00 AFC Fylde – Gateshead · İY/MS 2/1 · @18.50 · İY 1-0, MS 2-1
 - ⏳ 28.12 23:45 Porto – N. Madeira · İY/MS 2/1 · @26.00
 - ❌ 29.12 22:45 Watford – Wolverhampton · İY/MS 1/2 · @22.00
 - ⏳ 29.12 22:45 Wimbledon – Luton Town · İY/MS 1/2 · @20.85
@@ -46,51 +46,51 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 28.12 18:00 AFC Fylde – Gateshead · İY/MS 2/1 · @18.55
-- ❌ 28.12 18:00 Carlisle – Hartlepool · İY/MS 2/1 · @20.65
-- ❌ 28.12 18:00 Halifax Town – Scunthorpe · İY/MS 2/1 · @19.35
+- ❌ 28.12 18:00 AFC Fylde – Gateshead · İY/MS 2/1 · @18.55 · İY 1-0, MS 2-1
+- ❌ 28.12 18:00 Carlisle – Hartlepool · İY/MS 2/1 · @20.65 · İY 0-1, MS 1-2
+- ❌ 28.12 18:00 Halifax Town – Scunthorpe · İY/MS 2/1 · @19.35 · İY 0-1, MS 1-2
 - ⏳ 28.12 23:45 Porto – N. Madeira · İY/MS 2/1 · @26.50
 
 ## 27.12 08:59 gönderilen kupon · 6 maç, oran 1.064.069,11
 
 sonuç bekleniyor (2 maç tuttu, diğerleri ⏳)
 
-- ⏳ 27.12 17:00 Coventry – Chelsea · İY/MS 1/2 · @22.00
+- ❌ 27.12 17:00 Coventry – Chelsea · İY/MS 1/2 · @22.00 · İY 0-1, MS 1-3
 - ✅ 27.12 17:00 Cremonese – Ascoli · 2.5 Alt · @1.91 · 1-1
 - ✅ 27.12 18:00 KRC Genk – Lommel SK · 2.5 Alt · @2.60 · 0-1
-- ❌ 27.12 22:00 Crystal Palace – Arsenal · İY/MS 1/2 · @21.30
-- ⏳ 28.12 18:00 AFC Fylde – Gateshead · İY/MS 2/1 · @18.55
+- ❌ 27.12 22:00 Crystal Palace – Arsenal · İY/MS 1/2 · @21.30 · İY 0-0, MS 1-1
+- ❌ 28.12 18:00 AFC Fylde – Gateshead · İY/MS 2/1 · @18.55 · İY 1-0, MS 2-1
 - ⏳ 28.12 23:45 Porto – N. Madeira · İY/MS 2/1 · @24.65
 
 ## 26.12 20:46 gönderilen kupon · 5 maç, oran 614.638,12
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 1/5 maç tuttu
 
-- ⏳ 26.12 23:00 Newcastle United – Manchester City · İY/MS 1/2 · @21.10
-- ⏳ 27.12 17:00 Coventry – Chelsea · İY/MS 1/2 · @20.55
+- ❌ 26.12 23:00 Newcastle United – Manchester City · İY/MS 1/2 · @21.10 · İY 1-2, MS 1-2
+- ❌ 27.12 17:00 Coventry – Chelsea · İY/MS 1/2 · @20.55 · İY 0-1, MS 1-3
 - ✅ 27.12 18:00 KRC Genk – Lommel SK · 2.5 Alt · @2.59 · 0-1
-- ❌ 27.12 21:15 Mechelen – Zulte Waregem · İY/MS 1/2 · @26.00
-- ❌ 27.12 22:00 Crystal Palace – Arsenal · İY/MS 1/2 · @21.05
+- ❌ 27.12 21:15 Mechelen – Zulte Waregem · İY/MS 1/2 · @26.00 · İY 0-0, MS 2-1
+- ❌ 27.12 22:00 Crystal Palace – Arsenal · İY/MS 1/2 · @21.05 · İY 0-0, MS 1-1
 
 ## 26.12 13:17 gönderilen kupon · 6 maç, oran 1.165.849,83
 
-sonuç bekleniyor (3 maç tuttu, diğerleri ⏳)
+❌ 3/6 maç tuttu
 
 - ✅ 26.12 18:00 Gateshead – Carlisle · İY/MS 1/2 · @19.45 · İY 2-1, MS 2-3
-- ⏳ 26.12 18:00 Luton Town – Bromley · İY/MS 2/1 · @20.35
-- ❌ 26.12 18:00 Huddersfield – Blackpool · İY/MS 2/1 · @21.45
+- ❌ 26.12 18:00 Luton Town – Bromley · İY/MS 2/1 · @20.35 · İY 2-0, MS 5-0
+- ❌ 26.12 18:00 Huddersfield – Blackpool · İY/MS 2/1 · @21.45 · İY 0-1, MS 1-1
 - ✅ 26.12 20:30 Hull City – Liverpool · 2.5 Alt · @2.58 · 1-1
-- ⏳ 27.12 17:00 Coventry – Chelsea · İY/MS 1/2 · @20.55
+- ❌ 27.12 17:00 Coventry – Chelsea · İY/MS 1/2 · @20.55 · İY 0-1, MS 1-3
 - ✅ 27.12 18:00 KRC Genk – Lommel SK · 2.5 Alt · @2.59 · 0-1
 
 ## 25.12 13:48 gönderilen kupon · 4 maç, oran 161.896,91
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
 - ✅ 26.12 18:00 Gateshead – Carlisle · İY/MS 1/2 · @19.50 · İY 2-1, MS 2-3
-- ⏳ 26.12 18:00 Luton Town – Bromley · İY/MS 2/1 · @20.10
-- ❌ 26.12 18:00 Huddersfield – Blackpool · İY/MS 2/1 · @20.10
-- ❌ 26.12 20:30 Hull City – Liverpool · İY/MS 1/2 · @20.55
+- ❌ 26.12 18:00 Luton Town – Bromley · İY/MS 2/1 · @20.10 · İY 2-0, MS 5-0
+- ❌ 26.12 18:00 Huddersfield – Blackpool · İY/MS 2/1 · @20.10 · İY 0-1, MS 1-1
+- ❌ 26.12 20:30 Hull City – Liverpool · İY/MS 1/2 · @20.55 · İY 0-1, MS 1-1
 
 ## 22.12 22:27 gönderilen kupon · 4 maç, oran 281.225,17
 

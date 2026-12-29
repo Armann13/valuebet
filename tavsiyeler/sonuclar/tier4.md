@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**425/1689 tuttu** (isabet %25, beklenen %27) · -329.44 birim · 80 tahmin sonuç bekliyor
+**426/1698 tuttu** (isabet %25, beklenen %27) · -335.45 birim · 71 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -171,12 +171,12 @@
 
 **23:15 · Everton – Manchester City**
 
-- ⏳ ↳ MS 2 & KG Var · @2.86
+- ❌ ↳ MS 2 & KG Var · @2.86 · 0-0
 
 **23:15 · Southampton – West Ham**
 
-- ⏳ ↳ MS 2 & KG Var · @3.74
-- ⏳ ↳ MS 1 & KG Var · @3.95
+- ❌ ↳ MS 2 & KG Var · @3.74 · 0-3
+- ❌ ↳ MS 1 & KG Var · @3.95 · 0-3
 
 **23:45 · Benfica – Sporting Lizbon**
 
@@ -210,7 +210,7 @@
 
 **21:45 · Gil Vicente – FC Arouca**
 
-- ❌ ↳ İY/MS 1/1 · @2.93
+- ❌ ↳ İY/MS 1/1 · @2.93 · İY 1-1, MS 1-1
 
 ## 27.12.2026 Pazar
 
@@ -228,11 +228,11 @@
 
 **17:00 · Virtus Entella – Benevento**
 
-- ❌ ↳ İY/MS 2/2 · @3.14
+- ❌ ↳ İY/MS 2/2 · @3.14 · İY 1-0, MS 1-0
 
 **17:00 · SS Arezzo – LR Vicenza Virtus**
 
-- ❌ ↳ İY/MS 1/1 · @3.21
+- ❌ ↳ İY/MS 1/1 · @3.21 · İY 1-1, MS 1-1
 
 **18:00 · KRC Genk – Lommel SK**
 
@@ -240,7 +240,7 @@
 
 **19:15 · AC Cesena – AC Pisa**
 
-- ❌ ↳ İY/MS 2/2 · @3.02
+- ❌ ↳ İY/MS 2/2 · @3.02 · İY 1-0, MS 2-0
 
 **19:30 · Manchester United – Nottingham Forest**
 
@@ -287,7 +287,7 @@
 
 **18:00 · Dumbarton – Clyde Bank**
 
-- ⏳ ↳ MS 2 & KG Var · @2.71
+- ❌ ↳ MS 2 & KG Var · @2.71 · 1-1
 
 **18:00 · Wolverhampton – Swansea City**
 
@@ -320,7 +320,7 @@
 
 **18:00 · Spartans Edinburgh FC – Edinburgh**
 
-- ⏳ ↳ MS 1 & KG Var · @2.99
+- ✅ ↳ MS 1 & KG Var · @2.99 · 2-1
 
 **18:00 · MK Dons – Leyton Orient**
 
@@ -368,7 +368,7 @@
 
 **18:00 · Stoke City – Wrexham**
 
-- ❌ ↳ İY/MS 1/1 · @3.28
+- ❌ ↳ İY/MS 1/1 · @3.28 · İY 0-2, MS 1-2
 - ❌ ↳ MS X & KG Var · @4.44 · 1-2
 
 **18:00 · Kidderminster Harriers – Forest Green**
@@ -389,7 +389,7 @@
 
 **18:00 · Hamilton – Airdrieonian**
 
-- ⏳ ↳ MS 1 & KG Var · @3.59
+- ❌ ↳ MS 1 & KG Var · @3.59 · 1-1
 
 **18:00 · Preston – Derby County**
 
@@ -421,7 +421,7 @@
 
 **18:00 · Cove Rangers – Peterhead**
 
-- ⏳ ↳ MS 1 & KG Var · @3.59
+- ❌ ↳ MS 1 & KG Var · @3.59 · 1-2
 
 **18:00 · Scunthorpe – Altrincham**
 
@@ -446,8 +446,8 @@
 
 **18:00 · Kelty Hearts – Stirling Alb**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @4.11
-- ⏳ ↳ MS 1 & KG Var · @3.19
+- ❌ ↳ MS 2 & 2.5 Üst · @4.11 · 1-0
+- ❌ ↳ MS 1 & KG Var · @3.19 · 1-0
 
 **18:00 · Mansfield – Barnsley**
 

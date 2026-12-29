@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**983/2624 tuttu** (isabet %37, beklenen %40) · -417.11 birim · 114 tahmin sonuç bekliyor
+**988/2638 tuttu** (isabet %37, beklenen %40) · -419.24 birim · 100 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -210,15 +210,15 @@
 
 **23:15 · Everton – Manchester City**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.08
-- ⏳ ↳ Korner 9.5 Alt · @2.03
+- ❌ ↳ MS 2 & 2.5 Üst · @2.08 · 0-0
+- ✅ ↳ Korner 9.5 Alt · @2.03 · korner 4-4
 
 **23:15 · Southampton – West Ham**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.12
-- ⏳ ↳ Korner 10.5 Alt · @1.74
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.28
-- ⏳ ↳ Korner 11.5 Üst · @2.02
+- ✅ ↳ MS 2 & 2.5 Üst · @3.12 · 0-3
+- ✅ ↳ Korner 10.5 Alt · @1.74 · korner 3-1
+- ❌ ↳ MS 1 & 2.5 Üst · @3.28 · 0-3
+- ❌ ↳ Korner 11.5 Üst · @2.02 · korner 3-1
 
 **23:45 · Benfica – Sporting Lizbon**
 
@@ -408,7 +408,7 @@
 
 **18:00 · Dumbarton – Clyde Bank**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.12
+- ❌ ↳ MS 2 & 2.5 Üst · @2.12 · 1-1
 
 **18:00 · Chesterfield – Northampton**
 
@@ -450,7 +450,7 @@
 
 **18:00 · Spartans Edinburgh FC – Edinburgh**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.33
+- ✅ ↳ MS 1 & 2.5 Üst · @2.33 · 2-1
 
 **18:00 · Cardiff City – Millwall**
 
@@ -472,7 +472,7 @@
 
 **18:00 · Dunfermline – Raith Rovers**
 
-- ⏳ ↳ İY/MS 1/1 · @2.25
+- ❌ ↳ İY/MS 1/1 · @2.25 · İY 0-0, MS 1-0
 
 **18:00 · MK Dons – Leyton Orient**
 
@@ -512,11 +512,11 @@
 
 **18:00 · Everton – Sunderland**
 
-- ❌ ↳ İY/MS 1/1 · @2.59
+- ❌ ↳ İY/MS 1/1 · @2.59 · İY 0-1, MS 0-2
 
 **18:00 · Hamilton – Airdrieonian**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.71
+- ❌ ↳ MS 1 & 2.5 Üst · @2.71 · 1-1
 
 **18:00 · Kidderminster Harriers – Forest Green**
 
@@ -524,11 +524,11 @@
 
 **18:00 · Cove Rangers – Peterhead**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.80
+- ❌ ↳ MS 1 & 2.5 Üst · @2.80 · 1-2
 
 **18:00 · Notts County – Cambridge**
 
-- ⏳ ↳ İY/MS 1/1 · @2.65
+- ✅ ↳ İY/MS 1/1 · @2.65 · İY 1-0, MS 2-0
 - ❌ ↳ MS X · @2.90 · 2-0
 
 **18:00 · Yeovil Town – Sutton United**
@@ -546,7 +546,7 @@
 
 **18:00 · Portsmouth – Watford**
 
-- ❌ ↳ İY/MS 1/1 · @2.71
+- ❌ ↳ İY/MS 1/1 · @2.71 · İY 3-1, MS 4-4
 - ❌ ↳ Korner 10.5 Üst · @2.10 · korner 4-4
 
 **18:00 · Doncaster – Wigan Athletic**
@@ -569,7 +569,7 @@
 
 **18:00 · Lincoln City – West Bromwich**
 
-- ❌ ↳ İY/MS 2/2 · @2.78
+- ❌ ↳ İY/MS 2/2 · @2.78 · İY 0-0, MS 0-0
 
 **18:00 · Scunthorpe – Altrincham**
 
@@ -591,8 +591,8 @@
 
 **18:00 · Kelty Hearts – Stirling Alb**
 
-- ⏳ ↳ MS 2 · @2.86
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.56
+- ❌ ↳ MS 2 · @2.86 · 1-0
+- ❌ ↳ MS 1 & 2.5 Üst · @2.56 · 1-0
 
 **18:00 · Mansfield – Barnsley**
 

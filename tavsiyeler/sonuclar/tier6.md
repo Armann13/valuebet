@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**235/2218 tuttu** (isabet %11, beklenen %11) · -503.46 birim · 87 tahmin sonuç bekliyor
+**235/2221 tuttu** (isabet %11, beklenen %11) · -506.46 birim · 84 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -196,12 +196,12 @@
 
 **23:15 · Everton – Manchester City**
 
-- ⏳ 1-2 · @7.10
+- ❌ 1-2 · @7.10 · 0-0
 
 **23:15 · Southampton – West Ham**
 
-- ⏳ 1-2 · @8.37
-- ⏳ 2-1 · @8.40
+- ❌ 1-2 · @8.37 · 0-3
+- ❌ 2-1 · @8.40 · 0-3
 
 **23:45 · Benfica – Sporting Lizbon**
 

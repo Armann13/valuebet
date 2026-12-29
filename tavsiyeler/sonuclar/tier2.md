@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1826/3385 tuttu** (isabet %54, beklenen %58) · -534.28 birim · 131 tahmin sonuç bekliyor
+**1832/3399 tuttu** (isabet %54, beklenen %58) · -538.95 birim · 117 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -234,14 +234,14 @@
 
 **23:15 · Southampton – West Ham**
 
-- ⏳ 2.5 Üst · @1.41
-- ⏳ Korner 11.5 Alt · @1.43
-- ⏳ Korner 10.5 Üst · @1.63
+- ✅ 2.5 Üst · @1.41 · 0-3
+- ✅ Korner 11.5 Alt · @1.43 · korner 3-1
+- ❌ Korner 10.5 Üst · @1.63 · korner 3-1
 
 **23:15 · Everton – Manchester City**
 
-- ⏳ MS 2 · @1.46
-- ⏳ Korner 10.5 Alt · @1.61
+- ❌ MS 2 · @1.46 · 0-0
+- ✅ Korner 10.5 Alt · @1.61 · korner 4-4
 
 **23:45 · Benfica – Sporting Lizbon**
 
@@ -502,7 +502,7 @@
 
 **18:00 · Dumbarton – Clyde Bank**
 
-- ⏳ MS 2 · @1.59
+- ❌ MS 2 · @1.59 · 1-1
 
 **18:00 · Bristol Rovers – Walsall**
 
@@ -549,7 +549,7 @@
 
 **18:00 · Spartans Edinburgh FC – Edinburgh**
 
-- ⏳ MS 1 · @1.66
+- ✅ MS 1 · @1.66 · 2-1
 
 **18:00 · Cheltenham – Port Vale**
 
@@ -585,7 +585,7 @@
 
 **18:00 · Cove Rangers – Peterhead**
 
-- ⏳ 2.5 Üst · @1.59
+- ✅ 2.5 Üst · @1.59 · 1-2
 
 **18:00 · Yeovil Town – Sutton United**
 
@@ -598,9 +598,9 @@
 
 **18:00 · Hamilton – Airdrieonian**
 
-- ⏳ MS 1 · @1.70
-- ⏳ 2.5 Alt · @1.63
-- ⏳ 2.5 Üst · @1.66
+- ❌ MS 1 · @1.70 · 1-1
+- ✅ 2.5 Alt · @1.63 · 1-1
+- ❌ 2.5 Üst · @1.66 · 1-1
 
 **18:00 · Charlton – Southampton**
 
@@ -627,8 +627,8 @@
 
 **18:00 · Kelty Hearts – Stirling Alb**
 
-- ⏳ ÇŞ X-2 · @1.48
-- ⏳ 2.5 Üst · @1.40
+- ❌ ÇŞ X-2 · @1.48 · 1-0
+- ❌ 2.5 Üst · @1.40 · 1-0
 
 **18:00 · Livingston – Stenhousemuir**
 
@@ -642,7 +642,7 @@
 
 **18:00 · East Kilbri – Queen of The South**
 
-- ⏳ ↳ MS 1 & KG Var · @1.97
+- ❌ ↳ MS 1 & KG Var · @1.97 · 7-0
 
 **18:00 · Barrow – AFC Fylde**
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1652/3170 tuttu** (isabet %52, beklenen %58) · -535.05 birim · 137 tahmin sonuç bekliyor
+**1656/3176 tuttu** (isabet %52, beklenen %58) · -534.24 birim · 131 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -136,15 +136,15 @@
 
 **23:15 · Southampton – West Ham**
 
-- ⏳ 🟡 Korner 11.5 Alt · @1.43
-- ⏳ 🔴 ↳ Korner 10.5 Alt · @1.74
-- ⏳ 🟡 Korner 10.5 Üst · @1.63
-- ⏳ 🔴 ↳ Korner 11.5 Üst · @2.02
+- ✅ 🟡 Korner 11.5 Alt · @1.43 · korner 3-1
+- ✅ 🔴 ↳ Korner 10.5 Alt · @1.74 · korner 3-1
+- ❌ 🟡 Korner 10.5 Üst · @1.63 · korner 3-1
+- ❌ 🔴 ↳ Korner 11.5 Üst · @2.02 · korner 3-1
 
 **23:15 · Everton – Manchester City**
 
-- ⏳ 🟡 Korner 10.5 Alt · @1.61
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.03
+- ✅ 🟡 Korner 10.5 Alt · @1.61 · korner 4-4
+- ✅ 🔴 ↳ Korner 9.5 Alt · @2.03 · korner 4-4
 
 **23:45 · Benfica – Sporting Lizbon**
 

@@ -6,10 +6,10 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3476 | 3445 | 1662 | -515.19 |
-| sonra | 2799 | 2773 | 1313 | -421.54 |
+| önce | 3476 | 3459 | 1668 | -517.85 |
+| sonra | 2799 | 2783 | 1316 | -426.43 |
 
-Değişen tahmin: 783 (772 sonuçlandı: eski 531, yeni 410 tuttu).
+Değişen tahmin: 783 (775 sonuçlandı: eski 533, yeni 411 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
 
@@ -25,9 +25,9 @@ Kadro mesajı: 29.12 22:20
 
 Kadro mesajı: 29.12 22:20
 
-- 🟡 Tier 2: ⏳ MS 2 @1.46, ⏳ Korner 10.5 Alt @1.61 → ⏳ MS 2 @1.41, ⏳ Korner 10.5 Alt @1.61 (aynı)
-- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @2.08, ⏳ Korner 9.5 Alt @2.03 → ⏳ MS 2 & 2.5 Üst @1.97, ⏳ Korner 9.5 Alt @2.02 (aynı)
-- 🟣 Tier 4: ⏳ MS 2 & KG Var @2.86 → ⏳ MS 2 & KG Var @2.76 (aynı)
+- 🟡 Tier 2: ❌ MS 2 @1.46, ✅ Korner 10.5 Alt @1.61 → ❌ MS 2 @1.41, ✅ Korner 10.5 Alt @1.61 (aynı)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @2.08, ✅ Korner 9.5 Alt @2.03 → ❌ MS 2 & 2.5 Üst @1.97, ✅ Korner 9.5 Alt @2.02 (aynı)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @2.86 → ❌ MS 2 & KG Var @2.76 (aynı)
 
 ## 29.12 · Reading – Peterborough
 
@@ -41,9 +41,9 @@ Kadro mesajı: 29.12 22:20
 
 Kadro mesajı: 29.12 22:20
 
-- 🟡 Tier 2: ⏳ 2.5 Üst @1.41, ⏳ Korner 11.5 Alt @1.43, ⏳ Korner 10.5 Üst @1.63 → ⏳ 2.5 Üst @1.48, ⏳ Korner 10.5 Üst @1.63 (değişti)
-- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @3.12, ⏳ Korner 10.5 Alt @1.74, ⏳ MS 1 & 2.5 Üst @3.28, ⏳ Korner 11.5 Üst @2.02 → ⏳ MS 1 & 2.5 Üst @3.32, ⏳ Korner 11.5 Üst @2.02 (değişti)
-- 🟣 Tier 4: ⏳ MS 2 & KG Var @3.74, ⏳ MS 1 & KG Var @3.95 → ⏳ MS 1 & KG Var @4.00 (değişti)
+- 🟡 Tier 2: ✅ 2.5 Üst @1.41, ✅ Korner 11.5 Alt @1.43, ❌ Korner 10.5 Üst @1.63 → ✅ 2.5 Üst @1.48, ❌ Korner 10.5 Üst @1.63 (değişti)
+- 🔴 Tier 3: ✅ MS 2 & 2.5 Üst @3.12, ✅ Korner 10.5 Alt @1.74, ❌ MS 1 & 2.5 Üst @3.28, ❌ Korner 11.5 Üst @2.02 → ❌ MS 1 & 2.5 Üst @3.32, ❌ Korner 11.5 Üst @2.02 (değişti)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @3.74, ❌ MS 1 & KG Var @3.95 → ❌ MS 1 & KG Var @4.00 (değişti)
 
 ## 29.12 · Birmingham – Cardiff City
 

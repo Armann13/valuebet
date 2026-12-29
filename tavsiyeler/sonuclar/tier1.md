@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1190/1690 tuttu** (isabet %70, beklenen %73) · -216.14 birim · 104 tahmin sonuç bekliyor
+**1191/1691 tuttu** (isabet %70, beklenen %73) · -215.76 birim · 103 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -226,7 +226,7 @@
 
 **18:00 · East Kilbri – Queen of The South**
 
-- ⏳ MS 1 & 2.5 Üst · @1.38
+- ✅ MS 1 & 2.5 Üst · @1.38 · 7-0
 
 **18:00 · Stoke City – Wrexham**
 
