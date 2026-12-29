@@ -17394,3 +17394,8 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-29 18:32,2026-12-29,29.12,E0,Everton,Man City,Everton – Manchester City,E0,🎲 Çılgın kupon,İY/MS 1/2,0.055870264920852356,20.75,0.15930799710768628,oran,,,,2026-12-29 23:15,,,,,,
 2026-12-29 18:32,2026-12-29,29.12,E2,Leyton Orient,Leicester,Leyton Orient – Leicester City,E2,🎲 Çılgın kupon,İY/MS 1/2,0.05666274980237741,20.3,0.15025382098826157,oran,,,,2026-12-29 22:45,,,,,,
 2026-12-29 18:32,2026-12-30,30.12,E0,Ipswich,Chelsea,Ipswich Town – Chelsea,E0,🎲 Çılgın kupon,İY/MS 1/2,0.05452656306072867,20.95,0.1423314961222657,oran,,,,2026-12-30 23:15,,,,,,
+2026-12-29 20:11,2026-12-29,29.12,E1,Wrexham,Blackburn,Wrexham – Blackburn Rovers,E1,🟡 Tier 2 — Orta risk,MS 1,0.5565475774816337,1.64,-0.08726197293012072,oran,False,,,2026-12-29 21:00,,,,,,kadro
+2026-12-29 20:11,2026-12-29,29.12,E1,Wrexham,Blackburn,Wrexham – Blackburn Rovers,E1,🔴 Tier 3 — Yüksek risk,İY/MS 1/1,0.32085710174401677,2.5,-0.1978572456399581,oran,True,,,2026-12-29 21:00,,,,,,kadro
+2026-12-29 20:11,2026-12-29,29.12,E1,Wrexham,Blackburn,Wrexham – Blackburn Rovers,E1,🟡 Tier 2 — Orta risk,Korner 8.5 Üst,0.6037417544112379,1.41,-0.14872412628015463,korner,False,,,2026-12-29 21:00,,,,,,kadro
+2026-12-29 20:11,2026-12-29,29.12,E1,Wrexham,Blackburn,Wrexham – Blackburn Rovers,E1,🔴 Tier 3 — Yüksek risk,Korner 9.5 Üst,0.49701307605235756,1.73,-0.1401673784294214,korner,True,,,2026-12-29 21:00,,,,,,kadro
+2026-12-29 20:11,2026-12-29,29.12,E1,Wrexham,Blackburn,Wrexham – Blackburn Rovers,E1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-0,0.16408297046858517,5.01,-0.1779443179523884,oran,,,,2026-12-29 21:00,,,,,,kadro
