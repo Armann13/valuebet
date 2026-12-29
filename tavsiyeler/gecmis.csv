@@ -17404,3 +17404,7 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-29 20:53,2026-12-29,29.12,P1,Casa Pia,Famalicao,Casa Pia AC – Famalicao,P1,🟣 Tier 4 — Çok yüksek risk,İY/MS 2/2,0.22907769929118488,3.64,-0.16615717458008705,oran,True,,,2026-12-29 21:45,,,,,,kadro
 2026-12-29 20:53,2026-12-29,29.12,P1,Casa Pia,Famalicao,Casa Pia AC – Famalicao,P1,🟡 Tier 2 — Orta risk,En çok korner 2,0.5696195820568942,1.8,0.02531524770240967,korner,False,,,2026-12-29 21:45,,,,,,kadro
 2026-12-29 20:53,2026-12-29,29.12,P1,Casa Pia,Famalicao,Casa Pia AC – Famalicao,P1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),0-1,0.10877971872346621,6.38,-0.3059853945442855,oran,,,,2026-12-29 21:45,,,,,,kadro
+2026-12-29 21:26,2026-12-29,29.12,EC,Forest Green,Solihull,Forest Green – Solihull Moors,EC,🟡 Tier 2 — Orta risk,MS 1,0.5774861181054878,1.52,-0.12222110047965862,piyasa,False,,,2026-12-29 22:00,,,,,,kadro
+2026-12-29 21:26,2026-12-29,29.12,EC,Forest Green,Solihull,Forest Green – Solihull Moors,EC,🔴 Tier 3 — Yüksek risk,MS 1 & 2.5 Üst,0.43275505464150654,1.98,-0.1431449918098171,piyasa,True,,,2026-12-29 22:00,,,,,,kadro
+2026-12-29 21:26,2026-12-29,29.12,EC,Forest Green,Solihull,Forest Green – Solihull Moors,EC,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.3171139558497961,2.55,-0.19135941258301992,piyasa,True,,,2026-12-29 22:00,,,,,,kadro
+2026-12-29 21:26,2026-12-29,29.12,EC,Forest Green,Solihull,Forest Green – Solihull Moors,EC,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.10130594927266318,6.54,-0.3374590917567828,piyasa,,,,2026-12-29 22:00,,,,,,kadro
