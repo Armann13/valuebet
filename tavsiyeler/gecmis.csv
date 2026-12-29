@@ -17408,3 +17408,13 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-29 21:26,2026-12-29,29.12,EC,Forest Green,Solihull,Forest Green – Solihull Moors,EC,🔴 Tier 3 — Yüksek risk,MS 1 & 2.5 Üst,0.43275505464150654,1.98,-0.1431449918098171,piyasa,True,,,2026-12-29 22:00,,,,,,kadro
 2026-12-29 21:26,2026-12-29,29.12,EC,Forest Green,Solihull,Forest Green – Solihull Moors,EC,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.3171139558497961,2.55,-0.19135941258301992,piyasa,True,,,2026-12-29 22:00,,,,,,kadro
 2026-12-29 21:26,2026-12-29,29.12,EC,Forest Green,Solihull,Forest Green – Solihull Moors,EC,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.10130594927266318,6.54,-0.3374590917567828,piyasa,,,,2026-12-29 22:00,,,,,,kadro
+2026-12-29 21:39,2026-12-29,29.12,E0,Tottenham,Brighton,Tottenham – Brighton,E0,🟢 Tier 1 — Düşük risk,ÇŞ X-2,0.7177269382979092,1.21,-0.13155040465952983,oran,False,,,2026-12-29 22:30,,,,,,kadro
+2026-12-29 21:39,2026-12-29,29.12,E0,Hull,Leeds,Hull City – Leeds United,E0,🟡 Tier 2 — Orta risk,MS 2,0.5805282053082901,1.58,-0.08276543561290162,oran,False,,,2026-12-29 22:30,,,,,,kadro
+2026-12-29 21:39,2026-12-29,29.12,E0,Tottenham,Brighton,Tottenham – Brighton,E0,🔴 Tier 3 — Yüksek risk,MS 2,0.4514574270103125,1.97,-0.11062886878968436,oran,True,,,2026-12-29 22:30,,,,,,kadro
+2026-12-29 21:39,2026-12-29,29.12,E0,Hull,Leeds,Hull City – Leeds United,E0,🔴 Tier 3 — Yüksek risk,İY/MS 2/2,0.3459090685918482,2.36,-0.18365459812323826,oran,True,,,2026-12-29 22:30,,,,,,kadro
+2026-12-29 21:39,2026-12-29,29.12,E0,Tottenham,Brighton,Tottenham – Brighton,E0,🟣 Tier 4 — Çok yüksek risk,MS 2 & 2.5 Üst,0.28599732788146814,3.03,-0.13342809651915155,oran,True,,,2026-12-29 22:30,,,,,,kadro
+2026-12-29 21:39,2026-12-29,29.12,E0,Hull,Leeds,Hull City – Leeds United,E0,🟢 Tier 1 — Düşük risk,Korner 11.5 Alt,0.7120346626912262,1.2,-0.14555840477052862,korner,False,,,2026-12-29 22:30,,,,,,kadro
+2026-12-29 21:39,2026-12-29,29.12,E0,Tottenham,Brighton,Tottenham – Brighton,E0,🟡 Tier 2 — Orta risk,En çok korner 1,0.6334174088097587,1.72,0.08947794315278501,korner,False,,,2026-12-29 22:30,,,,,,kadro
+2026-12-29 21:39,2026-12-29,29.12,E0,Hull,Leeds,Hull City – Leeds United,E0,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.5224008989576098,1.68,-0.12236648975121567,korner,True,,,2026-12-29 22:30,,,,,,kadro
+2026-12-29 21:39,2026-12-29,29.12,E0,Hull,Leeds,Hull City – Leeds United,E0,⚡ Tier 5 — Aşırı risk (kısa kesin skor),0-1,0.13337325263794403,5.98,-0.20242794922509466,oran,,,,2026-12-29 22:30,,,,,,kadro
+2026-12-29 21:39,2026-12-29,29.12,E0,Tottenham,Brighton,Tottenham – Brighton,E0,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.10185226476799379,7.82,-0.20351528951428854,oran,,,,2026-12-29 22:30,,,,,,kadro
