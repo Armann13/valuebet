@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**27/187 tuttu** (isabet %14, beklenen %16) · -40.43 birim · 13 tahmin sonuç bekliyor
+**27/187 tuttu** (isabet %14, beklenen %16) · -40.43 birim · 14 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -15,6 +15,7 @@
 **22:45 · West Bromwich – Preston**
 
 - ⏳ 1-0 · @5.39
+- ⏳ 2-1 · @7.17
 
 **22:45 · Wimbledon – Luton Town**
 

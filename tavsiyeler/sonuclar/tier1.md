@@ -2,9 +2,41 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1176/1671 tuttu** (isabet %70, beklenen %73) · -214.56 birim · 108 tahmin sonuç bekliyor
+**1176/1671 tuttu** (isabet %70, beklenen %73) · -214.56 birim · 122 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.12.2026 Çarşamba
+
+**22:30 · Newcastle United – Nottingham Forest**
+
+- ⏳ ÇŞ 1-X · @1.20
+
+**22:30 · Fulham – Arsenal**
+
+- ⏳ MS 2 · @1.33
+- ⏳ Korner 11.5 Alt · @1.21
+
+**22:30 · Coventry – Brentford**
+
+- ⏳ Korner 11.5 Alt · @1.23
+
+**22:30 · Manchester United – Sunderland**
+
+- ⏳ En çok korner 1 · @1.27
+
+**23:15 · Estoril Praia – Alverca FC**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**23:15 · Aston Villa – Liverpool**
+
+- ⏳ 2.5 Üst · @1.30
+- ⏳ Korner 12.5 Alt · @1.21
+
+**23:15 · Ipswich Town – Chelsea**
+
+- ⏳ En çok korner 2 · @1.39
 
 ## 29.12.2026 Salı
 
@@ -15,6 +47,7 @@
 **22:30 · Tottenham – Brighton**
 
 - ⏳ ÇŞ 1-2 · @1.20
+- ⏳ ÇŞ X-2 · @1.21
 
 **22:30 · Hull City – Leeds United**
 
@@ -40,10 +73,20 @@
 
 - ⏳ ÇŞ 1-X · @1.23
 - ⏳ En çok korner 1 · @1.44
+- ⏳ ÇŞ 1-2 · @1.20
 
 **22:45 · Swansea City – Queens Park Rangers**
 
 - ⏳ Korner 11.5 Alt · @1.27
+- ⏳ ÇŞ 1-X · @1.20
+
+**22:45 · Millwall – Portsmouth**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**22:45 · Wimbledon – Luton Town**
+
+- ⏳ MS 2 · @1.28
 
 **23:00 · Birmingham – Cardiff City**
 

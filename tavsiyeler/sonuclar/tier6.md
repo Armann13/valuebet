@@ -2,9 +2,43 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**232/2174 tuttu** (isabet %11, beklenen %11) · -478.69 birim · 115 tahmin sonuç bekliyor
+**232/2174 tuttu** (isabet %11, beklenen %11) · -478.69 birim · 127 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.12.2026 Çarşamba
+
+**22:30 · Fulham – Arsenal**
+
+- ⏳ 1-2 · @7.09
+
+**22:30 · Manchester United – Sunderland**
+
+- ⏳ 2-1 · @7.05
+
+**22:30 · Coventry – Brentford**
+
+- ⏳ 1-2 · @7.24
+
+**22:30 · Crystal Palace – Bournemouth**
+
+- ⏳ 1-2 · @7.52
+
+**22:30 · Newcastle United – Nottingham Forest**
+
+- ⏳ 2-1 · @7.69
+
+**23:15 · Ipswich Town – Chelsea**
+
+- ⏳ 1-2 · @7.10
+
+**23:15 · Aston Villa – Liverpool**
+
+- ⏳ 1-2 · @8.70
+
+**23:15 · Estoril Praia – Alverca FC**
+
+- ⏳ 2-1 · @8.48
 
 ## 29.12.2026 Salı
 
@@ -56,6 +90,7 @@
 **22:45 · Cambridge – Doncaster**
 
 - ⏳ 1-0 · @5.48
+- ⏳ 1-1 · @4.76
 
 **22:45 · Millwall – Portsmouth**
 
@@ -88,6 +123,7 @@
 **22:45 · Swindon Town – Exeter City**
 
 - ⏳ 1-1 · @4.78
+- ⏳ 1-0 · @6.12
 
 **22:45 · Sheffield Wednesday – Mansfield**
 
@@ -108,10 +144,12 @@
 **22:45 · Accrington – Rotherham**
 
 - ⏳ 2-1 · @6.64
+- ⏳ 1-1 · @4.83
 
 **22:45 · Northampton – Cheltenham**
 
 - ⏳ 2-1 · @6.59
+- ⏳ 1-1 · @4.81
 
 **22:45 · Gillingham – Barnet**
 

@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**92/293 tuttu** (isabet %31, beklenen %37) · -44.55 birim · 11 tahmin sonuç bekliyor
+**92/293 tuttu** (isabet %31, beklenen %37) · -44.55 birim · 15 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 29.12 10:22 gönderilen kupon · 4 maç, oran 72,85
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 29.12 22:45 Watford – Wolverhampton · En çok korner 1 · @3.38
+- ⏳ 29.12 22:45 West Bromwich – Preston · MS 1 & KG Var · @2.95
+- ⏳ 29.12 22:45 Wimbledon – Luton Town · MS 2 & KG Var · @2.60
+- ⏳ 30.12 23:15 Ipswich Town – Chelsea · MS 2 & KG Var · @2.81
 
 ## 28.12 20:19 gönderilen kupon · 4 maç, oran 50,39
 

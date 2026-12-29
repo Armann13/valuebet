@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**94/235 tuttu** (isabet %40, beklenen %40) · +7.70 birim · 8 tahmin sonuç bekliyor
+**94/235 tuttu** (isabet %40, beklenen %40) · +7.70 birim · 11 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 29.12 10:22 gönderilen kupon · 3 maç, oran 20,31
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 29.12 21:00 Wrexham – Blackburn Rovers · En çok korner 2 · @2.76
+- ⏳ 29.12 23:45 Benfica – Sporting Lizbon · MS 1 & KG Var · @2.61
+- ⏳ 30.12 22:30 Fulham – Arsenal · En çok korner 1 · @2.82
 
 ## 28.12 20:19 gönderilen kupon · 3 maç, oran 24,80
 

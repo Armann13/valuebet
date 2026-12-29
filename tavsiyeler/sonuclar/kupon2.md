@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**63/146 tuttu** (isabet %43, beklenen %52) · -17.82 birim · 4 tahmin sonuç bekliyor
+**63/146 tuttu** (isabet %43, beklenen %52) · -17.82 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 29.12 10:22 gönderilen kupon · 2 maç, oran 3,62
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 29.12 22:45 Bristol City – Stoke City · En çok korner 1 · @2.01
+- ⏳ 30.12 23:15 Aston Villa – Liverpool · En çok korner 2 · @1.80
 
 ## 28.12 14:49 gönderilen kupon · 2 maç, oran 3,71
 

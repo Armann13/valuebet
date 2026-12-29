@@ -2,9 +2,45 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1791/3321 tuttu** (isabet %54, beklenen %58) · -525.43 birim · 170 tahmin sonuç bekliyor
+**1791/3321 tuttu** (isabet %54, beklenen %58) · -525.43 birim · 185 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.12.2026 Çarşamba
+
+**22:30 · Manchester United – Sunderland**
+
+- ⏳ MS 1 · @1.40
+
+**22:30 · Crystal Palace – Bournemouth**
+
+- ⏳ 2.5 Üst · @1.49
+- ⏳ En çok korner 2 · @1.43
+
+**22:30 · Coventry – Brentford**
+
+- ⏳ MS 2 · @1.59
+- ⏳ ↳ Korner 10.5 Alt · @1.43
+
+**22:30 · Newcastle United – Nottingham Forest**
+
+- ⏳ En çok korner 1 · @1.43
+
+**22:30 · Fulham – Arsenal**
+
+- ⏳ ↳ Korner 10.5 Alt · @1.41
+
+**23:15 · Ipswich Town – Chelsea**
+
+- ⏳ MS 2 · @1.45
+
+**23:15 · Estoril Praia – Alverca FC**
+
+- ⏳ Korner 9.5 Alt · @1.62
+
+**23:15 · Aston Villa – Liverpool**
+
+- ⏳ ↳ Korner 10.5 Alt · @1.65
 
 ## 29.12.2026 Salı
 
@@ -80,6 +116,7 @@
 **22:45 · Wealdstone – Eastleigh**
 
 - ⏳ MS 1 · @1.56
+- ⏳ KG Var · @1.43
 
 **22:45 · Port Vale – Bristol Rovers**
 
@@ -114,6 +151,7 @@
 - ⏳ KG Var · @1.66
 - ⏳ Korner 10.5 Alt · @1.53
 - ⏳ 2.5 Üst · @1.50
+- ⏳ MS 2 · @1.47
 
 **22:45 · Boston United – Harrogate**
 
@@ -123,6 +161,7 @@
 **22:45 · Swindon Town – Exeter City**
 
 - ⏳ 2.5 Alt · @1.59
+- ⏳ KG Yok · @1.70
 
 **22:45 · Leyton Orient – Leicester City**
 
@@ -141,6 +180,7 @@
 
 - ⏳ MS 1 · @1.72
 - ⏳ 2.5 Üst · @1.63
+- ⏳ 2.5 Alt · @1.64
 
 **22:45 · Wigan Athletic – Notts County**
 
@@ -153,6 +193,7 @@
 **22:45 · Accrington – Rotherham**
 
 - ⏳ MS 1 · @1.75
+- ⏳ 2.5 Alt · @1.62
 
 **22:45 · Blackpool – Bradford**
 

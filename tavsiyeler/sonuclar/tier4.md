@@ -2,9 +2,43 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**421/1657 tuttu** (isabet %25, beklenen %27) · -309.64 birim · 98 tahmin sonuç bekliyor
+**421/1657 tuttu** (isabet %25, beklenen %27) · -309.64 birim · 108 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.12.2026 Çarşamba
+
+**22:30 · Manchester United – Sunderland**
+
+- ⏳ ↳ MS 1 & KG Var · @2.88
+
+**22:30 · Coventry – Brentford**
+
+- ⏳ ↳ MS 2 & KG Var · @2.94
+
+**22:30 · Fulham – Arsenal**
+
+- ⏳ ↳ MS 2 & KG Var · @2.99
+
+**22:30 · Newcastle United – Nottingham Forest**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.97
+
+**22:30 · Crystal Palace – Bournemouth**
+
+- ⏳ ↳ MS 2 & KG Var · @3.32
+
+**23:15 · Ipswich Town – Chelsea**
+
+- ⏳ ↳ MS 2 & KG Var · @2.81
+
+**23:15 · Aston Villa – Liverpool**
+
+- ⏳ ↳ MS 2 & KG Var · @3.50
+
+**23:15 · Estoril Praia – Alverca FC**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.70
 
 ## 29.12.2026 Salı
 
@@ -119,6 +153,14 @@
 **22:45 · Crewe Alexandra – Tranmere**
 
 - ⏳ ↳ MS 1 & KG Var · @4.00
+
+**22:45 · West Bromwich – Preston**
+
+- ⏳ ↳ MS 1 & KG Var · @2.95
+
+**22:45 · Millwall – Portsmouth**
+
+- ⏳ ↳ İY/MS 1/1 · @2.89
 
 **23:00 · Birmingham – Cardiff City**
 
