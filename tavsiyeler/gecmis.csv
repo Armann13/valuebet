@@ -17399,3 +17399,8 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2026-12-29 20:11,2026-12-29,29.12,E1,Wrexham,Blackburn,Wrexham – Blackburn Rovers,E1,🟡 Tier 2 — Orta risk,Korner 8.5 Üst,0.6037417544112379,1.41,-0.14872412628015463,korner,False,,,2026-12-29 21:00,,,,,,kadro
 2026-12-29 20:11,2026-12-29,29.12,E1,Wrexham,Blackburn,Wrexham – Blackburn Rovers,E1,🔴 Tier 3 — Yüksek risk,Korner 9.5 Üst,0.49701307605235756,1.73,-0.1401673784294214,korner,True,,,2026-12-29 21:00,,,,,,kadro
 2026-12-29 20:11,2026-12-29,29.12,E1,Wrexham,Blackburn,Wrexham – Blackburn Rovers,E1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-0,0.16408297046858517,5.01,-0.1779443179523884,oran,,,,2026-12-29 21:00,,,,,,kadro
+2026-12-29 20:53,2026-12-29,29.12,P1,Casa Pia,Famalicao,Casa Pia AC – Famalicao,P1,🟢 Tier 1 — Düşük risk,ÇŞ 1-2,0.713868571395893,1.21,-0.13621902861096946,oran,False,,,2026-12-29 21:45,,,,,,kadro
+2026-12-29 20:53,2026-12-29,29.12,P1,Casa Pia,Famalicao,Casa Pia AC – Famalicao,P1,🔴 Tier 3 — Yüksek risk,MS 2,0.39199385719493113,2.23,-0.1258536984553036,oran,True,,,2026-12-29 21:45,,,,,,kadro
+2026-12-29 20:53,2026-12-29,29.12,P1,Casa Pia,Famalicao,Casa Pia AC – Famalicao,P1,🟣 Tier 4 — Çok yüksek risk,İY/MS 2/2,0.22907769929118488,3.64,-0.16615717458008705,oran,True,,,2026-12-29 21:45,,,,,,kadro
+2026-12-29 20:53,2026-12-29,29.12,P1,Casa Pia,Famalicao,Casa Pia AC – Famalicao,P1,🟡 Tier 2 — Orta risk,En çok korner 2,0.5696195820568942,1.8,0.02531524770240967,korner,False,,,2026-12-29 21:45,,,,,,kadro
+2026-12-29 20:53,2026-12-29,29.12,P1,Casa Pia,Famalicao,Casa Pia AC – Famalicao,P1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),0-1,0.10877971872346621,6.38,-0.3059853945442855,oran,,,,2026-12-29 21:45,,,,,,kadro
