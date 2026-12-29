@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**968/2575 tuttu** (isabet %38, beklenen %40) · -402.80 birim · 158 tahmin sonuç bekliyor
+**968/2575 tuttu** (isabet %38, beklenen %40) · -402.80 birim · 163 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -47,6 +47,7 @@
 
 - ⏳ ↳ İY/MS 1/1 · @2.41
 - ⏳ ↳ Korner 8.5 Alt · @2.30
+- ⏳ ↳ Korner 9.5 Üst · @1.73
 
 **21:45 · Casa Pia AC – Famalicao**
 
@@ -158,6 +159,7 @@
 **22:45 · York City – Fleetwood**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @2.77
+- ⏳ ↳ MS 2 · @2.78
 
 **22:45 · Gillingham – Barnet**
 
@@ -191,6 +193,7 @@
 **22:45 · Crewe Alexandra – Tranmere**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @3.29
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.08
 
 **22:45 · Millwall – Portsmouth**
 
@@ -214,6 +217,8 @@
 
 - ⏳ ↳ MS 2 & 2.5 Üst · @3.12
 - ⏳ ↳ Korner 10.5 Alt · @1.74
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.28
+- ⏳ ↳ Korner 11.5 Üst · @2.02
 
 **23:45 · Benfica – Sporting Lizbon**
 

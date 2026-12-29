@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1176/1671 tuttu** (isabet %70, beklenen %73) · -214.56 birim · 122 tahmin sonuç bekliyor
+**1176/1671 tuttu** (isabet %70, beklenen %73) · -214.56 birim · 123 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -83,6 +83,7 @@
 **22:45 · Millwall – Portsmouth**
 
 - ⏳ ÇŞ 1-2 · @1.20
+- ⏳ Korner 8.5 Üst · @1.22
 
 **22:45 · Wimbledon – Luton Town**
 

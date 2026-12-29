@@ -6,12 +6,19 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3294 | 3281 | 1594 | -470.65 |
-| sonra | 2660 | 2649 | 1262 | -388.77 |
+| önce | 3300 | 3281 | 1594 | -470.65 |
+| sonra | 2664 | 2649 | 1262 | -388.77 |
 
-Değişen tahmin: 742 (736 sonuçlandı: eski 514, yeni 393 tuttu).
+Değişen tahmin: 744 (736 sonuçlandı: eski 514, yeni 393 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
+
+## 29.12 · Wrexham – Blackburn Rovers
+
+Kadro mesajı: 29.12 20:11
+
+- 🟡 Tier 2: ⏳ MS 1 @1.60, ⏳ Korner 9.5 Alt @1.77, ⏳ Korner 8.5 Üst @1.41 → ⏳ MS 1 @1.64, ⏳ Korner 8.5 Üst @1.41 (değişti)
+- 🔴 Tier 3: ⏳ İY/MS 1/1 @2.41, ⏳ Korner 8.5 Alt @2.30, ⏳ Korner 9.5 Üst @1.73 → ⏳ İY/MS 1/1 @2.50, ⏳ Korner 9.5 Üst @1.73 (değişti)
 
 ## 27.12 · Crystal Palace – Arsenal
 

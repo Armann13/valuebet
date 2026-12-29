@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1791/3321 tuttu** (isabet %54, beklenen %58) · -525.43 birim · 185 tahmin sonuç bekliyor
+**1791/3321 tuttu** (isabet %54, beklenen %58) · -525.43 birim · 195 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -41,6 +41,7 @@
 **23:15 · Aston Villa – Liverpool**
 
 - ⏳ ↳ Korner 10.5 Alt · @1.65
+- ⏳ En çok korner 2 · @1.80
 
 ## 29.12.2026 Salı
 
@@ -48,6 +49,7 @@
 
 - ⏳ MS 1 · @1.60
 - ⏳ Korner 9.5 Alt · @1.77
+- ⏳ Korner 8.5 Üst · @1.41
 
 **21:45 · Casa Pia AC – Famalicao**
 
@@ -61,10 +63,12 @@
 
 - ⏳ MS 2 · @1.69
 - ⏳ ↳ Korner 10.5 Alt · @1.43
+- ⏳ ↳ Korner 9.5 Alt · @1.67
 
 **22:30 · Tottenham – Brighton**
 
 - ⏳ En çok korner 1 · @1.58
+- ⏳ 2.5 Üst · @1.60
 
 **22:45 · Norwich City – Charlton**
 
@@ -141,6 +145,7 @@
 **22:45 · York City – Fleetwood**
 
 - ⏳ 2.5 Üst · @1.57
+- ⏳ ÇŞ X-2 · @1.46
 
 **22:45 · Cambridge – Doncaster**
 
@@ -175,6 +180,7 @@
 
 - ⏳ KG Yok · @1.72
 - ⏳ Korner 10.5 Üst · @1.65
+- ⏳ ↳ Korner 9.5 Üst · @1.43
 
 **22:45 · Northampton – Cheltenham**
 
@@ -199,6 +205,7 @@
 
 - ⏳ 2.5 Üst · @1.65
 - ⏳ 2.5 Alt · @1.63
+- ⏳ MS 2 · @1.68
 
 **22:45 · West Bromwich – Preston**
 
@@ -212,6 +219,10 @@
 
 - ⏳ En çok korner 1 · @1.92
 
+**22:45 · Burnley – Lincoln City**
+
+- ⏳ 2.5 Alt · @1.69
+
 **23:00 · Reading – Peterborough**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @1.72
@@ -219,11 +230,13 @@
 **23:00 · Birmingham – Cardiff City**
 
 - ⏳ ↳ Korner 10.5 Alt · @1.66
+- ⏳ ↳ Korner 11.5 Alt · @1.43
 
 **23:15 · Southampton – West Ham**
 
 - ⏳ 2.5 Üst · @1.41
 - ⏳ Korner 11.5 Alt · @1.43
+- ⏳ Korner 10.5 Üst · @1.63
 
 **23:15 · Everton – Manchester City**
 

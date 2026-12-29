@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**421/1657 tuttu** (isabet %25, beklenen %27) · -309.64 birim · 108 tahmin sonuç bekliyor
+**421/1657 tuttu** (isabet %25, beklenen %27) · -309.64 birim · 112 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -53,6 +53,7 @@
 **22:30 · Tottenham – Brighton**
 
 - ⏳ ↳ MS 2 & 2.5 Üst · @3.47
+- ⏳ ↳ MS 2 & KG Var · @3.95
 
 **22:45 · Wimbledon – Luton Town**
 
@@ -137,6 +138,7 @@
 **22:45 · York City – Fleetwood**
 
 - ⏳ ↳ MS 1 & KG Var · @3.55
+- ⏳ ↳ MS 2 & 2.5 Üst · @4.00
 
 **22:45 · Accrington – Rotherham**
 
@@ -153,6 +155,7 @@
 **22:45 · Crewe Alexandra – Tranmere**
 
 - ⏳ ↳ MS 1 & KG Var · @4.00
+- ⏳ ↳ MS 2 & KG Var · @3.74
 
 **22:45 · West Bromwich – Preston**
 
@@ -173,6 +176,7 @@
 **23:15 · Southampton – West Ham**
 
 - ⏳ ↳ MS 2 & KG Var · @3.74
+- ⏳ ↳ MS 1 & KG Var · @3.95
 
 **23:45 · Benfica – Sporting Lizbon**
 

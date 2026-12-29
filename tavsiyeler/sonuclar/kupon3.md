@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**94/235 tuttu** (isabet %40, beklenen %40) · +7.70 birim · 11 tahmin sonuç bekliyor
+**94/235 tuttu** (isabet %40, beklenen %40) · +7.70 birim · 14 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 29.12 18:32 gönderilen kupon · 3 maç, oran 19,46
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 29.12 21:00 Wrexham – Blackburn Rovers · En çok korner 2 · @2.63
+- ⏳ 29.12 22:45 Watford – Wolverhampton · En çok korner 1 · @3.02
+- ⏳ 29.12 22:45 Wimbledon – Luton Town · MS 2 & KG Var · @2.45
 
 ## 29.12 10:22 gönderilen kupon · 3 maç, oran 20,31
 

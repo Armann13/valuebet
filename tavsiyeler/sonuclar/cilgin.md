@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**42/364 tuttu** (isabet %12, beklenen %11) · +312.36 birim · 87 tahmin sonuç bekliyor
+**42/364 tuttu** (isabet %12, beklenen %11) · +312.36 birim · 91 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 29.12 18:32 gönderilen kupon · 4 maç, oran 177.816,97
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 29.12 22:45 Wimbledon – Luton Town · İY/MS 1/2 · @20.15
+- ⏳ 29.12 22:45 Leyton Orient – Leicester City · İY/MS 1/2 · @20.30
+- ⏳ 29.12 23:15 Everton – Manchester City · İY/MS 1/2 · @20.75
+- ⏳ 30.12 23:15 Ipswich Town – Chelsea · İY/MS 1/2 · @20.95
 
 ## 29.12 10:22 gönderilen kupon · 4 maç, oran 179.521,05
 

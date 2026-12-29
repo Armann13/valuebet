@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**232/2174 tuttu** (isabet %11, beklenen %11) · -478.69 birim · 127 tahmin sonuç bekliyor
+**232/2174 tuttu** (isabet %11, beklenen %11) · -478.69 birim · 131 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -162,6 +162,7 @@
 **22:45 · York City – Fleetwood**
 
 - ⏳ 2-1 · @6.71
+- ⏳ 1-2 · @8.63
 
 **22:45 · Swansea City – Queens Park Rangers**
 
@@ -178,10 +179,12 @@
 **22:45 · Crewe Alexandra – Tranmere**
 
 - ⏳ 2-1 · @7.27
+- ⏳ 1-2 · @7.22
 
 **22:45 · Burnley – Lincoln City**
 
 - ⏳ 2-1 · @7.96
+- ⏳ 1-1 · @5.32
 
 **23:00 · Reading – Peterborough**
 
@@ -198,6 +201,7 @@
 **23:15 · Southampton – West Ham**
 
 - ⏳ 1-2 · @8.37
+- ⏳ 2-1 · @8.40
 
 **23:45 · Benfica – Sporting Lizbon**
 

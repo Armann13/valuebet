@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**63/146 tuttu** (isabet %43, beklenen %52) · -17.82 birim · 6 tahmin sonuç bekliyor
+**63/146 tuttu** (isabet %43, beklenen %52) · -17.82 birim · 8 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 29.12 18:32 gönderilen kupon · 2 maç, oran 3,37
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 29.12 22:30 Tottenham – Brighton · En çok korner 1 · @1.71
+- ⏳ 29.12 22:45 Bristol City – Stoke City · En çok korner 1 · @1.97
 
 ## 29.12 10:22 gönderilen kupon · 2 maç, oran 3,62
 

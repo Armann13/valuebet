@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1634/3128 tuttu** (isabet %52, beklenen %58) · -521.76 birim · 165 tahmin sonuç bekliyor
+**1634/3128 tuttu** (isabet %52, beklenen %58) · -521.76 birim · 179 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -13,6 +13,7 @@
 - ⏳ 🟢 Korner 11.5 Alt · @1.21
 - ⏳ 🟡 ↳ Korner 10.5 Alt · @1.41
 - ⏳ 3 En çok korner 1 · @2.82
+- ⏳ 4 En çok korner 1 · @2.82
 
 **22:30 · Coventry – Brentford**
 
@@ -36,6 +37,7 @@
 - ⏳ 🟢 Korner 12.5 Alt · @1.21
 - ⏳ 🟡 ↳ Korner 10.5 Alt · @1.65
 - ⏳ 2 En çok korner 2 · @1.80
+- ⏳ 🟡 En çok korner 2 · @1.80
 
 **23:15 · Ipswich Town – Chelsea**
 
@@ -55,6 +57,9 @@
 - ⏳ 3 En çok korner 2 · @2.76
 - ⏳ 3 En çok korner 2 · @2.76
 - ⏳ 3 En çok korner 2 · @2.76
+- ⏳ 🟡 Korner 8.5 Üst · @1.41
+- ⏳ 🔴 ↳ Korner 9.5 Üst · @1.73
+- ⏳ 3 En çok korner 2 · @2.63
 
 **21:45 · Casa Pia AC – Famalicao**
 
@@ -64,10 +69,12 @@
 
 - ⏳ 🟢 Korner 11.5 Alt · @1.23
 - ⏳ 🟡 ↳ Korner 10.5 Alt · @1.43
+- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.67
 
 **22:30 · Tottenham – Brighton**
 
 - ⏳ 🟡 En çok korner 1 · @1.58
+- ⏳ 2 En çok korner 1 · @1.71
 
 **22:45 · Burnley – Lincoln City**
 
@@ -84,6 +91,7 @@
 - ⏳ 🔴 ↳ Korner 9.5 Alt · @1.90
 - ⏳ 4 En çok korner 1 · @3.21
 - ⏳ 4 En çok korner 1 · @3.38
+- ⏳ 3 En çok korner 1 · @3.02
 
 **22:45 · West Bromwich – Preston**
 
@@ -106,6 +114,7 @@
 - ⏳ 🟡 En çok korner 1 · @1.92
 - ⏳ 2 En çok korner 1 · @1.92
 - ⏳ 2 En çok korner 1 · @2.01
+- ⏳ 2 En çok korner 1 · @1.97
 
 **22:45 · Middlesbrough – Bolton**
 
@@ -116,16 +125,21 @@
 
 - ⏳ 🟡 Korner 10.5 Üst · @1.65
 - ⏳ 🔴 ↳ Korner 11.5 Üst · @2.07
+- ⏳ 🟢 Korner 8.5 Üst · @1.22
+- ⏳ 🟡 ↳ Korner 9.5 Üst · @1.43
 
 **23:00 · Birmingham – Cardiff City**
 
 - ⏳ 🟢 Korner 12.5 Alt · @1.21
 - ⏳ 🟡 ↳ Korner 10.5 Alt · @1.66
+- ⏳ 🟡 ↳ Korner 11.5 Alt · @1.43
 
 **23:15 · Southampton – West Ham**
 
 - ⏳ 🟡 Korner 11.5 Alt · @1.43
 - ⏳ 🔴 ↳ Korner 10.5 Alt · @1.74
+- ⏳ 🟡 Korner 10.5 Üst · @1.63
+- ⏳ 🔴 ↳ Korner 11.5 Üst · @2.02
 
 **23:15 · Everton – Manchester City**
 
