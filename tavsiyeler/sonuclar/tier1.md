@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1191/1691 tuttu** (isabet %70, beklenen %73) · -215.76 birim · 104 tahmin sonuç bekliyor
+**1196/1697 tuttu** (isabet %70, beklenen %73) · -215.58 birim · 100 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,24 +10,26 @@
 
 **22:30 · Newcastle United – Nottingham Forest**
 
-- ⏳ ÇŞ 1-X · @1.20
+- ✅ ÇŞ 1-X · @1.20 · 2-2
 
 **22:30 · Fulham – Arsenal**
 
-- ⏳ MS 2 · @1.33
-- ⏳ Korner 11.5 Alt · @1.21
+- ✅ MS 2 · @1.33 · 1-2
+- ✅ Korner 11.5 Alt · @1.21 · korner 1-5
 
 **22:30 · Coventry – Brentford**
 
-- ⏳ Korner 11.5 Alt · @1.23
+- ✅ Korner 11.5 Alt · @1.23 · korner 2-9
 
 **22:30 · Manchester United – Sunderland**
 
-- ⏳ En çok korner 1 · @1.27
+- ❌ En çok korner 1 · @1.27 · korner 1-5
+- ✅ Korner 11.5 Alt · @1.21 · korner 1-5
 
 **23:15 · Estoril Praia – Alverca FC**
 
 - ⏳ ÇŞ 1-2 · @1.20
+- ⏳ Korner 11.5 Alt · @1.20
 
 **23:15 · Aston Villa – Liverpool**
 

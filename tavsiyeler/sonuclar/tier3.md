@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**988/2638 tuttu** (isabet %37, beklenen %40) · -419.24 birim · 102 tahmin sonuç bekliyor
+**991/2646 tuttu** (isabet %37, beklenen %40) · -420.89 birim · 97 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,24 +10,26 @@
 
 **22:30 · Newcastle United – Nottingham Forest**
 
-- ⏳ ↳ MS 1 · @1.91
-- ⏳ ↳ Korner 9.5 Alt · @1.80
+- ❌ ↳ MS 1 · @1.91 · 2-2
+- ❌ ↳ Korner 9.5 Alt · @1.80 · korner 10-9
+- ❌ ↳ MS 2 · @3.26 · 2-2
 
 **22:30 · Fulham – Arsenal**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.00
+- ✅ ↳ MS 2 & 2.5 Üst · @2.00 · 1-2
+- ✅ ↳ Korner 8.5 Alt · @2.12 · korner 1-5
 
 **22:30 · Manchester United – Sunderland**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.02
+- ❌ ↳ MS 1 & 2.5 Üst · @2.02 · 2-0
 
 **22:30 · Coventry – Brentford**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.23
+- ✅ ↳ MS 2 & 2.5 Üst · @2.23 · 1-3
 
 **22:30 · Crystal Palace – Bournemouth**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.60
+- ❌ ↳ MS 2 & 2.5 Üst · @2.60 · 0-2
 
 **23:15 · Ipswich Town – Chelsea**
 
@@ -42,6 +44,7 @@
 
 - ⏳ ↳ MS 2 & 2.5 Üst · @2.97
 - ⏳ MS 2 · @2.31
+- ⏳ KG Yok · @2.75
 
 ## 29.12.2026 Salı
 

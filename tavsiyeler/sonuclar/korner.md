@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1656/3176 tuttu** (isabet %52, beklenen %58) · -534.24 birim · 138 tahmin sonuç bekliyor
+**1665/3193 tuttu** (isabet %52, beklenen %58) · -538.14 birim · 128 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,30 +10,35 @@
 
 **22:30 · Fulham – Arsenal**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.21
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.41
-- ⏳ 3 En çok korner 1 · @2.82
-- ⏳ 4 En çok korner 1 · @2.82
+- ✅ 🟢 Korner 11.5 Alt · @1.21 · korner 1-5
+- ✅ 🟡 ↳ Korner 10.5 Alt · @1.41 · korner 1-5
+- ❌ 3 En çok korner 1 · @2.82 · korner 1-5
+- ❌ 4 En çok korner 1 · @2.82 · korner 1-5
+- ✅ 🟡 Korner 9.5 Alt · @1.65 · korner 1-5
+- ✅ 🔴 ↳ Korner 8.5 Alt · @2.12 · korner 1-5
+- ❌ 3 En çok korner 1 · @2.94 · korner 1-5
 
 **22:30 · Coventry – Brentford**
 
-- ⏳ 🟢 Korner 11.5 Alt · @1.23
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.43
-- ⏳ 2 En çok korner 1 · @2.43
+- ✅ 🟢 Korner 11.5 Alt · @1.23 · korner 2-9
+- ❌ 🟡 ↳ Korner 10.5 Alt · @1.43 · korner 2-9
+- ❌ 2 En çok korner 1 · @2.43 · korner 2-9
 
 **22:30 · Manchester United – Sunderland**
 
-- ⏳ 🟢 En çok korner 1 · @1.27
+- ❌ 🟢 En çok korner 1 · @1.27 · korner 1-5
+- ✅ 🟢 Korner 11.5 Alt · @1.21 · korner 1-5
+- ✅ 🟡 ↳ Korner 10.5 Alt · @1.41 · korner 1-5
 
 **22:30 · Newcastle United – Nottingham Forest**
 
-- ⏳ 🟡 En çok korner 1 · @1.43
-- ⏳ 🟡 Korner 10.5 Alt · @1.47
-- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.80
+- ✅ 🟡 En çok korner 1 · @1.43 · korner 10-9
+- ❌ 🟡 Korner 10.5 Alt · @1.47 · korner 10-9
+- ❌ 🔴 ↳ Korner 9.5 Alt · @1.80 · korner 10-9
 
 **22:30 · Crystal Palace – Bournemouth**
 
-- ⏳ 🟡 En çok korner 2 · @1.43
+- ✅ 🟡 En çok korner 2 · @1.43 · korner 3-7
 
 **23:15 · Aston Villa – Liverpool**
 
@@ -49,11 +54,13 @@
 - ⏳ 🟢 En çok korner 2 · @1.39
 - ⏳ 🟢 Korner 11.5 Alt · @1.21
 - ⏳ 🟡 ↳ Korner 10.5 Alt · @1.42
+- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.68
 
 **23:15 · Estoril Praia – Alverca FC**
 
 - ⏳ 🟡 Korner 9.5 Alt · @1.62
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @2.07
+- ⏳ 🟢 Korner 11.5 Alt · @1.20
 
 ## 29.12.2026 Salı
 

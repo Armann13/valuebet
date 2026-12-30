@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1832/3399 tuttu** (isabet %54, beklenen %58) · -538.95 birim · 126 tahmin sonuç bekliyor
+**1844/3416 tuttu** (isabet %54, beklenen %58) · -537.41 birim · 115 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,36 +10,42 @@
 
 **22:30 · Manchester United – Sunderland**
 
-- ⏳ MS 1 · @1.40
+- ✅ MS 1 · @1.40 · 2-0
+- ❌ KG Var · @1.66 · 2-0
+- ✅ ↳ Korner 10.5 Alt · @1.41 · korner 1-5
 
 **22:30 · Crystal Palace – Bournemouth**
 
-- ⏳ 2.5 Üst · @1.49
-- ⏳ En çok korner 2 · @1.43
-- ⏳ KG Var · @1.51
+- ❌ 2.5 Üst · @1.49 · 0-2
+- ✅ En çok korner 2 · @1.43 · korner 3-7
+- ❌ KG Var · @1.51 · 0-2
 
 **22:30 · Coventry – Brentford**
 
-- ⏳ MS 2 · @1.59
-- ⏳ ↳ Korner 10.5 Alt · @1.43
-- ⏳ KG Var · @1.45
+- ✅ MS 2 · @1.59 · 1-3
+- ❌ ↳ Korner 10.5 Alt · @1.43 · korner 2-9
+- ✅ KG Var · @1.45 · 1-3
 
 **22:30 · Newcastle United – Nottingham Forest**
 
-- ⏳ En çok korner 1 · @1.43
-- ⏳ KG Var · @1.56
-- ⏳ Korner 10.5 Alt · @1.47
+- ✅ En çok korner 1 · @1.43 · korner 10-9
+- ✅ KG Var · @1.56 · 2-2
+- ❌ Korner 10.5 Alt · @1.47 · korner 10-9
+- ✅ ÇŞ X-2 · @1.61 · 2-2
 
 **22:30 · Fulham – Arsenal**
 
-- ⏳ ↳ Korner 10.5 Alt · @1.41
-- ⏳ 2.5 Üst · @1.71
+- ✅ ↳ Korner 10.5 Alt · @1.41 · korner 1-5
+- ✅ 2.5 Üst · @1.71 · 1-2
+- ✅ KG Var · @1.89 · 1-2
+- ✅ Korner 9.5 Alt · @1.65 · korner 1-5
 
 **23:15 · Ipswich Town – Chelsea**
 
 - ⏳ MS 2 · @1.45
 - ⏳ KG Var · @1.63
 - ⏳ ↳ Korner 10.5 Alt · @1.42
+- ⏳ ↳ Korner 9.5 Alt · @1.68
 
 **23:15 · Estoril Praia – Alverca FC**
 

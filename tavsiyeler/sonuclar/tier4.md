@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**426/1698 tuttu** (isabet %25, beklenen %27) · -335.45 birim · 73 tahmin sonuç bekliyor
+**428/1704 tuttu** (isabet %25, beklenen %27) · -335.52 birim · 67 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,24 +10,24 @@
 
 **22:30 · Manchester United – Sunderland**
 
-- ⏳ ↳ MS 1 & KG Var · @2.88
+- ❌ ↳ MS 1 & KG Var · @2.88 · 2-0
 
 **22:30 · Coventry – Brentford**
 
-- ⏳ ↳ MS 2 & KG Var · @2.94
+- ✅ ↳ MS 2 & KG Var · @2.94 · 1-3
 
 **22:30 · Fulham – Arsenal**
 
-- ⏳ ↳ MS 2 & KG Var · @2.99
+- ✅ ↳ MS 2 & KG Var · @2.99 · 1-2
 
 **22:30 · Newcastle United – Nottingham Forest**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.97
-- ⏳ ↳ MS 1 & KG Var · @3.78
+- ❌ ↳ MS 1 & 2.5 Üst · @2.97 · 2-2
+- ❌ ↳ MS 1 & KG Var · @3.78 · 2-2
 
 **22:30 · Crystal Palace – Bournemouth**
 
-- ⏳ ↳ MS 2 & KG Var · @3.32
+- ❌ ↳ MS 2 & KG Var · @3.32 · 0-2
 
 **23:15 · Ipswich Town – Chelsea**
 
