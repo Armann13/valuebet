@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**991/2646 tuttu** (isabet %37, beklenen %40) · -420.89 birim · 97 tahmin sonuç bekliyor
+**994/2652 tuttu** (isabet %37, beklenen %40) · -419.57 birim · 91 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -33,18 +33,18 @@
 
 **23:15 · Ipswich Town – Chelsea**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.04
+- ✅ ↳ MS 2 & 2.5 Üst · @2.04 · 0-4
 
 **23:15 · Estoril Praia – Alverca FC**
 
-- ⏳ ↳ MS 1 · @2.31
-- ⏳ ↳ Korner 8.5 Alt · @2.07
+- ❌ ↳ MS 1 · @2.31 · 1-1
+- ❌ ↳ Korner 8.5 Alt · @2.07 · korner 5-6
 
 **23:15 · Aston Villa – Liverpool**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @2.97
-- ⏳ MS 2 · @2.31
-- ⏳ KG Yok · @2.75
+- ✅ ↳ MS 2 & 2.5 Üst · @2.97 · 2-5
+- ✅ MS 2 · @2.31 · 2-5
+- ❌ KG Yok · @2.75 · 2-5
 
 ## 29.12.2026 Salı
 

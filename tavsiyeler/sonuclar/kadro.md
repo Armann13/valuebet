@@ -6,10 +6,10 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3538 | 3496 | 1690 | -517.85 |
-| sonra | 2833 | 2805 | 1328 | -425.81 |
+| önce | 3538 | 3521 | 1703 | -516.87 |
+| sonra | 2833 | 2817 | 1331 | -433.73 |
 
-Değişen tahmin: 802 (785 sonuçlandı: eski 540, yeni 418 tuttu).
+Değişen tahmin: 802 (794 sonuçlandı: eski 547, yeni 420 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
 
@@ -17,28 +17,28 @@ Değişen tahmin: 802 (785 sonuçlandı: eski 540, yeni 418 tuttu).
 
 Kadro mesajı: 30.12 22:23
 
-- 🟢 Tier 1: ⏳ 2.5 Üst @1.30, ⏳ Korner 12.5 Alt @1.21 → ⏳ Korner 12.5 Alt @1.22 (değişti)
-- 🟡 Tier 2: ⏳ Korner 10.5 Alt @1.65, ⏳ En çok korner 2 @1.80, ⏳ Korner 11.5 Alt @1.44 → ⏳ Korner 11.5 Alt @1.41 (değişti)
-- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @2.97, ⏳ MS 2 @2.31, ⏳ KG Yok @2.75 → ⏳ KG Yok @2.62 (değişti)
-- 🟣 Tier 4: ⏳ MS 2 & KG Var @3.50 → — (kalktı)
+- 🟢 Tier 1: ✅ 2.5 Üst @1.30, ❌ Korner 12.5 Alt @1.21 → ❌ Korner 12.5 Alt @1.22 (değişti)
+- 🟡 Tier 2: ❌ Korner 10.5 Alt @1.65, ❌ En çok korner 2 @1.80, ❌ Korner 11.5 Alt @1.44 → ❌ Korner 11.5 Alt @1.41 (değişti)
+- 🔴 Tier 3: ✅ MS 2 & 2.5 Üst @2.97, ✅ MS 2 @2.31, ❌ KG Yok @2.75 → ❌ KG Yok @2.62 (değişti)
+- 🟣 Tier 4: ✅ MS 2 & KG Var @3.50 → — (kalktı)
 
 ## 30.12 · Estoril Praia – Alverca FC
 
 Kadro mesajı: 30.12 22:23
 
-- 🟢 Tier 1: ⏳ ÇŞ 1-2 @1.20, ⏳ Korner 11.5 Alt @1.20 → ⏳ ÇŞ 1-2 @1.20, ⏳ Korner 11.5 Alt @1.20 (aynı)
-- 🟡 Tier 2: ⏳ Korner 9.5 Alt @1.62, ⏳ KG Var @1.52 → ⏳ Korner 9.5 Alt @1.69 (değişti)
-- 🔴 Tier 3: ⏳ MS 1 @2.31, ⏳ Korner 8.5 Alt @2.07 → ⏳ MS 1 @2.51 (değişti)
-- 🟣 Tier 4: ⏳ MS 1 & 2.5 Üst @3.70, ⏳ MS X & KG Var @3.99 → ⏳ MS 1 & 2.5 Üst @4.07 (değişti)
+- 🟢 Tier 1: ❌ ÇŞ 1-2 @1.20, ✅ Korner 11.5 Alt @1.20 → ❌ ÇŞ 1-2 @1.20, ✅ Korner 11.5 Alt @1.20 (aynı)
+- 🟡 Tier 2: ❌ Korner 9.5 Alt @1.62, ✅ KG Var @1.52 → ❌ Korner 9.5 Alt @1.69 (değişti)
+- 🔴 Tier 3: ❌ MS 1 @2.31, ❌ Korner 8.5 Alt @2.07 → ❌ MS 1 @2.51 (değişti)
+- 🟣 Tier 4: ❌ MS 1 & 2.5 Üst @3.70, ✅ MS X & KG Var @3.99 → ❌ MS 1 & 2.5 Üst @4.07 (değişti)
 
 ## 30.12 · Ipswich Town – Chelsea
 
 Kadro mesajı: 30.12 22:23
 
-- 🟢 Tier 1: ⏳ En çok korner 2 @1.39, ⏳ Korner 11.5 Alt @1.21 → ⏳ Korner 11.5 Alt @1.20 (değişti)
-- 🟡 Tier 2: ⏳ MS 2 @1.45, ⏳ KG Var @1.63, ⏳ Korner 10.5 Alt @1.42, ⏳ Korner 9.5 Alt @1.68 → ⏳ KG Var @1.63, ⏳ Korner 9.5 Alt @1.68 (değişti)
-- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @2.04 → ⏳ MS 2 & KG Var @3.24 (değişti)
-- 🟣 Tier 4: ⏳ MS 2 & KG Var @2.81 → — (kalktı)
+- 🟢 Tier 1: ✅ En çok korner 2 @1.39, ✅ Korner 11.5 Alt @1.21 → ✅ Korner 11.5 Alt @1.20 (değişti)
+- 🟡 Tier 2: ✅ MS 2 @1.45, ❌ KG Var @1.63, ✅ Korner 10.5 Alt @1.42, ✅ Korner 9.5 Alt @1.68 → ❌ KG Var @1.63, ✅ Korner 9.5 Alt @1.68 (değişti)
+- 🔴 Tier 3: ✅ MS 2 & 2.5 Üst @2.04 → ❌ MS 2 & KG Var @3.24 (değişti)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @2.81 → — (kalktı)
 
 ## 30.12 · Coventry – Brentford
 

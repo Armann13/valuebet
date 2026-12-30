@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1665/3193 tuttu** (isabet %52, beklenen %58) · -538.14 birim · 128 tahmin sonuç bekliyor
+**1670/3206 tuttu** (isabet %52, beklenen %58) · -544.24 birim · 115 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -42,25 +42,25 @@
 
 **23:15 · Aston Villa – Liverpool**
 
-- ⏳ 🟢 Korner 12.5 Alt · @1.21
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.65
-- ⏳ 2 En çok korner 2 · @1.80
-- ⏳ 🟡 En çok korner 2 · @1.80
-- ⏳ 🟡 ↳ Korner 11.5 Alt · @1.44
-- ⏳ 2 En çok korner 2 · @1.76
+- ❌ 🟢 Korner 12.5 Alt · @1.21 · korner 9-5
+- ❌ 🟡 ↳ Korner 10.5 Alt · @1.65 · korner 9-5
+- ❌ 2 En çok korner 2 · @1.80 · korner 9-5
+- ❌ 🟡 En çok korner 2 · @1.80 · korner 9-5
+- ❌ 🟡 ↳ Korner 11.5 Alt · @1.44 · korner 9-5
+- ❌ 2 En çok korner 2 · @1.76 · korner 9-5
 
 **23:15 · Ipswich Town – Chelsea**
 
-- ⏳ 🟢 En çok korner 2 · @1.39
-- ⏳ 🟢 Korner 11.5 Alt · @1.21
-- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.42
-- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.68
+- ✅ 🟢 En çok korner 2 · @1.39 · korner 1-8
+- ✅ 🟢 Korner 11.5 Alt · @1.21 · korner 1-8
+- ✅ 🟡 ↳ Korner 10.5 Alt · @1.42 · korner 1-8
+- ✅ 🟡 ↳ Korner 9.5 Alt · @1.68 · korner 1-8
 
 **23:15 · Estoril Praia – Alverca FC**
 
-- ⏳ 🟡 Korner 9.5 Alt · @1.62
-- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.07
-- ⏳ 🟢 Korner 11.5 Alt · @1.20
+- ❌ 🟡 Korner 9.5 Alt · @1.62 · korner 5-6
+- ❌ 🔴 ↳ Korner 8.5 Alt · @2.07 · korner 5-6
+- ✅ 🟢 Korner 11.5 Alt · @1.20 · korner 5-6
 
 ## 29.12.2026 Salı
 

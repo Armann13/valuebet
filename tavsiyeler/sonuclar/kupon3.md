@@ -2,17 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**95/246 tuttu** (isabet %39, beklenen %39) · -0.85 birim · 6 tahmin sonuç bekliyor
+**95/248 tuttu** (isabet %38, beklenen %39) · -2.85 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 30.12 20:08 gönderilen kupon · 3 maç, oran 22,86
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 0/3 maç tuttu
 
 - ❌ 30.12 22:30 Fulham – Arsenal · En çok korner 1 · @2.94 · korner 1-5
-- ⏳ 30.12 23:15 Ipswich Town – Chelsea · MS 2 & KG Var · @3.20
-- ⏳ 30.12 23:15 Estoril Praia – Alverca FC · MS 1 · @2.43
+- ❌ 30.12 23:15 Ipswich Town – Chelsea · MS 2 & KG Var · @3.20 · 0-4
+- ❌ 30.12 23:15 Estoril Praia – Alverca FC · MS 1 · @2.43 · 1-1
 
 ## 29.12 18:32 gönderilen kupon · 3 maç, oran 19,46
 

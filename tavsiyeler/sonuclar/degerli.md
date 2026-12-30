@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**55/168 tuttu** (isabet %33, beklenen %41) · -38.56 birim · 1 tahmin sonuç bekliyor
+**55/169 tuttu** (isabet %33, beklenen %41) · -39.56 birim
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -10,7 +10,7 @@
 
 **23:15 · Ipswich Town – Chelsea**
 
-- ⏳ MS 2 & KG Var · @3.19
+- ❌ MS 2 & KG Var · @3.19 · 0-4
 
 ## 27.12.2026 Pazar
 
