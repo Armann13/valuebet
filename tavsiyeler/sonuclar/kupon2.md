@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**66/151 tuttu** (isabet %44, beklenen %52) · -16.92 birim · 3 tahmin sonuç bekliyor
+**66/151 tuttu** (isabet %44, beklenen %52) · -16.92 birim · 5 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.12 09:47 gönderilen kupon · 2 maç, oran 4,28
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 30.12 22:30 Coventry – Brentford · En çok korner 1 · @2.43
+- ⏳ 30.12 23:15 Aston Villa – Liverpool · En çok korner 2 · @1.76
 
 ## 29.12 18:32 gönderilen kupon · 2 maç, oran 3,37
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**988/2638 tuttu** (isabet %37, beklenen %40) · -419.24 birim · 100 tahmin sonuç bekliyor
+**988/2638 tuttu** (isabet %37, beklenen %40) · -419.24 birim · 102 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -11,6 +11,7 @@
 **22:30 · Newcastle United – Nottingham Forest**
 
 - ⏳ ↳ MS 1 · @1.91
+- ⏳ ↳ Korner 9.5 Alt · @1.80
 
 **22:30 · Fulham – Arsenal**
 
@@ -40,6 +41,7 @@
 **23:15 · Aston Villa – Liverpool**
 
 - ⏳ ↳ MS 2 & 2.5 Üst · @2.97
+- ⏳ MS 2 · @2.31
 
 ## 29.12.2026 Salı
 

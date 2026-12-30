@@ -2,9 +2,15 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**28/193 tuttu** (isabet %15, beklenen %16) · -41.45 birim · 8 tahmin sonuç bekliyor
+**28/193 tuttu** (isabet %15, beklenen %16) · -41.45 birim · 9 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.12.2026 Çarşamba
+
+**23:15 · Estoril Praia – Alverca FC**
+
+- ⏳ 1-1 · @5.39
 
 ## 29.12.2026 Salı
 

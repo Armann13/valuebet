@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1656/3176 tuttu** (isabet %52, beklenen %58) · -534.24 birim · 131 tahmin sonuç bekliyor
+**1656/3176 tuttu** (isabet %52, beklenen %58) · -534.24 birim · 138 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -19,6 +19,7 @@
 
 - ⏳ 🟢 Korner 11.5 Alt · @1.23
 - ⏳ 🟡 ↳ Korner 10.5 Alt · @1.43
+- ⏳ 2 En çok korner 1 · @2.43
 
 **22:30 · Manchester United – Sunderland**
 
@@ -27,6 +28,8 @@
 **22:30 · Newcastle United – Nottingham Forest**
 
 - ⏳ 🟡 En çok korner 1 · @1.43
+- ⏳ 🟡 Korner 10.5 Alt · @1.47
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.80
 
 **22:30 · Crystal Palace – Bournemouth**
 
@@ -38,10 +41,14 @@
 - ⏳ 🟡 ↳ Korner 10.5 Alt · @1.65
 - ⏳ 2 En çok korner 2 · @1.80
 - ⏳ 🟡 En çok korner 2 · @1.80
+- ⏳ 🟡 ↳ Korner 11.5 Alt · @1.44
+- ⏳ 2 En çok korner 2 · @1.76
 
 **23:15 · Ipswich Town – Chelsea**
 
 - ⏳ 🟢 En çok korner 2 · @1.39
+- ⏳ 🟢 Korner 11.5 Alt · @1.21
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.42
 
 **23:15 · Estoril Praia – Alverca FC**
 

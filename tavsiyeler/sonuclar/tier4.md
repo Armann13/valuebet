@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**426/1698 tuttu** (isabet %25, beklenen %27) · -335.45 birim · 71 tahmin sonuç bekliyor
+**426/1698 tuttu** (isabet %25, beklenen %27) · -335.45 birim · 73 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -23,6 +23,7 @@
 **22:30 · Newcastle United – Nottingham Forest**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @2.97
+- ⏳ ↳ MS 1 & KG Var · @3.78
 
 **22:30 · Crystal Palace – Bournemouth**
 
@@ -39,6 +40,7 @@
 **23:15 · Estoril Praia – Alverca FC**
 
 - ⏳ ↳ MS 1 & 2.5 Üst · @3.70
+- ⏳ ↳ MS X & KG Var · @3.99
 
 ## 29.12.2026 Salı
 

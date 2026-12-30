@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**42/379 tuttu** (isabet %11, beklenen %11) · +297.36 birim · 76 tahmin sonuç bekliyor
+**42/379 tuttu** (isabet %11, beklenen %11) · +297.36 birim · 80 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 30.12 09:47 gönderilen kupon · 4 maç, oran 278.371,54
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 30.12 22:30 Fulham – Arsenal · İY/MS 1/2 · @24.20
+- ⏳ 30.12 22:30 Crystal Palace – Bournemouth · İY/MS 1/2 · @23.75
+- ⏳ 30.12 22:30 Coventry – Brentford · İY/MS 1/2 · @21.15
+- ⏳ 30.12 23:15 Ipswich Town – Chelsea · İY/MS 1/2 · @22.90
 
 ## 29.12 18:32 gönderilen kupon · 4 maç, oran 177.816,97
 

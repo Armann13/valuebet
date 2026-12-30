@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1191/1691 tuttu** (isabet %70, beklenen %73) · -215.76 birim · 103 tahmin sonuç bekliyor
+**1191/1691 tuttu** (isabet %70, beklenen %73) · -215.76 birim · 104 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -37,6 +37,7 @@
 **23:15 · Ipswich Town – Chelsea**
 
 - ⏳ En çok korner 2 · @1.39
+- ⏳ Korner 11.5 Alt · @1.21
 
 ## 29.12.2026 Salı
 
