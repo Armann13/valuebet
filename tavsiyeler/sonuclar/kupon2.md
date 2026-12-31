@@ -2,9 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**66/154 tuttu** (isabet %43, beklenen %52) · -19.92 birim · 2 tahmin sonuç bekliyor
+**66/154 tuttu** (isabet %43, beklenen %52) · -19.92 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 31.12 20:23 gönderilen kupon · 2 maç, oran 4,20
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 01.01 18:00 Watford – Queens Park Rangers · En çok korner 1 · @2.22
+- ⏳ 01.01 20:30 Burnley – Sheffield United · En çok korner 1 · @1.89
 
 ## 30.12 09:47 gönderilen kupon · 2 maç, oran 4,28
 

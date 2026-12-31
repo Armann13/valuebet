@@ -2,9 +2,31 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1201/1704 tuttu** (isabet %70, beklenen %73) · -216.28 birim · 93 tahmin sonuç bekliyor
+**1201/1704 tuttu** (isabet %70, beklenen %73) · -216.28 birim · 98 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 01.01.2027 Cuma
+
+**18:00 · Southampton – Cardiff City**
+
+- ⏳ KG Var · @1.20
+
+**18:00 · West Bromwich – Stoke City**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**18:00 · Norwich City – Lincoln City**
+
+- ⏳ En çok korner 1 · @1.24
+
+**18:00 · Wrexham – Bolton**
+
+- ⏳ Korner 11.5 Alt · @1.23
+
+**23:00 · Leeds United – Everton**
+
+- ⏳ Korner 11.5 Alt · @1.21
 
 ## 30.12.2026 Çarşamba
 

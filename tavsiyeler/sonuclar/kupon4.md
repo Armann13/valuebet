@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**98/308 tuttu** (isabet %32, beklenen %37) · -43.52 birim · 4 tahmin sonuç bekliyor
+**98/308 tuttu** (isabet %32, beklenen %37) · -43.52 birim · 8 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 31.12 20:23 gönderilen kupon · 4 maç, oran 63,25
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 01.01 15:30 Millwall – Wolverhampton · En çok korner 1 · @2.68
+- ⏳ 01.01 18:00 Rochdale – Chesterfield · MS 2 & KG Var · @2.67
+- ⏳ 01.01 18:00 Swansea City – Charlton · MS 1 & KG Var · @2.87
+- ⏳ 01.01 18:00 Norwich City – Lincoln City · MS 1 & KG Var · @3.08
 
 ## 29.12 18:32 gönderilen kupon · 4 maç, oran 66,63
 

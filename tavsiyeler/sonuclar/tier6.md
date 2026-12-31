@@ -2,9 +2,131 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**236/2232 tuttu** (isabet %11, beklenen %11) · -510.37 birim · 75 tahmin sonuç bekliyor
+**236/2232 tuttu** (isabet %11, beklenen %11) · -510.37 birim · 105 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 01.01.2027 Cuma
+
+**15:30 · Millwall – Wolverhampton**
+
+- ⏳ 1-2 · @7.61
+
+**18:00 · Swansea City – Charlton**
+
+- ⏳ 2-1 · @7.07
+
+**18:00 · Wigan Athletic – Bradford**
+
+- ⏳ 0-1 · @5.26
+
+**18:00 · Birmingham – Portsmouth**
+
+- ⏳ 1-0 · @5.77
+
+**18:00 · Walsall – Cheltenham**
+
+- ⏳ 2-1 · @6.27
+
+**18:00 · Port Vale – Fleetwood**
+
+- ⏳ 1-0 · @5.30
+
+**18:00 · Colchester – Rotherham**
+
+- ⏳ 1-1 · @4.64
+
+**18:00 · Sheffield Wednesday – Huddersfield**
+
+- ⏳ 1-2 · @6.73
+
+**18:00 · Bromley – Stevenage**
+
+- ⏳ 0-1 · @5.61
+
+**18:00 · Grimsby Town – Tranmere**
+
+- ⏳ 2-1 · @6.40
+
+**18:00 · Blackpool – Doncaster**
+
+- ⏳ 1-2 · @7.00
+
+**18:00 · Accrington – Shrewsbury**
+
+- ⏳ 1-0 · @5.46
+
+**18:00 · West Bromwich – Stoke City**
+
+- ⏳ 1-0 · @6.41
+
+**18:00 · Crewe Alexandra – Oldham**
+
+- ⏳ 2-1 · @6.58
+
+**18:00 · Bristol City – West Ham**
+
+- ⏳ 1-2 · @7.09
+
+**18:00 · Wimbledon – Peterborough**
+
+- ⏳ 1-2 · @6.93
+
+**18:00 · Wrexham – Bolton**
+
+- ⏳ 1-0 · @6.11
+
+**18:00 · Norwich City – Lincoln City**
+
+- ⏳ 2-1 · @7.06
+
+**18:00 · Reading – MK Dons**
+
+- ⏳ 2-1 · @6.47
+
+**18:00 · Swindon Town – Crawley Town**
+
+- ⏳ 2-1 · @6.54
+
+**18:00 · Leyton Orient – Oxford**
+
+- ⏳ 1-2 · @7.07
+
+**18:00 · Watford – Queens Park Rangers**
+
+- ⏳ 1-2 · @8.03
+
+**18:00 · Derby County – Blackburn Rovers**
+
+- ⏳ 2-1 · @8.02
+
+**18:00 · Southampton – Cardiff City**
+
+- ⏳ 2-1 · @8.47
+
+**18:00 · Barnsley – Notts County**
+
+- ⏳ 1-2 · @7.44
+
+**18:00 · York City – Salford City**
+
+- ⏳ 1-2 · @8.46
+
+**18:00 · Newport – Barnet**
+
+- ⏳ 1-2 · @7.08
+
+**18:00 · Wycombe – Leicester City**
+
+- ⏳ 2-1 · @8.31
+
+**20:30 · Burnley – Sheffield United**
+
+- ⏳ 1-2 · @7.94
+
+**23:00 · Leeds United – Everton**
+
+- ⏳ 1-0 · @5.52
 
 ## 30.12.2026 Çarşamba
 

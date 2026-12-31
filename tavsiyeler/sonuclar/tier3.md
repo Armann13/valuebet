@@ -2,9 +2,127 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**996/2655 tuttu** (isabet %38, beklenen %40) · -417.92 birim · 88 tahmin sonuç bekliyor
+**996/2655 tuttu** (isabet %38, beklenen %40) · -417.92 birim · 123 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 01.01.2027 Cuma
+
+**15:30 · Millwall – Wolverhampton**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.94
+- ⏳ ↳ Korner 10.5 Üst · @1.71
+
+**18:00 · Rochdale – Chesterfield**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @1.94
+
+**18:00 · Swansea City – Charlton**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.01
+- ⏳ ↳ Korner 9.5 Alt · @2.02
+
+**18:00 · Grimsby Town – Tranmere**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.08
+
+**18:00 · West Bromwich – Stoke City**
+
+- ⏳ ↳ MS 1 · @2.04
+- ⏳ ↳ Korner 10.5 Üst · @1.92
+
+**18:00 · Middlesbrough – Preston**
+
+- ⏳ ↳ MS 1 & KG Var · @2.50
+- ⏳ ↳ Korner 11.5 Üst · @2.04
+
+**18:00 · Norwich City – Lincoln City**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.19
+
+**18:00 · Bristol City – West Ham**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.24
+- ⏳ ↳ Korner 9.5 Alt · @2.04
+
+**18:00 · Reading – MK Dons**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.32
+
+**18:00 · Walsall – Cheltenham**
+
+- ⏳ ↳ MS 1 & KG Var · @2.55
+
+**18:00 · Swindon Town – Crawley Town**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.55
+
+**18:00 · Birmingham – Portsmouth**
+
+- ⏳ ↳ İY/MS 1/1 · @2.44
+- ⏳ ↳ Korner 9.5 Alt · @1.85
+
+**18:00 · Southampton – Cardiff City**
+
+- ⏳ ↳ MS 1 & KG Var · @2.59
+
+**18:00 · Sheffield Wednesday – Huddersfield**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.70
+
+**18:00 · Wrexham – Bolton**
+
+- ⏳ ↳ İY/MS 1/1 · @2.72
+
+**18:00 · Wycombe – Leicester City**
+
+- ⏳ ↳ MS 1 · @2.62
+
+**18:00 · Crewe Alexandra – Oldham**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @2.75
+
+**18:00 · York City – Salford City**
+
+- ⏳ ↳ MS 2 · @2.68
+
+**18:00 · Accrington – Shrewsbury**
+
+- ⏳ ↳ İY/MS 1/1 · @2.79
+
+**18:00 · Wimbledon – Peterborough**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.86
+
+**18:00 · Blackpool – Doncaster**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @2.93
+
+**18:00 · Leyton Orient – Oxford**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.07
+
+**18:00 · Watford – Queens Park Rangers**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.29
+- ⏳ ↳ Korner 9.5 Alt · @1.85
+
+**18:00 · Newport – Barnet**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.21
+
+**18:00 · Derby County – Blackburn Rovers**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.35
+- ⏳ ↳ Korner 9.5 Alt · @1.96
+
+**20:30 · Burnley – Sheffield United**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.28
+
+**23:00 · Leeds United – Everton**
+
+- ⏳ ↳ İY/MS 1/1 · @2.47
 
 ## 30.12.2026 Çarşamba
 

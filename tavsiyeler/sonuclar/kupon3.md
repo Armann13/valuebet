@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**96/249 tuttu** (isabet %39, beklenen %39) · -1.24 birim · 3 tahmin sonuç bekliyor
+**96/249 tuttu** (isabet %39, beklenen %39) · -1.24 birim · 6 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 31.12 20:23 gönderilen kupon · 3 maç, oran 18,54
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 01.01 18:00 Middlesbrough – Preston · MS 1 & KG Var · @2.50
+- ⏳ 01.01 18:00 Bristol City – West Ham · En çok korner 1 · @3.04
+- ⏳ 01.01 18:00 Wrexham – Bolton · En çok korner 2 · @2.44
 
 ## 30.12 20:08 gönderilen kupon · 3 maç, oran 22,86
 

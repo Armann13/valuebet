@@ -2,9 +2,95 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**431/1711 tuttu** (isabet %25, beklenen %27) · -332.28 birim · 60 tahmin sonuç bekliyor
+**431/1711 tuttu** (isabet %25, beklenen %27) · -332.28 birim · 81 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 01.01.2027 Cuma
+
+**15:30 · Millwall – Wolverhampton**
+
+- ⏳ ↳ MS 2 & KG Var · @3.77
+
+**18:00 · Rochdale – Chesterfield**
+
+- ⏳ ↳ MS 2 & KG Var · @2.67
+
+**18:00 · Swansea City – Charlton**
+
+- ⏳ ↳ MS 1 & KG Var · @2.87
+
+**18:00 · Grimsby Town – Tranmere**
+
+- ⏳ ↳ MS 1 & KG Var · @2.74
+
+**18:00 · Norwich City – Lincoln City**
+
+- ⏳ ↳ MS 1 & KG Var · @3.08
+
+**18:00 · Reading – MK Dons**
+
+- ⏳ ↳ MS 1 & KG Var · @3.04
+
+**18:00 · Bristol City – West Ham**
+
+- ⏳ ↳ MS 2 & KG Var · @3.17
+
+**18:00 · Sheffield Wednesday – Huddersfield**
+
+- ⏳ ↳ MS 2 & KG Var · @3.41
+
+**18:00 · Swindon Town – Crawley Town**
+
+- ⏳ ↳ MS 1 & KG Var · @3.32
+
+**18:00 · West Bromwich – Stoke City**
+
+- ⏳ ↳ İY/MS 1/1 · @3.26
+
+**18:00 · Barnsley – Notts County**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.34
+
+**18:00 · Wimbledon – Peterborough**
+
+- ⏳ ↳ MS 2 & KG Var · @3.54
+
+**18:00 · Blackpool – Doncaster**
+
+- ⏳ ↳ MS 2 & KG Var · @3.63
+
+**18:00 · Crewe Alexandra – Oldham**
+
+- ⏳ ↳ MS 1 & KG Var · @3.54
+
+**18:00 · Wycombe – Leicester City**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.76
+
+**18:00 · Leyton Orient – Oxford**
+
+- ⏳ ↳ MS 2 & KG Var · @3.78
+
+**18:00 · York City – Salford City**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.80
+
+**18:00 · Watford – Queens Park Rangers**
+
+- ⏳ ↳ MS 2 & KG Var · @4.09
+
+**18:00 · Newport – Barnet**
+
+- ⏳ ↳ MS 2 & KG Var · @3.99
+
+**18:00 · Derby County – Blackburn Rovers**
+
+- ⏳ ↳ MS 1 & KG Var · @4.21
+
+**20:30 · Burnley – Sheffield United**
+
+- ⏳ ↳ MS 2 & KG Var · @4.14
 
 ## 30.12.2026 Çarşamba
 

@@ -2,9 +2,78 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1672/3208 tuttu** (isabet %52, beklenen %58) · -543.37 birim · 113 tahmin sonuç bekliyor
+**1672/3208 tuttu** (isabet %52, beklenen %58) · -543.37 birim · 141 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 01.01.2027 Cuma
+
+**15:30 · Millwall – Wolverhampton**
+
+- ⏳ 🟡 Korner 9.5 Üst · @1.40
+- ⏳ 🔴 ↳ Korner 10.5 Üst · @1.71
+- ⏳ 4 En çok korner 1 · @2.68
+
+**18:00 · Norwich City – Lincoln City**
+
+- ⏳ 🟢 En çok korner 1 · @1.24
+
+**18:00 · Wrexham – Bolton**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.23
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.43
+- ⏳ 3 En çok korner 2 · @2.44
+
+**18:00 · Southampton – Cardiff City**
+
+- ⏳ 🟡 En çok korner 1 · @1.53
+
+**18:00 · Birmingham – Portsmouth**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.50
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.85
+
+**18:00 · Watford – Queens Park Rangers**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.50
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.85
+- ⏳ 2 En çok korner 1 · @2.22
+
+**18:00 · Swansea City – Charlton**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.61
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.02
+
+**18:00 · Derby County – Blackburn Rovers**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.57
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.96
+
+**18:00 · West Bromwich – Stoke City**
+
+- ⏳ 🟡 Korner 9.5 Üst · @1.54
+- ⏳ 🔴 ↳ Korner 10.5 Üst · @1.92
+
+**18:00 · Middlesbrough – Preston**
+
+- ⏳ 🟡 Korner 10.5 Üst · @1.64
+- ⏳ 🔴 ↳ Korner 11.5 Üst · @2.04
+
+**18:00 · Bristol City – West Ham**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.62
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.04
+- ⏳ 3 En çok korner 1 · @3.04
+
+**20:30 · Burnley – Sheffield United**
+
+- ⏳ 🟡 En çok korner 1 · @1.89
+- ⏳ 2 En çok korner 1 · @1.89
+
+**23:00 · Leeds United – Everton**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.21
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.42
 
 ## 30.12.2026 Çarşamba
 
