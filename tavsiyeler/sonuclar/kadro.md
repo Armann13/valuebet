@@ -6,10 +6,10 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3538 | 3521 | 1703 | -516.87 |
-| sonra | 2833 | 2817 | 1331 | -433.73 |
+| önce | 3538 | 3525 | 1704 | -518.29 |
+| sonra | 2833 | 2822 | 1332 | -436.37 |
 
-Değişen tahmin: 802 (794 sonuçlandı: eski 547, yeni 420 tuttu).
+Değişen tahmin: 802 (796 sonuçlandı: eski 548, yeni 420 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
 
@@ -193,7 +193,7 @@ Kadro mesajı: 29.12 21:52
 - 🟢 Tier 1: ✅ ÇŞ 1-2 @1.20 → ✅ ÇŞ 1-2 @1.20 (aynı)
 - 🟡 Tier 2: ✅ En çok korner 1 @1.92 → ✅ En çok korner 1 @1.97 (aynı)
 - 🔴 Tier 3: ✅ MS 2 @2.10 → ✅ MS 2 @2.10 (aynı)
-- 🟣 Tier 4: ⏳ İY/MS 2/2 @3.39 → ⏳ İY/MS 2/2 @3.40 (aynı)
+- 🟣 Tier 4: ❌ İY/MS 2/2 @3.39 → ❌ İY/MS 2/2 @3.40 (aynı)
 
 ## 29.12 · Burnley – Lincoln City
 
@@ -202,7 +202,7 @@ Kadro mesajı: 29.12 21:52
 - 🟢 Tier 1: ✅ ÇŞ 1-X @1.23, ✅ En çok korner 1 @1.44, ✅ ÇŞ 1-2 @1.20 → ✅ ÇŞ 1-2 @1.20, ✅ En çok korner 1 @1.44 (değişti)
 - 🟡 Tier 2: ✅ 2.5 Alt @1.69 → — (kalktı)
 - 🔴 Tier 3: ✅ MS 1 @2.05 → ✅ MS 1 @2.16 (aynı)
-- 🟣 Tier 4: ❌ MS 1 & 2.5 Üst @3.28 → ⏳ İY/MS 1/1 @3.48 (değişti)
+- 🟣 Tier 4: ❌ MS 1 & 2.5 Üst @3.28 → ❌ İY/MS 1/1 @3.48 (değişti)
 
 ## 29.12 · Colchester – Crawley Town
 
@@ -267,8 +267,8 @@ Kadro mesajı: 29.12 21:52
 
 - 🟢 Tier 1: ✅ ÇŞ 1-2 @1.20, ✅ Korner 8.5 Üst @1.22 → ✅ Korner 8.5 Üst @1.22 (değişti)
 - 🟡 Tier 2: ❌ KG Yok @1.72, ✅ Korner 10.5 Üst @1.65, ✅ Korner 9.5 Üst @1.43 → ✅ MS 1 @1.66, ✅ Korner 9.5 Üst @1.43 (değişti)
-- 🔴 Tier 3: ✅ Korner 11.5 Üst @2.07, ✅ MS 1 @1.85 → ⏳ İY/MS 1/1 @2.53 (değişti)
-- 🟣 Tier 4: ⏳ İY/MS 1/1 @2.89 → — (kalktı)
+- 🔴 Tier 3: ✅ Korner 11.5 Üst @2.07, ✅ MS 1 @1.85 → ❌ İY/MS 1/1 @2.53 (değişti)
+- 🟣 Tier 4: ❌ İY/MS 1/1 @2.89 → — (kalktı)
 
 ## 29.12 · Northampton – Cheltenham
 
@@ -300,7 +300,7 @@ Kadro mesajı: 29.12 21:52
 Kadro mesajı: 29.12 21:52
 
 - 🟡 Tier 2: ✅ MS 1 @1.57 → ✅ MS 1 @1.59 (aynı)
-- 🔴 Tier 3: ⏳ İY/MS 1/1 @2.44 → ⏳ İY/MS 1/1 @2.49 (aynı)
+- 🔴 Tier 3: ❌ İY/MS 1/1 @2.44 → ❌ İY/MS 1/1 @2.49 (aynı)
 
 ## 29.12 · Rochdale – Salford City
 
@@ -395,7 +395,7 @@ Kadro mesajı: 29.12 21:39
 
 - 🟢 Tier 1: ✅ Korner 11.5 Alt @1.23 → ✅ Korner 11.5 Alt @1.20 (aynı)
 - 🟡 Tier 2: ✅ MS 2 @1.69, ✅ Korner 10.5 Alt @1.43, ✅ Korner 9.5 Alt @1.67 → ✅ MS 2 @1.58, ✅ Korner 9.5 Alt @1.68 (değişti)
-- 🔴 Tier 3: ⏳ İY/MS 2/2 @2.58 → ⏳ İY/MS 2/2 @2.36 (aynı)
+- 🔴 Tier 3: ✅ İY/MS 2/2 @2.58 → ✅ İY/MS 2/2 @2.36 (aynı)
 
 ## 29.12 · Tottenham – Brighton
 

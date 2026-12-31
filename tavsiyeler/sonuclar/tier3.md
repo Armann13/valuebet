@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**994/2652 tuttu** (isabet %37, beklenen %40) · -419.57 birim · 91 tahmin sonuç bekliyor
+**996/2655 tuttu** (isabet %38, beklenen %40) · -417.92 birim · 88 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -50,7 +50,7 @@
 
 **21:00 · Wrexham – Blackburn Rovers**
 
-- ❌ ↳ İY/MS 1/1 · @2.41
+- ❌ ↳ İY/MS 1/1 · @2.41 · İY 0-0, MS 0-1
 - ❌ ↳ Korner 8.5 Alt · @2.30 · korner 7-2
 - ❌ ↳ Korner 9.5 Üst · @1.73 · korner 7-2
 
@@ -68,7 +68,7 @@
 
 **22:30 · Hull City – Leeds United**
 
-- ⏳ ↳ İY/MS 2/2 · @2.58
+- ✅ ↳ İY/MS 2/2 · @2.58 · İY 0-3, MS 0-5
 
 **22:45 · Norwich City – Charlton**
 
@@ -81,7 +81,7 @@
 
 **22:45 · West Bromwich – Preston**
 
-- ❌ ↳ İY/MS 1/1 · @1.71
+- ❌ ↳ İY/MS 1/1 · @1.71 · İY 0-4, MS 0-6
 - ❌ ↳ Korner 10.5 Alt · @1.81 · korner 8-7
 - ❌ ↳ MS 1 & 2.5 Üst · @1.92 · 0-6
 
@@ -143,7 +143,7 @@
 
 **22:45 · Port Vale – Bristol Rovers**
 
-- ⏳ ↳ İY/MS 1/1 · @2.44
+- ❌ ↳ İY/MS 1/1 · @2.44 · İY 0-0, MS 1-0
 
 **22:45 · Sheffield Wednesday – Mansfield**
 
@@ -181,7 +181,7 @@
 
 **22:45 · Newport – Shrewsbury**
 
-- ❌ ↳ İY/MS 1/1 · @2.76
+- ❌ ↳ İY/MS 1/1 · @2.76 · İY 0-0, MS 0-0
 
 **22:45 · Plymouth – MK Dons**
 
@@ -227,7 +227,7 @@
 
 **23:45 · Benfica – Sporting Lizbon**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @2.07
+- ✅ ↳ MS 1 & 2.5 Üst · @2.07 · 3-1
 
 ## 28.12.2026 Pazartesi
 

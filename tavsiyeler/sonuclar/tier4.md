@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**430/1708 tuttu** (isabet %25, beklenen %27) · -332.03 birim · 63 tahmin sonuç bekliyor
+**431/1711 tuttu** (isabet %25, beklenen %27) · -332.28 birim · 60 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -46,7 +46,7 @@
 
 **21:45 · Casa Pia AC – Famalicao**
 
-- ❌ ↳ İY/MS 2/2 · @3.38
+- ❌ ↳ İY/MS 2/2 · @3.38 · İY 1-1, MS 2-2
 
 **22:00 · Forest Green – Solihull Moors**
 
@@ -111,7 +111,7 @@
 
 **22:45 · Derby County – Sheffield United**
 
-- ❌ ↳ İY/MS 2/2 · @3.19
+- ❌ ↳ İY/MS 2/2 · @3.19 · İY 2-0, MS 2-2
 
 **22:45 · Wycombe – Stevenage**
 
@@ -127,7 +127,7 @@
 
 **22:45 · Bristol City – Stoke City**
 
-- ⏳ ↳ İY/MS 2/2 · @3.39
+- ❌ ↳ İY/MS 2/2 · @3.39 · İY 0-0, MS 0-3
 
 **22:45 · Gillingham – Barnet**
 
@@ -165,7 +165,7 @@
 
 **22:45 · Millwall – Portsmouth**
 
-- ⏳ ↳ İY/MS 1/1 · @2.89
+- ❌ ↳ İY/MS 1/1 · @2.89 · İY 1-1, MS 4-2
 
 **23:00 · Birmingham – Cardiff City**
 
@@ -182,7 +182,7 @@
 
 **23:45 · Benfica – Sporting Lizbon**
 
-- ⏳ ↳ MS 1 & KG Var · @2.75
+- ✅ ↳ MS 1 & KG Var · @2.75 · 3-1
 
 ## 28.12.2026 Pazartesi
 

@@ -2,16 +2,16 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**95/305 tuttu** (isabet %31, beklenen %37) · -48.94 birim · 7 tahmin sonuç bekliyor
+**98/308 tuttu** (isabet %32, beklenen %37) · -43.52 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 29.12 18:32 gönderilen kupon · 4 maç, oran 66,63
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
 - ❌ 29.12 22:45 West Bromwich – Preston · MS 1 & KG Var · @2.95 · 0-6
-- ⏳ 29.12 23:45 Benfica – Sporting Lizbon · MS 1 & KG Var · @2.84
+- ✅ 29.12 23:45 Benfica – Sporting Lizbon · MS 1 & KG Var · @2.84 · 3-1
 - ❌ 30.12 22:30 Fulham – Arsenal · En çok korner 1 · @2.82 · korner 1-5
 - ❌ 30.12 23:15 Ipswich Town – Chelsea · MS 2 & KG Var · @2.82 · 0-4
 
@@ -26,21 +26,21 @@ sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
 ## 28.12 20:19 gönderilen kupon · 4 maç, oran 50,39
 
-sonuç bekleniyor (2 maç tuttu, diğerleri ⏳)
+❌ 3/4 maç tuttu
 
 - ✅ 29.12 22:45 Wimbledon – Luton Town · MS 2 & KG Var · @2.67 · 1-3
 - ✅ 29.12 22:45 Middlesbrough – Bolton · MS 1 & KG Var · @2.34 · 3-2
 - ❌ 29.12 23:15 Everton – Manchester City · MS 2 & KG Var · @2.85 · 0-0
-- ⏳ 29.12 23:45 Benfica – Sporting Lizbon · MS 1 & KG Var · @2.83
+- ✅ 29.12 23:45 Benfica – Sporting Lizbon · MS 1 & KG Var · @2.83 · 3-1
 
 ## 28.12 14:49 gönderilen kupon · 4 maç, oran 78,01
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+❌ 2/4 maç tuttu
 
 - ✅ 28.12 21:00 Maritimo – Braga · En çok korner 1 · @3.09 · korner 4-3
 - ❌ 29.12 22:45 Watford – Wolverhampton · En çok korner 1 · @3.21 · korner 4-8
 - ❌ 29.12 23:15 Everton – Manchester City · MS 2 & KG Var · @2.86 · 0-0
-- ⏳ 29.12 23:45 Benfica – Sporting Lizbon · MS 1 & KG Var · @2.75
+- ✅ 29.12 23:45 Benfica – Sporting Lizbon · MS 1 & KG Var · @2.75 · 3-1
 
 ## 27.12 08:59 gönderilen kupon · 4 maç, oran 42,04
 

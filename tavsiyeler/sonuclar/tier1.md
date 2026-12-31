@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1200/1703 tuttu** (isabet %70, beklenen %73) · -216.48 birim · 94 tahmin sonuç bekliyor
+**1201/1704 tuttu** (isabet %70, beklenen %73) · -216.28 birim · 93 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -103,7 +103,7 @@
 
 **23:45 · Benfica – Sporting Lizbon**
 
-- ⏳ Korner 11.5 Alt · @1.20
+- ✅ Korner 11.5 Alt · @1.20 · korner 5-4
 
 ## 28.12.2026 Pazartesi
 
