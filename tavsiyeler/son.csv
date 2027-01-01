@@ -1,34 +1,33 @@
 maç,lig,tarih,saat,baslama,gün,mbs,kaynak,hg,ag,div,home,away,tahmin,p,odd,değer,gerçek_değer,sıra,merdiven,seviye
-Paris – Le Havre,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Paris FC,Le Havre,MS 1,0.7854764137202611,1.21,-0.04957353939848408,False,0.0,False,🟢 Tier 1 — Düşük risk
-Sporting Lizbon – Santa Clara,P1,02.01,23:30,2027-01-02 23:30,2027-01-02,1,oran,,,P1,Sp Lisbon,Santa Clara,MS 1,0.7848269010220135,1.21,-0.050359449763363706,False,0.0,False,🟢 Tier 1 — Düşük risk
+Paris – Le Havre,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Paris FC,Le Havre,MS 1,0.7855593107954179,1.21,-0.049473233937544436,False,0.0,False,🟢 Tier 1 — Düşük risk
+Sporting Lizbon – Santa Clara,P1,02.01,23:30,2027-01-02 23:30,2027-01-02,1,oran,,,P1,Sp Lisbon,Santa Clara,MS 1,0.7847554008155571,1.21,-0.050445965013176,False,0.0,False,🟢 Tier 1 — Düşük risk
+Real Madrid – Getafe,SP1,03.01,18:15,2027-01-03 18:15,2027-01-03,1,model,,,SP1,Real Madrid,Getafe,2.5 Üst,0.7782408687353234,1.2,-0.06611095751761198,False,0.0,False,🟢 Tier 1 — Düşük risk
+Liverpool – Coventry,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Liverpool,Coventry,2.5 Üst,0.7695610294837366,1.21,-0.06883115432467868,False,0.0,False,🟢 Tier 1 — Düşük risk
 AFC Fylde – Boreham Wood,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Fylde,Boreham Wood,2.5 Üst,0.7635511689587939,1.2,-0.08373859724944732,False,0.0,False,🟢 Tier 1 — Düşük risk
-Parma – Napoli,I1,03.01,20:00,2027-01-03 20:00,2027-01-03,1,oran,,,I1,Parma,Napoli,MS 2,0.7494030493956612,1.26,-0.055752157761466914,False,0.0,False,🟢 Tier 1 — Düşük risk
-Carlisle – Solihull Moors,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Carlisle,Solihull,MS 1,0.7320042593852821,1.27,-0.07035459058069171,False,0.0,False,🟢 Tier 1 — Düşük risk
+Parma – Napoli,I1,03.01,20:00,2027-01-03 20:00,2027-01-03,1,oran,,,I1,Parma,Napoli,MS 2,0.7428374908011529,1.27,-0.05659638668253575,False,0.0,False,🟢 Tier 1 — Düşük risk
+Inter – Sassuolo,I1,03.01,14:30,2027-01-03 14:30,2027-01-03,1,oran,,,I1,Inter,Sassuolo,MS 1 & 2.5 Üst,0.7315859983858073,1.35,-0.012358902179160136,False,0.0,False,🟢 Tier 1 — Düşük risk
 Cadiz – Albacete,SP2,03.01,18:15,2027-01-03 18:15,2027-01-03,1,oran,,,SP2,Cadiz,Albacete,ÇŞ 1-2,0.7295819350488288,1.2,-0.12450167794140543,False,0.0,False,🟢 Tier 1 — Düşük risk
-Inter – Sassuolo,I1,03.01,14:30,2027-01-03 14:30,2027-01-03,1,oran,,,I1,Inter,Sassuolo,MS 1 & 2.5 Üst,0.7263304576326038,1.35,-0.019453882195984762,False,0.0,False,🟢 Tier 1 — Düşük risk
-Udinese – Atalanta,I1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,I1,Udinese,Atalanta,ÇŞ X-2,0.7256303088785502,1.2,-0.12924362934573985,False,0.0,False,🟢 Tier 1 — Düşük risk
+Udinese – Atalanta,I1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,I1,Udinese,Atalanta,ÇŞ X-2,0.7283512563257875,1.2,-0.12597849240905512,False,0.0,False,🟢 Tier 1 — Düşük risk
 Estoril Praia – Maritimo,P1,04.01,23:15,2027-01-04 23:15,2027-01-04,1,oran,,,P1,Estoril,Maritimo,ÇŞ 1-X,0.725476974636776,1.2,-0.1294276304358689,False,0.0,False,🟢 Tier 1 — Düşük risk
 Las Palmas – Tenerife,SP2,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP2,Las Palmas,Tenerife,ÇŞ 1-2,0.7248361113043167,1.2,-0.13019666643481997,False,0.0,False,🟢 Tier 1 — Düşük risk
-Southampton – Cardiff City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Southampton,Cardiff,KG Var,0.724099054173622,1.21,-0.12384014444991742,False,0.0,False,🟢 Tier 1 — Düşük risk
-AS Roma – Frosinone,I1,02.01,20:00,2027-01-02 20:00,2027-01-02,1,oran,,,I1,Roma,Frosinone,MS 1,0.723026957594494,1.3,-0.060064955127157815,False,0.0,False,🟢 Tier 1 — Düşük risk
-Sunderland – Hull City,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Sunderland,Hull,ÇŞ 1-2,0.7230063688764927,1.21,-0.12516229365944387,False,0.0,False,🟢 Tier 1 — Düşük risk
 Clermont – Pau,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Clermont,Pau FC,ÇŞ 1-2,0.7216884202863842,1.21,-0.12675701145347507,False,0.0,False,🟢 Tier 1 — Düşük risk
-West Bromwich – Stoke City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,West Brom,Stoke,ÇŞ 1-2,0.7207768183008241,1.21,-0.12786004985600286,False,0.0,False,🟢 Tier 1 — Düşük risk
-Levante – Valencia,SP1,02.01,18:15,2027-01-02 18:15,2027-01-02,1,oran,,,SP1,Levante,Valencia,ÇŞ 1-2,0.7203708430284472,1.21,-0.12835127993557893,False,0.0,False,🟢 Tier 1 — Düşük risk
+Southampton – Cardiff City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Southampton,Cardiff,KG Var,0.7212435396152791,1.21,-0.12729531706551234,False,0.0,False,🟢 Tier 1 — Düşük risk
+Sunderland – Hull City,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Sunderland,Hull,ÇŞ 1-2,0.7208056087816267,1.21,-0.1278252133742317,False,0.0,False,🟢 Tier 1 — Düşük risk
+West Bromwich – Stoke City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,West Brom,Stoke,ÇŞ 1-2,0.7207768183008243,1.21,-0.12786004985600263,False,0.0,False,🟢 Tier 1 — Düşük risk
+Levante – Valencia,SP1,02.01,18:15,2027-01-02 18:15,2027-01-02,1,oran,,,SP1,Levante,Valencia,ÇŞ 1-2,0.7203708430284471,1.21,-0.12835127993557904,False,0.0,False,🟢 Tier 1 — Düşük risk
 Dijon – Nantes,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Dijon,Nantes,ÇŞ 1-2,0.7203362704166679,1.21,-0.12839311279583188,False,0.0,False,🟢 Tier 1 — Düşük risk
 Dunkerque – US Boulogne,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Dunkerque,Boulogne,ÇŞ 1-2,0.7195421117595998,1.21,-0.1293540447708843,False,0.0,False,🟢 Tier 1 — Düşük risk
-Torino – Venezia,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Torino,Venezia,ÇŞ 1-2,0.7188340937867227,1.21,-0.13021074651806552,False,0.0,False,🟢 Tier 1 — Düşük risk
+Torino – Venezia,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Torino,Venezia,ÇŞ 1-2,0.7176599549291083,1.21,-0.13163145453577896,False,0.0,False,🟢 Tier 1 — Düşük risk
 Moreirense – A. de Viseu ,P1,03.01,18:30,2027-01-03 18:30,2027-01-03,1,oran,,,P1,Moreirense,Academico Viseu,ÇŞ 1-2,0.7175904203326008,1.21,-0.13171559139755307,False,0.0,False,🟢 Tier 1 — Düşük risk
+Carlisle – Solihull Moors,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Carlisle,Solihull,MS 1,0.7175140619687564,1.29,-0.07440686006030417,False,0.0,False,🟢 Tier 1 — Düşük risk
+AS Roma – Frosinone,I1,02.01,20:00,2027-01-02 20:00,2027-01-02,1,oran,,,I1,Roma,Frosinone,MS 1,0.7170925515460392,1.31,-0.060608757474688524,False,0.0,False,🟢 Tier 1 — Düşük risk
 Arsenal – Ipswich Town,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,model,,,E0,Arsenal,Ipswich,2.5 Üst,0.7163085832902327,1.28,-0.08312501338850209,False,0.0,False,🟢 Tier 1 — Düşük risk
 Granada – Almeria,SP2,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,SP2,Granada,Almeria,ÇŞ 1-2,0.7141187863601903,1.21,-0.1359162685041697,False,0.0,False,🟢 Tier 1 — Düşük risk
+RC Lens – Paris Saint Germain,F1,03.01,22:45,2027-01-03 22:45,2027-01-03,1,oran,,,F1,Lens,Paris SG,2.5 Üst,0.7093569086037383,1.29,-0.08492958790117755,False,0.0,False,🟢 Tier 1 — Düşük risk
 Metz – AS Nancy,F2,04.01,22:45,2027-01-04 22:45,2027-01-04,1,oran,,,F2,Metz,Nancy,ÇŞ X-2,0.7074004934156278,1.22,-0.13697139803293412,False,0.0,False,🟢 Tier 1 — Düşük risk
-Toulouse – Angers,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Toulouse,Angers,MS 1,0.7055700975388015,1.33,-0.06159177027339391,False,0.0,False,🟢 Tier 1 — Düşük risk
 Stenhousemuir – P. Thistle,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Stenhousemuir,Partick,MS 2,0.7052356819911592,1.31,-0.07614125659158144,False,0.0,False,🟢 Tier 1 — Düşük risk
-RC Lens – Paris Saint Germain,F1,03.01,22:45,2027-01-03 22:45,2027-01-03,1,oran,,,F1,Lens,Paris SG,2.5 Üst,0.7050033115308547,1.3,-0.08349569500988885,False,0.0,False,🟢 Tier 1 — Düşük risk
-Liverpool – Coventry,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Liverpool,Coventry,MS 1 & 2.5 Üst,0.7045994344563272,1.37,-0.03469877479483163,False,0.0,False,🟢 Tier 1 — Düşük risk
-Real Madrid – Getafe,SP1,03.01,18:15,2027-01-03 18:15,2027-01-03,1,model,,,SP1,Real Madrid,Getafe,MS 1 & 2.5 Üst,0.7028733952261883,1.21,-0.14952319177631213,False,0.0,False,🟢 Tier 1 — Düşük risk
 Fiorentina – Lazio,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,korner,,,I1,Fiorentina,Lazio,Korner 11.5 Alt,0.7776758993212148,1.29,0.0032019101243672132,False,0.0,False,🟢 Tier 1 — Düşük risk
-Real Sociedad – Osasuna,SP1,02.01,20:30,2027-01-02 20:30,2027-01-02,1,korner,,,SP1,Sociedad,Osasuna,En çok korner 1,0.7707289615301957,1.34,0.03277680845046227,False,0.0,False,🟢 Tier 1 — Düşük risk
+Real Sociedad – Osasuna,SP1,02.01,20:30,2027-01-02 20:30,2027-01-02,1,korner,,,SP1,Sociedad,Osasuna,En çok korner 1,0.7707289615301957,1.28,-0.013466929241349512,False,0.0,False,🟢 Tier 1 — Düşük risk
 Norwich City – Lincoln City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Norwich,Lincoln,En çok korner 1,0.7636449101566519,1.25,-0.04544386230418507,False,0.0,False,🟢 Tier 1 — Düşük risk
 AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,korner,,,I1,Monza,Milan,Korner 10.5 Alt,0.7556373398364739,1.24,-0.06300969860277239,False,0.0,False,🟢 Tier 1 — Düşük risk
 Eibar – Real Sociedad B,SP2,02.01,16:00,2027-01-02 16:00,2027-01-02,1,korner,,,SP2,Eibar,Sociedad B,Korner 11.5 Alt,0.7409293151212926,1.23,-0.08865694240081012,False,0.0,False,🟢 Tier 1 — Düşük risk
@@ -43,110 +42,110 @@ Wrexham – Bolton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Wrex
 Real Valladolid – CF Burgos,SP2,02.01,20:30,2027-01-02 20:30,2027-01-02,1,korner,,,SP2,Valladolid,Burgos,En çok korner 1,0.7026598503181098,1.35,-0.05140920207055166,False,0.0,False,🟢 Tier 1 — Düşük risk
 Monaco – Nice,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,korner,,,F1,Monaco,Nice,Korner 7.5 Üst,0.7017541911258622,1.2,-0.1578949706489653,False,0.0,False,🟢 Tier 1 — Düşük risk
 Sporting Lizbon – Santa Clara,P1,02.01,23:30,2027-01-02 23:30,2027-01-02,1,korner,,,P1,Sp Lisbon,Santa Clara,Korner 11.5 Alt,0.7014161040233174,1.2,-0.15830067517201907,False,0.0,False,🟢 Tier 1 — Düşük risk
-AS Roma – Frosinone,I1,02.01,20:00,2027-01-02 20:00,2027-01-02,1,oran,,,I1,Roma,Frosinone,MS 1 & 2.5 Üst,0.6684109950124759,1.49,-0.00406761743141093,False,0.0,True,🟡 Tier 2 — Orta risk
 Vitoria Guimaraes – Rio Ave,P1,03.01,23:30,2027-01-03 23:30,2027-01-03,1,oran,,,P1,Guimaraes,Rio Ave,MS 1,0.6655175941744234,1.4,-0.06827536815580737,False,0.0,False,🟡 Tier 2 — Orta risk
-Brentford – Crystal Palace,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Brentford,Crystal Palace,MS 1,0.6548919365261695,1.42,-0.07005345013283937,False,0.0,False,🟡 Tier 2 — Orta risk
-Espanyol – Barcelona,SP1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,model,,,SP1,Espanol,Barcelona,KG Var,0.6513676591144193,1.6,0.04218825458307096,False,0.0,False,🟡 Tier 2 — Orta risk
+AS Roma – Frosinone,I1,02.01,20:00,2027-01-02 20:00,2027-01-02,1,oran,,,I1,Roma,Frosinone,MS 1 & 2.5 Üst,0.6580996306203718,1.5,-0.012850554069442355,False,0.0,True,🟡 Tier 2 — Orta risk
+Espanyol – Barcelona,SP1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,model,,,SP1,Espanol,Barcelona,KG Var,0.6513676591144193,1.61,0.048701931174215174,False,0.0,False,🟡 Tier 2 — Orta risk
+Brentford – Crystal Palace,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Brentford,Crystal Palace,MS 1,0.6491548774812451,1.43,-0.07170852520181947,False,0.0,False,🟡 Tier 2 — Orta risk
+Rochdale – Chesterfield,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Rochdale,Chesterfield,MS 2,0.6480137384557996,1.41,-0.0863006287773227,False,0.0,False,🟡 Tier 2 — Orta risk
+Real Sociedad – Osasuna,SP1,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP1,Sociedad,Osasuna,MS 1,0.6444986526474856,1.44,-0.07192194018762077,False,0.0,False,🟡 Tier 2 — Orta risk
+Bournemouth – Aston Villa,E0,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,E0,Bournemouth,Aston Villa,2.5 Üst,0.6375609722267273,1.41,-0.1010390291603146,False,0.0,False,🟡 Tier 2 — Orta risk
 Raith Rovers – Arbroath,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Raith Rvs,Arbroath,MS 1,0.63595162232284,1.43,-0.09058918007833883,False,0.0,False,🟡 Tier 2 — Orta risk
-Norwich City – Lincoln City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Norwich,Lincoln,MS 1,0.6342867954425429,1.46,-0.07394127865388744,False,0.0,False,🟡 Tier 2 — Orta risk
 Stockport – Burton Albion,E2,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E2,Stockport,Burton,MS 1 & 2.5 Üst,0.6311964113493524,1.48,-0.06582931120295843,False,0.0,False,🟡 Tier 2 — Orta risk
-Real Sociedad – Osasuna,SP1,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP1,Sociedad,Osasuna,MS 1,0.630276346876739,1.47,-0.07349377009119373,False,0.0,False,🟡 Tier 2 — Orta risk
-Bristol City – West Ham,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Bristol City,West Ham,MS 2,0.629517067466149,1.47,-0.07460991082476098,False,0.0,False,🟡 Tier 2 — Orta risk
-Bournemouth – Aston Villa,E0,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,E0,Bournemouth,Aston Villa,2.5 Üst,0.6271081292491005,1.43,-0.10323537517378623,False,0.0,False,🟡 Tier 2 — Orta risk
-Como 1907 – Lecce,I1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,I1,Como,Lecce,MS 1 & 2.5 Üst,0.6246431029367407,1.5,-0.06303534559488888,False,0.0,False,🟡 Tier 2 — Orta risk
-Rochdale – Chesterfield,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Rochdale,Chesterfield,2.5 Üst,0.6228859165433983,1.4,-0.12795971683924245,False,0.0,False,🟡 Tier 2 — Orta risk
+Como 1907 – Lecce,I1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,I1,Como,Lecce,MS 1 & 2.5 Üst,0.627991537460198,1.5,-0.058012693809702975,False,0.0,False,🟡 Tier 2 — Orta risk
+Norwich City – Lincoln City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Norwich,Lincoln,MS 1,0.6206728246167774,1.49,-0.07519749132100162,False,0.0,False,🟡 Tier 2 — Orta risk
 Rodez AF – Red Star FC,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Rodez,Red Star,2.5 Üst,0.619798912175891,1.44,-0.10748956646671703,False,0.0,False,🟡 Tier 2 — Orta risk
 Forest Green – Barrow,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Forest Green,Barrow,2.5 Üst,0.617053918900425,1.41,-0.12995397435040068,False,0.0,False,🟡 Tier 2 — Orta risk
-Manchester City – Tottenham,E0,03.01,19:30,2027-01-03 19:30,2027-01-03,1,oran,,,E0,Man City,Tottenham,MS 1,0.6154956962152053,1.5,-0.07675645567719203,False,0.0,False,🟡 Tier 2 — Orta risk
-Vallecano – Atletico Madrid,SP1,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP1,Vallecano,Ath Madrid,MS 2,0.61477734795958,1.5,-0.07783397806063008,False,0.0,False,🟡 Tier 2 — Orta risk
-Real Betis – Alaves,SP1,04.01,23:00,2027-01-04 23:00,2027-01-04,1,oran,,,SP1,Betis,Alaves,MS 1,0.6145915791174817,1.5,-0.07811263132377744,False,0.0,False,🟡 Tier 2 — Orta risk
+Leyton Orient – Oxford,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Leyton Orient,Oxford,2.5 Üst,0.6170539189004248,1.41,-0.129953974350401,False,0.0,False,🟡 Tier 2 — Orta risk
+Boston United – Eastleigh,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Boston Utd,Eastleigh,2.5 Üst,0.6170539189004248,1.41,-0.129953974350401,False,0.0,False,🟡 Tier 2 — Orta risk
+Bristol City – West Ham,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Bristol City,West Ham,MS 2,0.6158028954410926,1.5,-0.07629565683836115,False,0.0,False,🟡 Tier 2 — Orta risk
+Manchester City – Tottenham,E0,03.01,19:30,2027-01-03 19:30,2027-01-03,1,oran,,,E0,Man City,Tottenham,MS 1,0.6146700989280831,1.5,-0.07799485160787534,False,0.0,False,🟡 Tier 2 — Orta risk
 Tamworth – Gateshead,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Tamworth,Gateshead,MS 1,0.6120159206414796,1.48,-0.09421643745061026,False,0.0,False,🟡 Tier 2 — Orta risk
+Real Betis – Alaves,SP1,04.01,23:00,2027-01-04 23:00,2027-01-04,1,oran,,,SP1,Betis,Alaves,MS 1,0.6109531040410762,1.51,-0.07746081289797502,False,0.0,False,🟡 Tier 2 — Orta risk
+Vallecano – Atletico Madrid,SP1,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP1,Vallecano,Ath Madrid,MS 2,0.6104614404757748,1.51,-0.07820322488158005,False,0.0,False,🟡 Tier 2 — Orta risk
+Toulouse – Angers,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Toulouse,Angers,2.5 Üst,0.6104138447075949,1.46,-0.10879578672691148,False,0.0,False,🟡 Tier 2 — Orta risk
 Annecy FC – St Etienne,F2,04.01,22:45,2027-01-04 22:45,2027-01-04,1,oran,,,F2,Annecy,St Etienne,MS 2,0.606634117865389,1.52,-0.07791614084460874,False,0.0,False,🟡 Tier 2 — Orta risk
 Club Deportivo Eldense – AD Ceuta,SP2,04.01,23:00,2027-01-04 23:00,2027-01-04,1,oran,,,SP2,Eldense,Ceuta,MS 1,0.6056546686450104,1.52,-0.07940490365958419,False,0.0,False,🟡 Tier 2 — Orta risk
-Lorient – AJ Auxerre,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Lorient,Auxerre,MS 1,0.6055654397393353,1.52,-0.07954053159621033,False,0.0,False,🟡 Tier 2 — Orta risk
-Boston United – Eastleigh,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Boston Utd,Eastleigh,2.5 Üst,0.6053926096891186,1.43,-0.13428856814456047,False,0.0,False,🟡 Tier 2 — Orta risk
+Lorient – AJ Auxerre,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Lorient,Auxerre,MS 1,0.6052942344552676,1.52,-0.0799527636279932,False,0.0,False,🟡 Tier 2 — Orta risk
+Altrincham – Yeovil Town,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Altrincham,Yeovil,2.5 Üst,0.6040906791874742,1.43,-0.13615032876191202,False,0.0,False,🟡 Tier 2 — Orta risk
 Wealdstone – Aldershot,EC,02.01,16:00,2027-01-02 16:00,2027-01-02,3,oran,,,EC,Wealdstone,Aldershot,MS 1,0.6030225682414739,1.5,-0.09546614763778916,False,0.0,False,🟡 Tier 2 — Orta risk
 Santander – Athletic Bilbao,SP1,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP1,Santander,Ath Bilbao,MS 2,0.6020502362727466,1.53,-0.07886313850269777,False,0.0,False,🟡 Tier 2 — Orta risk
 Peterhead – Ross County,SC2,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC2,Peterhead,Ross County,MS 2 & 2.5 Üst,0.5991280225098793,1.57,-0.059369004659489466,False,0.0,False,🟡 Tier 2 — Orta risk
+Eibar – Real Sociedad B,SP2,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP2,Eibar,Sociedad B,MS 1,0.5978355263939548,1.54,-0.07933328935330963,False,0.0,False,🟡 Tier 2 — Orta risk
 Grimsby Town – Tranmere,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Grimsby,Tranmere,MS 1,0.5967965566421367,1.51,-0.09883719947037362,False,0.0,False,🟡 Tier 2 — Orta risk
-Middlesbrough – Preston,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Middlesbrough,Preston,MS 1 & 2.5 Üst,0.5939120427434603,1.58,-0.061618972465332655,False,0.0,False,🟡 Tier 2 — Orta risk
 Annan Athletic – Spartans Edinburgh FC,SC3,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC3,Annan Athletic,Spartans,2.5 Üst,0.5936983890295702,1.45,-0.1391373359071233,False,0.0,False,🟡 Tier 2 — Orta risk
-Altrincham – Yeovil Town,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Altrincham,Yeovil,2.5 Üst,0.5923132993735494,1.45,-0.14114571590835345,False,0.0,False,🟡 Tier 2 — Orta risk
 Swansea City – Charlton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Swansea,Charlton,2.5 Üst,0.5919477155089788,1.5,-0.11207842673653179,False,0.0,False,🟡 Tier 2 — Orta risk
-Brest – Marsilya,F1,02.01,19:00,2027-01-02 19:00,2027-01-02,1,oran,,,F1,Brest,Marseille,2.5 Üst,0.5894933114125982,1.5,-0.1157600328811027,False,0.0,False,🟡 Tier 2 — Orta risk
+Brest – Marsilya,F1,02.01,19:00,2027-01-02 19:00,2027-01-02,1,oran,,,F1,Brest,Marseille,2.5 Üst,0.5894933114125984,1.5,-0.11576003288110237,False,0.0,False,🟡 Tier 2 — Orta risk
+Middlesbrough – Preston,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Middlesbrough,Preston,MS 1 & 2.5 Üst,0.5894566898581455,1.58,-0.06865843002413008,False,0.0,False,🟡 Tier 2 — Orta risk
 Queen's Park – Ayr United,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Queens Park,Ayr,MS 2,0.58439903453335,1.54,-0.1000254868186411,False,0.0,False,🟡 Tier 2 — Orta risk
 Reims – Stade Laval,F2,04.01,22:45,2027-01-04 22:45,2027-01-04,1,oran,,,F2,Reims,Laval,MS 1,0.5810438373356889,1.58,-0.08195073700961153,False,0.0,False,🟡 Tier 2 — Orta risk
-Eibar – Real Sociedad B,SP2,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP2,Eibar,Sociedad B,MS 1,0.5810314211164143,1.58,-0.08197035463606539,False,0.0,False,🟡 Tier 2 — Orta risk
 Leganes – Celta Vigo B,SP2,04.01,21:00,2027-01-04 21:00,2027-01-04,1,oran,,,SP2,Leganes,Celta B,MS 1,0.5800917324921939,1.58,-0.0834550626623336,False,0.0,False,🟡 Tier 2 — Orta risk
-Carlisle – Solihull Moors,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Carlisle,Solihull,MS 1 & 2.5 Üst,0.5800042798744507,1.62,-0.06039306660338983,False,0.0,True,🟡 Tier 2 — Orta risk
 Chelsea – Newcastle United,E0,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,E0,Chelsea,Newcastle,MS 1,0.5798235537513038,1.58,-0.08387878507294,False,0.0,False,🟡 Tier 2 — Orta risk
 Birmingham – Portsmouth,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Birmingham,Portsmouth,MS 1,0.579716060988343,1.58,-0.08404862363841792,False,0.0,False,🟡 Tier 2 — Orta risk
 Walsall – Cheltenham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Walsall,Cheltenham,KG Var,0.5796032502790016,1.45,-0.15957528709544766,False,0.0,False,🟡 Tier 2 — Orta risk
-AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,oran,,,I1,Monza,Milan,MS 2,0.5795064122785061,1.58,-0.08437986859996038,False,0.0,False,🟡 Tier 2 — Orta risk
 Wimbledon – Peterborough,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,AFC Wimbledon,Peterboro,2.5 Üst,0.5789757119519077,1.48,-0.14311594631117663,False,0.0,False,🟡 Tier 2 — Orta risk
 East Fife – Hamilton,SC2,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC2,East Fife,Hamilton,MS 2,0.5787970874250623,1.55,-0.10286451449115341,False,0.0,False,🟡 Tier 2 — Orta risk
 Sheffield Wednesday – Huddersfield,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Sheffield Weds,Huddersfield,2.5 Üst,0.5746093057541365,1.49,-0.1438321344263367,False,0.0,False,🟡 Tier 2 — Orta risk
 Barnsley – Notts County,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Barnsley,Notts County,2.5 Üst,0.5731065358246445,1.49,-0.1460712616212796,False,0.0,False,🟡 Tier 2 — Orta risk
 Blackpool – Doncaster,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Blackpool,Doncaster,2.5 Üst,0.5687503490453442,1.5,-0.1468744764319838,False,0.0,False,🟡 Tier 2 — Orta risk
-Cagliari – Genoa,I1,02.01,14:30,2027-01-02 14:30,2027-01-02,1,oran,,,I1,Cagliari,Genoa,KG Yok,0.5681390927232722,1.57,-0.10802162442446261,False,0.0,False,🟡 Tier 2 — Orta risk
 Girona – CE Sabadell FC,SP2,02.01,18:15,2027-01-02 18:15,2027-01-02,1,oran,,,SP2,Girona,Sabadell,KG Yok,0.5676300858500198,1.62,-0.08043926092296783,False,0.0,False,🟡 Tier 2 — Orta risk
-Malaga CF – Elche,SP1,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP1,Malaga,Elche,2.5 Üst,0.567156357538035,1.55,-0.12090764581604585,False,0.0,False,🟡 Tier 2 — Orta risk
+Malaga CF – Elche,SP1,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP1,Malaga,Elche,2.5 Üst,0.5671563575380348,1.55,-0.12090764581604596,False,0.0,False,🟡 Tier 2 — Orta risk
 Grenoble – Sochaux,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Grenoble,Sochaux,KG Yok,0.5667951974425876,1.59,-0.09879563606628572,False,0.0,False,🟡 Tier 2 — Orta risk
 Forfar – Kelty Hearts,SC3,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC3,Forfar,Kelty Hearts,2.5 Üst,0.5656229650271118,1.5,-0.15156555245933223,False,0.0,False,🟡 Tier 2 — Orta risk
-Leeds United – Everton,E0,01.01,23:00,2027-01-01 23:00,2027-01-01,1,oran,,,E0,Leeds,Everton,MS 1,0.5638641786437842,1.62,-0.0865400305970695,False,0.0,False,🟡 Tier 2 — Orta risk
-Leyton Orient – Oxford,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Leyton Orient,Oxford,2.5 Üst,0.5612462634068487,1.51,-0.15251814225565852,False,0.0,False,🟡 Tier 2 — Orta risk
-Paris – Le Havre,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Paris FC,Le Havre,MS 1 & 2.5 Üst,0.55815521677816,1.66,-0.07346234014825437,False,0.0,True,🟡 Tier 2 — Orta risk
+AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,oran,,,I1,Monza,Milan,MS 2,0.5644204573093644,1.62,-0.08563885915882963,False,0.0,False,🟡 Tier 2 — Orta risk
+Cagliari – Genoa,I1,02.01,14:30,2027-01-02 14:30,2027-01-02,1,oran,,,I1,Cagliari,Genoa,KG Yok,0.5582412777727239,1.59,-0.1123963683413689,False,0.0,False,🟡 Tier 2 — Orta risk
+Wigan Athletic – Bradford,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Wigan,Bradford,KG Yok,0.5569657113541654,1.58,-0.11999417606041862,False,0.0,False,🟡 Tier 2 — Orta risk
+Leeds United – Everton,E0,01.01,23:00,2027-01-01 23:00,2027-01-01,1,oran,,,E0,Leeds,Everton,MS 1,0.5566945231507829,1.64,-0.08702098203271602,False,0.0,False,🟡 Tier 2 — Orta risk
 Mallorca – S.Gijon,SP2,03.01,23:00,2027-01-03 23:00,2027-01-03,1,oran,,,SP2,Mallorca,Sp Gijon,MS 1,0.5566499917440628,1.64,-0.087094013539737,False,0.0,False,🟡 Tier 2 — Orta risk
-Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,oran,,,E0,Brighton,Man United,MS 1,0.5564080491365949,1.64,-0.08749079941598437,False,0.0,False,🟡 Tier 2 — Orta risk
-Wycombe – Leicester City,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Wycombe,Leicester,ÇŞ 1-X,0.5551152449466074,1.41,-0.21728750462528368,False,0.0,False,🟡 Tier 2 — Orta risk
-Reading – MK Dons,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Reading,Milton Keynes Dons,MS 1,0.5510350829958856,1.62,-0.10732316554666532,False,0.0,False,🟡 Tier 2 — Orta risk
+Carlisle – Solihull Moors,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Carlisle,Solihull,MS 1 & 2.5 Üst,0.5566208683260492,1.68,-0.06487694121223742,False,0.0,True,🟡 Tier 2 — Orta risk
+Watford – Queens Park Rangers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Watford,QPR,2.5 Üst,0.5565488666243239,1.57,-0.12621827939981145,False,0.0,False,🟡 Tier 2 — Orta risk
+Wycombe – Leicester City,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Wycombe,Leicester,ÇŞ 1-X,0.5551152449466075,1.41,-0.21728750462528357,False,0.0,False,🟡 Tier 2 — Orta risk
+Paris – Le Havre,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Paris FC,Le Havre,MS 1 & 2.5 Üst,0.5548454668028384,1.66,-0.07895652510728823,False,0.0,True,🟡 Tier 2 — Orta risk
+Bromley – Stevenage,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Bromley,Stevenage,KG Yok,0.5518404208283982,1.58,-0.1280921350911307,False,0.0,False,🟡 Tier 2 — Orta risk
+Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,oran,,,E0,Brighton,Man United,MS 1,0.5517969503595933,1.65,-0.08953503190667111,False,0.0,False,🟡 Tier 2 — Orta risk
 G. Morton – Livingston,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Morton,Livingston,2.5 Üst,0.5482833776101765,1.54,-0.15564359848032816,False,0.0,False,🟡 Tier 2 — Orta risk
-Wigan Athletic – Bradford,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Wigan,Bradford,KG Yok,0.5438334304163337,1.62,-0.11898984272553936,False,0.0,False,🟡 Tier 2 — Orta risk
+York City – Salford City,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,York,Salford,ÇŞ X-2,0.5445054469098364,1.43,-0.221357210918934,False,0.0,False,🟡 Tier 2 — Orta risk
 Real Valladolid – CF Burgos,SP2,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP2,Valladolid,Burgos,MS 1,0.5379232840790366,1.69,-0.09090964990642825,False,0.0,False,🟡 Tier 2 — Orta risk
-Cordoba – FC Andorra,SP2,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP2,Cordoba,Andorra,MS 1,0.537867071068666,1.69,-0.0910046498939544,False,0.0,False,🟡 Tier 2 — Orta risk
 Northampton – Bristol Rovers,E3,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E3,Northampton,Bristol Rvs,KG Yok,0.5364631011676989,1.62,-0.13092977610832768,False,0.0,False,🟡 Tier 2 — Orta risk
-York City – Salford City,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,York,Salford,ÇŞ X-2,0.5350012791579597,1.44,-0.22959815801253802,False,0.0,False,🟡 Tier 2 — Orta risk
 Colchester – Rotherham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Colchester,Rotherham,2.5 Alt,0.5337199601156181,1.57,-0.1620596626184796,False,0.0,False,🟡 Tier 2 — Orta risk
-Watford – Queens Park Rangers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Watford,QPR,2.5 Üst,0.5319937866716318,1.63,-0.1328501277252403,False,0.0,False,🟡 Tier 2 — Orta risk
-Crewe Alexandra – Oldham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Crewe,Oldham,2.5 Üst,0.5318847376158389,1.57,-0.1649409619431329,False,0.0,False,🟡 Tier 2 — Orta risk
+Accrington – Shrewsbury,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Accrington,Shrewsbury,2.5 Alt,0.533719960115618,1.57,-0.16205966261847982,False,0.0,False,🟡 Tier 2 — Orta risk
+Cordoba – FC Andorra,SP2,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP2,Cordoba,Andorra,MS 1,0.530537032057573,1.71,-0.09278167518155023,False,0.0,False,🟡 Tier 2 — Orta risk
 Clyde Bank – Stranraer,SC3,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC3,Clyde,Stranraer,ÇŞ X-2,0.5289939967766316,1.45,-0.23295870467388413,False,0.0,False,🟡 Tier 2 — Orta risk
-Celta Vigo – Deportivo La Coruna,SP1,03.01,23:00,2027-01-03 23:00,2027-01-03,1,oran,,,SP1,Celta,La Coruna,MS 1,0.5273926744079028,1.72,-0.09288460001840715,False,0.0,False,🟡 Tier 2 — Orta risk
-Nottingham Forest – Fulham,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Nott'm Forest,Fulham,MS 1,0.5273421069117358,1.72,-0.0929715761118145,False,0.0,False,🟡 Tier 2 — Orta risk
-Villarreal – Sevilla,SP1,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP1,Villarreal,Sevilla,MS 1,0.5265909719191035,1.72,-0.09426352829914197,False,0.0,False,🟡 Tier 2 — Orta risk
+Nottingham Forest – Fulham,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Nott'm Forest,Fulham,MS 1,0.5279392524502551,1.72,-0.09194448578556125,False,0.0,False,🟡 Tier 2 — Orta risk
+Villarreal – Sevilla,SP1,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP1,Villarreal,Sevilla,MS 1,0.5269374522584324,1.72,-0.0936675821154963,False,0.0,False,🟡 Tier 2 — Orta risk
+Celta Vigo – Deportivo La Coruna,SP1,03.01,23:00,2027-01-03 23:00,2027-01-03,1,oran,,,SP1,Celta,La Coruna,MS 1,0.5267464851522675,1.72,-0.09399604553809993,False,0.0,False,🟡 Tier 2 — Orta risk
+Crewe Alexandra – Oldham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Crewe,Oldham,2.5 Üst,0.5252356617202567,1.59,-0.16487529786479183,False,0.0,False,🟡 Tier 2 — Orta risk
 Worthing – Kidderminster Harriers,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Worthing,Kidderminster,MS 1,0.5241249331577841,1.69,-0.11422886296334489,False,0.0,False,🟡 Tier 2 — Orta risk
 Plymouth – Luton Town,E2,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E2,Plymouth,Luton,MS 2,0.5235611158460002,1.69,-0.11518171422025969,False,0.0,False,🟡 Tier 2 — Orta risk
-Lille – Strasbourg,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Lille,Strasbourg,MS 1,0.5234950670460472,1.73,-0.0943535340103383,False,0.0,False,🟡 Tier 2 — Orta risk
+Lille – Strasbourg,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Lille,Strasbourg,MS 1,0.523184066431335,1.73,-0.09489156507379048,False,0.0,False,🟡 Tier 2 — Orta risk
+Fiorentina – Lazio,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Fiorentina,Lazio,MS 2,0.5230046508457787,1.73,-0.09520195403680276,False,0.0,False,🟡 Tier 2 — Orta risk
+Gillingham – Exeter City,E3,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E3,Gillingham,Exeter,KG Yok,0.5207305459031484,1.64,-0.14600190471883667,False,0.0,False,🟡 Tier 2 — Orta risk
 Port Vale – Fleetwood,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Port Vale,Fleetwood Town,KG Yok,0.5206259644360705,1.65,-0.14096715868048382,False,0.0,False,🟡 Tier 2 — Orta risk
-Fiorentina – Lazio,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Fiorentina,Lazio,MS 2,0.5205885860948671,1.74,-0.09417586019493118,False,0.0,False,🟡 Tier 2 — Orta risk
-Newport – Barnet,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Newport County,Barnet,2.5 Üst,0.5190774164311502,1.6,-0.16947613371015957,False,0.0,False,🟡 Tier 2 — Orta risk
-Sporting Lizbon – Santa Clara,P1,02.01,23:30,2027-01-02 23:30,2027-01-02,1,oran,,,P1,Sp Lisbon,Santa Clara,MS 1 & 2.5 Üst,0.5186280334237737,1.76,-0.08721466117415821,False,0.0,True,🟡 Tier 2 — Orta risk
+Wrexham – Bolton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Wrexham,Bolton,MS 1,0.5204987484360045,1.74,-0.09433217772135216,False,0.0,False,🟡 Tier 2 — Orta risk
+Sporting Lizbon – Santa Clara,P1,02.01,23:30,2027-01-02 23:30,2027-01-02,1,oran,,,P1,Sp Lisbon,Santa Clara,MS 1 & 2.5 Üst,0.5186497846530582,1.76,-0.08717637901061748,False,0.0,True,🟡 Tier 2 — Orta risk
+Monaco – Nice,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Monaco,Nice,MS 1,0.5170809893427057,1.75,-0.0951082686502649,False,0.0,False,🟡 Tier 2 — Orta risk
 Woking – Scunthorpe,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Woking,Scunthorpe,MS 1,0.5169920034209792,1.71,-0.11594367415012563,False,0.0,False,🟡 Tier 2 — Orta risk
-Swindon Town – Crawley Town,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Swindon,Crawley Town,MS 1,0.5169577160314148,1.71,-0.11600230558628066,False,0.0,False,🟡 Tier 2 — Orta risk
-Monaco – Nice,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Monaco,Nice,MS 1,0.5168063550998838,1.75,-0.09558887857520326,False,0.0,False,🟡 Tier 2 — Orta risk
 Inverness – Dunfermline,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Inverness C,Dunfermline,KG Yok,0.5168017570634004,1.71,-0.11626899542158542,False,0.0,False,🟡 Tier 2 — Orta risk
-Bromley – Stevenage,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Bromley,Stevenage,KG Yok,0.5167861221162395,1.67,-0.13696717606588005,False,0.0,False,🟡 Tier 2 — Orta risk
-Wrexham – Bolton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Wrexham,Bolton,MS 1,0.5140619797974255,1.76,-0.09525091555653109,False,0.0,False,🟡 Tier 2 — Orta risk
 Real Oviedo – Castellon,SP2,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP2,Oviedo,Castellon,MS 2,0.5133580403200387,1.76,-0.09648984903673186,False,0.0,False,🟡 Tier 2 — Orta risk
 Millwall – Wolverhampton,E1,01.01,15:30,2027-01-01 15:30,2027-01-01,1,oran,,,E1,Millwall,Wolves,2.5 Üst,0.5133445614549804,1.67,-0.14271458237018275,False,0.0,False,🟡 Tier 2 — Orta risk
+Reading – MK Dons,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Reading,Milton Keynes Dons,MS 1,0.5132300576991545,1.72,-0.11724430075745418,False,0.0,False,🟡 Tier 2 — Orta risk
 Cambridge – Mansfield,E2,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E2,Cambridge,Mansfield,2.5 Üst,0.5105870866150963,1.62,-0.17284891968354388,False,0.0,False,🟡 Tier 2 — Orta risk
+Newport – Barnet,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Newport County,Barnet,2.5 Üst,0.5105870866150963,1.62,-0.17284891968354388,False,0.0,False,🟡 Tier 2 — Orta risk
 Sutton United – Harrogate,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Sutton,Harrogate,2.5 Üst,0.5105870866150963,1.62,-0.17284891968354388,False,0.0,False,🟡 Tier 2 — Orta risk
 Hornchurch – Hartlepool,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Hornchurch,Hartlepool,2.5 Üst,0.5105870866150962,1.62,-0.1728489196835441,False,0.0,False,🟡 Tier 2 — Orta risk
+Troyes – Rennes,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Troyes,Rennes,MS 2,0.5074401655686892,1.78,-0.09675650528773316,False,0.0,False,🟡 Tier 2 — Orta risk
+RC Lens – Paris Saint Germain,F1,03.01,22:45,2027-01-03 22:45,2027-01-03,1,oran,,,F1,Lens,Paris SG,MS 2 & 2.5 Üst,0.5064711806152598,1.84,-0.06809302766792202,False,0.0,True,🟡 Tier 2 — Orta risk
 AFC Fylde – Boreham Wood,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Fylde,Boreham Wood,MS 2 & 2.5 Üst,0.5061897300999991,1.82,-0.07873469121800158,False,0.0,True,🟡 Tier 2 — Orta risk
-Derby County – Blackburn Rovers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Derby,Blackburn,2.5 Üst,0.5057153080217365,1.69,-0.14534112944326538,False,0.0,False,🟡 Tier 2 — Orta risk
-Troyes – Rennes,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Troyes,Rennes,MS 2,0.5049004569578207,1.79,-0.09622818204550088,False,0.0,False,🟡 Tier 2 — Orta risk
+Swindon Town – Crawley Town,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Swindon,Crawley Town,MS 1,0.5061716413591016,1.74,-0.1192613440351632,False,0.0,False,🟡 Tier 2 — Orta risk
 Bologna – Juventus,I1,03.01,22:45,2027-01-03 22:45,2027-01-03,1,oran,,,I1,Bologna,Juventus,MS 2,0.5046519333207931,1.79,-0.09667303935578042,False,0.0,False,🟡 Tier 2 — Orta risk
-Gillingham – Exeter City,E3,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E3,Gillingham,Exeter,KG Yok,0.5044239174201378,1.7,-0.1424793403857657,False,0.0,False,🟡 Tier 2 — Orta risk
 Burnley – Sheffield United,E1,01.01,20:30,2027-01-01 20:30,2027-01-01,1,oran,,,E1,Burnley,Sheffield United,2.5 Üst,0.5037780126644688,1.7,-0.1435773784704032,False,0.0,False,🟡 Tier 2 — Orta risk
-Accrington – Shrewsbury,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Accrington,Shrewsbury,MS 1,0.5026545425651145,1.75,-0.12035455051104949,False,0.0,False,🟡 Tier 2 — Orta risk
-Parma – Napoli,I1,03.01,20:00,2027-01-03 20:00,2027-01-03,1,oran,,,I1,Parma,Napoli,MS 2 & 2.5 Üst,0.5018419585676954,1.81,-0.09166605499247127,False,0.0,True,🟡 Tier 2 — Orta risk
+Derby County – Blackburn Rovers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Derby,Blackburn,2.5 Alt,0.5037780126644688,1.7,-0.1435773784704032,False,0.0,False,🟡 Tier 2 — Orta risk
 Montpellier – Guingamp,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Montpellier,Guingamp,MS 1,0.5014143181862132,1.8,-0.09745422726481623,False,0.0,False,🟡 Tier 2 — Orta risk
 Le Mans – Lyon,F1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,F1,Le Mans,Lyon,MS 2,0.5006839017679477,1.8,-0.09876897681769403,False,0.0,False,🟡 Tier 2 — Orta risk
-RC Lens – Paris Saint Germain,F1,03.01,22:45,2027-01-03 22:45,2027-01-03,1,oran,,,F1,Lens,Paris SG,MS 2 & 2.5 Üst,0.5000965174338076,1.86,-0.06982047757311793,False,0.0,True,🟡 Tier 2 — Orta risk
 Fiorentina – Lazio,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,korner,,,I1,Fiorentina,Lazio,Korner 10.5 Alt,0.6956322862083124,1.53,0.06431739789871793,False,0.0,True,🟡 Tier 2 — Orta risk
 AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,korner,,,I1,Monza,Milan,Korner 9.5 Alt,0.6643712250265034,1.46,-0.030018011461305116,False,0.0,True,🟡 Tier 2 — Orta risk
 Eibar – Real Sociedad B,SP2,02.01,16:00,2027-01-02 16:00,2027-01-02,1,korner,,,SP2,Eibar,Sociedad B,Korner 10.5 Alt,0.6540951489894118,1.43,-0.06464393694514114,False,0.0,True,🟡 Tier 2 — Orta risk
 AS Roma – Frosinone,I1,02.01,20:00,2027-01-02 20:00,2027-01-02,1,korner,,,I1,Roma,Frosinone,Korner 11.5 Alt,0.6495307838497586,1.58,0.026258638482618668,False,0.0,True,🟡 Tier 2 — Orta risk
-Leeds United – Everton,E0,01.01,23:00,2027-01-01 23:00,2027-01-01,1,korner,,,E0,Leeds,Everton,Korner 10.5 Alt,0.6390797785075094,1.43,-0.08611591673426156,False,0.0,True,🟡 Tier 2 — Orta risk
+Leeds United – Everton,E0,01.01,23:00,2027-01-01 23:00,2027-01-01,1,korner,,,E0,Leeds,Everton,Korner 10.5 Alt,0.6390797785075094,1.42,-0.09250671451933667,False,0.0,True,🟡 Tier 2 — Orta risk
 Girona – CE Sabadell FC,SP2,02.01,18:15,2027-01-02 18:15,2027-01-02,1,korner,,,SP2,Girona,Sabadell,Korner 9.5 Alt,0.6196449285193018,1.42,-0.1201042015025916,False,0.0,True,🟡 Tier 2 — Orta risk
 Southampton – Cardiff City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Southampton,Cardiff,En çok korner 1,0.6167155038110134,1.47,-0.09342820939781038,False,0.0,False,🟡 Tier 2 — Orta risk
 Nottingham Forest – Fulham,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,korner,,,E0,Nott'm Forest,Fulham,Korner 8.5 Üst,0.6143649706885389,1.48,-0.09073984338096241,False,0.0,True,🟡 Tier 2 — Orta risk
@@ -178,120 +177,117 @@ Bristol City – West Ham,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,
 Sporting Lizbon – Santa Clara,P1,02.01,23:30,2027-01-02 23:30,2027-01-02,1,korner,,,P1,Sp Lisbon,Santa Clara,Korner 9.5 Alt,0.5137112615884183,1.68,-0.13696508053145728,False,0.0,True,🟡 Tier 2 — Orta risk
 Arsenal – Ipswich Town,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,korner,,,E0,Arsenal,Ipswich,Korner 9.5 Alt,0.5069241002309907,1.73,-0.12302130660038613,False,0.0,False,🟡 Tier 2 — Orta risk
 Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,korner,,,E0,Brighton,Man United,Korner 9.5 Alt,0.5009515025978253,1.76,-0.11832535542782752,False,0.0,False,🟡 Tier 2 — Orta risk
-Sunderland – Hull City,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Sunderland,Hull,MS 1,0.49140490687578464,1.83,-0.10072902041731402,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Toulouse – Angers,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Toulouse,Angers,MS 1 & 2.5 Üst,0.49018081455037255,1.88,-0.07846006864529964,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Inter – Sassuolo,I1,03.01,14:30,2027-01-03 14:30,2027-01-03,1,oran,,,I1,Inter,Sassuolo,MS 1 & KG Var,0.48504802593367835,2.09,0.013750374201387583,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Liverpool – Coventry,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Liverpool,Coventry,MS 1 & KG Var,0.48423327776520453,2.16,0.04594387997284177,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Udinese – Atalanta,I1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,I1,Udinese,Atalanta,MS 2,0.4786189910874136,1.87,-0.10498248666653642,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Parma – Napoli,I1,03.01,20:00,2027-01-03 20:00,2027-01-03,1,oran,,,I1,Parma,Napoli,MS 2 & 2.5 Üst,0.4980072583954346,1.83,-0.08864671713635464,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Sunderland – Hull City,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Sunderland,Hull,MS 1,0.49457991075991936,1.82,-0.09986456241694674,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Inter – Sassuolo,I1,03.01,14:30,2027-01-03 14:30,2027-01-03,1,oran,,,I1,Inter,Sassuolo,MS 1 & KG Var,0.4885577089447201,2.09,0.02108561169446488,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Toulouse – Angers,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Toulouse,Angers,MS 1 & 2.5 Üst,0.4830039116132371,1.91,-0.07746252881871718,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Liverpool – Coventry,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Liverpool,Coventry,MS 1 & KG Var,0.4801616054333449,2.16,0.03714906773602511,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Udinese – Atalanta,I1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,I1,Udinese,Atalanta,MS 2,0.4790913121061972,1.87,-0.10409924636141121,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Las Palmas – Tenerife,SP2,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP2,Las Palmas,Tenerife,MS 1,0.4734546996915531,1.89,-0.10517061758296464,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Brentford – Crystal Palace,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Brentford,Crystal Palace,MS 1 & 2.5 Üst,0.4686635808563174,1.95,-0.0861060173301812,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Estoril Praia – Maritimo,P1,04.01,23:15,2027-01-04 23:15,2027-01-04,1,oran,,,P1,Estoril,Maritimo,MS 1,0.4652115914216889,1.92,-0.10679374447035739,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Brentford – Crystal Palace,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Brentford,Crystal Palace,MS 1 & 2.5 Üst,0.4626119367231316,1.98,-0.08402836528819946,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Santander – Athletic Bilbao,SP1,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP1,Santander,Ath Bilbao,MS 2 & 2.5 Üst,0.4602896269067328,2.01,-0.0748178499174672,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Rochdale – Chesterfield,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Rochdale,Chesterfield,MS 2 & 2.5 Üst,0.4587764386543663,1.94,-0.10997370901052939,False,0.0,True,🔴 Tier 3 — Yüksek risk
-AS Roma – Frosinone,I1,02.01,20:00,2027-01-02 20:00,2027-01-02,1,oran,,,I1,Roma,Frosinone,MS 1 & KG Var,0.45806220415396964,1.91,-0.12510119006591802,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Real Sociedad – Osasuna,SP1,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP1,Sociedad,Osasuna,MS 1 & 2.5 Üst,0.45249642900763937,2.01,-0.09048217769464495,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Swansea City – Charlton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Swansea,Charlton,MS 1 & 2.5 Üst,0.4515575922283213,2.01,-0.09236923962107424,False,0.0,True,🔴 Tier 3 — Yüksek risk
+AS Roma – Frosinone,I1,02.01,20:00,2027-01-02 20:00,2027-01-02,1,oran,,,I1,Roma,Frosinone,MS 1 & KG Var,0.45099582383329023,1.93,-0.12957806000174987,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Rochdale – Chesterfield,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Rochdale,Chesterfield,MS 2 & 2.5 Üst,0.4498503089749346,1.96,-0.11829339440912823,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Tamworth – Gateshead,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Tamworth,Gateshead,MS 1 & 2.5 Üst,0.44772042271754314,2.0,-0.10455915456491371,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Stenhousemuir – P. Thistle,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Stenhousemuir,Partick,MS 2 & 2.5 Üst,0.44701448913995356,1.95,-0.12832174617709058,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Clermont – Pau,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Clermont,Pau FC,MS 2,0.4466232044047985,1.99,-0.1112198232344509,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Manchester City – Tottenham,E0,03.01,19:30,2027-01-03 19:30,2027-01-03,1,oran,,,E0,Man City,Tottenham,MS 1 & 2.5 Üst,0.44385085236485594,2.09,-0.07235171855745115,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Manchester City – Tottenham,E0,03.01,19:30,2027-01-03 19:30,2027-01-03,1,oran,,,E0,Man City,Tottenham,MS 1 & 2.5 Üst,0.44312002932125677,2.09,-0.07387913871857343,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Metz – AS Nancy,F2,04.01,22:45,2027-01-04 22:45,2027-01-04,1,oran,,,F2,Metz,Nancy,MS 2,0.43822082802050694,2.02,-0.11479392739857597,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Real Sociedad – Osasuna,SP1,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP1,Sociedad,Osasuna,MS 1 & 2.5 Üst,0.4378509439262794,2.07,-0.09364854607260176,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Vitoria Guimaraes – Rio Ave,P1,03.01,23:30,2027-01-03 23:30,2027-01-03,1,oran,,,P1,Guimaraes,Rio Ave,MS 1 & 2.5 Üst,0.43755619526012623,2.06,-0.09863423776413993,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Grimsby Town – Tranmere,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Grimsby,Tranmere,MS 1 & 2.5 Üst,0.4361056571802896,2.08,-0.09290023306499762,False,0.0,True,🔴 Tier 3 — Yüksek risk
 West Bromwich – Stoke City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,West Brom,Stoke,MS 1,0.4336385387680929,2.04,-0.11537738091309047,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Torino – Venezia,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Torino,Venezia,MS 1,0.43201154437328104,2.05,-0.11437633403477399,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Espanyol – Barcelona,SP1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,model,,,SP1,Espanol,Barcelona,MS 2 & KG Var,0.43179102728415103,2.04,-0.11914630434033191,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Real Betis – Alaves,SP1,04.01,23:00,2027-01-04 23:00,2027-01-04,1,oran,,,SP1,Betis,Alaves,MS 1 & 2.5 Üst,0.427943896800278,2.13,-0.08847949981540792,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Espanyol – Barcelona,SP1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,model,,,SP1,Espanol,Barcelona,MS 2 & KG Var,0.43179102728415103,2.05,-0.11482839406749046,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Torino – Venezia,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Torino,Venezia,MS 1,0.42962098770470597,2.06,-0.1149807653283057,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Real Betis – Alaves,SP1,04.01,23:00,2027-01-04 23:00,2027-01-04,1,oran,,,SP1,Betis,Alaves,MS 1 & 2.5 Üst,0.4257698020786207,2.14,-0.08885262355175161,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Stockport – Burton Albion,E2,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E2,Stockport,Burton,MS 1 & KG Var,0.423261071635229,2.35,-0.005336481657211789,False,0.0,True,🔴 Tier 3 — Yüksek risk
 G. Morton – Livingston,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Morton,Livingston,MS 2 & 2.5 Üst,0.41758115754176445,2.07,-0.13560700388854763,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Middlesbrough – Preston,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Middlesbrough,Preston,MS 1 & KG Var,0.4144910834930011,2.49,0.032082797897572846,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Chelsea – Newcastle United,E0,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,E0,Chelsea,Newcastle,MS 1 & 2.5 Üst,0.4143153106301251,2.18,-0.09679262282632717,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,oran,,,E0,Brighton,Man United,MS 1 & 2.5 Üst,0.4143145318772315,2.23,-0.0760785939137738,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Wealdstone – Aldershot,EC,02.01,16:00,2027-01-02 16:00,2027-01-02,3,oran,,,EC,Wealdstone,Aldershot,MS 1 & 2.5 Üst,0.41353905064344104,2.11,-0.1274326031423395,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Carlisle – Solihull Moors,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Carlisle,Solihull,MS 1 & KG Var,0.4128997681255243,2.25,-0.07097552171757027,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Norwich City – Lincoln City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Norwich,Lincoln,MS 1 & 2.5 Üst,0.409004498946771,2.19,-0.10428014730657154,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Vallecano – Atletico Madrid,SP1,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP1,Vallecano,Ath Madrid,MS 2 & 2.5 Üst,0.40085841436058334,2.23,-0.10608573597589921,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Middlesbrough – Preston,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Middlesbrough,Preston,MS 1 & KG Var,0.411381693698096,2.49,0.024340417308259088,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,oran,,,E0,Brighton,Man United,MS 1 & 2.5 Üst,0.40608174444690315,2.27,-0.0781944401055299,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Eibar – Real Sociedad B,SP2,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP2,Eibar,Sociedad B,MS 1 & 2.5 Üst,0.4054105471245545,2.26,-0.08377216349850691,False,0.0,True,🔴 Tier 3 — Yüksek risk
 AFC Fylde – Boreham Wood,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Fylde,Boreham Wood,MS 2 & KG Var,0.39946062485803735,2.32,-0.07325135032935337,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Vallecano – Atletico Madrid,SP1,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP1,Vallecano,Ath Madrid,MS 2 & 2.5 Üst,0.3984177492067525,2.24,-0.10754424177687438,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Woking – Scunthorpe,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Woking,Scunthorpe,MS 1 & 2.5 Üst,0.3974857204351057,2.25,-0.1056571290210121,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Eibar – Real Sociedad B,SP2,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP2,Eibar,Sociedad B,MS 1 & 2.5 Üst,0.3950549698403515,2.32,-0.0834724699703846,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Carlisle – Solihull Moors,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Carlisle,Solihull,MS 1 & KG Var,0.3962533302606027,2.32,-0.08069227379540178,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Norwich City – Lincoln City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Norwich,Lincoln,MS 1 & 2.5 Üst,0.39528317297433385,2.25,-0.11061286080774879,False,0.0,True,🔴 Tier 3 — Yüksek risk
+RC Lens – Paris Saint Germain,F1,03.01,22:45,2027-01-03 22:45,2027-01-03,1,oran,,,F1,Lens,Paris SG,MS 2 & KG Var,0.3952688891871968,2.46,-0.02763853259949578,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Annecy FC – St Etienne,F2,04.01,22:45,2027-01-04 22:45,2027-01-04,1,oran,,,F2,Annecy,St Etienne,MS 2 & 2.5 Üst,0.3937315684122777,2.25,-0.11410397107237524,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Dunkerque – US Boulogne,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Dunkerque,Boulogne,MS 1,0.39193557865207934,2.23,-0.1259836596058631,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Paris – Le Havre,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Paris FC,Le Havre,MS 1 & KG Var,0.3918302381240651,2.56,0.0030854095976067253,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Dunkerque – US Boulogne,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Dunkerque,Boulogne,MS 1,0.3919355786520793,2.23,-0.12598365960586322,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Reims – Stade Laval,F2,04.01,22:45,2027-01-04 22:45,2027-01-04,1,oran,,,F2,Reims,Laval,MS 1 & 2.5 Üst,0.39151617932369986,2.32,-0.09168246396901636,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Cordoba – FC Andorra,SP2,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP2,Cordoba,Andorra,MS 1 & 2.5 Üst,0.3905089021096452,2.31,-0.09792443612671964,False,0.0,True,🔴 Tier 3 — Yüksek risk
-RC Lens – Paris Saint Germain,F1,03.01,22:45,2027-01-03 22:45,2027-01-03,1,oran,,,F1,Lens,Paris SG,MS 2 & KG Var,0.3902938656693451,2.48,-0.032071213140024146,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Paris – Le Havre,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Paris FC,Le Havre,MS 1 & KG Var,0.3895067623560749,2.57,0.0010323792551123478,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Dijon – Nantes,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Dijon,Nantes,MS 2,0.389074612430809,2.24,-0.12847286815498782,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Villarreal – Sevilla,SP1,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP1,Villarreal,Sevilla,MS 1 & 2.5 Üst,0.3839083860670307,2.41,-0.07478078957845591,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Cordoba – FC Andorra,SP2,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP2,Cordoba,Andorra,MS 1 & 2.5 Üst,0.3855337698935681,2.35,-0.09399564075011502,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Villarreal – Sevilla,SP1,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP1,Villarreal,Sevilla,MS 1 & 2.5 Üst,0.38544510706867363,2.39,-0.07878619410586996,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Como 1907 – Lecce,I1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,I1,Como,Lecce,MS 1 & KG Var,0.38147268708400744,2.49,-0.05013300916082142,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Raith Rovers – Arbroath,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Raith Rvs,Arbroath,İY/MS 1/1,0.3814679914758168,2.17,-0.17221445849747763,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Bristol City – West Ham,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Bristol City,West Ham,İY/MS 2/2,0.3810294175848859,2.17,-0.17316616384079764,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Como 1907 – Lecce,I1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,I1,Como,Lecce,MS 1 & KG Var,0.3794386846508631,2.5,-0.05140328837284225,False,0.0,True,🔴 Tier 3 — Yüksek risk
-AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,oran,,,I1,Monza,Milan,MS 2 & 2.5 Üst,0.3791485611005155,2.37,-0.10141791019177826,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Peterhead – Ross County,SC2,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC2,Peterhead,Ross County,MS 2 & KG Var,0.37648605676808733,2.39,-0.10019832432427123,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Reading – MK Dons,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Reading,Milton Keynes Dons,MS 1 & 2.5 Üst,0.3763264699170826,2.32,-0.12692258979236848,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Fiorentina – Lazio,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Fiorentina,Lazio,MS 2 & 2.5 Üst,0.37384921625218204,2.42,-0.09528489666971951,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Fiorentina – Lazio,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Fiorentina,Lazio,MS 2 & 2.5 Üst,0.37549474599791366,2.42,-0.09130271468504902,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Cadiz – Albacete,SP2,03.01,18:15,2027-01-03 18:15,2027-01-03,1,oran,,,SP2,Cadiz,Albacete,MS 1,0.37378958607878093,2.32,-0.1328081602972283,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Leganes – Celta Vigo B,SP2,04.01,21:00,2027-01-04 21:00,2027-01-04,1,oran,,,SP2,Leganes,Celta B,MS 1 & 2.5 Üst,0.37266582329695497,2.38,-0.11305534055324717,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Bristol City – West Ham,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Bristol City,West Ham,İY/MS 2/2,0.372640314869385,2.21,-0.17646490413865923,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Plymouth – Luton Town,E2,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E2,Plymouth,Luton,MS 2 & 2.5 Üst,0.3726390472914986,2.33,-0.13175101981080828,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Real Madrid – Getafe,SP1,03.01,18:15,2027-01-03 18:15,2027-01-03,1,model,,,SP1,Real Madrid,Getafe,MS 1 & KG Var,0.37162189879272306,2.51,-0.06722903403026514,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Levante – Valencia,SP1,02.01,18:15,2027-01-02 18:15,2027-01-02,1,oran,,,SP1,Levante,Valencia,MS 1,0.3689420844254985,2.35,-0.1329861016000785,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Moreirense – A. de Viseu ,P1,03.01,18:30,2027-01-03 18:30,2027-01-03,1,oran,,,P1,Moreirense,Academico Viseu,MS 1,0.3683848187779591,2.35,-0.13429567587179614,False,0.0,True,🔴 Tier 3 — Yüksek risk
+AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,oran,,,I1,Monza,Milan,MS 2 & 2.5 Üst,0.3664394766357871,2.44,-0.10588767700867951,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Club Deportivo Eldense – AD Ceuta,SP2,04.01,23:00,2027-01-04 23:00,2027-01-04,1,oran,,,SP2,Eldense,Ceuta,İY/MS 1/1,0.36629240749382985,2.24,-0.179505007213821,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Granada – Almeria,SP2,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,SP2,Granada,Almeria,MS 1,0.3648336303279019,2.37,-0.13534429612287247,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Real Madrid – Getafe,SP1,03.01,18:15,2027-01-03 18:15,2027-01-03,1,model,,,SP1,Real Madrid,Getafe,MS 1 & KG Var,0.3646605904897098,2.65,-0.03364943520226915,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Troyes – Rennes,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Troyes,Rennes,MS 2 & 2.5 Üst,0.3640775260730815,2.46,-0.10436928586021943,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Worthing – Kidderminster Harriers,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Worthing,Kidderminster,MS 1 & 2.5 Üst,0.3636647023661551,2.4,-0.1272047143212277,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Monaco – Nice,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Monaco,Nice,MS 1 & 2.5 Üst,0.3630896859397033,2.48,-0.09953757886953585,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Arsenal – Ipswich Town,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,model,,,E0,Arsenal,Ipswich,MS 1 & KG Var,0.3597351366919096,2.52,-0.0934674555363878,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Troyes – Rennes,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Troyes,Rennes,MS 2 & 2.5 Üst,0.3594267344541598,2.48,-0.10862169855368375,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Monaco – Nice,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Monaco,Nice,MS 1 & 2.5 Üst,0.3631940224914971,2.48,-0.09927882422108714,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Arsenal – Ipswich Town,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,model,,,E0,Arsenal,Ipswich,MS 1 & KG Var,0.3597351366919096,2.56,-0.07907805006871138,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Walsall – Cheltenham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Walsall,Cheltenham,MS 1 & KG Var,0.3586492712034395,2.55,-0.08544435843122944,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Lorient – AJ Auxerre,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Lorient,Auxerre,İY/MS 1/1,0.3576137016785246,2.27,-0.1882168971897492,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Parma – Napoli,I1,03.01,20:00,2027-01-03 20:00,2027-01-03,1,oran,,,I1,Parma,Napoli,MS 2 & KG Var,0.3487100333671014,2.78,-0.030586107239458205,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Reading – MK Dons,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Reading,Milton Keynes Dons,MS 1 & 2.5 Üst,0.35833196721864435,2.45,-0.12208668031432124,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Lorient – AJ Auxerre,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Lorient,Auxerre,İY/MS 1/1,0.3574496762837321,2.27,-0.18858923483592815,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Birmingham – Portsmouth,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Birmingham,Portsmouth,İY/MS 1/1,0.34516324895988115,2.39,-0.17505983498588396,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Queen's Park – Ayr United,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Queens Park,Ayr,MS 2 & 2.5 Üst,0.34364985278858096,2.43,-0.16493085772374827,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Swindon Town – Crawley Town,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Swindon,Crawley Town,MS 1 & 2.5 Üst,0.33881229824890363,2.55,-0.13602863946529575,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Southampton – Cardiff City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Southampton,Cardiff,MS 1 & KG Var,0.3406189861424521,2.57,-0.1246092056138981,False,0.0,True,🔴 Tier 3 — Yüksek risk
 East Fife – Hamilton,SC2,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC2,East Fife,Hamilton,MS 2 & 2.5 Üst,0.33455885658661666,2.52,-0.15691168140172607,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Sporting Lizbon – Santa Clara,P1,02.01,23:30,2027-01-02 23:30,2027-01-02,1,oran,,,P1,Sp Lisbon,Santa Clara,MS 1 & KG Var,0.33439613509553895,2.82,-0.0570028990305802,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Southampton – Cardiff City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Southampton,Cardiff,MS 1 & KG Var,0.33262383527078637,2.61,-0.13185178994324764,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Sporting Lizbon – Santa Clara,P1,02.01,23:30,2027-01-02 23:30,2027-01-02,1,oran,,,P1,Sp Lisbon,Santa Clara,MS 1 & KG Var,0.33441015964981974,2.82,-0.05696334978750839,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Forest Green – Barrow,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Forest Green,Barrow,MS 1 & 2.5 Üst,0.332060236134606,2.61,-0.13332278368867834,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Leeds United – Everton,E0,01.01,23:00,2027-01-01 23:00,2027-01-01,1,oran,,,E0,Leeds,Everton,İY/MS 1/1,0.33164357953031065,2.44,-0.19078966594604208,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Mallorca – S.Gijon,SP2,03.01,23:00,2027-01-03 23:00,2027-01-03,1,oran,,,SP2,Mallorca,Sp Gijon,İY/MS 1/1,0.32932570057353094,2.49,-0.17997900557190782,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Celta Vigo – Deportivo La Coruna,SP1,03.01,23:00,2027-01-03 23:00,2027-01-03,1,oran,,,SP1,Celta,La Coruna,İY/MS 1/1,0.3164299786655881,2.63,-0.1677891561095034,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Altrincham – Yeovil Town,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Altrincham,Yeovil,MS 1 & 2.5 Üst,0.3162893592504905,2.72,-0.13969294283866573,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Altrincham – Yeovil Town,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Altrincham,Yeovil,MS 1 & 2.5 Üst,0.3283029703263271,2.64,-0.13328015833849638,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Swindon Town – Crawley Town,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Swindon,Crawley Town,MS 1 & 2.5 Üst,0.32607091150503176,2.64,-0.13917279362671608,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Leeds United – Everton,E0,01.01,23:00,2027-01-01 23:00,2027-01-01,1,oran,,,E0,Leeds,Everton,İY/MS 1/1,0.3257892246133872,2.48,-0.19204272295879965,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Celta Vigo – Deportivo La Coruna,SP1,03.01,23:00,2027-01-03 23:00,2027-01-03,1,oran,,,SP1,Celta,La Coruna,İY/MS 1/1,0.3155243925733408,2.65,-0.16386035968064694,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Montpellier – Guingamp,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Montpellier,Guingamp,MS 1 & 2.5 Üst,0.31548807559124964,2.77,-0.12609803061223845,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Lille – Strasbourg,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Lille,Strasbourg,MS 1 & 2.5 Üst,0.31488128763484285,2.75,-0.1340764590041822,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Lille – Strasbourg,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Lille,Strasbourg,MS 1 & 2.5 Üst,0.31480477292977005,2.75,-0.13428687444313236,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Wrexham – Bolton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Wrexham,Bolton,İY/MS 1/1,0.3135102984165861,2.67,-0.1629275032277151,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Edinburgh – Elgin City,SC3,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC3,Edinburgh City,Elgin,MS 2 & 2.5 Üst,0.3120432825871223,2.76,-0.13876054005954264,False,0.0,False,🔴 Tier 3 — Yüksek risk
 Sheffield Wednesday – Huddersfield,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Sheffield Weds,Huddersfield,MS 2 & 2.5 Üst,0.3104457218564734,2.7,-0.16179655098752177,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Annan Athletic – Spartans Edinburgh FC,SC3,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC3,Annan Athletic,Spartans,MS 2 & 2.5 Üst,0.3104097147118287,2.76,-0.14326918739535277,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Wrexham – Bolton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Wrexham,Bolton,İY/MS 1/1,0.3095939870069828,2.72,-0.15790435534100666,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Boston United – Eastleigh,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Boston Utd,Eastleigh,MS 1 & 2.5 Üst,0.3094473909047769,2.76,-0.14592520110281582,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Bournemouth – Aston Villa,E0,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,E0,Bournemouth,Aston Villa,MS 1 & 2.5 Üst,0.3097747949086353,2.88,-0.10784859066313035,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Wycombe – Leicester City,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Wycombe,Leicester,MS 1,0.30814165807047805,2.62,-0.19266885585534743,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Queen of The South – Alloa,SC2,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC2,Queen of Sth,Alloa,MS 2 & 2.5 Üst,0.306608126844127,2.84,-0.12923291976267925,False,0.0,False,🔴 Tier 3 — Yüksek risk
-Bournemouth – Aston Villa,E0,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,E0,Bournemouth,Aston Villa,MS 1 & 2.5 Üst,0.3058258651188928,2.9,-0.11310499115521089,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Nottingham Forest – Fulham,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Nott'm Forest,Fulham,İY/MS 1/1,0.3056115979506838,2.63,-0.19624149738970154,False,0.0,True,🔴 Tier 3 — Yüksek risk
+York City – Salford City,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,York,Salford,MS 2,0.3058358880164878,2.63,-0.19565161451663704,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Nottingham Forest – Fulham,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Nott'm Forest,Fulham,İY/MS 1/1,0.30583331934868263,2.62,-0.19871670330645153,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Airdrieonian – East Kilbri,SC2,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC2,Airdrie Utd,East Kilbride,MS 2 & 2.5 Üst,0.3042822777811978,2.83,-0.13888115387921018,False,0.0,False,🔴 Tier 3 — Yüksek risk
 Real Valladolid – CF Burgos,SP2,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP2,Valladolid,Burgos,İY/MS 1/1,0.302349172167961,2.6,-0.2138921523633014,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Queen of The South – Alloa,SC2,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC2,Queen of Sth,Alloa,MS 2 & 2.5 Üst,0.3021393910947329,2.87,-0.13285994755811648,False,0.0,False,🔴 Tier 3 — Yüksek risk
 Stirling Alb – Dumbarton,SC3,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC3,Stirling,Dumbarton,MS 1 & 2.5 Üst,0.30065327679292886,2.85,-0.14313816114015276,False,0.0,False,🔴 Tier 3 — Yüksek risk
-York City – Salford City,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,York,Salford,MS 2,0.2994027393769485,2.68,-0.19760065846977792,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Accrington – Shrewsbury,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Accrington,Shrewsbury,İY/MS 1/1,0.2976356100997968,2.79,-0.16959664782156703,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Boston United – Eastleigh,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Boston Utd,Eastleigh,MS 1 & 2.5 Üst,0.30025510576352665,2.85,-0.144272948573949,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Real Oviedo – Castellon,SP2,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP2,Oviedo,Castellon,MS 2 & 2.5 Üst,0.29655891005541196,2.86,-0.15184151724152184,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Le Mans – Lyon,F1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,F1,Le Mans,Lyon,MS 2 & 2.5 Üst,0.2963113642779759,2.9,-0.14069704359386992,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Le Mans – Lyon,F1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,F1,Le Mans,Lyon,MS 2 & 2.5 Üst,0.2963113642779759,2.89,-0.1436601572366496,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Wimbledon – Peterborough,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,AFC Wimbledon,Peterboro,MS 2 & 2.5 Üst,0.29484899419595545,2.86,-0.15673187659956744,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Halifax Town – Southend,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Halifax,Southend,MS 2 & 2.5 Üst,0.29368558726124433,2.92,-0.1424380851971666,False,0.0,False,🔴 Tier 3 — Yüksek risk
 Sutton United – Harrogate,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Sutton,Harrogate,MS 2 & 2.5 Üst,0.2902076217089294,2.89,-0.16129997326119405,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Clyde Bank – Stranraer,SC3,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC3,Clyde,Stranraer,MS 2,0.2899547213611551,2.75,-0.20262451625682354,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Bologna – Juventus,I1,03.01,22:45,2027-01-03 22:45,2027-01-03,1,oran,,,I1,Bologna,Juventus,İY/MS 2/2,0.2885101279562389,2.76,-0.2037120468407806,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Bologna – Juventus,I1,03.01,22:45,2027-01-03 22:45,2027-01-03,1,oran,,,I1,Bologna,Juventus,İY/MS 2/2,0.2885101279562389,2.77,-0.20082694556121816,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Millwall – Wolverhampton,E1,01.01,15:30,2027-01-01 15:30,2027-01-01,1,oran,,,E1,Millwall,Wolves,MS 2 & 2.5 Üst,0.28751654515286823,2.98,-0.14320069544445269,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Blackpool – Doncaster,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Blackpool,Doncaster,MS 2 & 2.5 Üst,0.28231296525019683,2.93,-0.17282301181692328,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Cambridge – Mansfield,E2,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E2,Cambridge,Mansfield,MS 1 & 2.5 Üst,0.2737433106082129,3.02,-0.17329520196319703,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Brest – Marsilya,F1,02.01,19:00,2027-01-02 19:00,2027-01-02,1,oran,,,F1,Brest,Marseille,MS 2 & 2.5 Üst,0.2681868377097263,3.22,-0.13643838257468133,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Leyton Orient – Oxford,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Leyton Orient,Oxford,MS 2 & 2.5 Üst,0.2690749405504289,3.16,-0.14972318786064465,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Crewe Alexandra – Oldham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Crewe,Oldham,MS 1 & 2.5 Üst,0.2682956766518384,3.13,-0.1602345320797458,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Montrose – Cove Rangers,SC2,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC2,Montrose,Cove Rangers,MS 2 & 2.5 Üst,0.26788065913006975,3.19,-0.1454606973750775,False,0.0,False,🔴 Tier 3 — Yüksek risk
-Crewe Alexandra – Oldham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Crewe,Oldham,MS 1 & 2.5 Üst,0.26583559253230393,3.16,-0.15995952759791954,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Brest – Marsilya,F1,02.01,19:00,2027-01-02 19:00,2027-01-02,1,oran,,,F1,Brest,Marseille,MS 2 & 2.5 Üst,0.26707079719353055,3.25,-0.13201990912102568,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Rodez AF – Red Star FC,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Rodez,Red Star,MS 1 & 2.5 Üst,0.2657767681956763,3.33,-0.11496336190839784,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Watford – Queens Park Rangers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Watford,QPR,MS 2 & 2.5 Üst,0.2639098772566834,3.26,-0.13965380014321216,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Forfar – Kelty Hearts,SC3,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC3,Forfar,Kelty Hearts,MS 2 & 2.5 Üst,0.2611507801519398,3.18,-0.16954051911683132,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Newport – Barnet,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Newport County,Barnet,MS 2 & 2.5 Üst,0.2587070862062026,3.21,-0.1695502532780897,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Leyton Orient – Oxford,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Leyton Orient,Oxford,MS 2 & 2.5 Üst,0.25742992688618066,3.27,-0.15820413908218922,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Derby County – Blackburn Rovers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Derby,Blackburn,MS 1 & 2.5 Üst,0.25644816333024834,3.35,-0.1408986528436681,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Burnley – Sheffield United,E1,01.01,20:30,2027-01-01 20:30,2027-01-01,1,oran,,,E1,Burnley,Sheffield United,MS 2 & 2.5 Üst,0.25450025967166445,3.28,-0.16523914827694064,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Watford – Queens Park Rangers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Watford,QPR,MS 2 & 2.5 Üst,0.2536277636396869,3.37,-0.1452744365342551,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Malaga CF – Elche,SP1,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP1,Malaga,Elche,MS 1 & 2.5 Üst,0.2507371313664249,3.41,-0.14498638204049108,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Malaga CF – Elche,SP1,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP1,Malaga,Elche,MS 1 & 2.5 Üst,0.25119159652829565,3.4,-0.14594857180379484,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Millwall – Wolverhampton,E1,01.01,15:30,2027-01-01 15:30,2027-01-01,1,korner,,,E1,Millwall,Wolves,Korner 10.5 Üst,0.4964840342940684,1.71,-0.15101230135714305,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Brentford – Crystal Palace,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,korner,,,E0,Brentford,Crystal Palace,Korner 9.5 Alt,0.49140124797534357,1.87,-0.08107966628610752,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Monaco – Nice,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,korner,,,F1,Monaco,Nice,Korner 9.5 Üst,0.49003391651804223,1.74,-0.1473409852586065,False,0.0,True,🔴 Tier 3 — Yüksek risk
@@ -301,7 +297,7 @@ Watford – Queens Park Rangers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,kor
 Swansea City – Charlton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Swansea,Charlton,Korner 9.5 Alt,0.47293129153950253,2.02,-0.044678791090204895,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Torino – Venezia,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,korner,,,I1,Torino,Venezia,Korner 8.5 Alt,0.4720900541626848,2.12,0.0008309148248917264,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Lorient – AJ Auxerre,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,korner,,,F1,Lorient,Auxerre,Korner 9.5 Üst,0.4701571521785682,1.86,-0.12550769694786312,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Derby County – Blackburn Rovers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Derby,Blackburn,Korner 9.5 Alt,0.46255781857423817,1.96,-0.09338667559449321,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Derby County – Blackburn Rovers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Derby,Blackburn,Korner 9.5 Alt,0.46255781857423817,1.95,-0.09801225378023559,False,0.0,True,🔴 Tier 3 — Yüksek risk
 AS Roma – Frosinone,I1,02.01,20:00,2027-01-02 20:00,2027-01-02,1,korner,,,I1,Roma,Frosinone,Korner 9.5 Alt,0.45636891824660564,2.53,0.15461336316391217,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Troyes – Rennes,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,korner,,,F1,Troyes,Rennes,Korner 8.5 Alt,0.45520386695234105,2.09,-0.04862391806960731,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Espanyol – Barcelona,SP1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,korner,,,SP1,Espanol,Barcelona,Korner 9.5 Alt,0.4527646215705581,2.08,-0.058249587133239134,False,0.0,True,🔴 Tier 3 — Yüksek risk
@@ -313,7 +309,7 @@ AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,korner,,,I1,M
 Toulouse – Angers,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,korner,,,F1,Toulouse,Angers,Korner 8.5 Alt,0.438545527906799,2.16,-0.05274165972131406,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Levante – Valencia,SP1,02.01,18:15,2027-01-02 18:15,2027-01-02,1,korner,,,SP1,Levante,Valencia,Korner 8.5 Alt,0.43639254659109417,1.97,-0.14030668321554451,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Liverpool – Coventry,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,korner,,,E0,Liverpool,Coventry,Korner 11.5 Üst,0.4356554356909057,2.12,-0.07641047633527986,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Leeds United – Everton,E0,01.01,23:00,2027-01-01 23:00,2027-01-01,1,korner,,,E0,Leeds,Everton,Korner 8.5 Alt,0.43052116762381953,2.25,-0.031327372846406076,False,0.0,True,🔴 Tier 3 — Yüksek risk
+Leeds United – Everton,E0,01.01,23:00,2027-01-01 23:00,2027-01-01,1,korner,,,E0,Leeds,Everton,Korner 8.5 Alt,0.43052116762381953,2.24,-0.03563258452264417,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Sunderland – Hull City,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,korner,,,E0,Sunderland,Hull,Korner 8.5 Alt,0.4288848897502028,2.16,-0.07360863813956198,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Bristol City – West Ham,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Bristol City,West Ham,Korner 9.5 Alt,0.42316326703688534,2.04,-0.1367469352447539,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Sporting Lizbon – Santa Clara,P1,02.01,23:30,2027-01-02 23:30,2027-01-02,1,korner,,,P1,Sp Lisbon,Santa Clara,Korner 8.5 Alt,0.40878943792310585,2.16,-0.11701481408609127,False,0.0,True,🔴 Tier 3 — Yüksek risk
@@ -322,91 +318,91 @@ Wrexham – Bolton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Wrex
 Arsenal – Ipswich Town,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,korner,,,E0,Arsenal,Ipswich,Korner 8.5 Alt,0.40318644904392087,2.25,-0.09283048965117802,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Girona – CE Sabadell FC,SP2,02.01,18:15,2027-01-02 18:15,2027-01-02,1,korner,,,SP2,Girona,Sabadell,Korner 7.5 Alt,0.39541461313442183,2.32,-0.08263809752814144,False,0.0,True,🔴 Tier 3 — Yüksek risk
 Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,korner,,,E0,Brighton,Man United,Korner 8.5 Alt,0.394401895228761,2.29,-0.09681965992613728,False,0.0,True,🔴 Tier 3 — Yüksek risk
-Rochdale – Chesterfield,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Rochdale,Chesterfield,MS 2 & KG Var,0.36287110586983273,2.67,-0.031134147327546602,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Santander – Athletic Bilbao,SP1,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP1,Santander,Ath Bilbao,MS 2 & KG Var,0.362240400649005,2.62,-0.0509301502996069,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Brentford – Crystal Palace,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Brentford,Crystal Palace,MS 1 & KG Var,0.34972919471943237,2.7,-0.05573117425753249,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Santander – Athletic Bilbao,SP1,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP1,Santander,Ath Bilbao,MS 2 & KG Var,0.362240400649005,2.61,-0.05455255430609707,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Rochdale – Chesterfield,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Rochdale,Chesterfield,MS 2 & KG Var,0.3558109469884977,2.69,-0.042868552600941245,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Real Sociedad – Osasuna,SP1,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP1,Sociedad,Osasuna,MS 1 & KG Var,0.34805785877581963,2.76,-0.039360309778737945,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Tamworth – Gateshead,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Tamworth,Gateshead,MS 1 & KG Var,0.3470411769773952,2.65,-0.08034088100990266,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Udinese – Atalanta,I1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,I1,Udinese,Atalanta,MS 2 & 2.5 Üst,0.3399010561881473,2.67,-0.09246417997764667,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Real Sociedad – Osasuna,SP1,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP1,Sociedad,Osasuna,MS 1 & KG Var,0.3367926291488576,2.83,-0.04687685950873299,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Parma – Napoli,I1,03.01,20:00,2027-01-03 20:00,2027-01-03,1,oran,,,I1,Parma,Napoli,MS 2 & KG Var,0.34604545261176084,2.78,-0.03799364173930497,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Brentford – Crystal Palace,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Brentford,Crystal Palace,MS 1 & KG Var,0.3452132973553559,2.73,-0.057567698219878394,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Udinese – Atalanta,I1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,I1,Udinese,Atalanta,MS 2 & 2.5 Üst,0.33921056966632157,2.67,-0.09430777899092146,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Chelsea – Newcastle United,E0,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,E0,Chelsea,Newcastle,MS 1 & KG Var,0.3337038760904627,2.87,-0.04226987562037199,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Wealdstone – Aldershot,EC,02.01,16:00,2027-01-02 16:00,2027-01-02,3,oran,,,EC,Wealdstone,Aldershot,MS 1 & KG Var,0.33053447958145604,2.82,-0.06789276758029406,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Toulouse – Angers,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Toulouse,Angers,MS 1 & KG Var,0.3292162166247502,2.74,-0.09794756644818436,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Toulouse – Angers,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Toulouse,Angers,MS 1 & KG Var,0.3243960507555206,2.75,-0.10791086042231846,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Swansea City – Charlton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Swansea,Charlton,MS 1 & KG Var,0.32416155611320424,2.87,-0.06965633395510384,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Stenhousemuir – P. Thistle,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Stenhousemuir,Partick,MS 2 & KG Var,0.32084273148013326,2.9,-0.0695560787076136,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Real Betis – Alaves,SP1,04.01,23:00,2027-01-04 23:00,2027-01-04,1,oran,,,SP1,Betis,Alaves,MS 1 & KG Var,0.3203653832397214,2.89,-0.07414404243720507,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,oran,,,E0,Brighton,Man United,MS 1 & KG Var,0.3153624542643964,2.87,-0.09490975626118225,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Real Betis – Alaves,SP1,04.01,23:00,2027-01-04 23:00,2027-01-04,1,oran,,,SP1,Betis,Alaves,MS 1 & KG Var,0.3187378224918969,2.9,-0.075660314773499,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Grimsby Town – Tranmere,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Grimsby,Tranmere,MS 1 & KG Var,0.3146334580883892,2.74,-0.13790432483781345,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Annecy FC – St Etienne,F2,04.01,22:45,2027-01-04 22:45,2027-01-04,1,oran,,,F2,Annecy,St Etienne,MS 2 & KG Var,0.3135088327321783,3.1,-0.028122618530247334,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Vitoria Guimaraes – Rio Ave,P1,03.01,23:30,2027-01-03 23:30,2027-01-03,1,oran,,,P1,Guimaraes,Rio Ave,MS 1 & KG Var,0.3127324937309429,2.97,-0.07118449361909951,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 G. Morton – Livingston,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Morton,Livingston,MS 2 & KG Var,0.31094211292351337,2.97,-0.0765019246171652,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Woking – Scunthorpe,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Woking,Scunthorpe,MS 1 & KG Var,0.31030410786294516,2.82,-0.12494241582649468,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Manchester City – Tottenham,E0,03.01,19:30,2027-01-03 19:30,2027-01-03,1,oran,,,E0,Man City,Tottenham,MS 1 & KG Var,0.3087643089985861,2.82,-0.12928464862398725,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,oran,,,E0,Brighton,Man United,MS 1 & KG Var,0.3090959300425649,2.92,-0.09743988427571049,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Manchester City – Tottenham,E0,03.01,19:30,2027-01-03 19:30,2027-01-03,1,oran,,,E0,Man City,Tottenham,MS 1 & KG Var,0.3082559128315969,2.82,-0.13071832581489673,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Plymouth – Luton Town,E2,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E2,Plymouth,Luton,MS 2 & KG Var,0.30648653529557823,2.97,-0.0897349901721326,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Cordoba – FC Andorra,SP2,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP2,Cordoba,Andorra,MS 1 & KG Var,0.30593957415397194,2.98,-0.08830006902116361,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Vallecano – Atletico Madrid,SP1,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP1,Vallecano,Ath Madrid,MS 2 & KG Var,0.3032887808542299,3.07,-0.06890344277751426,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Norwich City – Lincoln City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Norwich,Lincoln,MS 1 & KG Var,0.2970491534737618,3.08,-0.08508860730081358,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Reading – MK Dons,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Reading,Milton Keynes Dons,MS 1 & KG Var,0.29201739815741706,3.04,-0.11226710960145214,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Fiorentina – Lazio,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Fiorentina,Lazio,MS 2 & KG Var,0.2900879655868413,3.08,-0.10652906599252876,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Cordoba – FC Andorra,SP2,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP2,Cordoba,Andorra,MS 1 & KG Var,0.3020418657449612,3.01,-0.09085398410766676,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Vallecano – Atletico Madrid,SP1,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP1,Vallecano,Ath Madrid,MS 2 & KG Var,0.30144217783316185,3.08,-0.07155809227386145,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Fiorentina – Lazio,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Fiorentina,Lazio,MS 2 & KG Var,0.2913648129239504,3.08,-0.10259637619423279,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Troyes – Rennes,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Troyes,Rennes,MS 2 & KG Var,0.2904211185969783,3.12,-0.09388610997742775,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Norwich City – Lincoln City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Norwich,Lincoln,MS 1 & KG Var,0.28708371721292386,3.16,-0.09281545360716059,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Estoril Praia – Maritimo,P1,04.01,23:15,2027-01-04 23:15,2027-01-04,1,oran,,,P1,Estoril,Maritimo,MS 1 & 2.5 Üst,0.2868326975779667,3.04,-0.12802859936298128,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Troyes – Rennes,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Troyes,Rennes,MS 2 & KG Var,0.28671122713815317,3.14,-0.09972674678619897,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Sunderland – Hull City,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Sunderland,Hull,İY/MS 1/1,0.2846784918420227,2.84,-0.19151308316865556,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Worthing – Kidderminster Harriers,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Worthing,Kidderminster,MS 1 & KG Var,0.28358534580047184,3.09,-0.12372128147654204,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Sunderland – Hull City,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Sunderland,Hull,İY/MS 1/1,0.28282915254287055,2.87,-0.1882803322019615,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Las Palmas – Tenerife,SP2,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP2,Las Palmas,Tenerife,İY/MS 1/1,0.28046609590554505,2.98,-0.16421103420147576,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Monaco – Nice,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Monaco,Nice,MS 1 & KG Var,0.2783919462606611,3.19,-0.11192969142849107,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,oran,,,I1,Monza,Milan,MS 2 & KG Var,0.2778207560571113,3.2,-0.11097358061724372,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Monaco – Nice,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Monaco,Nice,MS 1 & KG Var,0.2784719442800067,3.19,-0.11167449774677862,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Reading – MK Dons,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Reading,Milton Keynes Dons,MS 1 & KG Var,0.2780542351083433,3.12,-0.13247078646196886,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Leganes – Celta Vigo B,SP2,04.01,21:00,2027-01-04 21:00,2027-01-04,1,oran,,,SP2,Leganes,Celta B,MS 1 & KG Var,0.27732033774039444,3.26,-0.09593569896631415,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Villarreal – Sevilla,SP1,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP1,Villarreal,Sevilla,MS 1 & KG Var,0.27613533377786054,3.08,-0.1495031719641895,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Villarreal – Sevilla,SP1,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP1,Villarreal,Sevilla,MS 1 & KG Var,0.2772406572928255,3.06,-0.151643588683954,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Eibar – Real Sociedad B,SP2,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP2,Eibar,Sociedad B,MS 1 & KG Var,0.2706058654684472,3.1,-0.1611218170478136,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,oran,,,I1,Monza,Milan,MS 2 & KG Var,0.26850818621763756,3.29,-0.11660806734397244,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Queen's Park – Ayr United,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Queens Park,Ayr,MS 2 & KG Var,0.26607597913376096,3.34,-0.11130622969323845,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Reims – Stade Laval,F2,04.01,22:45,2027-01-04 22:45,2027-01-04,1,oran,,,F2,Reims,Laval,MS 1 & KG Var,0.2640047315545309,3.15,-0.16838509560322767,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Eibar – Real Sociedad B,SP2,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP2,Eibar,Sociedad B,MS 1 & KG Var,0.2636936625835129,3.14,-0.17200189948776945,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Forest Green – Barrow,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Forest Green,Barrow,MS 1 & KG Var,0.2607367355740031,3.25,-0.15260560938448986,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Altrincham – Yeovil Town,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Altrincham,Yeovil,MS 1 & KG Var,0.2598329897321768,3.29,-0.14514946378113835,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Sheffield Wednesday – Huddersfield,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Sheffield Weds,Huddersfield,MS 2 & KG Var,0.2590398434281359,3.41,-0.11667413391005654,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Edinburgh – Elgin City,SC3,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC3,Edinburgh City,Elgin,MS 2 & KG Var,0.25475095391256575,3.38,-0.1389417757755278,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Clermont – Pau,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Clermont,Pau FC,İY/MS 2/2,0.25249189865019156,3.12,-0.2122252762114023,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Annan Athletic – Spartans Edinburgh FC,SC3,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC3,Annan Athletic,Spartans,MS 2 & KG Var,0.2516860420823715,3.42,-0.13923373607828948,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Torino – Venezia,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Torino,Venezia,İY/MS 1/1,0.2505216947729742,3.24,-0.18830970893556354,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Swindon Town – Crawley Town,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Swindon,Crawley Town,MS 1 & KG Var,0.25037116811451504,3.32,-0.16876772185981015,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Altrincham – Yeovil Town,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Altrincham,Yeovil,MS 1 & KG Var,0.25032490492803544,3.39,-0.1513985722939598,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Boston United – Eastleigh,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Boston Utd,Eastleigh,MS 1 & KG Var,0.24854550328943792,3.41,-0.15245983378301664,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Torino – Venezia,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Torino,Venezia,İY/MS 1/1,0.24914854878136922,3.26,-0.18777573097273637,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Bournemouth – Aston Villa,E0,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,E0,Bournemouth,Aston Villa,MS 1 & KG Var,0.24878862254549047,3.5,-0.12923982109078336,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Stirling Alb – Dumbarton,SC3,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC3,Stirling,Dumbarton,MS 1 & KG Var,0.24852537476444955,3.43,-0.14755796455793802,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-West Bromwich – Stoke City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,West Brom,Stoke,İY/MS 1/1,0.24837205962994982,3.26,-0.19030708560636367,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Airdrieonian – East Kilbri,SC2,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC2,Airdrie Utd,East Kilbride,MS 2 & KG Var,0.24822844890686327,3.39,-0.15850555820573353,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Queen of The South – Alloa,SC2,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC2,Queen of Sth,Alloa,MS 2 & KG Var,0.2479995932592959,3.39,-0.1592813788509868,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+West Bromwich – Stoke City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,West Brom,Stoke,İY/MS 1/1,0.24755581737055504,3.29,-0.18554136085087392,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Barnsley – Notts County,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Barnsley,Notts County,MS 2 & 2.5 Üst,0.246930225183219,3.34,-0.17525304788804863,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Bournemouth – Aston Villa,E0,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,E0,Bournemouth,Aston Villa,MS 1 & KG Var,0.24561712886987142,3.54,-0.1305153638006552,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Dunkerque – US Boulogne,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Dunkerque,Boulogne,MS 1 & 2.5 Üst,0.2417018381510252,3.57,-0.13712443780084005,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Dunkerque – US Boulogne,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Dunkerque,Boulogne,MS 1 & 2.5 Üst,0.24630635238472123,3.52,-0.13300163960578126,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Queen of The South – Alloa,SC2,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC2,Queen of Sth,Alloa,MS 2 & KG Var,0.2443850620345694,3.43,-0.16175923722142693,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Metz – AS Nancy,F2,04.01,22:45,2027-01-04 22:45,2027-01-04,1,oran,,,F2,Metz,Nancy,MS 2 & 2.5 Üst,0.24168934133318967,3.34,-0.19275759994714647,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Newport – Barnet,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Newport County,Barnet,MS 2 & 2.5 Üst,0.24121529012792672,3.43,-0.1726315548612113,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Boston United – Eastleigh,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Boston Utd,Eastleigh,MS 1 & KG Var,0.24116233831870768,3.48,-0.16075506265089734,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Swindon Town – Crawley Town,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Swindon,Crawley Town,MS 1 & KG Var,0.24095570150084902,3.41,-0.17834105788210475,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Wimbledon – Peterborough,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,AFC Wimbledon,Peterboro,MS 2 & KG Var,0.23974179160590253,3.54,-0.15131405771510498,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Halifax Town – Southend,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Halifax,Southend,MS 2 & KG Var,0.2392502574336026,3.48,-0.16740910413106302,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Lille – Strasbourg,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Lille,Strasbourg,MS 1 & KG Var,0.23874740283501045,3.66,-0.12618450562386174,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Lille – Strasbourg,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Lille,Strasbourg,MS 1 & KG Var,0.23868938831388067,3.66,-0.12639683877119667,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Real Oviedo – Castellon,SP2,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP2,Oviedo,Castellon,MS 2 & KG Var,0.23563967187712206,3.8,-0.10456924686693625,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 East Fife – Hamilton,SC2,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC2,East Fife,Hamilton,MS 2 & KG Var,0.23533310141395097,3.48,-0.18104080707945058,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Blackpool – Doncaster,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Blackpool,Doncaster,MS 2 & KG Var,0.23533283786859477,3.63,-0.14574179853700098,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Wycombe – Leicester City,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Wycombe,Leicester,MS 1 & 2.5 Üst,0.235182594653791,3.55,-0.16510178897904204,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Montpellier – Guingamp,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Montpellier,Guingamp,MS 1 & KG Var,0.2342490117336782,3.63,-0.1496760874067481,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Millwall – Wolverhampton,E1,01.01,15:30,2027-01-01 15:30,2027-01-01,1,oran,,,E1,Millwall,Wolves,MS 2 & KG Var,0.22999403455577663,3.84,-0.11682290730581779,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Le Mans – Lyon,F1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,F1,Le Mans,Lyon,MS 2 & KG Var,0.2296648172598608,3.81,-0.12497704623993033,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Le Mans – Lyon,F1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,F1,Le Mans,Lyon,MS 2 & KG Var,0.2296648172598608,3.8,-0.127273694412529,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Cadiz – Albacete,SP2,03.01,18:15,2027-01-03 18:15,2027-01-03,1,oran,,,SP2,Cadiz,Albacete,MS 1 & 2.5 Üst,0.22820149807103066,3.73,-0.1488084121950557,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Dijon – Nantes,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Dijon,Nantes,MS 2 & 2.5 Üst,0.22706077725235546,3.7,-0.1598751241662848,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Hornchurch – Hartlepool,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Hornchurch,Hartlepool,MS 2 & 2.5 Üst,0.22659961796874872,3.61,-0.18197537913281714,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Sutton United – Harrogate,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Sutton,Harrogate,MS 2 & KG Var,0.2237425743852974,3.7,-0.17215247477439954,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Brest – Marsilya,F1,02.01,19:00,2027-01-02 19:00,2027-01-02,1,oran,,,F1,Brest,Marseille,MS 2 & KG Var,0.2202609979729648,3.92,-0.136576887945978,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Wycombe – Leicester City,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Wycombe,Leicester,MS 1 & 2.5 Üst,0.21868692837625253,3.76,-0.1777371493052905,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+York City – Salford City,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,York,Salford,MS 2 & 2.5 Üst,0.22048197626456964,3.72,-0.17980704829580085,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Brest – Marsilya,F1,02.01,19:00,2027-01-02 19:00,2027-01-02,1,oran,,,F1,Brest,Marseille,MS 2 & KG Var,0.21934439744187686,3.94,-0.13578307407900514,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Forfar – Kelty Hearts,SC3,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC3,Forfar,Kelty Hearts,MS 2 & KG Var,0.21795523423100915,3.88,-0.15433369118368445,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-York City – Salford City,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,York,Salford,MS 2 & 2.5 Üst,0.215501674763331,3.8,-0.18109363589934213,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Cambridge – Mansfield,E2,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E2,Cambridge,Mansfield,MS 1 & KG Var,0.21497499239814843,3.82,-0.17879552903907303,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Watford – Queens Park Rangers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Watford,QPR,MS 2 & KG Var,0.214000097187451,4.02,-0.1397196093064471,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Burnley – Sheffield United,E1,01.01,20:30,2027-01-01 20:30,2027-01-01,1,oran,,,E1,Burnley,Sheffield United,MS 2 & KG Var,0.21329073121827272,4.14,-0.11697637275635098,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Montrose – Cove Rangers,SC2,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC2,Montrose,Cove Rangers,MS 2 & KG Var,0.2129933850680769,3.8,-0.19062513674130777,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Levante – Valencia,SP1,02.01,18:15,2027-01-02 18:15,2027-01-02,1,oran,,,SP1,Levante,Valencia,İY/MS 1/1,0.21096058178088659,3.84,-0.18991136596139557,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Leyton Orient – Oxford,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Leyton Orient,Oxford,MS 2 & KG Var,0.21189592646141928,3.78,-0.1990333979758352,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Levante – Valencia,SP1,02.01,18:15,2027-01-02 18:15,2027-01-02,1,oran,,,SP1,Levante,Valencia,İY/MS 1/1,0.21052975699440118,3.85,-0.18946043557155545,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Rodez AF – Red Star FC,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Rodez,Red Star,MS 1 & KG Var,0.2098183757063461,3.98,-0.1649228646887425,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Malaga CF – Elche,SP1,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP1,Malaga,Elche,MS 1 & KG Var,0.20922948617146764,4.14,-0.13378992725012406,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Malaga CF – Elche,SP1,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP1,Malaga,Elche,MS 1 & KG Var,0.20960871804583284,4.13,-0.1343159944707104,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Clyde Bank – Stranraer,SC3,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC3,Clyde,Stranraer,MS 2 & 2.5 Üst,0.20763585822032454,3.92,-0.18606743577632778,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Granada – Almeria,SP2,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,SP2,Granada,Almeria,İY/MS 1/1,0.20719132736225437,3.9,-0.191953823287208,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Watford – Queens Park Rangers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Watford,QPR,MS 2 & KG Var,0.2056625035505536,4.17,-0.14238736019419151,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Moreirense – A. de Viseu ,P1,03.01,18:30,2027-01-03 18:30,2027-01-03,1,oran,,,P1,Moreirense,Academico Viseu,İY/MS 1/1,0.20535101359673733,3.85,-0.2093985976525613,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Crewe Alexandra – Oldham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Crewe,Oldham,MS 1 & KG Var,0.20303976246554498,3.92,-0.20408413113506374,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Leyton Orient – Oxford,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Leyton Orient,Oxford,MS 2 & KG Var,0.20272550370114997,3.98,-0.19315249526942313,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Newport – Barnet,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Newport County,Barnet,MS 2 & KG Var,0.20065572778194915,3.99,-0.1993836461500228,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Derby County – Blackburn Rovers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Derby,Blackburn,MS 1 & KG Var,0.1984981498543393,4.21,-0.1643227891132315,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Crewe Alexandra – Oldham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Crewe,Oldham,MS 1 & KG Var,0.2049187241595659,3.91,-0.19876778853609722,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Watford – Queens Park Rangers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Watford,QPR,Korner 8.5 Alt,0.37314484961055594,2.41,-0.10072091243856018,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Swansea City – Charlton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Swansea,Charlton,Korner 8.5 Alt,0.3690288522255313,2.69,-0.0073123875133208616,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Lorient – AJ Auxerre,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,korner,,,F1,Lorient,Auxerre,Korner 10.5 Üst,0.36900358555028057,2.4,-0.11439139467932669,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
@@ -422,7 +418,7 @@ Eibar – Real Sociedad B,SP2,02.01,16:00,2027-01-02 16:00,2027-01-02,1,korner,,
 Toulouse – Angers,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,korner,,,F1,Toulouse,Angers,Korner 7.5 Alt,0.3297772700981695,2.96,-0.023859280509418324,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Levante – Valencia,SP1,02.01,18:15,2027-01-02 18:15,2027-01-02,1,korner,,,SP1,Levante,Valencia,Korner 7.5 Alt,0.32727558076492447,2.66,-0.12944695516530091,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Bristol City – West Ham,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Bristol City,West Ham,Korner 8.5 Alt,0.3229884544547984,2.72,-0.1214714038829483,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Leeds United – Everton,E0,01.01,23:00,2027-01-01 23:00,2027-01-01,1,korner,,,E0,Leeds,Everton,Korner 7.5 Alt,0.32238838239256895,3.12,0.005851753064815224,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
+Leeds United – Everton,E0,01.01,23:00,2027-01-01 23:00,2027-01-01,1,korner,,,E0,Leeds,Everton,Korner 7.5 Alt,0.32238838239256895,3.09,-0.0038198984069619524,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Sunderland – Hull City,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,korner,,,E0,Sunderland,Hull,Korner 7.5 Alt,0.3215134025425299,2.95,-0.051535462499536666,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,korner,,,I1,Monza,Milan,Korner 6.5 Alt,0.32145545439253476,3.47,0.11545042674209571,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Millwall – Wolverhampton,E1,01.01,15:30,2027-01-01 15:30,2027-01-01,1,korner,,,E1,Millwall,Wolves,Korner 12.5 Üst,0.3143300386950926,2.79,-0.12301919204069167,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
@@ -434,203 +430,204 @@ Monaco – Nice,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,korner,,,F1,Monaco,
 Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,korner,,,E0,Brighton,Man United,Korner 7.5 Alt,0.29039229329394867,3.16,-0.08236035319112223,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Girona – CE Sabadell FC,SP2,02.01,18:15,2027-01-02 18:15,2027-01-02,1,korner,,,SP2,Girona,Sabadell,Korner 6.5 Alt,0.28287880353834416,3.3,-0.06649994832346429,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
 Birmingham – Portsmouth,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Birmingham,Portsmouth,Korner 7.5 Alt,0.2795636956238171,3.39,-0.05227907183525993,False,0.0,True,🟣 Tier 4 — Çok yüksek risk
-Parma – Napoli,I1,03.01,20:00,2027-01-03 20:00,2027-01-03,1,oran,,,I1,Parma,Napoli,1-2,0.1635809893915317,7.2,0.17778312361902837,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Middlesbrough – Preston,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Middlesbrough,Preston,2-1,0.16049760851701372,7.45,0.1957071834517523,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Rochdale – Chesterfield,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Rochdale,Chesterfield,1-2,0.16002192246239677,6.23,-0.0030634230592681,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Parma – Napoli,I1,03.01,20:00,2027-01-03 20:00,2027-01-03,1,oran,,,I1,Parma,Napoli,1-2,0.1623310260564837,7.15,0.16066683630385858,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Middlesbrough – Preston,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Middlesbrough,Preston,2-1,0.15929360281965615,7.41,0.18036559689365217,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
 Raith Rovers – Arbroath,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Raith Rvs,Arbroath,1-0,0.1583730584626663,4.52,-0.28415377574874834,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
 Stenhousemuir – P. Thistle,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Stenhousemuir,Partick,1-2,0.15699785248088846,6.26,-0.017193443469638248,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Lorient – AJ Auxerre,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Lorient,Auxerre,1-0,0.15519842308911114,5.27,-0.18210431032038432,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
-Parma – Napoli,I1,03.01,20:00,2027-01-03 20:00,2027-01-03,1,oran,,,I1,Parma,Napoli,1-2,0.1635809893915317,7.2,0.17778312361902837,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Middlesbrough – Preston,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Middlesbrough,Preston,2-1,0.16049760851701372,7.45,0.1957071834517523,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Rochdale – Chesterfield,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Rochdale,Chesterfield,1-2,0.16002192246239677,6.23,-0.0030634230592681,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Rochdale – Chesterfield,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Rochdale,Chesterfield,1-2,0.15690847479790718,6.26,-0.017752947765101057,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Lorient – AJ Auxerre,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Lorient,Auxerre,1-0,0.15515455104302533,5.27,-0.1823355160032566,False,,,⚡ Tier 5 — Aşırı risk (kısa kesin skor)
+Parma – Napoli,I1,03.01,20:00,2027-01-03 20:00,2027-01-03,1,oran,,,I1,Parma,Napoli,1-2,0.1623310260564837,7.15,0.16066683630385858,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Middlesbrough – Preston,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Middlesbrough,Preston,2-1,0.15929360281965615,7.41,0.18036559689365217,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Raith Rovers – Arbroath,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Raith Rvs,Arbroath,1-0,0.1583730584626663,4.52,-0.28415377574874834,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Stenhousemuir – P. Thistle,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Stenhousemuir,Partick,1-2,0.15699785248088846,6.26,-0.017193443469638248,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Lorient – AJ Auxerre,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Lorient,Auxerre,1-0,0.15519842308911114,5.27,-0.18210431032038432,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Paris – Le Havre,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Paris FC,Le Havre,2-1,0.15500320659067995,7.29,0.12997337604605685,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Rochdale – Chesterfield,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Rochdale,Chesterfield,1-2,0.15690847479790718,6.26,-0.017752947765101057,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Lorient – AJ Auxerre,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Lorient,Auxerre,1-0,0.15515455104302533,5.27,-0.1823355160032566,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Paris – Le Havre,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Paris FC,Le Havre,2-1,0.15408406825108037,7.29,0.12327285755037587,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Real Valladolid – CF Burgos,SP2,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP2,Valladolid,Burgos,1-0,0.15293204998770263,5.69,-0.12981663556997203,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Stockport – Burton Albion,E2,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E2,Stockport,Burton,2-1,0.15184217933736013,6.69,0.015824179766939395,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Leeds United – Everton,E0,01.01,23:00,2027-01-01 23:00,2027-01-01,1,oran,,,E0,Leeds,Everton,1-0,0.15145689606796406,5.24,-0.2063658646038683,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Mallorca – S.Gijon,SP2,03.01,23:00,2027-01-03 23:00,2027-01-03,1,oran,,,SP2,Mallorca,Sp Gijon,1-0,0.15110911424032608,5.21,-0.21272151480790114,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+RC Lens – Paris Saint Germain,F1,03.01,22:45,2027-01-03 22:45,2027-01-03,1,oran,,,F1,Lens,Paris SG,1-2,0.1476720429609889,7.32,0.08095935447443892,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Swansea City – Charlton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Swansea,Charlton,2-1,0.14613585533877702,7.07,0.033180497245153484,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-RC Lens – Paris Saint Germain,F1,03.01,22:45,2027-01-03 22:45,2027-01-03,1,oran,,,F1,Lens,Paris SG,1-2,0.14581337938599606,7.33,0.06881207089935115,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Como 1907 – Lecce,I1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,I1,Como,Lecce,2-1,0.1440545908140491,7.74,0.1149825329007399,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Leeds United – Everton,E0,01.01,23:00,2027-01-01 23:00,2027-01-01,1,oran,,,E0,Leeds,Everton,1-0,0.141877853941287,5.63,-0.2012276823105542,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Sunderland – Hull City,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Sunderland,Hull,1-0,0.14157682783137301,5.46,-0.2269905200407033,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Como 1907 – Lecce,I1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,I1,Como,Lecce,2-1,0.14482680355901728,7.74,0.12095945954679377,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Sunderland – Hull City,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Sunderland,Hull,1-0,0.14231516653162427,5.46,-0.2229591907373315,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Wigan Athletic – Bradford,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Wigan,Bradford,0-1,0.14156940192721568,5.1,-0.2779960501712001,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Bologna – Juventus,I1,03.01,22:45,2027-01-03 22:45,2027-01-03,1,oran,,,I1,Bologna,Juventus,0-1,0.1407559092628887,5.73,-0.1934686399236477,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Wigan Athletic – Bradford,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Wigan,Bradford,0-1,0.13928008831715727,5.26,-0.26738673545175284,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Real Sociedad – Osasuna,SP1,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP1,Sociedad,Osasuna,2-1,0.13828322958172268,7.1,-0.01818906996976899,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Bromley – Stevenage,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Bromley,Stevenage,0-1,0.13734649388644063,5.11,-0.2981594162402883,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Vitoria Guimaraes – Rio Ave,P1,03.01,23:30,2027-01-03 23:30,2027-01-03,1,oran,,,P1,Guimaraes,Rio Ave,2-1,0.1360867523697646,7.12,-0.03106232312727597,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Birmingham – Portsmouth,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Birmingham,Portsmouth,1-0,0.1357342368914311,5.7,-0.22631484971884264,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Gillingham – Exeter City,E3,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E3,Gillingham,Exeter,1-0,0.13552479597097322,5.37,-0.27223184563587377,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 G. Morton – Livingston,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Morton,Livingston,1-2,0.13533953423969522,6.26,-0.15277451565950795,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Girona – CE Sabadell FC,SP2,02.01,18:15,2027-01-02 18:15,2027-01-02,1,oran,,,SP2,Girona,Sabadell,1-0,0.1352350567459066,5.39,-0.2710830441395634,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Real Sociedad – Osasuna,SP1,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP1,Sociedad,Osasuna,2-1,0.1338075589553646,7.11,-0.048628255827357525,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Grenoble – Sochaux,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Grenoble,Sochaux,1-0,0.1328325545881643,5.73,-0.23886946220981853,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Queen's Park – Ayr United,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Queens Park,Ayr,1-2,0.13252459653580106,6.37,-0.15581832006694718,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Walsall – Cheltenham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Walsall,Cheltenham,2-1,0.1324152270108854,6.27,-0.16975652664174856,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Bristol City – West Ham,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Bristol City,West Ham,0-1,0.131980388380172,5.92,-0.2186761007893817,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Port Vale – Fleetwood,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Port Vale,Fleetwood Town,1-0,0.1311824586466983,5.3,-0.30473296917249904,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Annecy FC – St Etienne,F2,04.01,22:45,2027-01-04 22:45,2027-01-04,1,oran,,,F2,Annecy,St Etienne,1-2,0.13056971495802752,7.23,-0.05598096085346094,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Liverpool – Coventry,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Liverpool,Coventry,2-1,0.13014435790989015,8.07,0.050264968332813575,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Nottingham Forest – Fulham,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Nott'm Forest,Fulham,1-0,0.12924558652188142,6.07,-0.21547928981217968,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Santander – Athletic Bilbao,SP1,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP1,Santander,Ath Bilbao,1-2,0.12868269132393037,7.37,-0.051608564942633106,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Gillingham – Exeter City,E3,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E3,Gillingham,Exeter,1-0,0.1285877433961789,5.68,-0.2696216175097039,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Nottingham Forest – Fulham,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Nott'm Forest,Fulham,1-0,0.13046379530265104,6.01,-0.21591259023106735,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Bristol City – West Ham,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Bristol City,West Ham,0-1,0.1297670347076038,5.98,-0.22399313244852914,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Liverpool – Coventry,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Liverpool,Coventry,2-1,0.12905003993221023,8.02,0.034981320256326054,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Santander – Athletic Bilbao,SP1,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP1,Santander,Ath Bilbao,1-2,0.12868269132393037,7.38,-0.05032173802939388,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Plymouth – Luton Town,E2,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E2,Plymouth,Luton,1-2,0.12837628450348165,6.6,-0.15271652227702115,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Espanyol – Barcelona,SP1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,model,,,SP1,Espanol,Barcelona,1-2,0.12753514925426843,8.84,0.12741071940773296,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Accrington – Shrewsbury,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Accrington,Shrewsbury,1-1,0.127722144348778,4.78,-0.3894881500128412,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Espanyol – Barcelona,SP1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,model,,,SP1,Espanol,Barcelona,1-2,0.12753514925426843,8.89,0.13378747687044634,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Club Deportivo Eldense – AD Ceuta,SP2,04.01,23:00,2027-01-04 23:00,2027-01-04,1,oran,,,SP2,Eldense,Ceuta,1-0,0.1269747662767924,6.05,-0.23180266402540595,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-AS Roma – Frosinone,I1,02.01,20:00,2027-01-02 20:00,2027-01-02,1,oran,,,I1,Roma,Frosinone,2-1,0.1269472568205914,8.69,0.10317166177093928,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Colchester – Rotherham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Colchester,Rotherham,1-1,0.12558322348861947,4.64,-0.4172938430128057,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Vallecano – Atletico Madrid,SP1,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP1,Vallecano,Ath Madrid,1-2,0.12544621045615084,7.13,-0.10556851944764456,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Toulouse – Angers,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Toulouse,Angers,2-1,0.12530211554852025,7.07,-0.11411404307196182,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Cagliari – Genoa,I1,02.01,14:30,2027-01-02 14:30,2027-01-02,1,oran,,,I1,Cagliari,Genoa,1-0,0.12490952551994101,5.86,-0.26803018045314564,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Real Betis – Alaves,SP1,04.01,23:00,2027-01-04 23:00,2027-01-04,1,oran,,,SP1,Betis,Alaves,2-1,0.12481486135751331,7.15,-0.10757374129377983,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Real Madrid – Getafe,SP1,03.01,18:15,2027-01-03 18:15,2027-01-03,1,model,,,SP1,Real Madrid,Getafe,2-1,0.12448506094989556,10.4,0.29464463387891393,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Colchester – Rotherham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Colchester,Rotherham,1-1,0.1264126726640479,4.61,-0.41723757901873915,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Celta Vigo – Deportivo La Coruna,SP1,03.01,23:00,2027-01-03 23:00,2027-01-03,1,oran,,,SP1,Celta,La Coruna,1-0,0.125318063960358,5.76,-0.27816795158833796,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+AS Roma – Frosinone,I1,02.01,20:00,2027-01-02 20:00,2027-01-02,1,oran,,,I1,Roma,Frosinone,2-1,0.12498888175880664,8.61,0.07615427194332502,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Vallecano – Atletico Madrid,SP1,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP1,Vallecano,Ath Madrid,1-2,0.12468241909348507,7.13,-0.11101435186345143,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Real Betis – Alaves,SP1,04.01,23:00,2027-01-04 23:00,2027-01-04,1,oran,,,SP1,Betis,Alaves,2-1,0.1241807611091146,7.15,-0.11210755806983053,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Sheffield Wednesday – Huddersfield,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Sheffield Weds,Huddersfield,1-2,0.12408411643489256,6.73,-0.164913896393173,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Bromley – Stevenage,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Bromley,Stevenage,0-1,0.1236083725065875,5.61,-0.30655703023804404,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Celta Vigo – Deportivo La Coruna,SP1,03.01,23:00,2027-01-03 23:00,2027-01-03,1,oran,,,SP1,Celta,La Coruna,1-0,0.12230359915952162,5.9,-0.2784087649588224,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Fiorentina – Lazio,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Fiorentina,Lazio,1-2,0.12228863720661373,7.46,-0.08772676643866162,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Toulouse – Angers,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Toulouse,Angers,2-1,0.12346752493539218,7.06,-0.1283192739561313,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Fiorentina – Lazio,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Fiorentina,Lazio,1-2,0.12282690124821252,7.46,-0.08371131668833454,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+West Bromwich – Stoke City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,West Brom,Stoke,1-0,0.12243597946343904,6.09,-0.2543648850676563,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Real Madrid – Getafe,SP1,03.01,18:15,2027-01-03 18:15,2027-01-03,1,model,,,SP1,Real Madrid,Getafe,2-1,0.12215317768034968,10.95,0.33757729559982885,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Cagliari – Genoa,I1,02.01,14:30,2027-01-02 14:30,2027-01-02,1,oran,,,I1,Cagliari,Genoa,1-0,0.1217063603764463,5.98,-0.272195964948851,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Inverness – Dunfermline,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Inverness C,Dunfermline,0-1,0.12133460502260757,5.77,-0.2998993290195544,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Wealdstone – Aldershot,EC,02.01,16:00,2027-01-02 16:00,2027-01-02,3,oran,,,EC,Wealdstone,Aldershot,2-1,0.12077659220485369,6.29,-0.24031523503147023,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Real Oviedo – Castellon,SP2,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP2,Oviedo,Castellon,1-2,0.12073071468686448,7.48,-0.09693425414225365,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Sporting Lizbon – Santa Clara,P1,02.01,23:30,2027-01-02 23:30,2027-01-02,1,oran,,,P1,Sp Lisbon,Santa Clara,2-1,0.1204992377076809,7.34,-0.11553559522562229,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Sporting Lizbon – Santa Clara,P1,02.01,23:30,2027-01-02 23:30,2027-01-02,1,oran,,,P1,Sp Lisbon,Santa Clara,2-1,0.1205042914386385,7.35,-0.11429345792600709,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Las Palmas – Tenerife,SP2,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP2,Las Palmas,Tenerife,1-0,0.1204504812061248,5.93,-0.28572864644768003,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Leganes – Celta Vigo B,SP2,04.01,21:00,2027-01-04 21:00,2027-01-04,1,oran,,,SP2,Leganes,Celta B,2-1,0.12019924175520663,7.24,-0.12975748969230394,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Northampton – Bristol Rovers,E3,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E3,Northampton,Bristol Rvs,0-1,0.11989049186252565,5.82,-0.3022373373601007,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Clermont – Pau,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Clermont,Pau FC,0-1,0.11970920340772984,6.64,-0.20513088937267387,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Grimsby Town – Tranmere,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Grimsby,Tranmere,2-1,0.119647648729545,6.4,-0.2342550481309119,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 AFC Fylde – Boreham Wood,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Fylde,Boreham Wood,1-2,0.11935973482750384,6.85,-0.1823858164315988,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Brentford – Crystal Palace,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Brentford,Crystal Palace,2-1,0.11899490119486766,7.13,-0.15156635448059352,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Blackpool – Doncaster,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Blackpool,Doncaster,1-2,0.11849715823402157,7.0,-0.17051989236184895,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Accrington – Shrewsbury,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Accrington,Shrewsbury,1-0,0.11772622792394012,5.46,-0.3572147955352869,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Derby County – Blackburn Rovers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Derby,Blackburn,1-1,0.11826803683103809,5.37,-0.36490064221732543,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Tamworth – Gateshead,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Tamworth,Gateshead,2-1,0.1177163092829295,6.39,-0.24779278368208046,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Carlisle – Solihull Moors,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Carlisle,Solihull,2-1,0.116853757172085,6.52,-0.23811350323800584,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Brentford – Crystal Palace,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Brentford,Crystal Palace,2-1,0.11745837302176063,7.13,-0.16252180035484676,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Chelsea – Newcastle United,E0,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,E0,Chelsea,Newcastle,2-1,0.11672275505160266,7.27,-0.15142557077484864,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,oran,,,E0,Brighton,Man United,2-1,0.1166365887935846,7.38,-0.13922197470334563,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-West Bromwich – Stoke City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,West Brom,Stoke,1-0,0.11528442420013282,6.41,-0.26102684087714856,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Altrincham – Yeovil Town,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Altrincham,Yeovil,2-1,0.11641521926629292,6.76,-0.2130331177598599,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Wimbledon – Peterborough,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,AFC Wimbledon,Peterboro,1-2,0.11443142391648614,6.93,-0.20699023225875113,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,oran,,,E0,Brighton,Man United,2-1,0.11431891908070875,7.39,-0.15518318799356234,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Wrexham – Bolton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Wrexham,Bolton,1-0,0.11380358160287775,6.12,-0.3035220805903882,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Millwall – Wolverhampton,E1,01.01,15:30,2027-01-01 15:30,2027-01-01,1,oran,,,E1,Millwall,Wolves,1-2,0.11354453327647056,7.61,-0.13592610176605902,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Woking – Scunthorpe,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Woking,Scunthorpe,2-1,0.11269571066318522,6.77,-0.23705003881023612,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Wrexham – Bolton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Wrexham,Bolton,1-0,0.1126417861880244,6.11,-0.3117586863911709,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Altrincham – Yeovil Town,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Altrincham,Yeovil,2-1,0.11215522988458448,6.78,-0.23958754138251714,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Carlisle – Solihull Moors,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Carlisle,Solihull,2-1,0.11214268935802797,6.44,-0.27780108053429986,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Eibar – Real Sociedad B,SP2,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP2,Eibar,Sociedad B,2-1,0.11084961967642842,7.21,-0.20077424213295103,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Montpellier – Guingamp,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Montpellier,Guingamp,2-1,0.11025683842147166,7.54,-0.16866343830210373,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Manchester City – Tottenham,E0,03.01,19:30,2027-01-03 19:30,2027-01-03,1,oran,,,E0,Man City,Tottenham,2-1,0.10945663231216851,7.17,-0.21519594632175176,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Boston United – Eastleigh,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Boston Utd,Eastleigh,2-1,0.10941260499429795,6.98,-0.2363000171398003,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Cordoba – FC Andorra,SP2,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP2,Cordoba,Andorra,2-1,0.10939293200165034,7.5,-0.17955300998762236,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,oran,,,I1,Monza,Milan,1-2,0.10937311837809452,7.22,-0.21032608531015762,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Metz – AS Nancy,F2,04.01,22:45,2027-01-04 22:45,2027-01-04,1,oran,,,F2,Metz,Nancy,1-2,0.10936860006018975,7.94,-0.13161331552209332,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Norwich City – Lincoln City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Norwich,Lincoln,2-1,0.10923325752113214,7.06,-0.22881320190080712,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Reading – MK Dons,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Reading,Milton Keynes Dons,2-1,0.10871104061485909,6.47,-0.2966395672218617,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Eibar – Real Sociedad B,SP2,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP2,Eibar,Sociedad B,2-1,0.10801813980589837,7.2,-0.2222693933975317,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Manchester City – Tottenham,E0,03.01,19:30,2027-01-03 19:30,2027-01-03,1,oran,,,E0,Man City,Tottenham,2-1,0.10927640639000964,7.16,-0.217580930247531,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Cordoba – FC Andorra,SP2,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP2,Cordoba,Andorra,2-1,0.10799925237674962,7.51,-0.18892561465061042,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Inter – Sassuolo,I1,03.01,14:30,2027-01-03 14:30,2027-01-03,1,oran,,,I1,Inter,Sassuolo,2-1,0.10672520683583545,8.19,-0.1259205560145078,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Forest Green – Barrow,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Forest Green,Barrow,2-1,0.10669235035590556,6.82,-0.27235817057272405,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Inter – Sassuolo,I1,03.01,14:30,2027-01-03 14:30,2027-01-03,1,oran,,,I1,Inter,Sassuolo,2-1,0.10595851819614381,8.18,-0.13325932115554362,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Boston United – Eastleigh,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Boston Utd,Eastleigh,2-1,0.10616245038735853,7.12,-0.2441233532420073,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,oran,,,I1,Monza,Milan,1-2,0.10570692432581273,7.25,-0.23362479863785768,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Norwich City – Lincoln City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Norwich,Lincoln,2-1,0.10556868870260251,7.08,-0.2525736839855742,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Worthing – Kidderminster Harriers,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Worthing,Kidderminster,2-1,0.10555497555709777,6.55,-0.3086149101010096,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Swindon Town – Crawley Town,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Swindon,Crawley Town,2-1,0.10508823987903886,6.54,-0.31272291119108586,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Moreirense – A. de Viseu ,P1,03.01,18:30,2027-01-03 18:30,2027-01-03,1,oran,,,P1,Moreirense,Academico Viseu,1-0,0.10487899247926459,7.11,-0.25431036347242875,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Halifax Town – Southend,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Halifax,Southend,1-2,0.10465777852682591,7.47,-0.21820639440461054,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Torino – Venezia,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Torino,Venezia,1-0,0.10367879892694735,6.76,-0.29913131925383596,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Burnley – Sheffield United,E1,01.01,20:30,2027-01-01 20:30,2027-01-01,1,oran,,,E1,Burnley,Sheffield United,1-2,0.10291984566405951,7.94,-0.18281642542736742,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Reading – MK Dons,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Reading,Milton Keynes Dons,2-1,0.10351289148087675,6.62,-0.31474465839659593,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Torino – Venezia,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Torino,Venezia,1-0,0.1029881202081741,6.78,-0.3017405449885795,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Burnley – Sheffield United,E1,01.01,20:30,2027-01-01 20:30,2027-01-01,1,oran,,,E1,Burnley,Sheffield United,1-2,0.10291984566405951,7.96,-0.1807580285140863,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Leyton Orient – Oxford,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Leyton Orient,Oxford,1-2,0.10273211456079076,7.48,-0.23156378308528502,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Cambridge – Mansfield,E2,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E2,Cambridge,Mansfield,2-1,0.1022360794637502,6.87,-0.29763813408403617,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Udinese – Atalanta,I1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,I1,Udinese,Atalanta,1-2,0.10108514505959772,7.69,-0.22265523449169355,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Troyes – Rennes,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Troyes,Rennes,1-2,0.10089152311437631,7.56,-0.23726008525531517,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Troyes – Rennes,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Troyes,Rennes,1-2,0.10219700599904022,7.57,-0.22636866458726557,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Swindon Town – Crawley Town,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Swindon,Crawley Town,2-1,0.10113628797690345,6.59,-0.3335118622322063,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Udinese – Atalanta,I1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,I1,Udinese,Atalanta,1-2,0.1008797972710289,7.7,-0.22322556101307744,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Watford – Queens Park Rangers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Watford,QPR,1-2,0.10070742304518801,8.15,-0.17923450218171766,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Reims – Stade Laval,F2,04.01,22:45,2027-01-04 22:45,2027-01-04,1,oran,,,F2,Reims,Laval,2-1,0.10062924554054709,7.22,-0.27345684719725005,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Crewe Alexandra – Oldham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Crewe,Oldham,2-1,0.09965260852829103,7.11,-0.29146995336385073,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Derby County – Blackburn Rovers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Derby,Blackburn,2-1,0.09945199153272456,8.02,-0.20239502790754904,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Crewe Alexandra – Oldham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Crewe,Oldham,2-1,0.10057480934186663,7.05,-0.2909475941398403,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Southampton – Cardiff City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Southampton,Cardiff,2-1,0.10042626819551867,8.3,-0.16646197397719498,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Granada – Almeria,SP2,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,SP2,Granada,Almeria,1-0,0.09935894688729106,6.8,-0.32435916116642083,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Lille – Strasbourg,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Lille,Strasbourg,2-1,0.09837270395147739,7.44,-0.26810708260100824,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Leyton Orient – Oxford,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Leyton Orient,Oxford,1-2,0.09828607854060147,7.3,-0.2825116266536093,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Southampton – Cardiff City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Southampton,Cardiff,2-1,0.09806902095338828,8.39,-0.1772009142010723,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Le Mans – Lyon,F1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,F1,Le Mans,Lyon,1-2,0.0973971517921872,7.55,-0.2646515039689866,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Monaco – Nice,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Monaco,Nice,2-1,0.09716346464196175,7.47,-0.2741889191245457,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Bournemouth – Aston Villa,E0,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,E0,Bournemouth,Aston Villa,2-1,0.09696266224234903,8.06,-0.2184809423266667,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Watford – Queens Park Rangers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Watford,QPR,1-2,0.09678379132443041,8.12,-0.2141156144456252,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Arsenal – Ipswich Town,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,model,,,E0,Arsenal,Ipswich,2-1,0.09613142211350507,8.56,-0.17711502670839652,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Malaga CF – Elche,SP1,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP1,Malaga,Elche,2-1,0.09461658114629046,8.36,-0.20900538161701188,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Lille – Strasbourg,F1,03.01,19:15,2027-01-03 19:15,2027-01-03,1,oran,,,F1,Lille,Strasbourg,2-1,0.0983487998367343,7.44,-0.2682849292146968,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Bournemouth – Aston Villa,E0,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,E0,Bournemouth,Aston Villa,2-1,0.09821467781425854,8.1,-0.20446110970450593,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Le Mans – Lyon,F1,03.01,17:00,2027-01-03 17:00,2027-01-03,1,oran,,,F1,Le Mans,Lyon,1-2,0.0973971517921872,7.54,-0.2656254754869085,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Monaco – Nice,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Monaco,Nice,2-1,0.0971913852942238,7.47,-0.2739803518521482,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Levante – Valencia,SP1,02.01,18:15,2027-01-02 18:15,2027-01-02,1,oran,,,SP1,Levante,Valencia,1-0,0.09626512361669257,7.06,-0.32036822726615055,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Arsenal – Ipswich Town,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,model,,,E0,Arsenal,Ipswich,2-1,0.09613142211350507,8.75,-0.1588500565068306,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Malaga CF – Elche,SP1,03.01,20:30,2027-01-03 20:30,2027-01-03,1,oran,,,SP1,Malaga,Elche,2-1,0.09478807525102068,8.35,-0.2085195716539774,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Sutton United – Harrogate,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Sutton,Harrogate,1-2,0.09451022801011764,6.71,-0.36583637005211056,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Dijon – Nantes,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Dijon,Nantes,1-2,0.09284949678384026,8.4,-0.2200642270157418,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Levante – Valencia,SP1,02.01,18:15,2027-01-02 18:15,2027-01-02,1,oran,,,SP1,Levante,Valencia,1-0,0.09183050144957813,7.36,-0.3241275093311049,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Villarreal – Sevilla,SP1,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP1,Villarreal,Sevilla,2-1,0.09116915274540108,7.44,-0.3217015035742159,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Barnsley – Notts County,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Barnsley,Notts County,1-2,0.09113202080237863,7.44,-0.32197776523030297,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Villarreal – Sevilla,SP1,03.01,16:00,2027-01-03 16:00,2027-01-03,1,oran,,,SP1,Villarreal,Sevilla,2-1,0.0908056728382585,7.44,-0.3244057940833568,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+York City – Salford City,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,York,Salford,1-2,0.08976035853615333,8.37,-0.24870579905239676,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Rodez AF – Red Star FC,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Rodez,Red Star,2-1,0.08971397450824133,8.62,-0.22666553973895986,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-York City – Salford City,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,York,Salford,1-2,0.0877328293206455,8.46,-0.257780263947339,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Wycombe – Leicester City,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Wycombe,Leicester,2-1,0.08772185339530475,8.53,-0.2517325905380505,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Cadiz – Albacete,SP2,03.01,18:15,2027-01-03 18:15,2027-01-03,1,oran,,,SP2,Cadiz,Albacete,2-1,0.08609512410759852,8.5,-0.2681914450854126,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Newport – Barnet,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Newport County,Barnet,1-2,0.0854544298284186,7.08,-0.3949826368147963,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Hornchurch – Hartlepool,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Hornchurch,Hartlepool,1-2,0.08430622804887211,7.5,-0.3677032896334591,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Brest – Marsilya,F1,02.01,19:00,2027-01-02 19:00,2027-01-02,1,oran,,,F1,Brest,Marseille,1-2,0.08279261641387684,8.23,-0.3186167669137936,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Wycombe – Leicester City,E2,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E2,Wycombe,Leicester,2-1,0.08156905785792133,8.31,-0.32216112920067375,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Brest – Marsilya,F1,02.01,19:00,2027-01-02 19:00,2027-01-02,1,oran,,,F1,Brest,Marseille,1-2,0.08244808080896493,8.27,-0.31815437170986005,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Estoril Praia – Maritimo,P1,04.01,23:15,2027-01-04 23:15,2027-01-04,1,oran,,,P1,Estoril,Maritimo,2-1,0.08152288023943917,7.7,-0.37227382215631843,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
-Dunkerque – US Boulogne,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Dunkerque,Boulogne,2-1,0.07746215492609666,8.33,-0.3547402494656148,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Newport – Barnet,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Newport County,Barnet,1-2,0.07967665434316326,7.28,-0.41995395638177146,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
+Dunkerque – US Boulogne,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Dunkerque,Boulogne,2-1,0.0789378391726811,8.33,-0.34244779969156647,False,,,🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 Burnley – Sheffield United,E1,01.01,20:30,2027-01-01 20:30,2027-01-01,1,korner,,,E1,Burnley,Sheffield United,En çok korner 1,0.5884942251699024,1.94,0.1416787968296105,False,,,2️⃣ 2'li kupon
 Girona – CE Sabadell FC,SP2,02.01,18:15,2027-01-02 18:15,2027-01-02,1,korner,,,SP2,Girona,Sabadell,En çok korner 2,0.47410658549039686,2.4,0.1378558051769525,False,,,2️⃣ 2'li kupon
 Watford – Queens Park Rangers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Watford,QPR,En çok korner 1,0.48890162631255557,2.22,0.08536161041387347,False,,,3️⃣ 3'lü kupon
-Liverpool – Coventry,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Liverpool,Coventry,MS 1 & KG Var,0.48423327776520453,2.16,0.04594387997284177,False,,,3️⃣ 3'lü kupon
 Nottingham Forest – Fulham,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,korner,,,E0,Nott'm Forest,Fulham,En çok korner 2,0.41179537372372016,2.53,0.04184229552101182,False,,,3️⃣ 3'lü kupon
-Middlesbrough – Preston,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Middlesbrough,Preston,MS 1 & KG Var,0.4144910834930011,2.49,0.032082797897572846,False,,,4️⃣ 4'lü kupon
+Liverpool – Coventry,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Liverpool,Coventry,MS 1 & KG Var,0.4801616054333449,2.16,0.03714906773602511,False,,,3️⃣ 3'lü kupon
+Middlesbrough – Preston,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Middlesbrough,Preston,MS 1 & KG Var,0.411381693698096,2.49,0.024340417308259088,False,,,4️⃣ 4'lü kupon
 Bristol City – West Ham,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Bristol City,West Ham,En çok korner 1,0.3343606828724871,3.04,0.01645647593236088,False,,,4️⃣ 4'lü kupon
-AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,korner,,,I1,Monza,Milan,En çok korner 1,0.44334115072185243,2.28,0.010817823645823399,False,,,4️⃣ 4'lü kupon
 Vallecano – Atletico Madrid,SP1,02.01,16:00,2027-01-02 16:00,2027-01-02,1,korner,,,SP1,Vallecano,Ath Madrid,En çok korner 1,0.3933110884337565,2.55,0.0029432755060789795,False,,,4️⃣ 4'lü kupon
+AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,korner,,,I1,Monza,Milan,En çok korner 1,0.44334115072185243,2.26,0.0019510006313863126,False,,,4️⃣ 4'lü kupon
 Burnley – Sheffield United,E1,01.01,20:30,2027-01-01 20:30,2027-01-01,1,korner,,,E1,Burnley,Sheffield United,En çok korner 1,0.5884942251699024,1.94,0.1416787968296105,False,,,📌 Kupon adayları
 Girona – CE Sabadell FC,SP2,02.01,18:15,2027-01-02 18:15,2027-01-02,1,korner,,,SP2,Girona,Sabadell,En çok korner 2,0.47410658549039686,2.4,0.1378558051769525,False,,,📌 Kupon adayları
 Watford – Queens Park Rangers,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Watford,QPR,En çok korner 1,0.48890162631255557,2.22,0.08536161041387347,False,,,📌 Kupon adayları
-Liverpool – Coventry,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Liverpool,Coventry,MS 1 & KG Var,0.48423327776520453,2.16,0.04594387997284177,False,,,📌 Kupon adayları
 Nottingham Forest – Fulham,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,korner,,,E0,Nott'm Forest,Fulham,En çok korner 2,0.41179537372372016,2.53,0.04184229552101182,False,,,📌 Kupon adayları
-Middlesbrough – Preston,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Middlesbrough,Preston,MS 1 & KG Var,0.4144910834930011,2.49,0.032082797897572846,False,,,📌 Kupon adayları
+Liverpool – Coventry,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Liverpool,Coventry,MS 1 & KG Var,0.4801616054333449,2.16,0.03714906773602511,False,,,📌 Kupon adayları
+Middlesbrough – Preston,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Middlesbrough,Preston,MS 1 & KG Var,0.411381693698096,2.49,0.024340417308259088,False,,,📌 Kupon adayları
 Bristol City – West Ham,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Bristol City,West Ham,En çok korner 1,0.3343606828724871,3.04,0.01645647593236088,False,,,📌 Kupon adayları
-AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,korner,,,I1,Monza,Milan,En çok korner 1,0.44334115072185243,2.28,0.010817823645823399,False,,,📌 Kupon adayları
 Vallecano – Atletico Madrid,SP1,02.01,16:00,2027-01-02 16:00,2027-01-02,1,korner,,,SP1,Vallecano,Ath Madrid,En çok korner 1,0.3933110884337565,2.55,0.0029432755060789795,False,,,📌 Kupon adayları
+AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,korner,,,I1,Monza,Milan,En çok korner 1,0.44334115072185243,2.26,0.0019510006313863126,False,,,📌 Kupon adayları
 Troyes – Rennes,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,korner,,,F1,Troyes,Rennes,En çok korner 1,0.4832115042590545,2.06,-0.004584301226347676,False,,,📌 Kupon adayları
 Stockport – Burton Albion,E2,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E2,Stockport,Burton,MS 1 & KG Var,0.423261071635229,2.35,-0.005336481657211789,False,,,📌 Kupon adayları
 Wrexham – Bolton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,korner,,,E1,Wrexham,Bolton,En çok korner 2,0.4047928926414286,2.44,-0.012305341954914284,False,,,📌 Kupon adayları
 Fiorentina – Lazio,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,korner,,,I1,Fiorentina,Lazio,En çok korner 1,0.5382948446903404,1.83,-0.014920434216676992,False,,,📌 Kupon adayları
-Millwall – Wolverhampton,E1,01.01,15:30,2027-01-01 15:30,2027-01-01,1,korner,,,E1,Millwall,Wolves,En çok korner 1,0.3663987412735034,2.68,-0.018051373387010794,False,,,📌 Kupon adayları
-Rochdale – Chesterfield,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Rochdale,Chesterfield,MS 2 & KG Var,0.36287110586983273,2.67,-0.031134147327546602,False,,,📌 Kupon adayları
 Cagliari – Genoa,I1,02.01,14:30,2027-01-02 14:30,2027-01-02,1,korner,,,I1,Cagliari,Genoa,En çok korner 1,0.5250785863225641,1.84,-0.033855401166482,False,,,📌 Kupon adayları
-Real Sociedad – Osasuna,SP1,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP1,Sociedad,Osasuna,MS 1 & KG Var,0.3367926291488576,2.83,-0.04687685950873299,False,,,📌 Kupon adayları
+Real Sociedad – Osasuna,SP1,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP1,Sociedad,Osasuna,MS 1 & KG Var,0.34805785877581963,2.76,-0.039360309778737945,False,,,📌 Kupon adayları
+Rochdale – Chesterfield,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Rochdale,Chesterfield,MS 2 & KG Var,0.3558109469884977,2.69,-0.042868552600941245,False,,,📌 Kupon adayları
 Brest – Marsilya,F1,02.01,19:00,2027-01-02 19:00,2027-01-02,1,korner,,,F1,Brest,Marseille,En çok korner 2,0.5912252215041234,1.61,-0.04812739337836125,False,,,📌 Kupon adayları
 Eibar – Real Sociedad B,SP2,02.01,16:00,2027-01-02 16:00,2027-01-02,1,korner,,,SP2,Eibar,Sociedad B,En çok korner 2,0.3263739554504362,2.9,-0.053515529193735145,False,,,📌 Kupon adayları
-Brentford – Crystal Palace,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Brentford,Crystal Palace,MS 1 & KG Var,0.34972919471943237,2.7,-0.05573117425753249,False,,,📌 Kupon adayları
-Southampton – Cardiff City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Southampton,Cardiff,MS 1 & 2.5 Üst,0.4370275982972216,2.16,-0.05602038767800133,False,,,📌 Kupon adayları
-Sporting Lizbon – Santa Clara,P1,02.01,23:30,2027-01-02 23:30,2027-01-02,1,oran,,,P1,Sp Lisbon,Santa Clara,MS 1 & KG Var,0.33439613509553895,2.82,-0.0570028990305802,False,,,📌 Kupon adayları
-Carlisle – Solihull Moors,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Carlisle,Solihull,MS 1 & 2.5 Üst,0.5800042798744507,1.62,-0.06039306660338983,False,,,📌 Kupon adayları
+Southampton – Cardiff City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Southampton,Cardiff,MS 1 & 2.5 Üst,0.4475322621636085,2.11,-0.055706926834786175,False,,,📌 Kupon adayları
+Sporting Lizbon – Santa Clara,P1,02.01,23:30,2027-01-02 23:30,2027-01-02,1,oran,,,P1,Sp Lisbon,Santa Clara,MS 1 & KG Var,0.33441015964981974,2.82,-0.05696334978750839,False,,,📌 Kupon adayları
+Brentford – Crystal Palace,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Brentford,Crystal Palace,MS 1 & KG Var,0.3452132973553559,2.73,-0.057567698219878394,False,,,📌 Kupon adayları
+Carlisle – Solihull Moors,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Carlisle,Solihull,MS 1 & 2.5 Üst,0.5566208683260492,1.68,-0.06487694121223742,False,,,📌 Kupon adayları
 Lorient – AJ Auxerre,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,korner,,,F1,Lorient,Auxerre,En çok korner 2,0.35455956565004115,2.63,-0.06750834234039182,False,,,📌 Kupon adayları
 Wealdstone – Aldershot,EC,02.01,16:00,2027-01-02 16:00,2027-01-02,3,oran,,,EC,Wealdstone,Aldershot,MS 1 & KG Var,0.33053447958145604,2.82,-0.06789276758029406,False,,,📌 Kupon adayları
-Vallecano – Atletico Madrid,SP1,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP1,Vallecano,Ath Madrid,MS 2 & KG Var,0.3032887808542299,3.07,-0.06890344277751426,False,,,📌 Kupon adayları
 Stenhousemuir – P. Thistle,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Stenhousemuir,Partick,MS 2 & KG Var,0.32084273148013326,2.9,-0.0695560787076136,False,,,📌 Kupon adayları
 Swansea City – Charlton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Swansea,Charlton,MS 1 & KG Var,0.32416155611320424,2.87,-0.06965633395510384,False,,,📌 Kupon adayları
-Carlisle – Solihull Moors,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Carlisle,Solihull,MS 1 & KG Var,0.4128997681255243,2.25,-0.07097552171757027,False,,,📌 Kupon adayları
+Vallecano – Atletico Madrid,SP1,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP1,Vallecano,Ath Madrid,MS 2 & KG Var,0.30144217783316185,3.08,-0.07155809227386145,False,,,📌 Kupon adayları
 AFC Fylde – Boreham Wood,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Fylde,Boreham Wood,MS 2 & KG Var,0.39946062485803735,2.32,-0.07325135032935337,False,,,📌 Kupon adayları
-Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,oran,,,E0,Brighton,Man United,MS 1 & 2.5 Üst,0.4143145318772315,2.23,-0.0760785939137738,False,,,📌 Kupon adayları
 G. Morton – Livingston,SC1,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,SC1,Morton,Livingston,MS 2 & KG Var,0.31094211292351337,2.97,-0.0765019246171652,False,,,📌 Kupon adayları
-Bristol City – West Ham,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Bristol City,West Ham,MS 2 & KG Var,0.2785527652926696,3.31,-0.0779903468812636,False,,,📌 Kupon adayları
-Toulouse – Angers,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Toulouse,Angers,MS 1 & 2.5 Üst,0.49018081455037255,1.88,-0.07846006864529964,False,,,📌 Kupon adayları
+Toulouse – Angers,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Toulouse,Angers,MS 1 & 2.5 Üst,0.4830039116132371,1.91,-0.07746252881871718,False,,,📌 Kupon adayları
+Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,oran,,,E0,Brighton,Man United,MS 1 & 2.5 Üst,0.40608174444690315,2.27,-0.0781944401055299,False,,,📌 Kupon adayları
 AFC Fylde – Boreham Wood,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Fylde,Boreham Wood,MS 2 & 2.5 Üst,0.5061897300999991,1.82,-0.07873469121800158,False,,,📌 Kupon adayları
 Levante – Valencia,SP1,02.01,18:15,2027-01-02 18:15,2027-01-02,1,korner,,,SP1,Levante,Valencia,En çok korner 2,0.39694988748404486,2.32,-0.07907626103701604,False,,,📌 Kupon adayları
 Tamworth – Gateshead,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Tamworth,Gateshead,MS 1 & KG Var,0.3470411769773952,2.65,-0.08034088100990266,False,,,📌 Kupon adayları
-Eibar – Real Sociedad B,SP2,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP2,Eibar,Sociedad B,MS 1 & 2.5 Üst,0.3950549698403515,2.32,-0.0834724699703846,False,,,📌 Kupon adayları
-Norwich City – Lincoln City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Norwich,Lincoln,MS 1 & KG Var,0.2970491534737618,3.08,-0.08508860730081358,False,,,📌 Kupon adayları
+Carlisle – Solihull Moors,EC,02.01,18:00,2027-01-02 18:00,2027-01-02,3,oran,,,EC,Carlisle,Solihull,MS 1 & KG Var,0.3962533302606027,2.32,-0.08069227379540178,False,,,📌 Kupon adayları
+Eibar – Real Sociedad B,SP2,02.01,16:00,2027-01-02 16:00,2027-01-02,1,oran,,,SP2,Eibar,Sociedad B,MS 1 & 2.5 Üst,0.4054105471245545,2.26,-0.08377216349850691,False,,,📌 Kupon adayları
+Brentford – Crystal Palace,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Brentford,Crystal Palace,MS 1 & 2.5 Üst,0.4626119367231316,1.98,-0.08402836528819946,False,,,📌 Kupon adayları
 Walsall – Cheltenham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Walsall,Cheltenham,MS 1 & KG Var,0.3586492712034395,2.55,-0.08544435843122944,False,,,📌 Kupon adayları
-Brentford – Crystal Palace,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Brentford,Crystal Palace,MS 1 & 2.5 Üst,0.4686635808563174,1.95,-0.0861060173301812,False,,,📌 Kupon adayları
-Leeds United – Everton,E0,01.01,23:00,2027-01-01 23:00,2027-01-01,1,oran,,,E0,Leeds,Everton,MS 1,0.5638641786437842,1.62,-0.0865400305970695,False,,,📌 Kupon adayları
-Sporting Lizbon – Santa Clara,P1,02.01,23:30,2027-01-02 23:30,2027-01-02,1,oran,,,P1,Sp Lisbon,Santa Clara,MS 1 & 2.5 Üst,0.5186280334237737,1.76,-0.08721466117415821,False,,,📌 Kupon adayları
-Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,oran,,,E0,Brighton,Man United,MS 1,0.5564080491365949,1.64,-0.08749079941598437,False,,,📌 Kupon adayları
+AC Monza – AC Milan,I1,02.01,22:45,2027-01-02 22:45,2027-01-02,1,oran,,,I1,Monza,Milan,MS 2,0.5644204573093644,1.62,-0.08563885915882963,False,,,📌 Kupon adayları
+Leeds United – Everton,E0,01.01,23:00,2027-01-01 23:00,2027-01-01,1,oran,,,E0,Leeds,Everton,MS 1,0.5566945231507829,1.64,-0.08702098203271602,False,,,📌 Kupon adayları
+Sporting Lizbon – Santa Clara,P1,02.01,23:30,2027-01-02 23:30,2027-01-02,1,oran,,,P1,Sp Lisbon,Santa Clara,MS 1 & 2.5 Üst,0.5186497846530582,1.76,-0.08717637901061748,False,,,📌 Kupon adayları
+Bristol City – West Ham,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Bristol City,West Ham,MS 2 & KG Var,0.27155530328242794,3.36,-0.08757418097104219,False,,,📌 Kupon adayları
 Granada – Almeria,SP2,02.01,23:00,2027-01-02 23:00,2027-01-02,1,korner,,,SP2,Granada,Almeria,En çok korner 1,0.5461123982528475,1.67,-0.08799229491774463,False,,,📌 Kupon adayları
+Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,oran,,,E0,Brighton,Man United,MS 1,0.5517969503595933,1.65,-0.08953503190667111,False,,,📌 Kupon adayları
 Plymouth – Luton Town,E2,02.01,18:00,2027-01-02 18:00,2027-01-02,2,oran,,,E2,Plymouth,Luton,MS 2 & KG Var,0.30648653529557823,2.97,-0.0897349901721326,False,,,📌 Kupon adayları
+Real Sociedad – Osasuna,SP1,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP1,Sociedad,Osasuna,MS 1 & 2.5 Üst,0.45249642900763937,2.01,-0.09048217769464495,False,,,📌 Kupon adayları
 Real Valladolid – CF Burgos,SP2,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP2,Valladolid,Burgos,MS 1,0.5379232840790366,1.69,-0.09090964990642825,False,,,📌 Kupon adayları
+Fiorentina – Lazio,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Fiorentina,Lazio,MS 2 & 2.5 Üst,0.37549474599791366,2.42,-0.09130271468504902,False,,,📌 Kupon adayları
+Nottingham Forest – Fulham,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Nott'm Forest,Fulham,MS 1,0.5279392524502551,1.72,-0.09194448578556125,False,,,📌 Kupon adayları
 Swansea City – Charlton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Swansea,Charlton,MS 1 & 2.5 Üst,0.4515575922283213,2.01,-0.09236923962107424,False,,,📌 Kupon adayları
+Norwich City – Lincoln City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Norwich,Lincoln,MS 1 & KG Var,0.28708371721292386,3.16,-0.09281545360716059,False,,,📌 Kupon adayları
 Grimsby Town – Tranmere,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Grimsby,Tranmere,MS 1 & 2.5 Üst,0.4361056571802896,2.08,-0.09290023306499762,False,,,📌 Kupon adayları
-Nottingham Forest – Fulham,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Nott'm Forest,Fulham,MS 1,0.5273421069117358,1.72,-0.0929715761118145,False,,,📌 Kupon adayları
 Girona – CE Sabadell FC,SP2,02.01,18:15,2027-01-02 18:15,2027-01-02,1,oran,,,SP2,Girona,Sabadell,MS 1,0.527318392364237,1.72,-0.0930123651335123,False,,,📌 Kupon adayları
-Real Sociedad – Osasuna,SP1,02.01,20:30,2027-01-02 20:30,2027-01-02,1,oran,,,SP1,Sociedad,Osasuna,MS 1 & 2.5 Üst,0.4378509439262794,2.07,-0.09364854607260176,False,,,📌 Kupon adayları
-Fiorentina – Lazio,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Fiorentina,Lazio,MS 2,0.5205885860948671,1.74,-0.09417586019493118,False,,,📌 Kupon adayları
+Troyes – Rennes,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Troyes,Rennes,MS 2 & KG Var,0.2904211185969783,3.12,-0.09388610997742775,False,,,📌 Kupon adayları
+Wrexham – Bolton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Wrexham,Bolton,MS 1,0.5204987484360045,1.74,-0.09433217772135216,False,,,📌 Kupon adayları
 Walsall – Cheltenham,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Walsall,Cheltenham,MS 1 & 2.5 Üst,0.4920779284477503,1.84,-0.0945766116561394,False,,,📌 Kupon adayları
-Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,oran,,,E0,Brighton,Man United,MS 1 & KG Var,0.3153624542643964,2.87,-0.09490975626118225,False,,,📌 Kupon adayları
-Wrexham – Bolton,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Wrexham,Bolton,MS 1,0.5140619797974255,1.76,-0.09525091555653109,False,,,📌 Kupon adayları
-Fiorentina – Lazio,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Fiorentina,Lazio,MS 2 & 2.5 Üst,0.37384921625218204,2.42,-0.09528489666971951,False,,,📌 Kupon adayları
-Monaco – Nice,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Monaco,Nice,MS 1,0.5168063550998838,1.75,-0.09558887857520326,False,,,📌 Kupon adayları
-Troyes – Rennes,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Troyes,Rennes,MS 2,0.5049004569578207,1.79,-0.09622818204550088,False,,,📌 Kupon adayları
-Southampton – Cardiff City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Southampton,Cardiff,MS 1,0.5099705208956224,1.77,-0.09735217801474827,False,,,📌 Kupon adayları
+Monaco – Nice,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Monaco,Nice,MS 1,0.5170809893427057,1.75,-0.0951082686502649,False,,,📌 Kupon adayları
+Fiorentina – Lazio,I1,02.01,17:00,2027-01-02 17:00,2027-01-02,1,oran,,,I1,Fiorentina,Lazio,MS 2,0.5230046508457787,1.73,-0.09520195403680276,False,,,📌 Kupon adayları
+Southampton – Cardiff City,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Southampton,Cardiff,MS 1,0.5229635592976734,1.73,-0.0952730424150251,False,,,📌 Kupon adayları
+Troyes – Rennes,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Troyes,Rennes,MS 2,0.5074401655686892,1.78,-0.09675650528773316,False,,,📌 Kupon adayları
+Brighton – Manchester United,E0,02.01,15:30,2027-01-02 15:30,2027-01-02,1,oran,,,E0,Brighton,Man United,MS 1 & KG Var,0.3090959300425649,2.92,-0.09743988427571049,False,,,📌 Kupon adayları
 Montpellier – Guingamp,F2,02.01,21:00,2027-01-02 21:00,2027-01-02,1,oran,,,F2,Montpellier,Guingamp,MS 1,0.5014143181862132,1.8,-0.09745422726481623,False,,,📌 Kupon adayları
 Bournemouth – Aston Villa,E0,02.01,20:30,2027-01-02 20:30,2027-01-02,1,korner,,,E0,Bournemouth,Aston Villa,En çok korner 1,0.5640883843293659,1.6,-0.09745858507301453,False,,,📌 Kupon adayları
-Toulouse – Angers,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Toulouse,Angers,MS 1 & KG Var,0.3292162166247502,2.74,-0.09794756644818436,False,,,📌 Kupon adayları
-Monaco – Nice,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Monaco,Nice,MS 1 & 2.5 Üst,0.3630896859397033,2.48,-0.09953757886953585,False,,,📌 Kupon adayları
-Troyes – Rennes,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Troyes,Rennes,MS 2 & KG Var,0.28671122713815317,3.14,-0.09972674678619897,False,,,📌 Kupon adayları
-Rochdale – Chesterfield,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Rochdale,Chesterfield,İY/MS 1/2,0.06014640741818602,20.65,0.24202331318554116,False,,,🎲 Çılgın kupon
-Liverpool – Coventry,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Liverpool,Coventry,İY/MS 2/1,0.062169535337708776,19.5,0.21230593908532103,False,,,🎲 Çılgın kupon
-Middlesbrough – Preston,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Middlesbrough,Preston,İY/MS 2/1,0.05748625052071923,20.9,0.20146263588303182,False,,,🎲 Çılgın kupon
-Espanyol – Barcelona,SP1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,model,,,SP1,Espanol,Barcelona,İY/MS 1/2,0.06164544760228535,19.4,0.1959216834843358,False,,,🎲 Çılgın kupon
+Millwall – Wolverhampton,E1,01.01,15:30,2027-01-01 15:30,2027-01-01,1,korner,,,E1,Millwall,Wolves,En çok korner 1,0.3663987412735034,2.46,-0.09865909646718163,False,,,📌 Kupon adayları
+Monaco – Nice,F1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,oran,,,F1,Monaco,Nice,MS 1 & 2.5 Üst,0.3631940224914971,2.48,-0.09927882422108714,False,,,📌 Kupon adayları
+Sunderland – Hull City,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Sunderland,Hull,MS 1,0.49457991075991936,1.82,-0.09986456241694674,False,,,📌 Kupon adayları
+Rochdale – Chesterfield,E3,01.01,18:00,2027-01-01 18:00,2027-01-01,2,oran,,,E3,Rochdale,Chesterfield,İY/MS 1/2,0.05896995443952445,20.7,0.22067805689815612,False,,,🎲 Çılgın kupon
+Espanyol – Barcelona,SP1,02.01,23:00,2027-01-02 23:00,2027-01-02,1,model,,,SP1,Espanol,Barcelona,İY/MS 1/2,0.06164544760228535,19.55,0.20516850062467862,False,,,🎲 Çılgın kupon
+Liverpool – Coventry,E0,02.01,18:00,2027-01-02 18:00,2027-01-02,1,oran,,,E0,Liverpool,Coventry,İY/MS 2/1,0.061646025703141,19.45,0.1990151999260923,False,,,🎲 Çılgın kupon
+Middlesbrough – Preston,E1,01.01,18:00,2027-01-01 18:00,2027-01-01,1,oran,,,E1,Middlesbrough,Preston,İY/MS 2/1,0.057053650244038565,20.75,0.18386324256380027,False,,,🎲 Çılgın kupon
