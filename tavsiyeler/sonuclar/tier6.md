@@ -2,15 +2,221 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**236/2232 tuttu** (isabet %11, beklenen %11) · -510.37 birim · 105 tahmin sonuç bekliyor
+**236/2233 tuttu** (isabet %11, beklenen %11) · -511.37 birim · 158 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 02.01.2027 Cumartesi
+
+**14:30 · Cagliari – Genoa**
+
+- ⏳ 1-0 · @5.98
+
+**15:30 · Brighton – Manchester United**
+
+- ⏳ 2-1 · @7.39
+
+**16:00 · Vallecano – Atletico Madrid**
+
+- ⏳ 1-2 · @7.13
+
+**16:00 · Wealdstone – Aldershot**
+
+- ⏳ 2-1 · @6.29
+
+**16:00 · Eibar – Real Sociedad B**
+
+- ⏳ 2-1 · @7.21
+
+**17:00 · Fiorentina – Lazio**
+
+- ⏳ 1-2 · @7.46
+
+**17:00 · Torino – Venezia**
+
+- ⏳ 1-0 · @6.78
+
+**18:00 · Stockport – Burton Albion**
+
+- ⏳ 2-1 · @6.69
+
+**18:00 · Sunderland – Hull City**
+
+- ⏳ 1-0 · @5.46
+
+**18:00 · Gillingham – Exeter City**
+
+- ⏳ 1-0 · @5.37
+
+**18:00 · G. Morton – Livingston**
+
+- ⏳ 1-2 · @6.26
+
+**18:00 · Queen's Park – Ayr United**
+
+- ⏳ 1-2 · @6.37
+
+**18:00 · Nottingham Forest – Fulham**
+
+- ⏳ 1-0 · @6.01
+
+**18:00 · Liverpool – Coventry**
+
+- ⏳ 2-1 · @8.02
+
+**18:00 · Plymouth – Luton Town**
+
+- ⏳ 1-2 · @6.60
+
+**18:00 · Inverness – Dunfermline**
+
+- ⏳ 0-1 · @5.77
+
+**18:00 · Northampton – Bristol Rovers**
+
+- ⏳ 0-1 · @5.82
+
+**18:00 · AFC Fylde – Boreham Wood**
+
+- ⏳ 1-2 · @6.85
+
+**18:00 · Tamworth – Gateshead**
+
+- ⏳ 2-1 · @6.39
+
+**18:00 · Brentford – Crystal Palace**
+
+- ⏳ 2-1 · @7.13
+
+**18:00 · Altrincham – Yeovil Town**
+
+- ⏳ 2-1 · @6.76
+
+**18:00 · Woking – Scunthorpe**
+
+- ⏳ 2-1 · @6.77
+
+**18:00 · Carlisle – Solihull Moors**
+
+- ⏳ 2-1 · @6.44
+
+**18:00 · Forest Green – Barrow**
+
+- ⏳ 2-1 · @6.82
+
+**18:00 · Boston United – Eastleigh**
+
+- ⏳ 2-1 · @7.12
+
+**18:00 · Worthing – Kidderminster Harriers**
+
+- ⏳ 2-1 · @6.55
+
+**18:00 · Halifax Town – Southend**
+
+- ⏳ 1-2 · @7.47
+
+**18:00 · Cambridge – Mansfield**
+
+- ⏳ 2-1 · @6.87
+
+**18:00 · Arsenal – Ipswich Town**
+
+- ⏳ 2-1 · @8.75
+
+**18:00 · Sutton United – Harrogate**
+
+- ⏳ 1-2 · @6.71
+
+**18:00 · Hornchurch – Hartlepool**
+
+- ⏳ 1-2 · @7.50
+
+**18:15 · Girona – CE Sabadell FC**
+
+- ⏳ 1-0 · @5.39
+
+**18:15 · Levante – Valencia**
+
+- ⏳ 1-0 · @7.06
+
+**19:00 · Brest – Marsilya**
+
+- ⏳ 1-2 · @8.27
+
+**20:00 · AS Roma – Frosinone**
+
+- ⏳ 2-1 · @8.61
+
+**20:30 · Real Valladolid – CF Burgos**
+
+- ⏳ 1-0 · @5.69
+
+**20:30 · Real Sociedad – Osasuna**
+
+- ⏳ 2-1 · @7.10
+
+**20:30 · Bournemouth – Aston Villa**
+
+- ⏳ 2-1 · @8.10
+
+**21:00 · Grenoble – Sochaux**
+
+- ⏳ 1-0 · @5.73
+
+**21:00 · Clermont – Pau**
+
+- ⏳ 0-1 · @6.64
+
+**21:00 · Montpellier – Guingamp**
+
+- ⏳ 2-1 · @7.54
+
+**21:00 · Dijon – Nantes**
+
+- ⏳ 1-2 · @8.40
+
+**21:00 · Rodez AF – Red Star FC**
+
+- ⏳ 2-1 · @8.62
+
+**21:00 · Dunkerque – US Boulogne**
+
+- ⏳ 2-1 · @8.33
+
+**22:45 · AC Monza – AC Milan**
+
+- ⏳ 1-2 · @7.25
+
+**23:00 · Espanyol – Barcelona**
+
+- ⏳ 1-2 · @8.89
+
+**23:00 · Toulouse – Angers**
+
+- ⏳ 2-1 · @7.06
+
+**23:00 · Troyes – Rennes**
+
+- ⏳ 1-2 · @7.57
+
+**23:00 · Granada – Almeria**
+
+- ⏳ 1-0 · @6.80
+
+**23:00 · Monaco – Nice**
+
+- ⏳ 2-1 · @7.47
+
+**23:30 · Sporting Lizbon – Santa Clara**
+
+- ⏳ 2-1 · @7.35
 
 ## 01.01.2027 Cuma
 
 **15:30 · Millwall – Wolverhampton**
 
-- ⏳ 1-2 · @7.61
+- ❌ 1-2 · @7.61 · 2-0
 
 **18:00 · Swansea City – Charlton**
 
@@ -55,6 +261,7 @@
 **18:00 · Accrington – Shrewsbury**
 
 - ⏳ 1-0 · @5.46
+- ⏳ 1-1 · @4.78
 
 **18:00 · West Bromwich – Stoke City**
 
@@ -67,6 +274,7 @@
 **18:00 · Bristol City – West Ham**
 
 - ⏳ 1-2 · @7.09
+- ⏳ 0-1 · @5.98
 
 **18:00 · Wimbledon – Peterborough**
 
@@ -99,6 +307,7 @@
 **18:00 · Derby County – Blackburn Rovers**
 
 - ⏳ 2-1 · @8.02
+- ⏳ 1-1 · @5.37
 
 **18:00 · Southampton – Cardiff City**
 

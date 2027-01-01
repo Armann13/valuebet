@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**96/249 tuttu** (isabet %39, beklenen %39) · -1.24 birim · 6 tahmin sonuç bekliyor
+**96/249 tuttu** (isabet %39, beklenen %39) · -1.24 birim · 9 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 01.01 10:11 gönderilen kupon · 3 maç, oran 12,13
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 01.01 18:00 Watford – Queens Park Rangers · En çok korner 1 · @2.22
+- ⏳ 02.01 18:00 Nottingham Forest – Fulham · En çok korner 2 · @2.53
+- ⏳ 02.01 18:00 Liverpool – Coventry · MS 1 & KG Var · @2.16
 
 ## 31.12 20:23 gönderilen kupon · 3 maç, oran 18,54
 

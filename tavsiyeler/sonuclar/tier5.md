@@ -2,9 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**29/194 tuttu** (isabet %15, beklenen %16) · -37.06 birim · 10 tahmin sonuç bekliyor
+**29/194 tuttu** (isabet %15, beklenen %16) · -37.06 birim · 13 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 02.01.2027 Cumartesi
+
+**18:00 · Raith Rovers – Arbroath**
+
+- ⏳ 1-0 · @4.52
+
+**18:00 · Stenhousemuir – P. Thistle**
+
+- ⏳ 1-2 · @6.26
+
+**23:00 · Lorient – AJ Auxerre**
+
+- ⏳ 1-0 · @5.27
 
 ## 01.01.2027 Cuma
 

@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**42/390 tuttu** (isabet %11, beklenen %11) · +286.36 birim · 73 tahmin sonuç bekliyor
+**42/390 tuttu** (isabet %11, beklenen %11) · +286.36 birim · 77 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 01.01 10:11 gönderilen kupon · 4 maç, oran 163.325,81
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 01.01 18:00 Rochdale – Chesterfield · İY/MS 1/2 · @20.70
+- ⏳ 01.01 18:00 Middlesbrough – Preston · İY/MS 2/1 · @20.75
+- ⏳ 02.01 18:00 Liverpool – Coventry · İY/MS 2/1 · @19.45
+- ⏳ 02.01 23:00 Espanyol – Barcelona · İY/MS 1/2 · @19.55
 
 ## 31.12 20:23 gönderilen kupon · 4 maç, oran 231.382,63
 

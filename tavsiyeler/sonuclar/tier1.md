@@ -2,9 +2,110 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1201/1704 tuttu** (isabet %70, beklenen %73) · -216.28 birim · 98 tahmin sonuç bekliyor
+**1201/1704 tuttu** (isabet %70, beklenen %73) · -216.28 birim · 125 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 02.01.2027 Cumartesi
+
+**16:00 · Eibar – Real Sociedad B**
+
+- ⏳ Korner 11.5 Alt · @1.23
+
+**17:00 · Torino – Venezia**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**17:00 · Fiorentina – Lazio**
+
+- ⏳ Korner 11.5 Alt · @1.29
+
+**18:00 · Liverpool – Coventry**
+
+- ⏳ 2.5 Üst · @1.21
+
+**18:00 · AFC Fylde – Boreham Wood**
+
+- ⏳ 2.5 Üst · @1.20
+
+**18:00 · Sunderland – Hull City**
+
+- ⏳ ÇŞ 1-2 · @1.21
+- ⏳ Korner 11.5 Alt · @1.20
+
+**18:00 · Carlisle – Solihull Moors**
+
+- ⏳ MS 1 · @1.29
+
+**18:00 · Arsenal – Ipswich Town**
+
+- ⏳ 2.5 Üst · @1.28
+
+**18:00 · Stenhousemuir – P. Thistle**
+
+- ⏳ MS 2 · @1.31
+
+**18:00 · Nottingham Forest – Fulham**
+
+- ⏳ Korner 7.5 Üst · @1.24
+
+**18:15 · Levante – Valencia**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**18:15 · Girona – CE Sabadell FC**
+
+- ⏳ Korner 10.5 Alt · @1.21
+
+**20:00 · AS Roma – Frosinone**
+
+- ⏳ MS 1 · @1.31
+- ⏳ Korner 12.5 Alt · @1.34
+
+**20:30 · Real Sociedad – Osasuna**
+
+- ⏳ En çok korner 1 · @1.28
+
+**20:30 · Real Valladolid – CF Burgos**
+
+- ⏳ En çok korner 1 · @1.35
+
+**21:00 · Clermont – Pau**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**21:00 · Dijon – Nantes**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**21:00 · Dunkerque – US Boulogne**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**22:45 · AC Monza – AC Milan**
+
+- ⏳ Korner 10.5 Alt · @1.24
+
+**23:00 · Granada – Almeria**
+
+- ⏳ ÇŞ 1-2 · @1.21
+
+**23:00 · Toulouse – Angers**
+
+- ⏳ Korner 11.5 Alt · @1.20
+
+**23:00 · Espanyol – Barcelona**
+
+- ⏳ Korner 12.5 Alt · @1.20
+
+**23:00 · Monaco – Nice**
+
+- ⏳ Korner 7.5 Üst · @1.20
+
+**23:30 · Sporting Lizbon – Santa Clara**
+
+- ⏳ MS 1 · @1.21
+- ⏳ Korner 11.5 Alt · @1.20
 
 ## 01.01.2027 Cuma
 

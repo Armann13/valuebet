@@ -1,5 +1,5 @@
 {
- "son_ozet": "2027-01-01 08",
+ "son_ozet": "2027-01-01 18",
  "gonderilen": [
   "2026-10-04|Castellon – AD Ceuta|2.5 Alt",
   "2026-10-10|Ajax – NEC Nijmegen|2.5 Alt",
@@ -260,9 +260,6 @@
   "2026-12-30"
  ],
  "kuponlar": [
-  "3️⃣|AJ Auxerre – Toulouse:En çok korner 1|Almeria – Albacete:En çok korner 2|Nantes – Annecy FC:MS 1 & KG Var",
-  "4️⃣|AS Nancy – Clermont:MS 1 & KG Var|Magdeburg – Nürnberg:MS 1 & 2.5 Üst|Rennes – Dinamo Zagreb:MS 1 & KG Var|Udinese – Frosinone:MS 2 & KG Var",
-  "🎲|AJ Auxerre – Toulouse:İY/MS 1/2|Arbroath – P. Thistle:İY/MS 1/2|Elche – Sevilla:İY/MS 1/2|Udinese – Frosinone:İY/MS 1/2",
   "2️⃣|AC Cesena – US Palermo:En çok korner 1|Brest – Troyes:En çok korner 2",
   "3️⃣|Inverness – Queen's Park:MS 1 & KG Var|Köln – Leipzig:En çok korner 1|Preston – Middlesbrough:MS 2 & KG Var",
   "4️⃣|Braunschweig – Karlsruhe:En çok korner 2|Charlton – Swansea City:En çok korner 1|Hertha Berlin – Darmstadt 98:MS 1 & KG Var|Raith Rovers – G. Morton:MS 1 & KG Var",
@@ -359,6 +356,9 @@
   "2️⃣|Burnley – Sheffield United:En çok korner 1|Girona – CE Sabadell FC:En çok korner 2",
   "3️⃣|Liverpool – Coventry:MS 1 & KG Var|Nottingham Forest – Fulham:En çok korner 2|Watford – Queens Park Rangers:En çok korner 1",
   "4️⃣|AC Monza – AC Milan:En çok korner 1|Bristol City – West Ham:En çok korner 1|Middlesbrough – Preston:MS 1 & KG Var|Vallecano – Atletico Madrid:En çok korner 1",
-  "🎲|Espanyol – Barcelona:İY/MS 1/2|Liverpool – Coventry:İY/MS 2/1|Middlesbrough – Preston:İY/MS 2/1|Rochdale – Chesterfield:İY/MS 1/2"
+  "🎲|Espanyol – Barcelona:İY/MS 1/2|Liverpool – Coventry:İY/MS 2/1|Middlesbrough – Preston:İY/MS 2/1|Rochdale – Chesterfield:İY/MS 1/2",
+  "3️⃣|Liverpool – Coventry:MS 1 & KG Var|Nottingham Forest – Fulham:En çok korner 2|Troyes – Rennes:En çok korner 1",
+  "4️⃣|AC Monza – AC Milan:En çok korner 1|Brentford – Crystal Palace:MS 1 & KG Var|Sporting Lizbon – Santa Clara:MS 1 & KG Var|Stockport – Burton Albion:MS 1 & KG Var",
+  "🎲|Espanyol – Barcelona:İY/MS 1/2|Liverpool – Coventry:İY/MS 2/1|Stenhousemuir – P. Thistle:İY/MS 1/2|Stockport – Burton Albion:İY/MS 2/1"
  ]
 }
