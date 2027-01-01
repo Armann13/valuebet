@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1204/1708 tuttu** (isabet %70, beklenen %73) · -216.63 birim · 125 tahmin sonuç bekliyor
+**1205/1709 tuttu** (isabet %71, beklenen %73) · -216.42 birim · 124 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -134,7 +134,7 @@
 
 **23:00 · Leeds United – Everton**
 
-- ⏳ Korner 11.5 Alt · @1.21
+- ✅ Korner 11.5 Alt · @1.21 · korner 9-1
 
 ## 30.12.2026 Çarşamba
 

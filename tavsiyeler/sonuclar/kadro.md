@@ -6,10 +6,10 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3546 | 3529 | 1706 | -518.70 |
-| sonra | 2841 | 2826 | 1334 | -436.80 |
+| önce | 3546 | 3532 | 1709 | -517.44 |
+| sonra | 2841 | 2829 | 1336 | -436.96 |
 
-Değişen tahmin: 803 (796 sonuçlandı: eski 548, yeni 420 tuttu).
+Değişen tahmin: 803 (797 sonuçlandı: eski 549, yeni 421 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
 
@@ -17,8 +17,8 @@ Değişen tahmin: 803 (796 sonuçlandı: eski 548, yeni 420 tuttu).
 
 Kadro mesajı: 01.01 22:11
 
-- 🟢 Tier 1: ⏳ Korner 11.5 Alt @1.21 → ⏳ Korner 11.5 Alt @1.20 (aynı)
-- 🟡 Tier 2: ⏳ MS 1 @1.63, ⏳ Korner 10.5 Alt @1.42 → ⏳ MS 1 @1.64, ⏳ Korner 9.5 Alt @1.67 (değişti)
+- 🟢 Tier 1: ✅ Korner 11.5 Alt @1.21 → ✅ Korner 11.5 Alt @1.20 (aynı)
+- 🟡 Tier 2: ✅ MS 1 @1.63, ✅ Korner 10.5 Alt @1.42 → ✅ MS 1 @1.64, ❌ Korner 9.5 Alt @1.67 (değişti)
 - 🔴 Tier 3: ⏳ İY/MS 1/1 @2.47 → ⏳ İY/MS 1/1 @2.48 (aynı)
 
 ## 01.01 · Burnley – Sheffield United
