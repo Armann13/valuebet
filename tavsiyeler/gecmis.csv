@@ -18111,3 +18111,8 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2027-01-01 19:33,2027-01-01,01.01,E1,Burnley,Sheffield United,Burnley – Sheffield United,E1,🟣 Tier 4 — Çok yüksek risk,MS 2 & KG Var,0.21251981152620925,4.14,-0.12016798028149378,oran,True,,,2027-01-01 20:30,,,,,,kadro
 2027-01-01 19:33,2027-01-01,01.01,E1,Burnley,Sheffield United,Burnley – Sheffield United,E1,🟡 Tier 2 — Orta risk,En çok korner 1,0.5884942251699024,1.94,0.1416787968296105,korner,False,,,2027-01-01 20:30,,,,,,kadro
 2027-01-01 19:33,2027-01-01,01.01,E1,Burnley,Sheffield United,Burnley – Sheffield United,E1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.10254785136654206,8.11,-0.16833692541734402,oran,,,,2027-01-01 20:30,,,,,,kadro
+2027-01-01 22:11,2027-01-01,01.01,E0,Leeds,Everton,Leeds United – Everton,E0,🟡 Tier 2 — Orta risk,MS 1,0.5568777863820211,1.64,-0.08672043033348542,oran,False,,,2027-01-01 23:00,,,,,,kadro
+2027-01-01 22:11,2027-01-01,01.01,E0,Leeds,Everton,Leeds United – Everton,E0,🔴 Tier 3 — Yüksek risk,İY/MS 1/1,0.3246751099569559,2.48,-0.19480572730674928,oran,True,,,2027-01-01 23:00,,,,,,kadro
+2027-01-01 22:11,2027-01-01,01.01,E0,Leeds,Everton,Leeds United – Everton,E0,🟢 Tier 1 — Düşük risk,Korner 11.5 Alt,0.7272286925672102,1.2,-0.12732556891934776,korner,False,,,2027-01-01 23:00,,,,,,kadro
+2027-01-01 22:11,2027-01-01,01.01,E0,Leeds,Everton,Leeds United – Everton,E0,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.5385041523537852,1.67,-0.10069806556917871,korner,True,,,2027-01-01 23:00,,,,,,kadro
+2027-01-01 22:11,2027-01-01,01.01,E0,Leeds,Everton,Leeds United – Everton,E0,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-0,0.15998933901238135,4.94,-0.20965266527883608,oran,,,,2027-01-01 23:00,,,,,,kadro
