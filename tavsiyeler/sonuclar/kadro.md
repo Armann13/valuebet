@@ -6,12 +6,20 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3538 | 3525 | 1704 | -518.29 |
-| sonra | 2833 | 2822 | 1332 | -436.37 |
+| önce | 3542 | 3525 | 1704 | -518.29 |
+| sonra | 2837 | 2822 | 1332 | -436.37 |
 
 Değişen tahmin: 802 (796 sonuçlandı: eski 548, yeni 420 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
+
+## 01.01 · Burnley – Sheffield United
+
+Kadro mesajı: 01.01 19:33
+
+- 🟡 Tier 2: ⏳ 2.5 Üst @1.70, ⏳ En çok korner 1 @1.89 → ⏳ 2.5 Üst @1.63, ⏳ En çok korner 1 @1.94 (aynı)
+- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @3.28 → ⏳ MS 2 & 2.5 Üst @3.33 (aynı)
+- 🟣 Tier 4: ⏳ MS 2 & KG Var @4.14 → ⏳ MS 2 & KG Var @4.14 (aynı)
 
 ## 30.12 · Aston Villa – Liverpool
 

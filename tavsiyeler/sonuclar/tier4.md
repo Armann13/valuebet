@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**431/1712 tuttu** (isabet %25, beklenen %27) · -333.28 birim · 125 tahmin sonuç bekliyor
+**436/1729 tuttu** (isabet %25, beklenen %27) · -334.36 birim · 108 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -196,31 +196,31 @@
 
 **18:00 · Rochdale – Chesterfield**
 
-- ⏳ ↳ MS 2 & KG Var · @2.67
+- ❌ ↳ MS 2 & KG Var · @2.67 · 0-2
 
 **18:00 · Swansea City – Charlton**
 
-- ⏳ ↳ MS 1 & KG Var · @2.87
+- ✅ ↳ MS 1 & KG Var · @2.87 · 3-1
 
 **18:00 · Grimsby Town – Tranmere**
 
-- ⏳ ↳ MS 1 & KG Var · @2.74
+- ✅ ↳ MS 1 & KG Var · @2.74 · 3-2
 
 **18:00 · Norwich City – Lincoln City**
 
-- ⏳ ↳ MS 1 & KG Var · @3.08
+- ❌ ↳ MS 1 & KG Var · @3.08 · 3-0
 
 **18:00 · Reading – MK Dons**
 
-- ⏳ ↳ MS 1 & KG Var · @3.04
+- ❌ ↳ MS 1 & KG Var · @3.04 · 0-1
 
 **18:00 · Bristol City – West Ham**
 
-- ⏳ ↳ MS 2 & KG Var · @3.17
+- ✅ ↳ MS 2 & KG Var · @3.17 · 1-2
 
 **18:00 · Sheffield Wednesday – Huddersfield**
 
-- ⏳ ↳ MS 2 & KG Var · @3.41
+- ❌ ↳ MS 2 & KG Var · @3.41 · 1-1
 
 **18:00 · Swindon Town – Crawley Town**
 
@@ -232,43 +232,43 @@
 
 **18:00 · Barnsley – Notts County**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.34
+- ✅ ↳ MS 2 & 2.5 Üst · @3.34 · 1-2
 
 **18:00 · Wimbledon – Peterborough**
 
-- ⏳ ↳ MS 2 & KG Var · @3.54
+- ❌ ↳ MS 2 & KG Var · @3.54 · 0-3
 
 **18:00 · Blackpool – Doncaster**
 
-- ⏳ ↳ MS 2 & KG Var · @3.63
+- ❌ ↳ MS 2 & KG Var · @3.63 · 2-2
 
 **18:00 · Crewe Alexandra – Oldham**
 
-- ⏳ ↳ MS 1 & KG Var · @3.54
+- ❌ ↳ MS 1 & KG Var · @3.54 · 1-2
 
 **18:00 · Wycombe – Leicester City**
 
-- ⏳ ↳ MS 1 & 2.5 Üst · @3.76
+- ❌ ↳ MS 1 & 2.5 Üst · @3.76 · 0-2
 
 **18:00 · Leyton Orient – Oxford**
 
-- ⏳ ↳ MS 2 & KG Var · @3.78
+- ❌ ↳ MS 2 & KG Var · @3.78 · 1-0
 
 **18:00 · York City – Salford City**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.80
+- ✅ ↳ MS 2 & 2.5 Üst · @3.80 · 1-2
 
 **18:00 · Watford – Queens Park Rangers**
 
-- ⏳ ↳ MS 2 & KG Var · @4.09
+- ❌ ↳ MS 2 & KG Var · @4.09 · 0-1
 
 **18:00 · Newport – Barnet**
 
-- ⏳ ↳ MS 2 & KG Var · @3.99
+- ❌ ↳ MS 2 & KG Var · @3.99 · 2-0
 
 **18:00 · Derby County – Blackburn Rovers**
 
-- ⏳ ↳ MS 1 & KG Var · @4.21
+- ❌ ↳ MS 1 & KG Var · @4.21 · 1-1
 
 **20:30 · Burnley – Sheffield United**
 

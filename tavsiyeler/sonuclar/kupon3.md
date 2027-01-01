@@ -2,25 +2,33 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**96/249 tuttu** (isabet %39, beklenen %39) · -1.24 birim · 9 tahmin sonuç bekliyor
+**98/253 tuttu** (isabet %39, beklenen %39) · -0.52 birim · 8 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
-## 01.01 10:11 gönderilen kupon · 3 maç, oran 12,13
+## 01.01 18:29 gönderilen kupon · 3 maç, oran 11,35
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 01.01 18:00 Watford – Queens Park Rangers · En çok korner 1 · @2.22
+- ⏳ 02.01 18:00 Nottingham Forest – Fulham · En çok korner 2 · @2.55
+- ⏳ 02.01 18:00 Liverpool – Coventry · MS 1 & KG Var · @2.16
+- ⏳ 02.01 23:00 Troyes – Rennes · En çok korner 1 · @2.06
+
+## 01.01 10:11 gönderilen kupon · 3 maç, oran 12,13
+
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+
+- ✅ 01.01 18:00 Watford – Queens Park Rangers · En çok korner 1 · @2.22 · korner 7-4
 - ⏳ 02.01 18:00 Nottingham Forest – Fulham · En çok korner 2 · @2.53
 - ⏳ 02.01 18:00 Liverpool – Coventry · MS 1 & KG Var · @2.16
 
 ## 31.12 20:23 gönderilen kupon · 3 maç, oran 18,54
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/3 maç tuttu
 
-- ⏳ 01.01 18:00 Middlesbrough – Preston · MS 1 & KG Var · @2.50
-- ⏳ 01.01 18:00 Bristol City – West Ham · En çok korner 1 · @3.04
-- ⏳ 01.01 18:00 Wrexham – Bolton · En çok korner 2 · @2.44
+- ✅ 01.01 18:00 Middlesbrough – Preston · MS 1 & KG Var · @2.50 · 7-1
+- ❌ 01.01 18:00 Bristol City – West Ham · En çok korner 1 · @3.04 · korner 3-5
+- ❌ 01.01 18:00 Wrexham – Bolton · En çok korner 2 · @2.44 · korner 10-4
 
 ## 30.12 20:08 gönderilen kupon · 3 maç, oran 22,86
 

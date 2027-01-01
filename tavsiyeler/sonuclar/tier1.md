@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1201/1704 tuttu** (isabet %70, beklenen %73) · -216.28 birim · 125 tahmin sonuç bekliyor
+**1204/1708 tuttu** (isabet %70, beklenen %73) · -216.63 birim · 125 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -12,6 +12,10 @@
 
 - ⏳ Korner 11.5 Alt · @1.23
 
+**16:00 · Vallecano – Atletico Madrid**
+
+- ⏳ Korner 12.5 Alt · @1.20
+
 **17:00 · Torino – Venezia**
 
 - ⏳ ÇŞ 1-2 · @1.21
@@ -19,10 +23,12 @@
 **17:00 · Fiorentina – Lazio**
 
 - ⏳ Korner 11.5 Alt · @1.29
+- ⏳ ÇŞ X-2 · @1.20
 
 **18:00 · Liverpool – Coventry**
 
 - ⏳ 2.5 Üst · @1.21
+- ⏳ MS 1 & 2.5 Üst · @1.37
 
 **18:00 · AFC Fylde – Boreham Wood**
 
@@ -93,6 +99,7 @@
 **23:00 · Toulouse – Angers**
 
 - ⏳ Korner 11.5 Alt · @1.20
+- ⏳ MS 1 · @1.32
 
 **23:00 · Espanyol – Barcelona**
 
@@ -111,19 +118,19 @@
 
 **18:00 · Southampton – Cardiff City**
 
-- ⏳ KG Var · @1.20
+- ✅ KG Var · @1.20 · 2-1
 
 **18:00 · West Bromwich – Stoke City**
 
-- ⏳ ÇŞ 1-2 · @1.21
+- ✅ ÇŞ 1-2 · @1.21 · 1-0
 
 **18:00 · Norwich City – Lincoln City**
 
-- ⏳ En çok korner 1 · @1.24
+- ✅ En çok korner 1 · @1.24 · korner 7-2
 
 **18:00 · Wrexham – Bolton**
 
-- ⏳ Korner 11.5 Alt · @1.23
+- ❌ Korner 11.5 Alt · @1.23 · korner 10-4
 
 **23:00 · Leeds United – Everton**
 

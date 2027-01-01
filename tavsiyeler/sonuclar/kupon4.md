@@ -2,27 +2,36 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**98/309 tuttu** (isabet %32, beklenen %37) · -44.52 birim · 11 tahmin sonuç bekliyor
+**100/314 tuttu** (isabet %32, beklenen %37) · -44.16 birim · 10 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
-## 01.01 10:11 gönderilen kupon · 4 maç, oran 43,62
+## 01.01 18:29 gönderilen kupon · 4 maç, oran 41,11
 
 sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
 
-- ⏳ 01.01 18:00 Middlesbrough – Preston · MS 1 & KG Var · @2.49
-- ⏳ 01.01 18:00 Bristol City – West Ham · En çok korner 1 · @3.04
+- ⏳ 02.01 18:00 Stockport – Burton Albion · MS 1 & KG Var · @2.35
+- ⏳ 02.01 18:00 Brentford – Crystal Palace · MS 1 & KG Var · @2.75
+- ⏳ 02.01 22:45 AC Monza – AC Milan · En çok korner 1 · @2.24
+- ⏳ 02.01 23:30 Sporting Lizbon – Santa Clara · MS 1 & KG Var · @2.84
+
+## 01.01 10:11 gönderilen kupon · 4 maç, oran 43,62
+
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+
+- ✅ 01.01 18:00 Middlesbrough – Preston · MS 1 & KG Var · @2.49 · 7-1
+- ❌ 01.01 18:00 Bristol City – West Ham · En çok korner 1 · @3.04 · korner 3-5
 - ⏳ 02.01 16:00 Vallecano – Atletico Madrid · En çok korner 1 · @2.55
 - ⏳ 02.01 22:45 AC Monza – AC Milan · En çok korner 1 · @2.26
 
 ## 31.12 20:23 gönderilen kupon · 4 maç, oran 63,25
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+❌ 1/4 maç tuttu
 
 - ❌ 01.01 15:30 Millwall – Wolverhampton · En çok korner 1 · @2.68 · korner 3-9
-- ⏳ 01.01 18:00 Rochdale – Chesterfield · MS 2 & KG Var · @2.67
-- ⏳ 01.01 18:00 Swansea City – Charlton · MS 1 & KG Var · @2.87
-- ⏳ 01.01 18:00 Norwich City – Lincoln City · MS 1 & KG Var · @3.08
+- ❌ 01.01 18:00 Rochdale – Chesterfield · MS 2 & KG Var · @2.67 · 0-2
+- ✅ 01.01 18:00 Swansea City – Charlton · MS 1 & KG Var · @2.87 · 3-1
+- ❌ 01.01 18:00 Norwich City – Lincoln City · MS 1 & KG Var · @3.08 · 3-0
 
 ## 29.12 18:32 gönderilen kupon · 4 maç, oran 66,63
 
