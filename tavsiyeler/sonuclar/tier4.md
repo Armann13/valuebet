@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**436/1729 tuttu** (isabet %25, beklenen %27) · -334.36 birim · 108 tahmin sonuç bekliyor
+**436/1730 tuttu** (isabet %25, beklenen %27) · -335.36 birim · 107 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -272,7 +272,7 @@
 
 **20:30 · Burnley – Sheffield United**
 
-- ⏳ ↳ MS 2 & KG Var · @4.14
+- ❌ ↳ MS 2 & KG Var · @4.14 · 4-2
 
 ## 30.12.2026 Çarşamba
 

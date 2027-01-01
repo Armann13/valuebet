@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1009/2685 tuttu** (isabet %38, beklenen %40) · -418.58 birim · 160 tahmin sonuç bekliyor
+**1009/2686 tuttu** (isabet %38, beklenen %40) · -419.58 birim · 159 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -358,7 +358,7 @@
 
 **20:30 · Burnley – Sheffield United**
 
-- ⏳ ↳ MS 2 & 2.5 Üst · @3.28
+- ❌ ↳ MS 2 & 2.5 Üst · @3.28 · 4-2
 
 **23:00 · Leeds United – Everton**
 

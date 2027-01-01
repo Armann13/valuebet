@@ -2,23 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**67/155 tuttu** (isabet %43, beklenen %52) · -18.70 birim · 5 tahmin sonuç bekliyor
+**69/157 tuttu** (isabet %44, beklenen %52) · -16.87 birim · 3 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 01.01 10:11 gönderilen kupon · 2 maç, oran 4,66
 
-sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
 
-- ⏳ 01.01 20:30 Burnley – Sheffield United · En çok korner 1 · @1.94
+- ✅ 01.01 20:30 Burnley – Sheffield United · En çok korner 1 · @1.94 · korner 8-3
 - ⏳ 02.01 18:15 Girona – CE Sabadell FC · En çok korner 2 · @2.40
 
 ## 31.12 20:23 gönderilen kupon · 2 maç, oran 4,20
 
-sonuç bekleniyor (1 maç tuttu, diğerleri ⏳)
+✅ TUTTU! 1 birim → 4,20 birim
 
 - ✅ 01.01 18:00 Watford – Queens Park Rangers · En çok korner 1 · @2.22 · korner 7-4
-- ⏳ 01.01 20:30 Burnley – Sheffield United · En çok korner 1 · @1.89
+- ✅ 01.01 20:30 Burnley – Sheffield United · En çok korner 1 · @1.89 · korner 8-3
 
 ## 30.12 09:47 gönderilen kupon · 2 maç, oran 4,28
 

@@ -2,7 +2,7 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1682/3234 tuttu** (isabet %52, beklenen %58) · -551.93 birim · 172 tahmin sonuç bekliyor
+**1685/3237 tuttu** (isabet %52, beklenen %58) · -549.21 birim · 169 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
@@ -203,9 +203,9 @@
 
 **20:30 · Burnley – Sheffield United**
 
-- ⏳ 🟡 En çok korner 1 · @1.89
-- ⏳ 2 En çok korner 1 · @1.89
-- ⏳ 2 En çok korner 1 · @1.94
+- ✅ 🟡 En çok korner 1 · @1.89 · korner 8-3
+- ✅ 2 En çok korner 1 · @1.89 · korner 8-3
+- ✅ 2 En çok korner 1 · @1.94 · korner 8-3
 
 **23:00 · Leeds United – Everton**
 

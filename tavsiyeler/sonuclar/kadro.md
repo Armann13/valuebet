@@ -6,20 +6,28 @@ Kadro güncellemesi gelen maçlarda ilk verilen tahmin (önce) ile kadrolar aç�
 
 | | tahmin | sonuçlanan | tutan | kâr/zarar |
 |---|---|---|---|---|
-| önce | 3542 | 3525 | 1704 | -518.29 |
-| sonra | 2837 | 2822 | 1332 | -436.37 |
+| önce | 3546 | 3529 | 1706 | -518.70 |
+| sonra | 2841 | 2826 | 1334 | -436.80 |
 
-Değişen tahmin: 802 (796 sonuçlandı: eski 548, yeni 420 tuttu).
+Değişen tahmin: 803 (796 sonuçlandı: eski 548, yeni 420 tuttu).
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · @ İddaa oranı</i>
+
+## 01.01 · Leeds United – Everton
+
+Kadro mesajı: 01.01 22:11
+
+- 🟢 Tier 1: ⏳ Korner 11.5 Alt @1.21 → ⏳ Korner 11.5 Alt @1.20 (aynı)
+- 🟡 Tier 2: ⏳ MS 1 @1.63, ⏳ Korner 10.5 Alt @1.42 → ⏳ MS 1 @1.64, ⏳ Korner 9.5 Alt @1.67 (değişti)
+- 🔴 Tier 3: ⏳ İY/MS 1/1 @2.47 → ⏳ İY/MS 1/1 @2.48 (aynı)
 
 ## 01.01 · Burnley – Sheffield United
 
 Kadro mesajı: 01.01 19:33
 
-- 🟡 Tier 2: ⏳ 2.5 Üst @1.70, ⏳ En çok korner 1 @1.89 → ⏳ 2.5 Üst @1.63, ⏳ En çok korner 1 @1.94 (aynı)
-- 🔴 Tier 3: ⏳ MS 2 & 2.5 Üst @3.28 → ⏳ MS 2 & 2.5 Üst @3.33 (aynı)
-- 🟣 Tier 4: ⏳ MS 2 & KG Var @4.14 → ⏳ MS 2 & KG Var @4.14 (aynı)
+- 🟡 Tier 2: ✅ 2.5 Üst @1.70, ✅ En çok korner 1 @1.89 → ✅ 2.5 Üst @1.63, ✅ En çok korner 1 @1.94 (aynı)
+- 🔴 Tier 3: ❌ MS 2 & 2.5 Üst @3.28 → ❌ MS 2 & 2.5 Üst @3.33 (aynı)
+- 🟣 Tier 4: ❌ MS 2 & KG Var @4.14 → ❌ MS 2 & KG Var @4.14 (aynı)
 
 ## 30.12 · Aston Villa – Liverpool
 
