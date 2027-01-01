@@ -18106,3 +18106,8 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2027-01-01 18:29,2027-01-02,02.01,SP1,Espanol,Barcelona,Espanyol – Barcelona,SP1,🎲 Çılgın kupon,İY/MS 1/2,0.06164544760228535,19.55,0.20516850062467862,model,,,,2027-01-02 23:00,,,,,,
 2027-01-01 18:29,2027-01-02,02.01,E2,Stockport,Burton,Stockport – Burton Albion,E2,🎲 Çılgın kupon,İY/MS 2/1,0.05690470249509643,20.7,0.1779273416484961,oran,,,,2027-01-02 18:00,,,,,,
 2027-01-01 18:29,2027-01-02,02.01,SC1,Stenhousemuir,Partick,Stenhousemuir – P. Thistle,SC1,🎲 Çılgın kupon,İY/MS 1/2,0.052452630227509074,22.45,0.17756154860757878,oran,,,,2027-01-02 18:00,,,,,,
+2027-01-01 19:33,2027-01-01,01.01,E1,Burnley,Sheffield United,Burnley – Sheffield United,E1,🟡 Tier 2 — Orta risk,2.5 Üst,0.5319937866716317,1.63,-0.1328501277252404,oran,False,,,2027-01-01 20:30,,,,,,kadro
+2027-01-01 19:33,2027-01-01,01.01,E1,Burnley,Sheffield United,Burnley – Sheffield United,E1,🔴 Tier 3 — Yüksek risk,MS 2 & 2.5 Üst,0.253580391936693,3.33,-0.1555772948508123,oran,True,,,2027-01-01 20:30,,,,,,kadro
+2027-01-01 19:33,2027-01-01,01.01,E1,Burnley,Sheffield United,Burnley – Sheffield United,E1,🟣 Tier 4 — Çok yüksek risk,MS 2 & KG Var,0.21251981152620925,4.14,-0.12016798028149378,oran,True,,,2027-01-01 20:30,,,,,,kadro
+2027-01-01 19:33,2027-01-01,01.01,E1,Burnley,Sheffield United,Burnley – Sheffield United,E1,🟡 Tier 2 — Orta risk,En çok korner 1,0.5884942251699024,1.94,0.1416787968296105,korner,False,,,2027-01-01 20:30,,,,,,kadro
+2027-01-01 19:33,2027-01-01,01.01,E1,Burnley,Sheffield United,Burnley – Sheffield United,E1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.10254785136654206,8.11,-0.16833692541734402,oran,,,,2027-01-01 20:30,,,,,,kadro
