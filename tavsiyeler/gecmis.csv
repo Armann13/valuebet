@@ -18360,3 +18360,11 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2027-01-02 20:10,2027-01-02,02.01,F2,Rodez,Red Star,Rodez AF – Red Star FC,F2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.09854701031781639,8.71,-0.14165554013181914,piyasa,,,,2027-01-02 21:00,,,,,,kadro
 2027-01-02 20:10,2027-01-02,02.01,F2,Clermont,Pau FC,Clermont – Pau,F2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.09403887389000715,8.52,-0.19878879445713915,piyasa,,,,2027-01-02 21:00,,,,,,kadro
 2027-01-02 20:10,2027-01-02,02.01,F2,Dijon,Nantes,Dijon – Nantes,F2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.09237887168893918,8.6,-0.20554170347512302,piyasa,,,,2027-01-02 21:00,,,,,,kadro
+2027-01-02 20:23,2027-01-02,02.01,F2,Dunkerque,Boulogne,Dunkerque – US Boulogne,F2,🟢 Tier 1 — Düşük risk,ÇŞ 1-2,0.7257476256116139,1.21,-0.12184537300994724,piyasa,False,,,2027-01-02 21:00,,,,,,kadro
+2027-01-02 20:23,2027-01-02,02.01,F2,Montpellier,Guingamp,Montpellier – Guingamp,F2,🟡 Tier 2 — Orta risk,2.5 Üst,0.526213278392444,1.7,-0.10543742673284517,piyasa,False,,,2027-01-02 21:00,,,,,,kadro
+2027-01-02 20:23,2027-01-02,02.01,F2,Dunkerque,Boulogne,Dunkerque – US Boulogne,F2,🔴 Tier 3 — Yüksek risk,MS 1,0.38718958515341595,2.52,-0.024282245413391745,piyasa,True,,,2027-01-02 21:00,,,,,,kadro
+2027-01-02 20:23,2027-01-02,02.01,F2,Montpellier,Guingamp,Montpellier – Guingamp,F2,🔴 Tier 3 — Yüksek risk,MS 1 & 2.5 Üst,0.30885235449546833,2.82,-0.12903636032277932,piyasa,True,,,2027-01-02 21:00,,,,,,kadro
+2027-01-02 20:23,2027-01-02,02.01,F2,Dunkerque,Boulogne,Dunkerque – US Boulogne,F2,🟣 Tier 4 — Çok yüksek risk,MS 1 & 2.5 Üst,0.24616632724111942,4.22,0.038821900957523914,piyasa,True,,,2027-01-02 21:00,,,,,,kadro
+2027-01-02 20:23,2027-01-02,02.01,F2,Montpellier,Guingamp,Montpellier – Guingamp,F2,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.22932200742196776,3.73,-0.14462891231606023,piyasa,True,,,2027-01-02 21:00,,,,,,kadro
+2027-01-02 20:23,2027-01-02,02.01,F2,Montpellier,Guingamp,Montpellier – Guingamp,F2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.10793778523081801,7.53,-0.18722847721194036,piyasa,,,,2027-01-02 21:00,,,,,,kadro
+2027-01-02 20:23,2027-01-02,02.01,F2,Dunkerque,Boulogne,Dunkerque – US Boulogne,F2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.07889296301746132,9.02,-0.2883854735824989,piyasa,,,,2027-01-02 21:00,,,,,,kadro
