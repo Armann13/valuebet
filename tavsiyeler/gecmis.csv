@@ -18330,3 +18330,8 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2027-01-02 18:16,2027-01-02,02.01,F1,Brest,Marseille,Brest – Marsilya,F1,🟣 Tier 4 — Çok yüksek risk,MS 1 & 2.5 Üst,0.2309481731892245,3.78,-0.1270159053447314,piyasa,True,,,2027-01-02 19:00,,,,,,kadro
 2027-01-02 18:16,2027-01-02,02.01,F1,Brest,Marseille,Brest – Marsilya,F1,🟡 Tier 2 — Orta risk,En çok korner 2,0.5912252218819227,1.7,0.005082877199268587,korner,False,,,2027-01-02 19:00,,,,,,kadro
 2027-01-02 18:16,2027-01-02,02.01,F1,Brest,Marseille,Brest – Marsilya,F1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.07730193840931182,9.02,-0.3027365155480074,piyasa,,,,2027-01-02 19:00,,,,,,kadro
+2027-01-02 19:21,2027-01-02,02.01,I1,Roma,Frosinone,AS Roma – Frosinone,I1,🟡 Tier 2 — Orta risk,MS 1 & 2.5 Üst,0.5813690679654699,1.43,-0.16864223280937807,piyasa,False,,,2027-01-02 20:00,,,,,,kadro
+2027-01-02 19:21,2027-01-02,02.01,I1,Roma,Frosinone,AS Roma – Frosinone,I1,🔴 Tier 3 — Yüksek risk,MS 1 & KG Var,0.398412352110277,1.87,-0.25496890155378205,piyasa,True,,,2027-01-02 20:00,,,,,,kadro
+2027-01-02 19:21,2027-01-02,02.01,I1,Roma,Frosinone,AS Roma – Frosinone,I1,🟢 Tier 1 — Düşük risk,Korner 12.5 Alt,0.7310165079721876,1.31,-0.04236837455643416,korner,False,,,2027-01-02 20:00,,,,,,kadro
+2027-01-02 19:21,2027-01-02,02.01,I1,Roma,Frosinone,AS Roma – Frosinone,I1,🟡 Tier 2 — Orta risk,Korner 11.5 Alt,0.6495307838063586,1.55,0.0067727148998559805,korner,True,,,2027-01-02 20:00,,,,,,kadro
+2027-01-02 19:21,2027-01-02,02.01,I1,Roma,Frosinone,AS Roma – Frosinone,I1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.11041591016495846,8.63,-0.04711069527640843,piyasa,,,,2027-01-02 20:00,,,,,,kadro
