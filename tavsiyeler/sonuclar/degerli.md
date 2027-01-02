@@ -2,9 +2,15 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**55/169 tuttu** (isabet %33, beklenen %41) · -39.56 birim
+**55/169 tuttu** (isabet %33, beklenen %41) · -39.56 birim · 1 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 02.01.2027 Cumartesi
+
+**20:00 · AS Roma – Frosinone**
+
+- ⏳ KG Yok · @3.18
 
 ## 30.12.2026 Çarşamba
 
