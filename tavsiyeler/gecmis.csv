@@ -18388,3 +18388,14 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2027-01-02 22:06,2027-01-02,02.01,SP2,Granada,Almeria,Granada – Almeria,SP2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-1,0.15573618031843356,5.16,-0.19640130955688284,piyasa,,,,2027-01-02 23:00,,,,,,kadro
 2027-01-02 22:06,2027-01-02,02.01,F1,Lorient,Auxerre,Lorient – AJ Auxerre,F1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-0,0.14301547093338685,5.57,-0.2034038269010352,piyasa,,,,2027-01-02 23:00,,,,,,kadro
 2027-01-02 22:06,2027-01-02,02.01,SP1,Espanol,Barcelona,Espanyol – Barcelona,SP1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.13741100425095004,9.06,0.24494369851360753,piyasa,,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:21,2027-01-02,02.01,F1,Toulouse,Angers,Toulouse – Angers,F1,🟡 Tier 2 — Orta risk,MS 1,0.6523396362182334,1.43,-0.06715432020792622,piyasa,False,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:21,2027-01-02,02.01,F1,Monaco,Nice,Monaco – Nice,F1,🟡 Tier 2 — Orta risk,2.5 Üst,0.5774396578465258,1.56,-0.09919413375941966,piyasa,False,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:21,2027-01-02,02.01,F1,Toulouse,Angers,Toulouse – Angers,F1,🔴 Tier 3 — Yüksek risk,MS 1 & 2.5 Üst,0.4507287134314107,2.0,-0.09854257313717862,piyasa,True,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:21,2027-01-02,02.01,F1,Monaco,Nice,Monaco – Nice,F1,🔴 Tier 3 — Yüksek risk,MS 1 & 2.5 Üst,0.3327622885223804,2.78,-0.07492083790778259,piyasa,True,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:21,2027-01-02,02.01,F1,Toulouse,Angers,Toulouse – Angers,F1,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.30271931776297645,2.78,-0.15844029661892556,piyasa,True,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:21,2027-01-02,02.01,F1,Monaco,Nice,Monaco – Nice,F1,🟣 Tier 4 — Çok yüksek risk,MS 1 & KG Var,0.25513900485312657,3.55,-0.09425653277140067,piyasa,True,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:21,2027-01-02,02.01,F1,Toulouse,Angers,Toulouse – Angers,F1,🟢 Tier 1 — Düşük risk,Korner 11.5 Alt,0.7337550627344083,1.2,-0.11949392471871012,korner,False,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:21,2027-01-02,02.01,F1,Monaco,Nice,Monaco – Nice,F1,🟡 Tier 2 — Orta risk,En çok korner 1,0.6028500540088141,1.51,-0.08969641844669074,korner,False,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:21,2027-01-02,02.01,F1,Toulouse,Angers,Toulouse – Angers,F1,🟡 Tier 2 — Orta risk,Korner 9.5 Alt,0.5465264339209581,1.67,-0.08730085535199994,korner,True,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:21,2027-01-02,02.01,F1,Toulouse,Angers,Toulouse – Angers,F1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.11521720078868442,7.1,-0.18195787440034072,piyasa,,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:21,2027-01-02,02.01,F1,Monaco,Nice,Monaco – Nice,F1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.08904779757359307,7.63,-0.32056530451348486,piyasa,,,,2027-01-02 23:00,,,,,,kadro
