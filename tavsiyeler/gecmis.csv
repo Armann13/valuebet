@@ -18370,3 +18370,21 @@ gönderildi,gün,tarih,div,home,away,maç,lig,seviye,tahmin,p,odd,değer,kaynak,
 2027-01-02 20:23,2027-01-02,02.01,F2,Dunkerque,Boulogne,Dunkerque – US Boulogne,F2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),2-1,0.07889296301746132,9.02,-0.2883854735824989,piyasa,,,,2027-01-02 21:00,,,,,,kadro
 2027-01-02 20:36,2027-01-02,02.01,F2,Grenoble,Sochaux,Grenoble – Sochaux,F2,🟡 Tier 2 — Orta risk,KG Yok,0.543921308861347,1.61,-0.12428669273323123,piyasa,False,,,2027-01-02 21:00,,,,,,kadro
 2027-01-02 20:36,2027-01-02,02.01,F2,Grenoble,Sochaux,Grenoble – Sochaux,F2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-0,0.11870537605731532,6.31,-0.2509690770783404,piyasa,,,,2027-01-02 21:00,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,I1,Monza,Milan,AC Monza – AC Milan,I1,🟡 Tier 2 — Orta risk,MS 2,0.5454361852542179,1.8,-0.01821486654240778,piyasa,False,,,2027-01-02 22:45,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,I1,Monza,Milan,AC Monza – AC Milan,I1,🔴 Tier 3 — Yüksek risk,MS 2 & 2.5 Üst,0.34952102069060237,2.86,-0.0003698808248773222,piyasa,True,,,2027-01-02 22:45,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,I1,Monza,Milan,AC Monza – AC Milan,I1,🟣 Tier 4 — Çok yüksek risk,MS 2 & KG Var,0.2561112033348587,3.77,-0.03446076342758264,piyasa,True,,,2027-01-02 22:45,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,I1,Monza,Milan,AC Monza – AC Milan,I1,🟢 Tier 1 — Düşük risk,Korner 10.5 Alt,0.755637339803052,1.2,-0.09323519223633758,korner,False,,,2027-01-02 22:45,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,I1,Monza,Milan,AC Monza – AC Milan,I1,🟡 Tier 2 — Orta risk,Korner 8.5 Alt,0.5571890602682643,1.72,-0.041634816338585345,korner,True,,,2027-01-02 22:45,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,I1,Monza,Milan,AC Monza – AC Milan,I1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.10082645140646418,7.55,-0.23876029188119552,piyasa,,,,2027-01-02 22:45,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,SP1,Espanol,Barcelona,Espanyol – Barcelona,SP1,🟡 Tier 2 — Orta risk,KG Var,0.5848151587071698,1.51,-0.11692911035217357,piyasa,False,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,SP2,Granada,Almeria,Granada – Almeria,SP2,🟡 Tier 2 — Orta risk,2.5 Alt,0.560019417348966,1.78,-0.0031654371188405417,piyasa,False,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,F1,Lorient,Auxerre,Lorient – AJ Auxerre,F1,🟡 Tier 2 — Orta risk,2.5 Alt,0.5503709551465789,1.65,-0.09188792400814494,piyasa,False,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,SP1,Espanol,Barcelona,Espanyol – Barcelona,SP1,🔴 Tier 3 — Yüksek risk,MS 2 & KG Var,0.46522734347253286,1.94,-0.09745895366328627,piyasa,True,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,F1,Lorient,Auxerre,Lorient – AJ Auxerre,F1,🟡 Tier 2 — Orta risk,Korner 8.5 Üst,0.5781130358529605,1.49,-0.13861157657908885,korner,False,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,SP1,Espanol,Barcelona,Espanyol – Barcelona,SP1,🟡 Tier 2 — Orta risk,Korner 10.5 Alt,0.5535951697396551,1.59,-0.11978368011394847,korner,False,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,SP2,Granada,Almeria,Granada – Almeria,SP2,🟡 Tier 2 — Orta risk,En çok korner 1,0.5461124016532766,1.71,-0.0661477931728971,korner,False,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,F1,Lorient,Auxerre,Lorient – AJ Auxerre,F1,🔴 Tier 3 — Yüksek risk,Korner 9.5 Üst,0.47015715272071956,1.86,-0.12550769593946154,korner,True,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,SP1,Espanol,Barcelona,Espanyol – Barcelona,SP1,🔴 Tier 3 — Yüksek risk,Korner 9.5 Alt,0.4527646199768106,2.0,-0.09447076004637878,korner,True,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,SP2,Granada,Almeria,Granada – Almeria,SP2,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-1,0.15573618031843356,5.16,-0.19640130955688284,piyasa,,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,F1,Lorient,Auxerre,Lorient – AJ Auxerre,F1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-0,0.14301547093338685,5.57,-0.2034038269010352,piyasa,,,,2027-01-02 23:00,,,,,,kadro
+2027-01-02 22:06,2027-01-02,02.01,SP1,Espanol,Barcelona,Espanyol – Barcelona,SP1,⚡ Tier 5 — Aşırı risk (kısa kesin skor),1-2,0.13741100425095004,9.06,0.24494369851360753,piyasa,,,,2027-01-02 23:00,,,,,,kadro
