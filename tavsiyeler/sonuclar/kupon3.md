@@ -2,9 +2,17 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**98/253 tuttu** (isabet %39, beklenen %39) · -0.52 birim · 8 tahmin sonuç bekliyor
+**98/253 tuttu** (isabet %39, beklenen %39) · -0.52 birim · 11 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 02.01 09:44 gönderilen kupon · 3 maç, oran 17,90
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 02.01 18:00 Stockport – Burton Albion · MS 1 & KG Var · @2.68
+- ⏳ 02.01 18:00 Nottingham Forest – Fulham · En çok korner 2 · @2.52
+- ⏳ 03.01 22:45 RC Lens – Paris Saint Germain · En çok korner 1 · @2.65
 
 ## 01.01 18:29 gönderilen kupon · 3 maç, oran 11,35
 

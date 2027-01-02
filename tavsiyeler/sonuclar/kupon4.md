@@ -2,9 +2,18 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**100/314 tuttu** (isabet %32, beklenen %37) · -44.16 birim · 10 tahmin sonuç bekliyor
+**100/314 tuttu** (isabet %32, beklenen %37) · -44.16 birim · 14 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 02.01 09:44 gönderilen kupon · 4 maç, oran 47,38
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 02.01 18:00 Queen of The South – Alloa · MS 2 & 2.5 Üst · @3.47
+- ⏳ 02.01 21:00 Clermont – Pau · MS 2 · @2.30
+- ⏳ 02.01 22:45 AC Monza – AC Milan · En çok korner 1 · @2.24
+- ⏳ 03.01 18:15 Real Madrid – Getafe · MS 1 & KG Var · @2.65
 
 ## 01.01 18:29 gönderilen kupon · 4 maç, oran 41,11
 

@@ -2,11 +2,23 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**55/169 tuttu** (isabet %33, beklenen %41) · -39.56 birim · 1 tahmin sonuç bekliyor
+**55/169 tuttu** (isabet %33, beklenen %41) · -39.56 birim · 4 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
 
 ## 02.01.2027 Cumartesi
+
+**18:00 · Queen of The South – Alloa**
+
+- ⏳ MS 2 & 2.5 Üst · @3.47
+
+**18:00 · Sunderland – Hull City**
+
+- ⏳ 2.5 Üst · @2.38
+
+**18:00 · Stockport – Burton Albion**
+
+- ⏳ MS 1 & KG Var · @2.68
 
 **20:00 · AS Roma – Frosinone**
 

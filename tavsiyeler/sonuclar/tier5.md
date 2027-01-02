@@ -2,9 +2,19 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**29/196 tuttu** (isabet %15, beklenen %16) · -39.06 birim · 11 tahmin sonuç bekliyor
+**29/196 tuttu** (isabet %15, beklenen %16) · -39.06 birim · 14 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 03.01.2027 Pazar
+
+**20:00 · Parma – Napoli**
+
+- ⏳ 1-2 · @7.14
+
+**23:30 · Vitoria Guimaraes – Rio Ave**
+
+- ⏳ 1-0 · @6.68
 
 ## 02.01.2027 Cumartesi
 
@@ -19,6 +29,10 @@
 **23:00 · Lorient – AJ Auxerre**
 
 - ⏳ 1-0 · @5.27
+
+**23:00 · Granada – Almeria**
+
+- ⏳ 1-1 · @4.91
 
 ## 01.01.2027 Cuma
 

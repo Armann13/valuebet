@@ -2,9 +2,59 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**436/1730 tuttu** (isabet %25, beklenen %27) · -335.36 birim · 107 tahmin sonuç bekliyor
+**436/1730 tuttu** (isabet %25, beklenen %27) · -335.36 birim · 134 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 03.01.2027 Pazar
+
+**16:00 · Cordoba – FC Andorra**
+
+- ⏳ ↳ MS 1 & KG Var · @2.86
+
+**16:00 · Villarreal – Sevilla**
+
+- ⏳ ↳ MS 1 & KG Var · @3.01
+
+**17:00 · Udinese – Atalanta**
+
+- ⏳ ↳ MS 2 & KG Var · @3.34
+
+**17:00 · Le Mans – Lyon**
+
+- ⏳ ↳ MS 2 & KG Var · @3.78
+
+**18:15 · Cadiz – Albacete**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.73
+
+**18:30 · Moreirense – A. de Viseu **
+
+- ⏳ ↳ İY/MS 1/1 · @3.85
+
+**19:15 · Lille – Strasbourg**
+
+- ⏳ ↳ MS 1 & KG Var · @3.61
+
+**19:30 · Manchester City – Tottenham**
+
+- ⏳ ↳ MS 1 & KG Var · @2.84
+
+**20:30 · Santander – Athletic Bilbao**
+
+- ⏳ ↳ MS 2 & KG Var · @2.54
+
+**20:30 · Las Palmas – Tenerife**
+
+- ⏳ ↳ İY/MS 1/1 · @3.05
+
+**20:30 · Malaga CF – Elche**
+
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.41
+
+**22:45 · RC Lens – Paris Saint Germain**
+
+- ⏳ ↳ MS 2 & KG Var · @2.48
 
 ## 02.01.2027 Cumartesi
 
@@ -31,6 +81,7 @@
 **17:00 · Torino – Venezia**
 
 - ⏳ ↳ İY/MS 1/1 · @3.26
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.44
 
 **18:00 · Tamworth – Gateshead**
 
@@ -51,6 +102,7 @@
 **18:00 · Woking – Scunthorpe**
 
 - ⏳ ↳ MS 1 & KG Var · @2.82
+- ⏳ ↳ MS 2 & 2.5 Üst · @4.55
 
 **18:00 · Plymouth – Luton Town**
 
@@ -87,10 +139,12 @@
 **18:00 · Stirling Alb – Dumbarton**
 
 - ⏳ ↳ MS 1 & KG Var · @3.43
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.48
 
 **18:00 · Airdrieonian – East Kilbri**
 
 - ⏳ ↳ MS 2 & KG Var · @3.39
+- ⏳ ↳ MS 1 & KG Var · @4.06
 
 **18:00 · Queen of The South – Alloa**
 
@@ -103,6 +157,7 @@
 **18:00 · Halifax Town – Southend**
 
 - ⏳ ↳ MS 2 & KG Var · @3.48
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.13
 
 **18:00 · East Fife – Hamilton**
 
@@ -127,18 +182,34 @@
 **18:00 · Montrose – Cove Rangers**
 
 - ⏳ ↳ MS 2 & KG Var · @3.80
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.26
 
 **18:00 · Clyde Bank – Stranraer**
 
 - ⏳ ↳ MS 2 & 2.5 Üst · @3.92
+- ⏳ ↳ MS 1 & KG Var · @3.61
+
+**18:00 · Inverness – Dunfermline**
+
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.88
+
+**18:00 · Nottingham Forest – Fulham**
+
+- ⏳ ↳ MS 1 & KG Var · @3.92
+
+**18:00 · Gillingham – Exeter City**
+
+- ⏳ ↳ MS X & KG Var · @4.15
 
 **18:15 · Levante – Valencia**
 
 - ⏳ ↳ İY/MS 1/1 · @3.85
+- ⏳ ↳ MS 1 & 2.5 Üst · @4.34
 
 **19:00 · Brest – Marsilya**
 
 - ⏳ ↳ MS 2 & KG Var · @3.94
+- ⏳ ↳ MS 1 & 2.5 Üst · @3.81
 
 **20:30 · Real Sociedad – Osasuna**
 
@@ -147,10 +218,12 @@
 **20:30 · Bournemouth – Aston Villa**
 
 - ⏳ ↳ MS 1 & KG Var · @3.50
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.83
 
 **21:00 · Clermont – Pau**
 
 - ⏳ ↳ İY/MS 2/2 · @3.12
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.82
 
 **21:00 · Dunkerque – US Boulogne**
 
@@ -167,6 +240,7 @@
 **21:00 · Rodez AF – Red Star FC**
 
 - ⏳ ↳ MS 1 & KG Var · @3.98
+- ⏳ ↳ MS 2 & 2.5 Üst · @3.37
 
 **22:45 · AC Monza – AC Milan**
 

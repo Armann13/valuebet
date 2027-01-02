@@ -1,6 +1,6 @@
 # Tavsiyeler — 02.01.2027
 
-İddaa oranlarının son kaydı: 02.01 09:38 (TR saati)
+İddaa oranlarının son kaydı: 02.01 17:04 (TR saati)
 
 Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değer** (İddaa oranı adil oranın üstündeyse +). Risk seviyesi tahminin tutma olasılığına göredir; **değer ayrı bir şeydir**: düşük riskli bir tahmin değeri negatifse uzun vadede kaybettirir. Olasılıklar: keskin piyasa (Pinnacle / Betfair) varsa ona ayarlanmış model; yoksa İddaa oranının marjı arındırılmış haline ayarlı _(İddaa oranına ayarlı)_ — bu durumda değer ölçülemez, fiyat kendisiyle kıyaslanır; oran da yoksa _sadece model_ (en az isabetli). Kombinasyon ve kesin skor olasılıkları modelin skor tablosundan gelir. İddaa'da listelenen maçlarda oranı olmayan (kapalı) bahisler listelenmez.
 
@@ -8,7 +8,12 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 
 ## 🟢 Tier 1 — Düşük risk
 
+• Vallecano – Ath Madrid (SP1, 02.01): **ÇŞ X-2** — olasılık %81, adil oran 1.23, İddaa oranı yok
+• Wealdstone – Aldershot (EC, 02.01): **ÇŞ 1-X** — olasılık %80, adil oran 1.26, İddaa oranı yok
+• Eibar – Sociedad B (SP2, 02.01): **ÇŞ 1-X** — olasılık %79, adil oran 1.26, İddaa oranı yok
 • Rangers – Celtic (SC0, 03.01): **ÇŞ 1-2** — olasılık %77, adil oran 1.29, İddaa oranı yok
+• Brighton – Man United (E0, 02.01): **ÇŞ 1-X** — olasılık %77, adil oran 1.31, İddaa oranı yok
+• Fiorentina – Lazio (I1, 02.01): **ÇŞ 1-2** — olasılık %75, adil oran 1.33, İddaa oranı yok
 • Motherwell – St Johnstone (SC0, 02.01): **ÇŞ 1-X** — olasılık %74, adil oran 1.35, İddaa oranı yok
 • Dundee – Dundee United (SC0, 02.01): **ÇŞ 1-2** — olasılık %74, adil oran 1.36, İddaa oranı yok
 • Falkirk – Hibernian (SC0, 02.01): **ÇŞ 1-2** — olasılık %74, adil oran 1.36, İddaa oranı yok
@@ -18,36 +23,32 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 • Hearts – Kilmarnock (SC0, 02.01): **MS 1** — olasılık %73, adil oran 1.37, İddaa oranı yok
 • Estoril Praia – Maritimo (P1, 04.01 23:15): **ÇŞ 1-X** — olasılık %73, adil oran 1.37, İddaa 1.20 (değer -13%)
 • Dunkerque – US Boulogne (F2, 02.01 21:00): **ÇŞ 1-2** — olasılık %73, adil oran 1.38, İddaa 1.21 (değer -12%)
-• Liverpool – Coventry (E0, 02.01 18:00): **2.5 Üst** — olasılık %73, adil oran 1.38, İddaa 1.21 (değer -12%)
-• Paris – Le Havre (F1, 03.01 19:15): **MS 1** — olasılık %73, adil oran 1.38, İddaa 1.21 (değer -12%)
-• Sporting Lizbon – Santa Clara (P1, 02.01 23:30): **MS 1** — olasılık %72, adil oran 1.39, İddaa 1.21 (değer -13%)
+• Paris – Le Havre (F1, 03.01 19:15): **MS 1** — olasılık %73, adil oran 1.38, İddaa 1.20 (değer -13%)
+• Sporting Lizbon – Santa Clara (P1, 02.01 23:30): **MS 1** — olasılık %72, adil oran 1.39, İddaa 1.23 (değer -11%)
 • Dijon – Nantes (F2, 02.01 21:00): **ÇŞ 1-2** — olasılık %72, adil oran 1.39, İddaa 1.20 (değer -14%)
 • Las Palmas – Tenerife (SP2, 03.01 20:30): **ÇŞ 1-2** — olasılık %71, adil oran 1.40, İddaa 1.21 (değer -14%)
-• Levante – Valencia (SP1, 02.01 18:15): **ÇŞ 1-2** — olasılık %71, adil oran 1.40, İddaa 1.21 (değer -14%)
-• Torino – Venezia (I1, 02.01 17:00): **ÇŞ 1-X** — olasılık %71, adil oran 1.40, İddaa 1.21 (değer -14%)
-• Sunderland – Hull City (E0, 02.01 18:00): **ÇŞ 1-2** — olasılık %71, adil oran 1.40, İddaa 1.23 (değer -12%)
-• Clermont – Pau (F2, 02.01 21:00): **ÇŞ X-2** — olasılık %71, adil oran 1.41, İddaa 1.30 (değer -8%)
+• Levante – Valencia (SP1, 02.01 18:15): **ÇŞ 1-2** — olasılık %71, adil oran 1.40, İddaa 1.22 (değer -13%)
+• Torino – Venezia (I1, 02.01): **ÇŞ 1-X** — olasılık %71, adil oran 1.40, İddaa oranı yok
+• Sunderland – Hull City (E0, 02.01 18:00): **ÇŞ 1-2** — olasılık %71, adil oran 1.40, İddaa 1.21 (değer -14%)
+• Clermont – Pau (F2, 02.01 21:00): **ÇŞ X-2** — olasılık %71, adil oran 1.41, İddaa 1.23 (değer -13%)
 • AFC Fylde – Boreham Wood (EC, 02.01 18:00): **2.5 Üst** — olasılık %71, adil oran 1.41, İddaa 1.20 (değer -15%), MBS 3
-• Inverness – Dunfermline (SC1, 02.01 18:00): **ÇŞ X-2** — olasılık %71, adil oran 1.41, İddaa 1.22 (değer -14%), MBS 3
+• Inverness – Dunfermline (SC1, 02.01 18:00): **ÇŞ X-2** — olasılık %71, adil oran 1.41, İddaa 1.23 (değer -13%), MBS 3
 • Metz – AS Nancy (F2, 04.01 22:45): **ÇŞ X-2** — olasılık %71, adil oran 1.41, İddaa 1.22 (değer -14%) _(İddaa oranına ayarlı)_
 • Moreirense – A. de Viseu  (P1, 03.01 18:30): **ÇŞ 1-2** — olasılık %70, adil oran 1.42, İddaa 1.21 (değer -15%)
-• Fiorentina – Lazio (I1, 02.01 17:00): **Korner 11.5 Alt** — olasılık %78, adil oran 1.29, İddaa 1.30 (değer +1%) _(korner modeli)_
-• Real Sociedad – Osasuna (SP1, 02.01 20:30): **En çok korner 1** — olasılık %77, adil oran 1.30, İddaa 1.28 (değer -1%) _(korner modeli)_
+• Real Sociedad – Osasuna (SP1, 02.01 20:30): **En çok korner 1** — olasılık %77, adil oran 1.30, İddaa 1.23 (değer -5%) _(korner modeli)_
 • Villarreal – Sevilla (SP1, 03.01 16:00): **Korner 11.5 Alt** — olasılık %77, adil oran 1.30, İddaa 1.21 (değer -7%) _(korner modeli)_
 • AC Monza – AC Milan (I1, 02.01 22:45): **Korner 10.5 Alt** — olasılık %76, adil oran 1.32, İddaa 1.22 (değer -8%) _(korner modeli)_
 • Real Madrid – Getafe (SP1, 03.01 18:15): **Korner 12.5 Alt** — olasılık %75, adil oran 1.33, İddaa 1.21 (değer -9%) _(korner modeli)_
-• Eibar – Real Sociedad B (SP2, 02.01 16:00): **Korner 11.5 Alt** — olasılık %74, adil oran 1.35, İddaa 1.23 (değer -9%) _(korner modeli)_
+• Troyes – Rennes (F1, 02.01 23:00): **Korner 11.5 Alt** — olasılık %75, adil oran 1.33, İddaa 1.21 (değer -9%) _(korner modeli)_
 • Bologna – Juventus (I1, 03.01 22:45): **Korner 11.5 Alt** — olasılık %74, adil oran 1.35, İddaa 1.24 (değer -8%) _(korner modeli)_
 • Moreirense – A. de Viseu  (P1, 03.01 18:30): **Korner 10.5 Alt** — olasılık %74, adil oran 1.36, İddaa 1.28 (değer -6%) _(korner modeli)_
 • Toulouse – Angers (F1, 02.01 23:00): **Korner 11.5 Alt** — olasılık %73, adil oran 1.36, İddaa 1.20 (değer -12%) _(korner modeli)_
 • Las Palmas – Tenerife (SP2, 03.01 20:30): **Korner 10.5 Alt** — olasılık %73, adil oran 1.37, İddaa 1.28 (değer -6%) _(korner modeli)_
 • Real Oviedo – Castellon (SP2, 03.01 20:30): **Korner 11.5 Alt** — olasılık %73, adil oran 1.37, İddaa 1.20 (değer -12%) _(korner modeli)_
 • AS Roma – Frosinone (I1, 02.01 20:00): **Korner 12.5 Alt** — olasılık %73, adil oran 1.37, İddaa 1.28 (değer -6%) _(korner modeli)_
-• Espanyol – Barcelona (SP1, 02.01 23:00): **Korner 12.5 Alt** — olasılık %73, adil oran 1.37, İddaa 1.20 (değer -12%) _(korner modeli)_
 • Udinese – Atalanta (I1, 03.01 17:00): **Korner 11.5 Alt** — olasılık %73, adil oran 1.38, İddaa 1.27 (değer -8%) _(korner modeli)_
 • Como 1907 – Lecce (I1, 03.01 17:00): **Korner 11.5 Alt** — olasılık %73, adil oran 1.38, İddaa 1.30 (değer -6%) _(korner modeli)_
 • Cordoba – FC Andorra (SP2, 03.01 16:00): **En çok korner 1** — olasılık %72, adil oran 1.39, İddaa 1.28 (değer -8%) _(korner modeli)_
-• Vallecano – Atletico Madrid (SP1, 02.01 16:00): **Korner 12.5 Alt** — olasılık %72, adil oran 1.39, İddaa 1.20 (değer -13%) _(korner modeli)_
 • Mallorca – S.Gijon (SP2, 03.01 23:00): **Korner 11.5 Alt** — olasılık %72, adil oran 1.39, İddaa 1.21 (değer -13%) _(korner modeli)_
 • Nottingham Forest – Fulham (E0, 02.01 18:00): **Korner 7.5 Üst** — olasılık %72, adil oran 1.39, İddaa 1.24 (değer -11%) _(korner modeli)_
 • Girona – CE Sabadell FC (SP2, 02.01 18:15): **Korner 10.5 Alt** — olasılık %72, adil oran 1.40, İddaa 1.21 (değer -13%) _(korner modeli)_
@@ -60,84 +61,86 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 
 ## 🟡 Tier 2 — Orta risk
 
+• Cagliari – Genoa (I1, 02.01): **ÇŞ 1-2** — olasılık %68, adil oran 1.47, İddaa oranı yok
+• Queen of The South – Alloa (SC2, 02.01 18:00): **2.5 Üst** — olasılık %65, adil oran 1.55, İddaa 1.42 (değer -8%), MBS 3
+• Airdrieonian – East Kilbri (SC2, 02.01 18:00): **2.5 Üst** — olasılık %64, adil oran 1.56, İddaa 1.44 (değer -8%), MBS 3
 • Chelsea – Newcastle United (E0, 03.01 17:00): **KG Var** — olasılık %63, adil oran 1.60, İddaa 1.43 (değer -10%)
-• Brest – Marsilya (F1, 02.01 19:00): **ÇŞ 1-X** — olasılık %62, adil oran 1.62, İddaa 1.43 (değer -12%)
-• G. Morton – Livingston (SC1, 02.01 18:00): **MS 2** — olasılık %61, adil oran 1.63, İddaa 1.43 (değer -12%), MBS 3
-• Annan Athletic – Spartans Edinburgh FC (SC3, 02.01 18:00): **KG Var** — olasılık %61, adil oran 1.63, İddaa 1.43 (değer -12%), MBS 3
+• Arsenal – Ipswich Town (E0, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %62, adil oran 1.61, İddaa 1.47 (değer -8%)
+• Brest – Marsilya (F1, 02.01 19:00): **ÇŞ 1-X** — olasılık %62, adil oran 1.62, İddaa 1.42 (değer -12%)
+• G. Morton – Livingston (SC1, 02.01 18:00): **MS 2** — olasılık %61, adil oran 1.63, İddaa 1.41 (değer -13%), MBS 3
 • Club Deportivo Eldense – AD Ceuta (SP2, 04.01 23:00): **MS 1** — olasılık %61, adil oran 1.64, İddaa 1.51 (değer -8%) _(İddaa oranına ayarlı)_
-• RC Lens – Paris Saint Germain (F1, 03.01 22:45): **MS 2** — olasılık %61, adil oran 1.64, İddaa 1.43 (değer -13%)
-• Wealdstone – Aldershot (EC, 02.01 16:00): **KG Var** — olasılık %60, adil oran 1.66, İddaa 1.43 (değer -14%), MBS 3
-• Edinburgh – Elgin City (SC3, 02.01 18:00): **2.5 Üst** — olasılık %60, adil oran 1.66, İddaa 1.45 (değer -13%), MBS 3
-• Monaco – Nice (F1, 02.01 23:00): **KG Var** — olasılık %60, adil oran 1.66, İddaa 1.52 (değer -9%)
-• Troyes – Rennes (F1, 02.01 23:00): **2.5 Üst** — olasılık %60, adil oran 1.66, İddaa 1.41 (değer -15%)
-• Real Sociedad – Osasuna (SP1, 02.01 20:30): **MS 1** — olasılık %60, adil oran 1.67, İddaa 1.48 (değer -12%)
-• Toulouse – Angers (F1, 02.01 23:00): **2.5 Üst** — olasılık %60, adil oran 1.68, İddaa 1.50 (değer -11%)
+• RC Lens – Paris Saint Germain (F1, 03.01 22:45): **MS 2** — olasılık %61, adil oran 1.64, İddaa 1.41 (değer -14%)
+• Bournemouth – Aston Villa (E0, 02.01 20:30): **2.5 Üst** — olasılık %61, adil oran 1.65, İddaa 1.46 (değer -12%)
+• Edinburgh – Elgin City (SC3, 02.01 18:00): **2.5 Üst** — olasılık %60, adil oran 1.66, İddaa 1.62 (değer -2%), MBS 3
+• Real Sociedad – Osasuna (SP1, 02.01 20:30): **MS 1** — olasılık %60, adil oran 1.67, İddaa 1.49 (değer -11%)
+• Montrose – Cove Rangers (SC2, 02.01 18:00): **2.5 Üst** — olasılık %60, adil oran 1.67, İddaa 1.60 (değer -4%), MBS 3
+• Toulouse – Angers (F1, 02.01 23:00): **2.5 Üst** — olasılık %60, adil oran 1.68, İddaa 1.43 (değer -15%)
 • Forest Green – Barrow (EC, 02.01 18:00): **2.5 Üst** — olasılık %59, adil oran 1.68, İddaa 1.41 (değer -16%), MBS 3
-• Brentford – Crystal Palace (E0, 02.01 18:00): **KG Var** — olasılık %59, adil oran 1.70, İddaa 1.60 (değer -6%)
+• Brentford – Crystal Palace (E0, 02.01 18:00): **KG Var** — olasılık %59, adil oran 1.70, İddaa 1.59 (değer -6%)
 • Tamworth – Gateshead (EC, 02.01 18:00): **MS 1** — olasılık %59, adil oran 1.70, İddaa 1.60 (değer -6%), MBS 3
-• Northampton – Bristol Rovers (E3, 02.01 18:00): **2.5 Alt** — olasılık %59, adil oran 1.70, İddaa 1.40 (değer -18%), MBS 2
-• Espanyol – Barcelona (SP1, 02.01 23:00): **KG Var** — olasılık %58, adil oran 1.71, İddaa 1.49 (değer -13%)
+• Northampton – Bristol Rovers (E3, 02.01 18:00): **2.5 Alt** — olasılık %59, adil oran 1.70, İddaa 1.42 (değer -16%), MBS 2
+• Liverpool – Coventry (E0, 02.01 18:00): **KG Var** — olasılık %58, adil oran 1.71, İddaa 1.57 (değer -8%)
+• Espanyol – Barcelona (SP1, 02.01 23:00): **KG Var** — olasılık %58, adil oran 1.71, İddaa 1.50 (değer -12%)
 • Rodez AF – Red Star FC (F2, 02.01 21:00): **2.5 Üst** — olasılık %58, adil oran 1.71, İddaa 1.46 (değer -15%)
-• Manchester City – Tottenham (E0, 03.01 19:30): **MS 1** — olasılık %58, adil oran 1.72, İddaa 1.51 (değer -12%)
+• Manchester City – Tottenham (E0, 03.01 19:30): **MS 1** — olasılık %58, adil oran 1.72, İddaa 1.52 (değer -11%)
+• AS Roma – Frosinone (I1, 02.01 20:00): **MS 1 & 2.5 Üst** — olasılık %58, adil oran 1.72, İddaa 1.40 (değer -19%)
+• Real Betis – Alaves (SP1, 04.01 23:00): **KG Var** — olasılık %58, adil oran 1.72, İddaa 1.49 (değer -13%)
 • Leganes – Celta Vigo B (SP2, 04.01 21:00): **MS 1** — olasılık %58, adil oran 1.72, İddaa 1.58 (değer -8%) _(İddaa oranına ayarlı)_
 • Altrincham – Yeovil Town (EC, 02.01 18:00): **2.5 Üst** — olasılık %58, adil oran 1.72, İddaa 1.41 (değer -18%), MBS 3
-• Bournemouth – Aston Villa (E0, 02.01 20:30): **ÇŞ X-2** — olasılık %58, adil oran 1.73, İddaa 1.48 (değer -14%)
 • Udinese – Atalanta (I1, 03.01 17:00): **2.5 Üst** — olasılık %58, adil oran 1.73, İddaa 1.47 (değer -15%)
-• Boston United – Eastleigh (EC, 02.01 18:00): **2.5 Üst** — olasılık %58, adil oran 1.74, İddaa 1.41 (değer -19%), MBS 3
-• Raith Rovers – Arbroath (SC1, 02.01 18:00): **MS 1** — olasılık %57, adil oran 1.74, İddaa 1.47 (değer -16%), MBS 3
-• Lorient – AJ Auxerre (F1, 02.01 23:00): **MS 1** — olasılık %57, adil oran 1.74, İddaa 1.51 (değer -13%)
+• Monaco – Nice (F1, 02.01 23:00): **2.5 Üst** — olasılık %58, adil oran 1.73, İddaa 1.56 (değer -10%)
+• Boston United – Eastleigh (EC, 02.01 18:00): **2.5 Üst** — olasılık %58, adil oran 1.74, İddaa 1.43 (değer -18%), MBS 3
+• ↳ Vallecano – Ath Madrid (SP1, 02.01): **MS 2** — olasılık %57, adil oran 1.74, İddaa oranı yok
+• Raith Rovers – Arbroath (SC1, 02.01 18:00): **MS 1** — olasılık %57, adil oran 1.74, İddaa 1.50 (değer -14%), MBS 3
+• Annan Athletic – Spartans Edinburgh FC (SC3, 02.01 18:00): **2.5 Üst** — olasılık %57, adil oran 1.74, İddaa 1.43 (değer -18%), MBS 3
 • Santander – Athletic Bilbao (SP1, 03.01 20:30): **MS 2** — olasılık %57, adil oran 1.74, İddaa 1.54 (değer -12%)
-• Real Betis – Alaves (SP1, 04.01 23:00): **MS 1** — olasılık %57, adil oran 1.75, İddaa 1.52 (değer -13%)
 • Inter – Sassuolo (I1, 03.01 14:30): **KG Var** — olasılık %57, adil oran 1.75, İddaa 1.52 (değer -13%)
 • Annecy FC – St Etienne (F2, 04.01 22:45): **KG Var** — olasılık %57, adil oran 1.76, İddaa 1.54 (değer -13%)
-• Granada – Almeria (SP2, 02.01 23:00): **2.5 Alt** — olasılık %56, adil oran 1.79, İddaa 1.57 (değer -12%)
-• Vallecano – Atletico Madrid (SP1, 02.01 16:00): **KG Var** — olasılık %56, adil oran 1.79, İddaa 1.58 (değer -12%)
+• ↳ Wealdstone – Aldershot (EC, 02.01): **MS 1** — olasılık %57, adil oran 1.77, İddaa oranı yok
+• Granada – Almeria (SP2, 02.01 23:00): **2.5 Alt** — olasılık %56, adil oran 1.79, İddaa 1.78 (değer -0%)
 • Queen's Park – Ayr United (SC1, 02.01 18:00): **MS 2** — olasılık %56, adil oran 1.79, İddaa 1.54 (değer -14%), MBS 3
 • ↳ Hearts – Kilmarnock (SC0, 02.01): **MS 1 & 2.5 Üst** — olasılık %56, adil oran 1.79, İddaa oranı yok
 • Stenhousemuir – P. Thistle (SC1, 02.01 18:00): **2.5 Üst** — olasılık %55, adil oran 1.80, İddaa 1.52 (değer -16%), MBS 3
-• Girona – CE Sabadell FC (SP2, 02.01 18:15): **KG Yok** — olasılık %55, adil oran 1.81, İddaa 1.62 (değer -11%)
 • Malaga CF – Elche (SP1, 03.01 20:30): **2.5 Üst** — olasılık %55, adil oran 1.81, İddaa 1.55 (değer -14%)
 • Bologna – Juventus (I1, 03.01 22:45): **2.5 Alt** — olasılık %55, adil oran 1.81, İddaa 1.54 (değer -15%)
-• Eibar – Real Sociedad B (SP2, 02.01 16:00): **2.5 Üst** — olasılık %55, adil oran 1.83, İddaa 1.57 (değer -14%)
-• AC Monza – AC Milan (I1, 02.01 22:45): **MS 2** — olasılık %55, adil oran 1.83, İddaa 1.70 (değer -7%)
+• ↳ Eibar – Sociedad B (SP2, 02.01): **MS 1** — olasılık %55, adil oran 1.81, İddaa oranı yok
+• Lorient – AJ Auxerre (F1, 02.01 23:00): **2.5 Alt** — olasılık %55, adil oran 1.82, İddaa 1.61 (değer -11%)
+• Gillingham – Exeter City (E3, 02.01 18:00): **2.5 Alt** — olasılık %55, adil oran 1.82, İddaa 1.59 (değer -13%), MBS 2
+• AC Monza – AC Milan (I1, 02.01 22:45): **MS 2** — olasılık %55, adil oran 1.83, İddaa 1.72 (değer -6%)
 • Reims – Stade Laval (F2, 04.01 22:45): **MS 1** — olasılık %55, adil oran 1.83, İddaa 1.58 (değer -14%)
 • ↳ Rangers – Celtic (SC0, 03.01): **MS 1** — olasılık %54, adil oran 1.84, İddaa oranı yok
-• Forfar – Kelty Hearts (SC3, 02.01 18:00): **2.5 Üst** — olasılık %54, adil oran 1.84, İddaa 1.71 (değer -7%), MBS 3
-• Grenoble – Sochaux (F2, 02.01 21:00): **KG Yok** — olasılık %54, adil oran 1.84, İddaa 1.59 (değer -14%)
+• Forfar – Kelty Hearts (SC3, 02.01 18:00): **2.5 Üst** — olasılık %54, adil oran 1.84, İddaa 1.52 (değer -17%), MBS 3
+• Grenoble – Sochaux (F2, 02.01 21:00): **KG Yok** — olasılık %54, adil oran 1.84, İddaa 1.62 (değer -12%)
 • Le Mans – Lyon (F1, 03.01 17:00): **KG Var** — olasılık %54, adil oran 1.84, İddaa 1.60 (değer -13%)
 • Lille – Strasbourg (F1, 03.01 19:15): **KG Var** — olasılık %54, adil oran 1.85, İddaa 1.61 (değer -13%)
-• Cagliari – Genoa (I1, 02.01 14:30): **KG Yok** — olasılık %54, adil oran 1.86, İddaa 1.59 (değer -14%)
-• Arsenal – Ipswich Town (E0, 02.01 18:00): **KG Yok** — olasılık %54, adil oran 1.86, İddaa 1.45 (değer -22%)
+• Real Valladolid – CF Burgos (SP2, 02.01 20:30): **2.5 Alt** — olasılık %54, adil oran 1.86, İddaa 1.64 (değer -12%)
 • Mallorca – S.Gijon (SP2, 03.01 23:00): **MS 1** — olasılık %54, adil oran 1.86, İddaa 1.64 (değer -12%)
-• Stockport – Burton Albion (E2, 02.01 18:00): **KG Var** — olasılık %53, adil oran 1.88, İddaa 1.84 (değer -2%), MBS 2
-• Brighton – Manchester United (E0, 02.01 15:30): **MS 1** — olasılık %53, adil oran 1.88, İddaa 1.58 (değer -16%)
-• Real Valladolid – CF Burgos (SP2, 02.01 20:30): **MS 1** — olasılık %53, adil oran 1.89, İddaa 1.65 (değer -13%)
+• Stockport – Burton Albion (E2, 02.01 18:00): **KG Var** — olasılık %53, adil oran 1.88, İddaa 1.76 (değer -6%), MBS 2
+• ↳ Brighton – Man United (E0, 02.01): **MS 1** — olasılık %53, adil oran 1.88, İddaa oranı yok
 • Montpellier – Guingamp (F2, 02.01 21:00): **2.5 Üst** — olasılık %53, adil oran 1.90, İddaa 1.65 (değer -13%)
-• Nottingham Forest – Fulham (E0, 02.01 18:00): **KG Var** — olasılık %53, adil oran 1.90, İddaa 1.74 (değer -9%)
+• Nottingham Forest – Fulham (E0, 02.01 18:00): **KG Var** — olasılık %53, adil oran 1.90, İddaa 1.76 (değer -7%)
 • East Fife – Hamilton (SC2, 02.01 18:00): **2.5 Alt** — olasılık %53, adil oran 1.90, İddaa 1.59 (değer -16%), MBS 3
-• Peterhead – Ross County (SC2, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %52, adil oran 1.92, İddaa 1.58 (değer -18%), MBS 3
+• Peterhead – Ross County (SC2, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %52, adil oran 1.92, İddaa 1.65 (değer -14%), MBS 3
 • Cordoba – FC Andorra (SP2, 03.01 16:00): **MS 1** — olasılık %52, adil oran 1.93, İddaa 1.72 (değer -11%)
 • Vitoria Guimaraes – Rio Ave (P1, 03.01 23:30): **2.5 Alt** — olasılık %52, adil oran 1.93, İddaa 1.93 (değer -0%)
 • Woking – Scunthorpe (EC, 02.01 18:00): **ÇŞ X-2** — olasılık %52, adil oran 1.94, İddaa 1.60 (değer -17%), MBS 3
 • Hornchurch – Hartlepool (EC, 02.01 18:00): **2.5 Üst** — olasılık %51, adil oran 1.94, İddaa 1.62 (değer -17%), MBS 3
 • Como 1907 – Lecce (I1, 03.01 17:00): **KG Yok** — olasılık %51, adil oran 1.95, İddaa 1.65 (değer -15%)
-• Fiorentina – Lazio (I1, 02.01 17:00): **ÇŞ 1-X** — olasılık %51, adil oran 1.96, İddaa 1.62 (değer -17%)
-• Parma – Napoli (I1, 03.01 20:00): **KG Var** — olasılık %51, adil oran 1.96, İddaa 1.70 (değer -13%)
+• Troyes – Rennes (F1, 02.01 23:00): **ÇŞ 1-X** — olasılık %51, adil oran 1.95, İddaa 1.64 (değer -16%)
+• Girona – CE Sabadell FC (SP2, 02.01 18:15): **MS 1** — olasılık %51, adil oran 1.95, İddaa 1.81 (değer -7%)
+• Parma – Napoli (I1, 03.01 20:00): **KG Var** — olasılık %51, adil oran 1.96, İddaa 1.72 (değer -12%)
 • Carlisle – Solihull Moors (EC, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %51, adil oran 1.96, İddaa 1.66 (değer -15%), MBS 3
 • Real Oviedo – Castellon (SP2, 03.01 20:30): **2.5 Alt** — olasılık %51, adil oran 1.97, İddaa 1.72 (değer -13%)
 • Villarreal – Sevilla (SP1, 03.01 16:00): **MS 1** — olasılık %51, adil oran 1.97, İddaa 1.72 (değer -13%)
-• Cambridge – Mansfield (E2, 02.01 18:00): **2.5 Üst** — olasılık %51, adil oran 1.98, İddaa 1.65 (değer -17%), MBS 2
-• Worthing – Kidderminster Harriers (EC, 02.01 18:00): **MS 1** — olasılık %51, adil oran 1.98, İddaa 1.69 (değer -15%), MBS 3
-• ↳ Paris – Le Havre (F1, 03.01 19:15): **MS 1 & 2.5 Üst** — olasılık %50, adil oran 1.98, İddaa 1.67 (değer -16%)
+• Cambridge – Mansfield (E2, 02.01 18:00): **2.5 Üst** — olasılık %51, adil oran 1.98, İddaa 1.83 (değer -8%), MBS 2
+• Worthing – Kidderminster Harriers (EC, 02.01 18:00): **MS 1** — olasılık %51, adil oran 1.98, İddaa 1.66 (değer -16%), MBS 3
+• ↳ Paris – Le Havre (F1, 03.01 19:15): **MS 1 & 2.5 Üst** — olasılık %50, adil oran 1.98, İddaa 1.65 (değer -17%)
 • Sutton United – Harrogate (EC, 02.01 18:00): **2.5 Alt** — olasılık %50, adil oran 1.98, İddaa 1.69 (değer -15%), MBS 3
-• Gillingham – Exeter City (E3, 02.01 18:00): **KG Var** — olasılık %50, adil oran 1.99, İddaa 1.65 (değer -17%), MBS 2
 • Celta Vigo – Deportivo La Coruna (SP1, 03.01 23:00): **MS 1** — olasılık %50, adil oran 1.99, İddaa 1.73 (değer -13%)
-• Plymouth – Luton Town (E2, 02.01 18:00): **MS 2** — olasılık %50, adil oran 2.00, İddaa 1.69 (değer -15%), MBS 2
-• ↳ Fiorentina – Lazio (I1, 02.01 17:00): **Korner 10.5 Alt** — olasılık %70, adil oran 1.44, İddaa 1.54 (değer +7%) _(korner modeli)_
+• Plymouth – Luton Town (E2, 02.01 18:00): **MS 2** — olasılık %50, adil oran 2.00, İddaa 1.65 (değer -17%), MBS 2
 • ↳ Villarreal – Sevilla (SP1, 03.01 16:00): **Korner 10.5 Alt** — olasılık %68, adil oran 1.46, İddaa 1.40 (değer -4%) _(korner modeli)_
-• ↳ Real Madrid – Getafe (SP1, 03.01 18:15): **Korner 11.5 Alt** — olasılık %67, adil oran 1.49, İddaa 1.40 (değer -6%) _(korner modeli)_
 • ↳ AC Monza – AC Milan (I1, 02.01 22:45): **Korner 9.5 Alt** — olasılık %66, adil oran 1.51, İddaa 1.43 (değer -5%) _(korner modeli)_
-• ↳ Eibar – Real Sociedad B (SP2, 02.01 16:00): **Korner 10.5 Alt** — olasılık %65, adil oran 1.53, İddaa 1.43 (değer -6%) _(korner modeli)_
+• ↳ Troyes – Rennes (F1, 02.01 23:00): **Korner 10.5 Alt** — olasılık %66, adil oran 1.51, İddaa 1.40 (değer -7%) _(korner modeli)_
 • ↳ Bologna – Juventus (I1, 03.01 22:45): **Korner 10.5 Alt** — olasılık %65, adil oran 1.53, İddaa 1.45 (değer -6%) _(korner modeli)_
 • ↳ AS Roma – Frosinone (I1, 02.01 20:00): **Korner 11.5 Alt** — olasılık %65, adil oran 1.54, İddaa 1.50 (değer -3%) _(korner modeli)_
 • ↳ Moreirense – A. de Viseu  (P1, 03.01 18:30): **Korner 9.5 Alt** — olasılık %64, adil oran 1.56, İddaa 1.52 (değer -2%) _(korner modeli)_
@@ -148,149 +151,142 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 • ↳ Manchester City – Tottenham (E0, 03.01 19:30): **Korner 11.5 Alt** — olasılık %63, adil oran 1.59, İddaa 1.40 (değer -12%) _(korner modeli)_
 • ↳ Parma – Napoli (I1, 03.01 20:00): **Korner 10.5 Alt** — olasılık %62, adil oran 1.61, İddaa 1.54 (değer -4%) _(korner modeli)_
 • ↳ Girona – CE Sabadell FC (SP2, 02.01 18:15): **Korner 9.5 Alt** — olasılık %62, adil oran 1.61, İddaa 1.42 (değer -12%) _(korner modeli)_
-• ↳ Nottingham Forest – Fulham (E0, 02.01 18:00): **Korner 8.5 Üst** — olasılık %61, adil oran 1.63, İddaa 1.48 (değer -9%) _(korner modeli)_
+• ↳ Nottingham Forest – Fulham (E0, 02.01 18:00): **Korner 8.5 Üst** — olasılık %61, adil oran 1.63, İddaa 1.50 (değer -8%) _(korner modeli)_
 • ↳ Le Mans – Lyon (F1, 03.01 17:00): **Korner 8.5 Üst** — olasılık %61, adil oran 1.64, İddaa 1.43 (değer -13%) _(korner modeli)_
 • Chelsea – Newcastle United (E0, 03.01 17:00): **En çok korner 1** — olasılık %61, adil oran 1.65, İddaa 1.40 (değer -15%) _(korner modeli)_
-• Brighton – Manchester United (E0, 02.01 15:30): **Korner 10.5 Alt** — olasılık %60, adil oran 1.66, İddaa 1.41 (değer -15%) _(korner modeli)_
 • Cadiz – Albacete (SP2, 03.01 18:15): **Korner 10.5 Alt** — olasılık %60, adil oran 1.67, İddaa 1.45 (değer -13%) _(korner modeli)_
 • ↳ Monaco – Nice (F1, 02.01 23:00): **Korner 8.5 Üst** — olasılık %60, adil oran 1.68, İddaa 1.42 (değer -15%) _(korner modeli)_
 • Brentford – Crystal Palace (E0, 02.01 18:00): **Korner 10.5 Alt** — olasılık %59, adil oran 1.69, İddaa 1.51 (değer -10%) _(korner modeli)_
 • Malaga CF – Elche (SP1, 03.01 20:30): **Korner 9.5 Alt** — olasılık %59, adil oran 1.69, İddaa 1.63 (değer -4%) _(korner modeli)_
-• Brest – Marsilya (F1, 02.01 19:00): **En çok korner 2** — olasılık %59, adil oran 1.69, İddaa 1.60 (değer -5%) _(korner modeli)_
+• Brest – Marsilya (F1, 02.01 19:00): **En çok korner 2** — olasılık %59, adil oran 1.69, İddaa 1.70 (değer +1%) _(korner modeli)_
+• ↳ Real Madrid – Getafe (SP1, 03.01 18:15): **Korner 10.5 Alt** — olasılık %58, adil oran 1.72, İddaa 1.68 (değer -2%) _(korner modeli)_
 • Paris – Le Havre (F1, 03.01 19:15): **Korner 9.5 Alt** — olasılık %58, adil oran 1.72, İddaa 1.48 (değer -14%) _(korner modeli)_
-• Torino – Venezia (I1, 02.01 17:00): **Korner 9.5 Alt** — olasılık %58, adil oran 1.72, İddaa 1.65 (değer -4%) _(korner modeli)_
 • Celta Vigo – Deportivo La Coruna (SP1, 03.01 23:00): **Korner 9.5 Alt** — olasılık %58, adil oran 1.73, İddaa 1.50 (değer -13%) _(korner modeli)_
-• Lorient – AJ Auxerre (F1, 02.01 23:00): **Korner 8.5 Üst** — olasılık %58, adil oran 1.73, İddaa 1.48 (değer -14%) _(korner modeli)_
+• Lorient – AJ Auxerre (F1, 02.01 23:00): **Korner 8.5 Üst** — olasılık %58, adil oran 1.73, İddaa 1.49 (değer -14%) _(korner modeli)_
 • Inter – Sassuolo (I1, 03.01 14:30): **Korner 10.5 Alt** — olasılık %58, adil oran 1.74, İddaa 1.54 (değer -11%) _(korner modeli)_
-• Troyes – Rennes (F1, 02.01 23:00): **Korner 9.5 Alt** — olasılık %56, adil oran 1.77, İddaa 1.63 (değer -8%) _(korner modeli)_
-• Bournemouth – Aston Villa (E0, 02.01 20:30): **En çok korner 1** — olasılık %56, adil oran 1.77, İddaa 1.54 (değer -13%) _(korner modeli)_
+• Bournemouth – Aston Villa (E0, 02.01 20:30): **En çok korner 1** — olasılık %56, adil oran 1.77, İddaa 1.53 (değer -14%) _(korner modeli)_
 • RC Lens – Paris Saint Germain (F1, 03.01 22:45): **Korner 9.5 Alt** — olasılık %55, adil oran 1.80, İddaa 1.65 (değer -8%) _(korner modeli)_
-• ↳ Espanyol – Barcelona (SP1, 02.01 23:00): **Korner 10.5 Alt** — olasılık %55, adil oran 1.81, İddaa 1.65 (değer -9%) _(korner modeli)_
+• Espanyol – Barcelona (SP1, 02.01 23:00): **Korner 10.5 Alt** — olasılık %55, adil oran 1.81, İddaa 1.58 (değer -13%) _(korner modeli)_
 • Vitoria Guimaraes – Rio Ave (P1, 03.01 23:30): **Korner 9.5 Üst** — olasılık %55, adil oran 1.82, İddaa 1.56 (değer -14%) _(korner modeli)_
-• ↳ Toulouse – Angers (F1, 02.01 23:00): **Korner 9.5 Alt** — olasılık %55, adil oran 1.83, İddaa 1.69 (değer -8%) _(korner modeli)_
+• ↳ Toulouse – Angers (F1, 02.01 23:00): **Korner 9.5 Alt** — olasılık %55, adil oran 1.83, İddaa 1.67 (değer -9%) _(korner modeli)_
 • Granada – Almeria (SP2, 02.01 23:00): **En çok korner 1** — olasılık %55, adil oran 1.83, İddaa 1.67 (değer -9%) _(korner modeli)_
-• Levante – Valencia (SP1, 02.01 18:15): **Korner 9.5 Alt** — olasılık %54, adil oran 1.83, İddaa 1.55 (değer -16%) _(korner modeli)_
-• ↳ Vallecano – Atletico Madrid (SP1, 02.01 16:00): **Korner 10.5 Alt** — olasılık %54, adil oran 1.84, İddaa 1.64 (değer -11%) _(korner modeli)_
+• Levante – Valencia (SP1, 02.01 18:15): **Korner 9.5 Alt** — olasılık %54, adil oran 1.83, İddaa 1.53 (değer -17%) _(korner modeli)_
 • ↳ Real Oviedo – Castellon (SP2, 03.01 20:30): **Korner 9.5 Alt** — olasılık %54, adil oran 1.84, İddaa 1.68 (değer -9%) _(korner modeli)_
-• Sunderland – Hull City (E0, 02.01 18:00): **Korner 9.5 Alt** — olasılık %54, adil oran 1.87, İddaa 1.64 (değer -12%) _(korner modeli)_
+• Sunderland – Hull City (E0, 02.01 18:00): **Korner 9.5 Alt** — olasılık %54, adil oran 1.87, İddaa 1.61 (değer -14%) _(korner modeli)_
 • ↳ Mallorca – S.Gijon (SP2, 03.01 23:00): **Korner 9.5 Alt** — olasılık %53, adil oran 1.88, İddaa 1.69 (değer -10%) _(korner modeli)_
-• Liverpool – Coventry (E0, 02.01 18:00): **Korner 10.5 Üst** — olasılık %53, adil oran 1.89, İddaa 1.61 (değer -15%) _(korner modeli)_
-• Cagliari – Genoa (I1, 02.01 14:30): **En çok korner 1** — olasılık %53, adil oran 1.90, İddaa 1.73 (değer -9%) _(korner modeli)_
+• Liverpool – Coventry (E0, 02.01 18:00): **Korner 10.5 Üst** — olasılık %53, adil oran 1.89, İddaa 1.60 (değer -16%) _(korner modeli)_
 • Santander – Athletic Bilbao (SP1, 03.01 20:30): **Korner 10.5 Alt** — olasılık %52, adil oran 1.94, İddaa 1.90 (değer -2%) _(korner modeli)_
 • ↳ Sporting Lizbon – Santa Clara (P1, 02.01 23:30): **Korner 9.5 Alt** — olasılık %51, adil oran 1.95, İddaa 1.68 (değer -14%) _(korner modeli)_
-• Arsenal – Ipswich Town (E0, 02.01 18:00): **Korner 9.5 Alt** — olasılık %51, adil oran 1.97, İddaa 1.73 (değer -12%) _(korner modeli)_
+• Arsenal – Ipswich Town (E0, 02.01 18:00): **Korner 9.5 Alt** — olasılık %51, adil oran 1.97, İddaa 1.71 (değer -13%) _(korner modeli)_
 
 ## 🔴 Tier 3 — Yüksek risk
 
-• ↳ Stockport – Burton Albion (E2, 02.01 18:00): **MS 1 & KG Var** — olasılık %37, adil oran 2.68, İddaa 2.68 (değer +0% 💎), MBS 2
-• AS Roma – Frosinone (I1, 02.01 20:00): **KG Yok** — olasılık %34, adil oran 2.98, İddaa 3.08 (değer +3% 💎)
-• Queen of The South – Alloa (SC2, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %30, adil oran 3.36, İddaa 3.47 (değer +3% 💎), MBS 3
+• ↳ Queen of The South – Alloa (SC2, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %30, adil oran 3.36, İddaa 3.58 (değer +7% 💎), MBS 3
+• ↳ Fiorentina – Lazio (I1, 02.01): **MS 2** — olasılık %49, adil oran 2.04, İddaa oranı yok
 • ↳ Motherwell – St Johnstone (SC0, 02.01): **MS 1** — olasılık %48, adil oran 2.07, İddaa oranı yok
-• ↳ Sunderland – Hull City (E0, 02.01 18:00): **MS 1** — olasılık %48, adil oran 2.07, İddaa 1.79 (değer -14%)
-• ↳ Sporting Lizbon – Santa Clara (P1, 02.01 23:30): **MS 1 & 2.5 Üst** — olasılık %47, adil oran 2.13, İddaa 1.66 (değer -22%)
+• ↳ Sunderland – Hull City (E0, 02.01 18:00): **MS 1** — olasılık %48, adil oran 2.07, İddaa 1.72 (değer -17%)
+• ↳ Sporting Lizbon – Santa Clara (P1, 02.01 23:30): **MS 1 & 2.5 Üst** — olasılık %47, adil oran 2.13, İddaa 1.78 (değer -16%)
 • ↳ Espanyol – Barcelona (SP1, 02.01 23:00): **MS 2 & KG Var** — olasılık %47, adil oran 2.15, İddaa 1.96 (değer -9%)
 • ↳ Estoril Praia – Maritimo (P1, 04.01 23:15): **MS 1** — olasılık %45, adil oran 2.21, İddaa 1.92 (değer -13%)
-• ↳ RC Lens – Paris Saint Germain (F1, 03.01 22:45): **MS 2 & 2.5 Üst** — olasılık %45, adil oran 2.21, İddaa 1.86 (değer -16%)
-• ↳ Toulouse – Angers (F1, 02.01 23:00): **MS 1 & 2.5 Üst** — olasılık %45, adil oran 2.22, İddaa 1.94 (değer -13%)
+• ↳ RC Lens – Paris Saint Germain (F1, 03.01 22:45): **MS 2 & 2.5 Üst** — olasılık %45, adil oran 2.21, İddaa 1.78 (değer -20%)
+• ↳ Toulouse – Angers (F1, 02.01 23:00): **MS 1 & 2.5 Üst** — olasılık %45, adil oran 2.22, İddaa 1.92 (değer -13%)
 • ↳ AFC Fylde – Boreham Wood (EC, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %45, adil oran 2.23, İddaa 1.82 (değer -18%), MBS 3
-• ↳ Las Palmas – Tenerife (SP2, 03.01 20:30): **MS 1** — olasılık %45, adil oran 2.24, İddaa 1.93 (değer -14%)
+• ↳ Las Palmas – Tenerife (SP2, 03.01 20:30): **MS 1** — olasılık %45, adil oran 2.24, İddaa 1.97 (değer -12%)
 • ↳ Metz – AS Nancy (F2, 04.01 22:45): **MS 2** — olasılık %44, adil oran 2.28, İddaa 2.02 (değer -11%) _(İddaa oranına ayarlı)_
 • ↳ Santander – Athletic Bilbao (SP1, 03.01 20:30): **MS 2 & 2.5 Üst** — olasılık %43, adil oran 2.32, İddaa 1.97 (değer -15%)
 • ↳ Tamworth – Gateshead (EC, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %43, adil oran 2.33, İddaa 2.17 (değer -7%), MBS 3
-• ↳ Clermont – Pau (F2, 02.01 21:00): **MS 2** — olasılık %43, adil oran 2.33, İddaa 2.30 (değer -1%)
+• ↳ Clermont – Pau (F2, 02.01 21:00): **MS 2** — olasılık %43, adil oran 2.33, İddaa 2.10 (değer -10%)
 • ↳ Stenhousemuir – P. Thistle (SC1, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %43, adil oran 2.33, İddaa 1.96 (değer -16%), MBS 3
 • ↳ Dundee – Dundee United (SC0, 02.01): **MS 2** — olasılık %43, adil oran 2.34, İddaa oranı yok
 • ↳ Hearts – Kilmarnock (SC0, 02.01): **MS 1 & KG Var** — olasılık %43, adil oran 2.35, İddaa oranı yok
 • ↳ Inter – Sassuolo (I1, 03.01 14:30): **MS 1 & KG Var** — olasılık %42, adil oran 2.36, İddaa 2.08 (değer -12%)
 • ↳ Falkirk – Hibernian (SC0, 02.01): **MS 2** — olasılık %42, adil oran 2.36, İddaa oranı yok
-• ↳ Liverpool – Coventry (E0, 02.01 18:00): **MS 1 & KG Var** — olasılık %42, adil oran 2.36, İddaa 2.18 (değer -8%)
-• ↳ Torino – Venezia (I1, 02.01 17:00): **MS 1** — olasılık %42, adil oran 2.40, İddaa 2.04 (değer -15%)
+• ↳ Liverpool – Coventry (E0, 02.01 18:00): **MS 1 & KG Var** — olasılık %42, adil oran 2.36, İddaa 2.08 (değer -12%)
+• ↳ Torino – Venezia (I1, 02.01): **MS 1** — olasılık %42, adil oran 2.40, İddaa oranı yok
 • ↳ Inverness – Dunfermline (SC1, 02.01 18:00): **MS 2** — olasılık %42, adil oran 2.41, İddaa 2.16 (değer -10%), MBS 3
-• ↳ Manchester City – Tottenham (E0, 03.01 19:30): **MS 1 & 2.5 Üst** — olasılık %41, adil oran 2.43, İddaa 2.11 (değer -13%)
-• ↳ Real Sociedad – Osasuna (SP1, 02.01 20:30): **MS 1 & 2.5 Üst** — olasılık %41, adil oran 2.45, İddaa 2.07 (değer -15%)
-• ↳ Real Betis – Alaves (SP1, 04.01 23:00): **MS 1 & 2.5 Üst** — olasılık %39, adil oran 2.54, İddaa 2.15 (değer -15%)
-• ↳ Brighton – Manchester United (E0, 02.01 15:30): **MS 1 & 2.5 Üst** — olasılık %39, adil oran 2.57, İddaa 2.09 (değer -19%)
+• ↳ Manchester City – Tottenham (E0, 03.01 19:30): **MS 1 & 2.5 Üst** — olasılık %41, adil oran 2.43, İddaa 2.15 (değer -12%)
+• ↳ Real Sociedad – Osasuna (SP1, 02.01 20:30): **MS 1 & 2.5 Üst** — olasılık %41, adil oran 2.45, İddaa 2.09 (değer -15%)
+• ↳ AS Roma – Frosinone (I1, 02.01 20:00): **MS 1 & KG Var** — olasılık %40, adil oran 2.51, İddaa 1.84 (değer -27%)
+• ↳ Brighton – Man United (E0, 02.01): **MS 1 & 2.5 Üst** — olasılık %39, adil oran 2.57, İddaa oranı yok
 • ↳ St Mirren – Aberdeen (SC0, 03.01): **MS 1** — olasılık %39, adil oran 2.57, İddaa oranı yok
-• ↳ G. Morton – Livingston (SC1, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %39, adil oran 2.57, İddaa 2.16 (değer -16%), MBS 3
-• ↳ Dunkerque – US Boulogne (F2, 02.01 21:00): **MS 1** — olasılık %39, adil oran 2.58, İddaa 2.30 (değer -11%)
+• ↳ G. Morton – Livingston (SC1, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %39, adil oran 2.57, İddaa 2.13 (değer -17%), MBS 3
+• ↳ Dunkerque – US Boulogne (F2, 02.01 21:00): **MS 1** — olasılık %39, adil oran 2.58, İddaa 2.43 (değer -6%)
 • ↳ Rangers – Celtic (SC0, 03.01): **MS 1 & 2.5 Üst** — olasılık %38, adil oran 2.61, İddaa oranı yok
-• ↳ Dijon – Nantes (F2, 02.01 21:00): **MS 2** — olasılık %38, adil oran 2.64, İddaa 2.27 (değer -14%)
+• ↳ Wealdstone – Aldershot (EC, 02.01): **MS 1 & 2.5 Üst** — olasılık %38, adil oran 2.62, İddaa oranı yok
+• ↳ Dijon – Nantes (F2, 02.01 21:00): **MS 2** — olasılık %38, adil oran 2.64, İddaa 2.40 (değer -9%)
 • Halifax Town – Southend (EC, 02.01 18:00): **MS 1** — olasılık %38, adil oran 2.66, İddaa 2.30 (değer -14%), MBS 3
+• ↳ Vallecano – Ath Madrid (SP1, 02.01): **MS 2 & 2.5 Üst** — olasılık %37, adil oran 2.67, İddaa oranı yok
+• ↳ Stockport – Burton Albion (E2, 02.01 18:00): **MS 1 & KG Var** — olasılık %37, adil oran 2.68, İddaa 2.54 (değer -5%), MBS 2
 • ↳ Leganes – Celta Vigo B (SP2, 04.01 21:00): **MS 1 & 2.5 Üst** — olasılık %37, adil oran 2.68, İddaa 2.38 (değer -11%) _(İddaa oranına ayarlı)_
-• ↳ Cordoba – FC Andorra (SP2, 03.01 16:00): **MS 1 & 2.5 Üst** — olasılık %37, adil oran 2.69, İddaa 2.27 (değer -16%)
-• ↳ Club Deportivo Eldense – AD Ceuta (SP2, 04.01 23:00): **İY/MS 1/1** — olasılık %37, adil oran 2.71, İddaa 2.20 (değer -19%) _(İddaa oranına ayarlı)_
-• ↳ Real Madrid – Getafe (SP1, 03.01 18:15): **MS 1 & KG Var** — olasılık %37, adil oran 2.73, İddaa 2.65 (değer -3%)
+• ↳ Club Deportivo Eldense – AD Ceuta (SP2, 04.01 23:00): **MS 1 & 2.5 Üst** — olasılık %37, adil oran 2.68, İddaa 2.36 (değer -12%) _(İddaa oranına ayarlı)_
+• ↳ Cordoba – FC Andorra (SP2, 03.01 16:00): **MS 1 & 2.5 Üst** — olasılık %37, adil oran 2.69, İddaa 2.25 (değer -16%)
+• ↳ Real Madrid – Getafe (SP1, 03.01 18:15): **MS 1 & KG Var** — olasılık %37, adil oran 2.73, İddaa 2.66 (değer -2%)
 • ↳ Cadiz – Albacete (SP2, 03.01 18:15): **MS 1** — olasılık %37, adil oran 2.73, İddaa 2.32 (değer -15%)
-• ↳ Eibar – Real Sociedad B (SP2, 02.01 16:00): **MS 1 & 2.5 Üst** — olasılık %37, adil oran 2.73, İddaa 2.19 (değer -20%)
-• Montrose – Cove Rangers (SC2, 02.01 18:00): **MS 1** — olasılık %37, adil oran 2.73, İddaa 2.31 (değer -16%), MBS 3
-• ↳ Levante – Valencia (SP1, 02.01 18:15): **MS 1** — olasılık %36, adil oran 2.75, İddaa 2.45 (değer -11%)
+• ↳ Eibar – Sociedad B (SP2, 02.01): **MS 1 & 2.5 Üst** — olasılık %37, adil oran 2.73, İddaa oranı yok
+• ↳ Levante – Valencia (SP1, 02.01 18:15): **MS 1** — olasılık %36, adil oran 2.75, İddaa 2.46 (değer -11%)
 • ↳ Carlisle – Solihull Moors (EC, 02.01 18:00): **MS 1 & KG Var** — olasılık %36, adil oran 2.75, İddaa 2.29 (değer -17%), MBS 3
 • ↳ Villarreal – Sevilla (SP1, 03.01 16:00): **MS 1 & 2.5 Üst** — olasılık %36, adil oran 2.76, İddaa 2.37 (değer -14%)
 • ↳ Moreirense – A. de Viseu  (P1, 03.01 18:30): **MS 1** — olasılık %36, adil oran 2.80, İddaa 2.35 (değer -16%)
-• ↳ Paris – Le Havre (F1, 03.01 19:15): **MS 1 & KG Var** — olasılık %35, adil oran 2.82, İddaa 2.57 (değer -9%)
+• ↳ Arsenal – Ipswich Town (E0, 02.01 18:00): **MS 1 & KG Var** — olasılık %36, adil oran 2.80, İddaa 2.75 (değer -2%)
+• ↳ Paris – Le Havre (F1, 03.01 19:15): **MS 1 & KG Var** — olasılık %35, adil oran 2.82, İddaa 2.59 (değer -8%)
 • Stirling Alb – Dumbarton (SC3, 02.01 18:00): **MS 2** — olasılık %35, adil oran 2.83, İddaa 2.52 (değer -11%), MBS 3
-• ↳ Brest – Marsilya (F1, 02.01 19:00): **MS 1** — olasılık %35, adil oran 2.85, İddaa 2.56 (değer -10%)
-• ↳ AC Monza – AC Milan (I1, 02.01 22:45): **MS 2 & 2.5 Üst** — olasılık %35, adil oran 2.86, İddaa 2.68 (değer -6%)
-• ↳ Raith Rovers – Arbroath (SC1, 02.01 18:00): **İY/MS 1/1** — olasılık %35, adil oran 2.89, İddaa 2.22 (değer -23%), MBS 3
-• ↳ Plymouth – Luton Town (E2, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %35, adil oran 2.90, İddaa 2.36 (değer -18%), MBS 2
-• ↳ Worthing – Kidderminster Harriers (EC, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %34, adil oran 2.90, İddaa 2.40 (değer -17%), MBS 3
-• ↳ Lorient – AJ Auxerre (F1, 02.01 23:00): **İY/MS 1/1** — olasılık %34, adil oran 2.95, İddaa 2.24 (değer -24%)
+• ↳ Brest – Marsilya (F1, 02.01 19:00): **MS 1** — olasılık %35, adil oran 2.85, İddaa 2.53 (değer -11%)
+• ↳ Cagliari – Genoa (I1, 02.01): **MS 1** — olasılık %35, adil oran 2.85, İddaa oranı yok
+• ↳ AC Monza – AC Milan (I1, 02.01 22:45): **MS 2 & 2.5 Üst** — olasılık %35, adil oran 2.86, İddaa 2.71 (değer -5%)
+• ↳ Raith Rovers – Arbroath (SC1, 02.01 18:00): **İY/MS 1/1** — olasılık %35, adil oran 2.89, İddaa 2.31 (değer -20%), MBS 3
+• ↳ Plymouth – Luton Town (E2, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %35, adil oran 2.90, İddaa 2.23 (değer -23%), MBS 2
+• ↳ Worthing – Kidderminster Harriers (EC, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %34, adil oran 2.90, İddaa 2.29 (değer -21%), MBS 3
 • ↳ Reims – Stade Laval (F2, 04.01 22:45): **İY/MS 1/1** — olasılık %34, adil oran 2.96, İddaa 2.31 (değer -22%)
-• ↳ Troyes – Rennes (F1, 02.01 23:00): **MS 2 & 2.5 Üst** — olasılık %34, adil oran 2.98, İddaa 2.46 (değer -17%)
-• ↳ Queen's Park – Ayr United (SC1, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %34, adil oran 2.98, İddaa 2.43 (değer -19%), MBS 3
-• ↳ Peterhead – Ross County (SC2, 02.01 18:00): **MS 2 & KG Var** — olasılık %33, adil oran 3.05, İddaa 2.39 (değer -22%), MBS 3
+• ↳ Queen's Park – Ayr United (SC1, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %34, adil oran 2.98, İddaa 2.42 (değer -19%), MBS 3
+• ↳ Monaco – Nice (F1, 02.01 23:00): **MS 1 & 2.5 Üst** — olasılık %33, adil oran 3.01, İddaa 2.75 (değer -8%)
+• ↳ Peterhead – Ross County (SC2, 02.01 18:00): **MS 2 & KG Var** — olasılık %33, adil oran 3.05, İddaa 2.54 (değer -17%), MBS 3
 • ↳ Udinese – Atalanta (I1, 03.01 17:00): **MS 2 & 2.5 Üst** — olasılık %32, adil oran 3.10, İddaa 2.65 (değer -15%)
 • ↳ Mallorca – S.Gijon (SP2, 03.01 23:00): **İY/MS 1/1** — olasılık %32, adil oran 3.12, İddaa 2.49 (değer -20%)
-• ↳ Bournemouth – Aston Villa (E0, 02.01 20:30): **MS 2** — olasılık %32, adil oran 3.13, İddaa 2.73 (değer -13%)
 • ↳ Parma – Napoli (I1, 03.01 20:00): **MS 2 & KG Var** — olasılık %32, adil oran 3.16, İddaa 2.79 (değer -12%)
 • ↳ Forest Green – Barrow (EC, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %31, adil oran 3.18, İddaa 2.61 (değer -18%), MBS 3
-• ↳ Brentford – Crystal Palace (E0, 02.01 18:00): **MS 1 & KG Var** — olasılık %31, adil oran 3.20, İddaa 2.80 (değer -13%)
-• ↳ Montpellier – Guingamp (F2, 02.01 21:00): **MS 1 & 2.5 Üst** — olasılık %31, adil oran 3.24, İddaa 2.86 (değer -12%)
+• Clyde Bank – Stranraer (SC3, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %31, adil oran 3.19, İddaa 2.77 (değer -13%), MBS 3 _(İddaa oranına ayarlı)_
+• ↳ Brentford – Crystal Palace (E0, 02.01 18:00): **MS 1 & KG Var** — olasılık %31, adil oran 3.20, İddaa 2.86 (değer -11%)
+• ↳ Girona – CE Sabadell FC (SP2, 02.01 18:15): **İY/MS 1/1** — olasılık %31, adil oran 3.23, İddaa 2.87 (değer -11%)
+• ↳ Montpellier – Guingamp (F2, 02.01 21:00): **MS 1 & 2.5 Üst** — olasılık %31, adil oran 3.24, İddaa 2.72 (değer -16%)
 • ↳ Chelsea – Newcastle United (E0, 03.01 17:00): **MS 1 & KG Var** — olasılık %31, adil oran 3.24, İddaa 2.90 (değer -11%)
-• ↳ Wealdstone – Aldershot (EC, 02.01 16:00): **MS 1 & KG Var** — olasılık %31, adil oran 3.28, İddaa 2.82 (değer -14%), MBS 3
 • ↳ Altrincham – Yeovil Town (EC, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %30, adil oran 3.31, İddaa 2.68 (değer -19%), MBS 3
 • ↳ Celta Vigo – Deportivo La Coruna (SP1, 03.01 23:00): **İY/MS 1/1** — olasılık %30, adil oran 3.32, İddaa 2.68 (değer -19%)
-• ↳ Real Valladolid – CF Burgos (SP2, 02.01 20:30): **İY/MS 1/1** — olasılık %30, adil oran 3.36, İddaa 2.53 (değer -25%)
-• ↳ Edinburgh – Elgin City (SC3, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %29, adil oran 3.40, İddaa 2.86 (değer -16%), MBS 3
+• ↳ Airdrieonian – East Kilbri (SC2, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %30, adil oran 3.39, İddaa 2.71 (değer -20%), MBS 3
+• ↳ Real Betis – Alaves (SP1, 04.01 23:00): **MS 1 & KG Var** — olasılık %29, adil oran 3.40, İddaa 2.90 (değer -15%)
+• ↳ Bournemouth – Aston Villa (E0, 02.01 20:30): **MS 1 & 2.5 Üst** — olasılık %29, adil oran 3.40, İddaa 2.76 (değer -19%)
+• ↳ Edinburgh – Elgin City (SC3, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %29, adil oran 3.40, İddaa 3.17 (değer -7%), MBS 3
 • ↳ Annecy FC – St Etienne (F2, 04.01 22:45): **MS 2 & KG Var** — olasılık %29, adil oran 3.46, İddaa 3.10 (değer -11%)
-• Clyde Bank – Stranraer (SC3, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %29, adil oran 3.49, İddaa 3.02 (değer -14%), MBS 3 _(İddaa oranına ayarlı)_
-• ↳ Vallecano – Atletico Madrid (SP1, 02.01 16:00): **MS 2 & KG Var** — olasılık %28, adil oran 3.53, İddaa 3.11 (değer -12%)
+• ↳ Annan Athletic – Spartans Edinburgh FC (SC3, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %29, adil oran 3.49, İddaa 2.73 (değer -22%), MBS 3
 • ↳ Woking – Scunthorpe (EC, 02.01 18:00): **MS 2** — olasılık %28, adil oran 3.55, İddaa 3.21 (değer -9%), MBS 3
-• ↳ Boston United – Eastleigh (EC, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %27, adil oran 3.72, İddaa 2.84 (değer -24%), MBS 3
-• ↳ Fiorentina – Lazio (I1, 02.01 17:00): **MS 1** — olasılık %26, adil oran 3.82, İddaa 3.09 (değer -19%)
-• ↳ Cambridge – Mansfield (E2, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %26, adil oran 3.88, İddaa 3.11 (değer -20%), MBS 2
-• Airdrieonian – East Kilbri (SC2, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %26, adil oran 3.90, İddaa 3.46 (değer -11%), MBS 3
-• ↳ Monaco – Nice (F1, 02.01 23:00): **MS 1 & KG Var** — olasılık %26, adil oran 3.92, İddaa 3.42 (değer -13%)
-• ↳ Forfar – Kelty Hearts (SC3, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %25, adil oran 3.95, İddaa 3.56 (değer -10%), MBS 3
-• ↳ Brighton – Manchester United (E0, 02.01 15:30): **Korner 9.5 Alt** — olasılık %50, adil oran 2.00, İddaa 1.72 (değer -14%) _(korner modeli)_
+• ↳ Boston United – Eastleigh (EC, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %27, adil oran 3.72, İddaa 2.82 (değer -24%), MBS 3
+• ↳ Troyes – Rennes (F1, 02.01 23:00): **MS 1** — olasılık %27, adil oran 3.77, İddaa 3.14 (değer -17%)
+• ↳ Montrose – Cove Rangers (SC2, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %26, adil oran 3.77, İddaa 2.83 (değer -25%), MBS 3
+• ↳ Cambridge – Mansfield (E2, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %26, adil oran 3.88, İddaa 3.39 (değer -13%), MBS 2
+• ↳ Forfar – Kelty Hearts (SC3, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %25, adil oran 3.95, İddaa 3.15 (değer -20%), MBS 3
 • ↳ Cadiz – Albacete (SP2, 03.01 18:15): **Korner 9.5 Alt** — olasılık %50, adil oran 2.01, İddaa 1.78 (değer -12%) _(korner modeli)_
 • ↳ Brentford – Crystal Palace (E0, 02.01 18:00): **Korner 9.5 Alt** — olasılık %49, adil oran 2.03, İddaa 1.87 (değer -8%) _(korner modeli)_
 • ↳ Monaco – Nice (F1, 02.01 23:00): **Korner 9.5 Üst** — olasılık %49, adil oran 2.04, İddaa 1.74 (değer -15%) _(korner modeli)_
-• ↳ Fiorentina – Lazio (I1, 02.01 17:00): **Korner 8.5 Alt** — olasılık %49, adil oran 2.04, İddaa 2.53 (değer +24%) _(korner modeli)_
-• ↳ Real Madrid – Getafe (SP1, 03.01 18:15): **Korner 9.5 Alt** — olasılık %48, adil oran 2.07, İddaa 2.15 (değer +4%) _(korner modeli)_
+• ↳ Real Madrid – Getafe (SP1, 03.01 18:15): **Korner 9.5 Alt** — olasılık %48, adil oran 2.07, İddaa 2.13 (değer +3%) _(korner modeli)_
 • ↳ Malaga CF – Elche (SP1, 03.01 20:30): **Korner 8.5 Alt** — olasılık %48, adil oran 2.07, İddaa 2.08 (değer +0%) _(korner modeli)_
 • ↳ Villarreal – Sevilla (SP1, 03.01 16:00): **Korner 8.5 Alt** — olasılık %48, adil oran 2.09, İddaa 2.19 (değer +5%) _(korner modeli)_
 • ↳ Inter – Sassuolo (I1, 03.01 14:30): **Korner 9.5 Alt** — olasılık %48, adil oran 2.10, İddaa 1.92 (değer -8%) _(korner modeli)_
 • ↳ Paris – Le Havre (F1, 03.01 19:15): **Korner 8.5 Alt** — olasılık %47, adil oran 2.12, İddaa 1.85 (değer -13%) _(korner modeli)_
-• ↳ Torino – Venezia (I1, 02.01 17:00): **Korner 8.5 Alt** — olasılık %47, adil oran 2.12, İddaa 2.12 (değer +0%) _(korner modeli)_
-• ↳ Lorient – AJ Auxerre (F1, 02.01 23:00): **Korner 9.5 Üst** — olasılık %47, adil oran 2.13, İddaa 1.85 (değer -13%) _(korner modeli)_
+• ↳ Lorient – AJ Auxerre (F1, 02.01 23:00): **Korner 9.5 Üst** — olasılık %47, adil oran 2.13, İddaa 1.86 (değer -13%) _(korner modeli)_
 • ↳ Celta Vigo – Deportivo La Coruna (SP1, 03.01 23:00): **Korner 8.5 Alt** — olasılık %47, adil oran 2.13, İddaa 1.88 (değer -12%) _(korner modeli)_
 • ↳ AS Roma – Frosinone (I1, 02.01 20:00): **Korner 9.5 Alt** — olasılık %46, adil oran 2.19, İddaa 2.37 (değer +8%) _(korner modeli)_
-• ↳ Troyes – Rennes (F1, 02.01 23:00): **Korner 8.5 Alt** — olasılık %46, adil oran 2.20, İddaa 2.09 (değer -5%) _(korner modeli)_
-• ↳ Espanyol – Barcelona (SP1, 02.01 23:00): **Korner 9.5 Alt** — olasılık %45, adil oran 2.21, İddaa 2.09 (değer -5%) _(korner modeli)_
+• ↳ Troyes – Rennes (F1, 02.01 23:00): **Korner 8.5 Alt** — olasılık %46, adil oran 2.20, İddaa 2.20 (değer +0%) _(korner modeli)_
+• ↳ Espanyol – Barcelona (SP1, 02.01 23:00): **Korner 9.5 Alt** — olasılık %45, adil oran 2.21, İddaa 1.98 (değer -10%) _(korner modeli)_
 • ↳ Vitoria Guimaraes – Rio Ave (P1, 03.01 23:30): **Korner 10.5 Üst** — olasılık %45, adil oran 2.22, İddaa 1.94 (değer -12%) _(korner modeli)_
 • ↳ RC Lens – Paris Saint Germain (F1, 03.01 22:45): **Korner 8.5 Alt** — olasılık %45, adil oran 2.24, İddaa 2.10 (değer -6%) _(korner modeli)_
-• ↳ Eibar – Real Sociedad B (SP2, 02.01 16:00): **Korner 8.5 Alt** — olasılık %45, adil oran 2.25, İddaa 2.29 (değer +2%) _(korner modeli)_
 • ↳ Bologna – Juventus (I1, 03.01 22:45): **Korner 8.5 Alt** — olasılık %44, adil oran 2.26, İddaa 2.31 (değer +2%) _(korner modeli)_
-• ↳ Vallecano – Atletico Madrid (SP1, 02.01 16:00): **Korner 9.5 Alt** — olasılık %44, adil oran 2.26, İddaa 2.07 (değer -9%) _(korner modeli)_
 • ↳ AC Monza – AC Milan (I1, 02.01 22:45): **Korner 7.5 Alt** — olasılık %44, adil oran 2.27, İddaa 2.34 (değer +3%) _(korner modeli)_
-• ↳ Toulouse – Angers (F1, 02.01 23:00): **Korner 8.5 Alt** — olasılık %44, adil oran 2.28, İddaa 2.17 (değer -5%) _(korner modeli)_
-• ↳ Levante – Valencia (SP1, 02.01 18:15): **Korner 8.5 Alt** — olasılık %44, adil oran 2.29, İddaa 1.95 (değer -15%) _(korner modeli)_
+• ↳ Toulouse – Angers (F1, 02.01 23:00): **Korner 8.5 Alt** — olasılık %44, adil oran 2.28, İddaa 2.16 (değer -5%) _(korner modeli)_
+• ↳ Levante – Valencia (SP1, 02.01 18:15): **Korner 8.5 Alt** — olasılık %44, adil oran 2.29, İddaa 1.94 (değer -15%) _(korner modeli)_
 • ↳ Liverpool – Coventry (E0, 02.01 18:00): **Korner 11.5 Üst** — olasılık %44, adil oran 2.30, İddaa 2.00 (değer -13%) _(korner modeli)_
 • ↳ Manchester City – Tottenham (E0, 03.01 19:30): **Korner 9.5 Alt** — olasılık %43, adil oran 2.30, İddaa 2.14 (değer -7%) _(korner modeli)_
 • ↳ Real Oviedo – Castellon (SP2, 03.01 20:30): **Korner 8.5 Alt** — olasılık %43, adil oran 2.30, İddaa 2.16 (değer -6%) _(korner modeli)_
 • ↳ Como 1907 – Lecce (I1, 03.01 17:00): **Korner 8.5 Alt** — olasılık %43, adil oran 2.32, İddaa 2.55 (değer +10%) _(korner modeli)_
-• ↳ Sunderland – Hull City (E0, 02.01 18:00): **Korner 8.5 Alt** — olasılık %43, adil oran 2.33, İddaa 2.09 (değer -10%) _(korner modeli)_
+• ↳ Sunderland – Hull City (E0, 02.01 18:00): **Korner 8.5 Alt** — olasılık %43, adil oran 2.33, İddaa 2.06 (değer -12%) _(korner modeli)_
 • ↳ Udinese – Atalanta (I1, 03.01 17:00): **Korner 8.5 Alt** — olasılık %43, adil oran 2.34, İddaa 2.40 (değer +3%) _(korner modeli)_
 • ↳ Mallorca – S.Gijon (SP2, 03.01 23:00): **Korner 8.5 Alt** — olasılık %42, adil oran 2.36, İddaa 2.18 (değer -8%) _(korner modeli)_
 • ↳ Moreirense – A. de Viseu  (P1, 03.01 18:30): **Korner 7.5 Alt** — olasılık %42, adil oran 2.40, İddaa 2.58 (değer +8%) _(korner modeli)_
@@ -298,210 +294,207 @@ Her satır: tahmin — kazanma olasılığı, adil oran, İddaa oranı ve **değ
 • ↳ Parma – Napoli (I1, 03.01 20:00): **Korner 8.5 Alt** — olasılık %42, adil oran 2.41, İddaa 2.53 (değer +5%) _(korner modeli)_
 • ↳ Las Palmas – Tenerife (SP2, 03.01 20:30): **Korner 7.5 Alt** — olasılık %41, adil oran 2.42, İddaa 2.55 (değer +5%) _(korner modeli)_
 • ↳ Sporting Lizbon – Santa Clara (P1, 02.01 23:30): **Korner 8.5 Alt** — olasılık %41, adil oran 2.45, İddaa 2.16 (değer -12%) _(korner modeli)_
-• ↳ Nottingham Forest – Fulham (E0, 02.01 18:00): **Korner 10.5 Üst** — olasılık %41, adil oran 2.46, İddaa 2.40 (değer -3%) _(korner modeli)_
-• ↳ Arsenal – Ipswich Town (E0, 02.01 18:00): **Korner 8.5 Alt** — olasılık %40, adil oran 2.48, İddaa 2.25 (değer -9%) _(korner modeli)_
+• ↳ Nottingham Forest – Fulham (E0, 02.01 18:00): **Korner 10.5 Üst** — olasılık %41, adil oran 2.46, İddaa 2.43 (değer -1%) _(korner modeli)_
+• ↳ Arsenal – Ipswich Town (E0, 02.01 18:00): **Korner 8.5 Alt** — olasılık %40, adil oran 2.48, İddaa 2.21 (değer -11%) _(korner modeli)_
 • ↳ Le Mans – Lyon (F1, 03.01 17:00): **Korner 10.5 Üst** — olasılık %40, adil oran 2.50, İddaa 2.26 (değer -10%) _(korner modeli)_
 • ↳ Girona – CE Sabadell FC (SP2, 02.01 18:15): **Korner 7.5 Alt** — olasılık %40, adil oran 2.53, İddaa 2.32 (değer -8%) _(korner modeli)_
 
 ## 🟣 Tier 4 — Çok yüksek risk
 
+• ↳ Dunkerque – US Boulogne (F2, 02.01 21:00): **MS 1 & 2.5 Üst** — olasılık %25, adil oran 4.06, İddaa 4.07 (değer +0% 💎)
+• ↳ Queen of The South – Alloa (SC2, 02.01 18:00): **MS 2 & KG Var** — olasılık %24, adil oran 4.15, İddaa 4.22 (değer +2% 💎), MBS 3
 • ↳ AFC Fylde – Boreham Wood (EC, 02.01 18:00): **MS 2 & KG Var** — olasılık %35, adil oran 2.83, İddaa 2.32 (değer -18%), MBS 3
-• ↳ RC Lens – Paris Saint Germain (F1, 03.01 22:45): **MS 2 & KG Var** — olasılık %35, adil oran 2.83, İddaa 2.48 (değer -13%)
+• ↳ RC Lens – Paris Saint Germain (F1, 03.01 22:45): **MS 2 & KG Var** — olasılık %35, adil oran 2.83, İddaa 2.36 (değer -17%)
+• ↳ Fiorentina – Lazio (I1, 02.01): **MS 2 & 2.5 Üst** — olasılık %35, adil oran 2.90, İddaa oranı yok
 • ↳ Santander – Athletic Bilbao (SP1, 03.01 20:30): **MS 2 & KG Var** — olasılık %34, adil oran 2.95, İddaa 2.54 (değer -14%)
 • ↳ Tamworth – Gateshead (EC, 02.01 18:00): **MS 1 & KG Var** — olasılık %33, adil oran 3.00, İddaa 2.78 (değer -7%), MBS 3
 • ↳ Rangers – Celtic (SC0, 03.01): **MS 1 & KG Var** — olasılık %32, adil oran 3.17, İddaa oranı yok
-• ↳ Real Sociedad – Osasuna (SP1, 02.01 20:30): **MS 1 & KG Var** — olasılık %31, adil oran 3.18, İddaa 2.82 (değer -11%)
+• ↳ Real Sociedad – Osasuna (SP1, 02.01 20:30): **MS 1 & KG Var** — olasılık %31, adil oran 3.18, İddaa 2.85 (değer -10%)
 • ↳ Motherwell – St Johnstone (SC0, 02.01): **MS 1 & 2.5 Üst** — olasılık %31, adil oran 3.25, İddaa oranı yok
 • ↳ Stenhousemuir – P. Thistle (SC1, 02.01 18:00): **MS 2 & KG Var** — olasılık %31, adil oran 3.25, İddaa 2.90 (değer -11%), MBS 3
-• ↳ Sporting Lizbon – Santa Clara (P1, 02.01 23:30): **MS 1 & KG Var** — olasılık %30, adil oran 3.30, İddaa 2.56 (değer -22%)
-• ↳ Toulouse – Angers (F1, 02.01 23:00): **MS 1 & KG Var** — olasılık %30, adil oran 3.30, İddaa 2.85 (değer -14%)
-• ↳ Brighton – Manchester United (E0, 02.01 15:30): **MS 1 & KG Var** — olasılık %30, adil oran 3.37, İddaa 2.73 (değer -19%)
-• ↳ Real Betis – Alaves (SP1, 04.01 23:00): **MS 1 & KG Var** — olasılık %29, adil oran 3.40, İddaa 2.90 (değer -15%)
-• ↳ Cordoba – FC Andorra (SP2, 03.01 16:00): **MS 1 & KG Var** — olasılık %29, adil oran 3.44, İddaa 2.86 (değer -17%)
+• ↳ Wealdstone – Aldershot (EC, 02.01): **MS 1 & KG Var** — olasılık %31, adil oran 3.28, İddaa oranı yok
+• ↳ Sporting Lizbon – Santa Clara (P1, 02.01 23:30): **MS 1 & KG Var** — olasılık %30, adil oran 3.30, İddaa 2.77 (değer -16%)
+• ↳ Toulouse – Angers (F1, 02.01 23:00): **MS 1 & KG Var** — olasılık %30, adil oran 3.30, İddaa 2.72 (değer -18%)
+• ↳ Brighton – Man United (E0, 02.01): **MS 1 & KG Var** — olasılık %30, adil oran 3.37, İddaa oranı yok
+• ↳ Cordoba – FC Andorra (SP2, 03.01 16:00): **MS 1 & KG Var** — olasılık %29, adil oran 3.44, İddaa 2.83 (değer -18%)
 • ↳ G. Morton – Livingston (SC1, 02.01 18:00): **MS 2 & KG Var** — olasılık %29, adil oran 3.46, İddaa 3.04 (değer -12%), MBS 3
 • ↳ Dundee – Dundee United (SC0, 02.01): **MS 2 & 2.5 Üst** — olasılık %29, adil oran 3.49, İddaa oranı yok
-• ↳ Manchester City – Tottenham (E0, 03.01 19:30): **MS 1 & KG Var** — olasılık %29, adil oran 3.50, İddaa 2.84 (değer -19%)
-• ↳ Plymouth – Luton Town (E2, 02.01 18:00): **MS 2 & KG Var** — olasılık %28, adil oran 3.52, İddaa 3.00 (değer -15%), MBS 2
-• ↳ Sunderland – Hull City (E0, 02.01 18:00): **İY/MS 1/1** — olasılık %28, adil oran 3.59, İddaa 2.81 (değer -22%)
+• ↳ Manchester City – Tottenham (E0, 03.01 19:30): **MS 1 & KG Var** — olasılık %29, adil oran 3.50, İddaa 2.90 (değer -17%)
+• ↳ Plymouth – Luton Town (E2, 02.01 18:00): **MS 2 & KG Var** — olasılık %28, adil oran 3.52, İddaa 2.82 (değer -20%), MBS 2
+• ↳ Vallecano – Ath Madrid (SP1, 02.01): **MS 2 & KG Var** — olasılık %28, adil oran 3.53, İddaa oranı yok
+• ↳ Sunderland – Hull City (E0, 02.01 18:00): **İY/MS 1/1** — olasılık %28, adil oran 3.59, İddaa 2.69 (değer -25%)
 • ↳ Estoril Praia – Maritimo (P1, 04.01 23:15): **MS 1 & 2.5 Üst** — olasılık %28, adil oran 3.60, İddaa 3.04 (değer -16%)
 • ↳ Leganes – Celta Vigo B (SP2, 04.01 21:00): **MS 1 & KG Var** — olasılık %28, adil oran 3.61, İddaa 3.26 (değer -10%) _(İddaa oranına ayarlı)_
 • ↳ Falkirk – Hibernian (SC0, 02.01): **MS 2 & 2.5 Üst** — olasılık %27, adil oran 3.70, İddaa oranı yok
-• ↳ Worthing – Kidderminster Harriers (EC, 02.01 18:00): **MS 1 & KG Var** — olasılık %27, adil oran 3.72, İddaa 3.09 (değer -17%), MBS 3
-• ↳ Troyes – Rennes (F1, 02.01 23:00): **MS 2 & KG Var** — olasılık %27, adil oran 3.73, İddaa 3.11 (değer -17%)
+• ↳ Worthing – Kidderminster Harriers (EC, 02.01 18:00): **MS 1 & KG Var** — olasılık %27, adil oran 3.72, İddaa 2.91 (değer -22%), MBS 3
+• ↳ Club Deportivo Eldense – AD Ceuta (SP2, 04.01 23:00): **MS 1 & KG Var** — olasılık %27, adil oran 3.73, İddaa 3.35 (değer -10%) _(İddaa oranına ayarlı)_
 • ↳ Halifax Town – Southend (EC, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %27, adil oran 3.73, İddaa 3.13 (değer -16%), MBS 3
-• ↳ Las Palmas – Tenerife (SP2, 03.01 20:30): **İY/MS 1/1** — olasılık %27, adil oran 3.77, İddaa 3.05 (değer -19%)
+• ↳ Las Palmas – Tenerife (SP2, 03.01 20:30): **İY/MS 1/1** — olasılık %27, adil oran 3.77, İddaa 3.13 (değer -17%)
 • ↳ Villarreal – Sevilla (SP1, 03.01 16:00): **MS 1 & KG Var** — olasılık %26, adil oran 3.84, İddaa 3.01 (değer -22%)
 • ↳ Queen's Park – Ayr United (SC1, 02.01 18:00): **MS 2 & KG Var** — olasılık %26, adil oran 3.85, İddaa 3.34 (değer -13%), MBS 3
-• ↳ AC Monza – AC Milan (I1, 02.01 22:45): **MS 2 & KG Var** — olasılık %26, adil oran 3.90, İddaa 3.60 (değer -8%)
+• ↳ AC Monza – AC Milan (I1, 02.01 22:45): **MS 2 & KG Var** — olasılık %26, adil oran 3.90, İddaa 3.62 (değer -7%)
+• ↳ Monaco – Nice (F1, 02.01 23:00): **MS 1 & KG Var** — olasılık %26, adil oran 3.92, İddaa 3.53 (değer -10%)
 • ↳ St Mirren – Aberdeen (SC0, 03.01): **MS 1 & 2.5 Üst** — olasılık %25, adil oran 3.94, İddaa oranı yok
-• ↳ Montrose – Cove Rangers (SC2, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %25, adil oran 4.02, İddaa 3.26 (değer -19%), MBS 3
-• ↳ Clermont – Pau (F2, 02.01 21:00): **MS 2 & 2.5 Üst** — olasılık %25, adil oran 4.03, İddaa 3.82 (değer -5%)
+• ↳ Clyde Bank – Stranraer (SC3, 02.01 18:00): **MS 1 & KG Var** — olasılık %25, adil oran 4.01, İddaa 3.36 (değer -16%), MBS 3 _(İddaa oranına ayarlı)_
+• ↳ Clermont – Pau (F2, 02.01 21:00): **MS 2 & 2.5 Üst** — olasılık %25, adil oran 4.03, İddaa 3.58 (değer -11%)
 • ↳ Forest Green – Barrow (EC, 02.01 18:00): **MS 1 & KG Var** — olasılık %25, adil oran 4.06, İddaa 3.25 (değer -20%), MBS 3
-• ↳ Dunkerque – US Boulogne (F2, 02.01 21:00): **MS 1 & 2.5 Üst** — olasılık %25, adil oran 4.06, İddaa 3.66 (değer -10%)
 • ↳ Udinese – Atalanta (I1, 03.01 17:00): **MS 2 & KG Var** — olasılık %25, adil oran 4.07, İddaa 3.34 (değer -18%)
-• ↳ Stirling Alb – Dumbarton (SC3, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %25, adil oran 4.07, İddaa 3.48 (değer -15%), MBS 3
-• ↳ Rodez AF – Red Star FC (F2, 02.01 21:00): **MS 2 & 2.5 Üst** — olasılık %25, adil oran 4.08, İddaa 3.37 (değer -17%)
-• ↳ Torino – Venezia (I1, 02.01 17:00): **MS 1 & 2.5 Üst** — olasılık %24, adil oran 4.09, İddaa 3.44 (değer -16%)
-• ↳ Eibar – Real Sociedad B (SP2, 02.01 16:00): **MS 1 & KG Var** — olasılık %24, adil oran 4.10, İddaa 3.08 (değer -25%)
+• ↳ Stirling Alb – Dumbarton (SC3, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %25, adil oran 4.07, İddaa 3.46 (değer -15%), MBS 3
+• ↳ Rodez AF – Red Star FC (F2, 02.01 21:00): **MS 2 & 2.5 Üst** — olasılık %25, adil oran 4.08, İddaa 3.45 (değer -15%)
+• ↳ Torino – Venezia (I1, 02.01): **MS 1 & 2.5 Üst** — olasılık %24, adil oran 4.09, İddaa oranı yok
+• ↳ Eibar – Sociedad B (SP2, 02.01): **MS 1 & KG Var** — olasılık %24, adil oran 4.10, İddaa oranı yok
 • ↳ Malaga CF – Elche (SP1, 03.01 20:30): **MS 1 & 2.5 Üst** — olasılık %24, adil oran 4.13, İddaa 3.41 (değer -17%)
 • ↳ Metz – AS Nancy (F2, 04.01 22:45): **MS 2 & 2.5 Üst** — olasılık %24, adil oran 4.14, İddaa 3.34 (değer -19%) _(İddaa oranına ayarlı)_
-• ↳ Queen of The South – Alloa (SC2, 02.01 18:00): **MS 2 & KG Var** — olasılık %24, adil oran 4.15, İddaa 4.07 (değer -2%), MBS 3
-• ↳ Edinburgh – Elgin City (SC3, 02.01 18:00): **MS 2 & KG Var** — olasılık %24, adil oran 4.16, İddaa 3.52 (değer -15%), MBS 3
+• ↳ Airdrieonian – East Kilbri (SC2, 02.01 18:00): **MS 2 & KG Var** — olasılık %24, adil oran 4.15, İddaa 3.37 (değer -19%), MBS 3
+• ↳ Edinburgh – Elgin City (SC3, 02.01 18:00): **MS 2 & KG Var** — olasılık %24, adil oran 4.16, İddaa 3.96 (değer -5%), MBS 3
 • ↳ Altrincham – Yeovil Town (EC, 02.01 18:00): **MS 1 & KG Var** — olasılık %24, adil oran 4.19, İddaa 3.30 (değer -21%), MBS 3
-• ↳ Inverness – Dunfermline (SC1, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %24, adil oran 4.23, İddaa 3.88 (değer -8%), MBS 3
-• ↳ Annan Athletic – Spartans Edinburgh FC (SC3, 02.01 18:00): **MS 2 & KG Var** — olasılık %23, adil oran 4.30, İddaa 3.62 (değer -16%), MBS 3
+• ↳ Bournemouth – Aston Villa (E0, 02.01 20:30): **MS 1 & KG Var** — olasılık %24, adil oran 4.23, İddaa 3.44 (değer -19%)
+• ↳ Inverness – Dunfermline (SC1, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %24, adil oran 4.23, İddaa 3.62 (değer -14%), MBS 3
+• ↳ Annan Athletic – Spartans Edinburgh FC (SC3, 02.01 18:00): **MS 2 & KG Var** — olasılık %23, adil oran 4.30, İddaa 3.37 (değer -22%), MBS 3
 • ↳ Hornchurch – Hartlepool (EC, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %23, adil oran 4.31, İddaa 3.61 (değer -16%), MBS 3
-• ↳ Nottingham Forest – Fulham (E0, 02.01 18:00): **MS 1 & KG Var** — olasılık %23, adil oran 4.31, İddaa 3.92 (değer -9%)
-• ↳ Brest – Marsilya (F1, 02.01 19:00): **MS 1 & 2.5 Üst** — olasılık %23, adil oran 4.33, İddaa 3.81 (değer -12%)
-• ↳ Montpellier – Guingamp (F2, 02.01 21:00): **MS 1 & KG Var** — olasılık %23, adil oran 4.36, İddaa 3.71 (değer -15%)
+• ↳ Nottingham Forest – Fulham (E0, 02.01 18:00): **MS 1 & KG Var** — olasılık %23, adil oran 4.31, İddaa 4.08 (değer -5%)
+• ↳ Brest – Marsilya (F1, 02.01 19:00): **MS 1 & 2.5 Üst** — olasılık %23, adil oran 4.33, İddaa 3.74 (değer -14%)
+• ↳ Montpellier – Guingamp (F2, 02.01 21:00): **MS 1 & KG Var** — olasılık %23, adil oran 4.36, İddaa 3.59 (değer -18%)
 • ↳ Lille – Strasbourg (F1, 03.01 19:15): **MS 1 & KG Var** — olasılık %23, adil oran 4.39, İddaa 3.61 (değer -18%)
-• ↳ Clyde Bank – Stranraer (SC3, 02.01 18:00): **MS 1 & KG Var** — olasılık %23, adil oran 4.40, İddaa 3.61 (değer -18%), MBS 3 _(İddaa oranına ayarlı)_
-• ↳ Dijon – Nantes (F2, 02.01 21:00): **MS 2 & 2.5 Üst** — olasılık %23, adil oran 4.43, İddaa 3.76 (değer -15%)
+• ↳ Dijon – Nantes (F2, 02.01 21:00): **MS 2 & 2.5 Üst** — olasılık %23, adil oran 4.43, İddaa 4.19 (değer -5%)
 • ↳ Cadiz – Albacete (SP2, 03.01 18:15): **MS 1 & 2.5 Üst** — olasılık %23, adil oran 4.44, İddaa 3.73 (değer -16%)
 • ↳ Le Mans – Lyon (F1, 03.01 17:00): **MS 2 & KG Var** — olasılık %22, adil oran 4.46, İddaa 3.78 (değer -15%)
-• ↳ Bournemouth – Aston Villa (E0, 02.01 20:30): **MS 2 & 2.5 Üst** — olasılık %22, adil oran 4.57, İddaa 3.83 (değer -16%)
-• ↳ Boston United – Eastleigh (EC, 02.01 18:00): **MS 1 & KG Var** — olasılık %22, adil oran 4.63, İddaa 3.47 (değer -25%), MBS 3
-• ↳ Forfar – Kelty Hearts (SC3, 02.01 18:00): **MS 2 & KG Var** — olasılık %21, adil oran 4.74, İddaa 4.41 (değer -7%), MBS 3
-• ↳ Airdrieonian – East Kilbri (SC2, 02.01 18:00): **MS 1 & KG Var** — olasılık %21, adil oran 4.76, İddaa 4.06 (değer -15%), MBS 3
-• ↳ Levante – Valencia (SP1, 02.01 18:15): **MS 1 & 2.5 Üst** — olasılık %21, adil oran 4.81, İddaa 4.34 (değer -10%)
-• ↳ Cambridge – Mansfield (E2, 02.01 18:00): **MS 1 & KG Var** — olasılık %20, adil oran 4.93, İddaa 3.93 (değer -20%), MBS 2
+• ↳ Boston United – Eastleigh (EC, 02.01 18:00): **MS 1 & KG Var** — olasılık %22, adil oran 4.63, İddaa 3.46 (değer -25%), MBS 3
+• ↳ Forfar – Kelty Hearts (SC3, 02.01 18:00): **MS 2 & KG Var** — olasılık %21, adil oran 4.74, İddaa 3.87 (değer -18%), MBS 3
+• ↳ Montrose – Cove Rangers (SC2, 02.01 18:00): **MS 2 & KG Var** — olasılık %21, adil oran 4.75, İddaa 3.63 (değer -24%), MBS 3
+• ↳ Levante – Valencia (SP1, 02.01 18:15): **MS 1 & 2.5 Üst** — olasılık %21, adil oran 4.81, İddaa 4.36 (değer -9%)
+• ↳ Cambridge – Mansfield (E2, 02.01 18:00): **MS 1 & KG Var** — olasılık %20, adil oran 4.93, İddaa 4.36 (değer -12%), MBS 2
 • ↳ Woking – Scunthorpe (EC, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %20, adil oran 5.00, İddaa 4.55 (değer -9%), MBS 3
 • ↳ Moreirense – A. de Viseu  (P1, 03.01 18:30): **İY/MS 1/1** — olasılık %20, adil oran 5.01, İddaa 3.85 (değer -23%)
-• ↳ Gillingham – Exeter City (E3, 02.01 18:00): **MS X & KG Var** — olasılık %19, adil oran 5.28, İddaa 4.15 (değer -21%), MBS 2
 • ↳ Inter – Sassuolo (I1, 03.01 14:30): **Korner 8.5 Alt** — olasılık %37, adil oran 2.67, İddaa 2.53 (değer -5%) _(korner modeli)_
 • ↳ Malaga CF – Elche (SP1, 03.01 20:30): **Korner 7.5 Alt** — olasılık %37, adil oran 2.71, İddaa 2.82 (değer +4%) _(korner modeli)_
-• ↳ Lorient – AJ Auxerre (F1, 02.01 23:00): **Korner 10.5 Üst** — olasılık %37, adil oran 2.71, İddaa 2.39 (değer -12%) _(korner modeli)_
+• ↳ Lorient – AJ Auxerre (F1, 02.01 23:00): **Korner 10.5 Üst** — olasılık %37, adil oran 2.71, İddaa 2.41 (değer -11%) _(korner modeli)_
 • ↳ Villarreal – Sevilla (SP1, 03.01 16:00): **Korner 7.5 Alt** — olasılık %36, adil oran 2.74, İddaa 3.01 (değer +10%) _(korner modeli)_
-• ↳ Torino – Venezia (I1, 02.01 17:00): **Korner 7.5 Alt** — olasılık %36, adil oran 2.78, İddaa 2.90 (değer +4%) _(korner modeli)_
 • ↳ Paris – Le Havre (F1, 03.01 19:15): **Korner 7.5 Alt** — olasılık %36, adil oran 2.78, İddaa 2.46 (değer -11%) _(korner modeli)_
 • ↳ Vitoria Guimaraes – Rio Ave (P1, 03.01 23:30): **Korner 11.5 Üst** — olasılık %36, adil oran 2.78, İddaa 2.52 (değer -9%) _(korner modeli)_
 • ↳ Celta Vigo – Deportivo La Coruna (SP1, 03.01 23:00): **Korner 7.5 Alt** — olasılık %36, adil oran 2.80, İddaa 2.52 (değer -10%) _(korner modeli)_
 • ↳ AS Roma – Frosinone (I1, 02.01 20:00): **Korner 8.5 Alt** — olasılık %35, adil oran 2.82, İddaa 3.24 (değer +15%) _(korner modeli)_
-• ↳ Liverpool – Coventry (E0, 02.01 18:00): **Korner 12.5 Üst** — olasılık %35, adil oran 2.85, İddaa 2.57 (değer -10%) _(korner modeli)_
-• ↳ Espanyol – Barcelona (SP1, 02.01 23:00): **Korner 8.5 Alt** — olasılık %35, adil oran 2.85, İddaa 2.82 (değer -1%) _(korner modeli)_
-• ↳ Troyes – Rennes (F1, 02.01 23:00): **Korner 7.5 Alt** — olasılık %34, adil oran 2.91, İddaa 2.84 (değer -2%) _(korner modeli)_
-• ↳ Vallecano – Atletico Madrid (SP1, 02.01 16:00): **Korner 8.5 Alt** — olasılık %34, adil oran 2.94, İddaa 2.76 (değer -6%) _(korner modeli)_
+• ↳ Liverpool – Coventry (E0, 02.01 18:00): **Korner 12.5 Üst** — olasılık %35, adil oran 2.85, İddaa 2.56 (değer -10%) _(korner modeli)_
+• ↳ Espanyol – Barcelona (SP1, 02.01 23:00): **Korner 8.5 Alt** — olasılık %35, adil oran 2.85, İddaa 2.63 (değer -8%) _(korner modeli)_
+• ↳ Troyes – Rennes (F1, 02.01 23:00): **Korner 7.5 Alt** — olasılık %34, adil oran 2.91, İddaa 3.03 (değer +4%) _(korner modeli)_
 • ↳ RC Lens – Paris Saint Germain (F1, 03.01 22:45): **Korner 7.5 Alt** — olasılık %34, adil oran 2.98, İddaa 2.87 (değer -4%) _(korner modeli)_
-• ↳ Eibar – Real Sociedad B (SP2, 02.01 16:00): **Korner 7.5 Alt** — olasılık %34, adil oran 2.98, İddaa 3.17 (değer +6%) _(korner modeli)_
-• ↳ Manchester City – Tottenham (E0, 03.01 19:30): **Korner 8.5 Alt** — olasılık %33, adil oran 3.00, İddaa 2.87 (değer -4%) _(korner modeli)_
+• ↳ Manchester City – Tottenham (E0, 03.01 19:30): **Korner 8.5 Alt** — olasılık %33, adil oran 3.00, İddaa 2.88 (değer -4%) _(korner modeli)_
 • ↳ Bologna – Juventus (I1, 03.01 22:45): **Korner 7.5 Alt** — olasılık %33, adil oran 3.01, İddaa 3.19 (değer +6%) _(korner modeli)_
-• ↳ Toulouse – Angers (F1, 02.01 23:00): **Korner 7.5 Alt** — olasılık %33, adil oran 3.03, İddaa 2.98 (değer -2%) _(korner modeli)_
-• ↳ Levante – Valencia (SP1, 02.01 18:15): **Korner 7.5 Alt** — olasılık %33, adil oran 3.06, İddaa 2.64 (değer -14%) _(korner modeli)_
+• ↳ Toulouse – Angers (F1, 02.01 23:00): **Korner 7.5 Alt** — olasılık %33, adil oran 3.03, İddaa 2.95 (değer -3%) _(korner modeli)_
+• ↳ Levante – Valencia (SP1, 02.01 18:15): **Korner 7.5 Alt** — olasılık %33, adil oran 3.06, İddaa 2.60 (değer -15%) _(korner modeli)_
 • ↳ Real Oviedo – Castellon (SP2, 03.01 20:30): **Korner 7.5 Alt** — olasılık %33, adil oran 3.07, İddaa 2.97 (değer -3%) _(korner modeli)_
-• ↳ Sunderland – Hull City (E0, 02.01 18:00): **Korner 7.5 Alt** — olasılık %32, adil oran 3.11, İddaa 2.86 (değer -8%) _(korner modeli)_
+• ↳ Sunderland – Hull City (E0, 02.01 18:00): **Korner 7.5 Alt** — olasılık %32, adil oran 3.11, İddaa 2.79 (değer -10%) _(korner modeli)_
 • ↳ AC Monza – AC Milan (I1, 02.01 22:45): **Korner 6.5 Alt** — olasılık %32, adil oran 3.11, İddaa 3.34 (değer +7%) _(korner modeli)_
 • ↳ Udinese – Atalanta (I1, 03.01 17:00): **Korner 7.5 Alt** — olasılık %32, adil oran 3.13, İddaa 3.35 (değer +7%) _(korner modeli)_
 • ↳ Mallorca – S.Gijon (SP2, 03.01 23:00): **Korner 7.5 Alt** — olasılık %32, adil oran 3.16, İddaa 2.99 (değer -5%) _(korner modeli)_
-• ↳ Nottingham Forest – Fulham (E0, 02.01 18:00): **Korner 11.5 Üst** — olasılık %31, adil oran 3.18, İddaa 3.21 (değer +1%) _(korner modeli)_
 • ↳ Le Mans – Lyon (F1, 03.01 17:00): **Korner 11.5 Üst** — olasılık %31, adil oran 3.24, İddaa 2.99 (değer -8%) _(korner modeli)_
 • ↳ Sporting Lizbon – Santa Clara (P1, 02.01 23:30): **Korner 7.5 Alt** — olasılık %30, adil oran 3.28, İddaa 2.97 (değer -9%) _(korner modeli)_
-• ↳ Arsenal – Ipswich Town (E0, 02.01 18:00): **Korner 7.5 Alt** — olasılık %30, adil oran 3.32, İddaa 3.11 (değer -6%) _(korner modeli)_
+• ↳ Arsenal – Ipswich Town (E0, 02.01 18:00): **Korner 7.5 Alt** — olasılık %30, adil oran 3.32, İddaa 3.04 (değer -9%) _(korner modeli)_
 • ↳ Monaco – Nice (F1, 02.01 23:00): **Korner 11.5 Üst** — olasılık %30, adil oran 3.35, İddaa 2.96 (değer -12%) _(korner modeli)_
-• ↳ Brighton – Manchester United (E0, 02.01 15:30): **Korner 7.5 Alt** — olasılık %29, adil oran 3.46, İddaa 3.06 (değer -11%) _(korner modeli)_
 • ↳ Cadiz – Albacete (SP2, 03.01 18:15): **Korner 7.5 Alt** — olasılık %29, adil oran 3.49, İddaa 3.20 (değer -8%) _(korner modeli)_
 • ↳ Girona – CE Sabadell FC (SP2, 02.01 18:15): **Korner 6.5 Alt** — olasılık %28, adil oran 3.54, İddaa 3.30 (değer -7%) _(korner modeli)_
 
 ## ⚡ Tier 5 — Aşırı risk (kısa kesin skor)
 
-• Granada – Almeria (SP2, 02.01 23:00): **1-1** — olasılık %16, adil oran 6.42, İddaa 4.91 (değer -24%)
+• Granada – Almeria (SP2, 02.01 23:00): **1-1** — olasılık %16, adil oran 6.42, İddaa 5.16 (değer -20%)
 • Stenhousemuir – P. Thistle (SC1, 02.01 18:00): **1-2** — olasılık %15, adil oran 6.65, İddaa 6.26 (değer -6%), MBS 3
-• Vitoria Guimaraes – Rio Ave (P1, 03.01 23:30): **1-0** — olasılık %15, adil oran 6.67, İddaa 6.68 (değer +0%)
-• Parma – Napoli (I1, 03.01 20:00): **1-2** — olasılık %15, adil oran 6.74, İddaa 7.14 (değer +6%)
+• Vitoria Guimaraes – Rio Ave (P1, 03.01 23:30): **1-0** — olasılık %15, adil oran 6.67, İddaa 6.64 (değer -0%)
+• Parma – Napoli (I1, 03.01 20:00): **1-2** — olasılık %15, adil oran 6.74, İddaa 7.16 (değer +6%)
 • Hearts – Kilmarnock (SC0, 02.01): **2-1** — olasılık %15, adil oran 6.88, İddaa oranı yok
-• Real Valladolid – CF Burgos (SP2, 02.01 20:30): **1-0** — olasılık %14, adil oran 6.95, İddaa 5.62 (değer -19%)
+• Real Valladolid – CF Burgos (SP2, 02.01 20:30): **1-0** — olasılık %14, adil oran 6.95, İddaa 5.96 (değer -14%)
 
 ## 🔥 Tier 6 — En yüksek risk (tüm maçlarda kesin skor)
 
-• Granada – Almeria (SP2, 02.01 23:00): **1-1** — olasılık %16, adil oran 6.42, İddaa 4.91 (değer -24%)
+• Granada – Almeria (SP2, 02.01 23:00): **1-1** — olasılık %16, adil oran 6.42, İddaa 5.16 (değer -20%)
 • Stenhousemuir – P. Thistle (SC1, 02.01 18:00): **1-2** — olasılık %15, adil oran 6.65, İddaa 6.26 (değer -6%), MBS 3
-• Vitoria Guimaraes – Rio Ave (P1, 03.01 23:30): **1-0** — olasılık %15, adil oran 6.67, İddaa 6.68 (değer +0%)
-• Parma – Napoli (I1, 03.01 20:00): **1-2** — olasılık %15, adil oran 6.74, İddaa 7.14 (değer +6%)
+• Vitoria Guimaraes – Rio Ave (P1, 03.01 23:30): **1-0** — olasılık %15, adil oran 6.67, İddaa 6.64 (değer -0%)
+• Parma – Napoli (I1, 03.01 20:00): **1-2** — olasılık %15, adil oran 6.74, İddaa 7.16 (değer +6%)
 • Hearts – Kilmarnock (SC0, 02.01): **2-1** — olasılık %15, adil oran 6.88, İddaa oranı yok
-• Real Valladolid – CF Burgos (SP2, 02.01 20:30): **1-0** — olasılık %14, adil oran 6.95, İddaa 5.62 (değer -19%)
-• Lorient – AJ Auxerre (F1, 02.01 23:00): **1-0** — olasılık %14, adil oran 6.99, İddaa 5.17 (değer -26%)
-• Paris – Le Havre (F1, 03.01 19:15): **2-1** — olasılık %14, adil oran 7.13, İddaa 7.25 (değer +2%)
-• Northampton – Bristol Rovers (E3, 02.01 18:00): **1-1** — olasılık %14, adil oran 7.19, İddaa 4.52 (değer -37%), MBS 2
-• Espanyol – Barcelona (SP1, 02.01 23:00): **1-2** — olasılık %14, adil oran 7.28, İddaa 8.58 (değer +18%)
-• Stockport – Burton Albion (E2, 02.01 18:00): **2-1** — olasılık %13, adil oran 7.46, İddaa 6.60 (değer -12%), MBS 2
-• Bologna – Juventus (I1, 03.01 22:45): **0-1** — olasılık %13, adil oran 7.58, İddaa 5.69 (değer -25%)
-• RC Lens – Paris Saint Germain (F1, 03.01 22:45): **1-2** — olasılık %13, adil oran 7.59, İddaa 7.34 (değer -3%)
+• Real Valladolid – CF Burgos (SP2, 02.01 20:30): **1-0** — olasılık %14, adil oran 6.95, İddaa 5.96 (değer -14%)
+• Lorient – AJ Auxerre (F1, 02.01 23:00): **1-0** — olasılık %14, adil oran 6.99, İddaa 5.27 (değer -25%)
+• Paris – Le Havre (F1, 03.01 19:15): **2-1** — olasılık %14, adil oran 7.13, İddaa 7.32 (değer +3%)
+• Northampton – Bristol Rovers (E3, 02.01 18:00): **1-1** — olasılık %14, adil oran 7.19, İddaa 4.47 (değer -38%), MBS 2
+• Espanyol – Barcelona (SP1, 02.01 23:00): **1-2** — olasılık %14, adil oran 7.28, İddaa 8.74 (değer +20%)
+• Stockport – Burton Albion (E2, 02.01 18:00): **2-1** — olasılık %13, adil oran 7.46, İddaa 6.65 (değer -11%), MBS 2
+• Bologna – Juventus (I1, 03.01 22:45): **0-1** — olasılık %13, adil oran 7.58, İddaa 5.71 (değer -25%)
+• RC Lens – Paris Saint Germain (F1, 03.01 22:45): **1-2** — olasılık %13, adil oran 7.59, İddaa 7.47 (değer -2%)
 • Mallorca – S.Gijon (SP2, 03.01 23:00): **1-0** — olasılık %13, adil oran 7.59, İddaa 5.21 (değer -31%)
-• Raith Rovers – Arbroath (SC1, 02.01 18:00): **1-0** — olasılık %13, adil oran 7.59, İddaa 4.63 (değer -39%), MBS 3
+• Raith Rovers – Arbroath (SC1, 02.01 18:00): **1-0** — olasılık %13, adil oran 7.59, İddaa 4.16 (değer -45%), MBS 3
 • Sutton United – Harrogate (EC, 02.01 18:00): **1-1** — olasılık %13, adil oran 7.60, İddaa 5.02 (değer -34%), MBS 3
-• Sunderland – Hull City (E0, 02.01 18:00): **1-0** — olasılık %13, adil oran 7.64, İddaa 4.58 (değer -40%)
-• Gillingham – Exeter City (E3, 02.01 18:00): **1-1** — olasılık %13, adil oran 7.70, İddaa 4.73 (değer -39%), MBS 2
-• Queen's Park – Ayr United (SC1, 02.01 18:00): **1-2** — olasılık %13, adil oran 7.73, İddaa 6.37 (değer -18%), MBS 3
-• Arsenal – Ipswich Town (E0, 02.01 18:00): **2-0** — olasılık %13, adil oran 7.81, İddaa 5.27 (değer -33%)
-• Club Deportivo Eldense – AD Ceuta (SP2, 04.01 23:00): **1-0** — olasılık %13, adil oran 7.82, İddaa 6.05 (değer -23%) _(İddaa oranına ayarlı)_
+• Sunderland – Hull City (E0, 02.01 18:00): **1-0** — olasılık %13, adil oran 7.64, İddaa 4.51 (değer -41%)
+• Gillingham – Exeter City (E3, 02.01 18:00): **1-1** — olasılık %13, adil oran 7.70, İddaa 4.76 (değer -38%), MBS 2
+• Queen's Park – Ayr United (SC1, 02.01 18:00): **1-2** — olasılık %13, adil oran 7.73, İddaa 6.36 (değer -18%), MBS 3
 • G. Morton – Livingston (SC1, 02.01 18:00): **1-2** — olasılık %13, adil oran 7.94, İddaa 6.27 (değer -21%), MBS 3
 • Real Sociedad – Osasuna (SP1, 02.01 20:30): **2-1** — olasılık %12, adil oran 8.01, İddaa 7.13 (değer -11%)
-• Girona – CE Sabadell FC (SP2, 02.01 18:15): **1-0** — olasılık %12, adil oran 8.02, İddaa 5.36 (değer -33%)
+• Girona – CE Sabadell FC (SP2, 02.01 18:15): **1-0** — olasılık %12, adil oran 8.02, İddaa 5.41 (değer -33%)
 • Real Oviedo – Castellon (SP2, 03.01 20:30): **0-1** — olasılık %12, adil oran 8.03, İddaa 6.70 (değer -17%)
 • Rangers – Celtic (SC0, 03.01): **2-1** — olasılık %12, adil oran 8.04, İddaa oranı yok
-• Como 1907 – Lecce (I1, 03.01 17:00): **3-0** — olasılık %12, adil oran 8.07, İddaa 6.71 (değer -17%)
-• Real Madrid – Getafe (SP1, 03.01 18:15): **2-1** — olasılık %12, adil oran 8.14, İddaa 10.80 (değer +33%)
+• Como 1907 – Lecce (I1, 03.01 17:00): **3-0** — olasılık %12, adil oran 8.07, İddaa 6.76 (değer -16%)
+• Real Madrid – Getafe (SP1, 03.01 18:15): **2-1** — olasılık %12, adil oran 8.14, İddaa 10.85 (değer +33%)
 • Santander – Athletic Bilbao (SP1, 03.01 20:30): **1-2** — olasılık %12, adil oran 8.31, İddaa 7.51 (değer -10%)
 • Annecy FC – St Etienne (F2, 04.01 22:45): **1-2** — olasılık %12, adil oran 8.32, İddaa 7.23 (değer -13%)
 • Leganes – Celta Vigo B (SP2, 04.01 21:00): **2-1** — olasılık %12, adil oran 8.32, İddaa 7.24 (değer -13%) _(İddaa oranına ayarlı)_
-• Plymouth – Luton Town (E2, 02.01 18:00): **1-2** — olasılık %12, adil oran 8.41, İddaa 6.57 (değer -22%), MBS 2
-• Grenoble – Sochaux (F2, 02.01 21:00): **1-0** — olasılık %12, adil oran 8.42, İddaa 5.73 (değer -32%)
-• Cagliari – Genoa (I1, 02.01 14:30): **0-0** — olasılık %12, adil oran 8.49, İddaa 5.83 (değer -31%)
-• Vallecano – Atletico Madrid (SP1, 02.01 16:00): **1-2** — olasılık %12, adil oran 8.54, İddaa 7.13 (değer -16%)
-• Toulouse – Angers (F1, 02.01 23:00): **2-1** — olasılık %12, adil oran 8.68, İddaa 7.06 (değer -19%)
-• Real Betis – Alaves (SP1, 04.01 23:00): **2-1** — olasılık %11, adil oran 8.71, İddaa 7.17 (değer -18%)
-• Liverpool – Coventry (E0, 02.01 18:00): **2-1** — olasılık %11, adil oran 8.77, İddaa 8.14 (değer -7%)
+• Plymouth – Luton Town (E2, 02.01 18:00): **1-2** — olasılık %12, adil oran 8.40, İddaa 6.59 (değer -22%), MBS 2
+• Grenoble – Sochaux (F2, 02.01 21:00): **1-0** — olasılık %12, adil oran 8.42, İddaa 6.10 (değer -28%)
+• Vallecano – Ath Madrid (SP1, 02.01): **1-2** — olasılık %12, adil oran 8.54, İddaa oranı yok
+• Toulouse – Angers (F1, 02.01 23:00): **2-1** — olasılık %12, adil oran 8.68, İddaa 7.07 (değer -19%)
+• Real Betis – Alaves (SP1, 04.01 23:00): **2-1** — olasılık %11, adil oran 8.71, İddaa 7.15 (değer -18%)
+• Liverpool – Coventry (E0, 02.01 18:00): **2-1** — olasılık %11, adil oran 8.78, İddaa 8.29 (değer -6%)
+• Cagliari – Genoa (I1, 02.01): **1-0** — olasılık %11, adil oran 8.78, İddaa oranı yok
 • Celta Vigo – Deportivo La Coruna (SP1, 03.01 23:00): **1-0** — olasılık %11, adil oran 8.83, İddaa 5.83 (değer -34%)
 • Tamworth – Gateshead (EC, 02.01 18:00): **2-1** — olasılık %11, adil oran 8.85, İddaa 6.45 (değer -27%), MBS 3
-• Wealdstone – Aldershot (EC, 02.01 16:00): **2-1** — olasılık %11, adil oran 8.97, İddaa 6.31 (değer -30%), MBS 3
-• Brighton – Manchester United (E0, 02.01 15:30): **2-1** — olasılık %11, adil oran 9.12, İddaa 7.37 (değer -19%)
+• Fiorentina – Lazio (I1, 02.01): **1-2** — olasılık %11, adil oran 8.85, İddaa oranı yok
+• Wealdstone – Aldershot (EC, 02.01): **2-1** — olasılık %11, adil oran 8.97, İddaa oranı yok
+• AS Roma – Frosinone (I1, 02.01 20:00): **2-1** — olasılık %11, adil oran 9.06, İddaa 8.73 (değer -4%)
+• Brighton – Man United (E0, 02.01): **2-1** — olasılık %11, adil oran 9.13, İddaa oranı yok
 • Metz – AS Nancy (F2, 04.01 22:45): **1-2** — olasılık %11, adil oran 9.14, İddaa 7.94 (değer -13%) _(İddaa oranına ayarlı)_
-• Sporting Lizbon – Santa Clara (P1, 02.01 23:30): **2-1** — olasılık %11, adil oran 9.15, İddaa 7.32 (değer -20%)
-• Montpellier – Guingamp (F2, 02.01 21:00): **2-1** — olasılık %11, adil oran 9.26, İddaa 7.60 (değer -18%)
+• Sporting Lizbon – Santa Clara (P1, 02.01 23:30): **2-1** — olasılık %11, adil oran 9.15, İddaa 7.23 (değer -21%)
+• Montpellier – Guingamp (F2, 02.01 21:00): **2-1** — olasılık %11, adil oran 9.26, İddaa 7.47 (değer -19%)
 • Chelsea – Newcastle United (E0, 03.01 17:00): **2-1** — olasılık %11, adil oran 9.27, İddaa 7.28 (değer -21%)
 • Falkirk – Hibernian (SC0, 02.01): **1-2** — olasılık %11, adil oran 9.31, İddaa oranı yok
 • Altrincham – Yeovil Town (EC, 02.01 18:00): **2-1** — olasılık %11, adil oran 9.35, İddaa 6.86 (değer -27%), MBS 3
 • Reims – Stade Laval (F2, 04.01 22:45): **1-0** — olasılık %11, adil oran 9.40, İddaa 7.20 (değer -23%)
-• Brentford – Crystal Palace (E0, 02.01 18:00): **2-1** — olasılık %11, adil oran 9.41, İddaa 7.06 (değer -25%)
-• Las Palmas – Tenerife (SP2, 03.01 20:30): **1-0** — olasılık %11, adil oran 9.45, İddaa 6.00 (değer -37%)
+• Brentford – Crystal Palace (E0, 02.01 18:00): **2-1** — olasılık %11, adil oran 9.41, İddaa 7.14 (değer -24%)
+• Club Deportivo Eldense – AD Ceuta (SP2, 04.01 23:00): **2-1** — olasılık %11, adil oran 9.43, İddaa 7.28 (değer -23%) _(İddaa oranına ayarlı)_
+• Las Palmas – Tenerife (SP2, 03.01 20:30): **1-0** — olasılık %11, adil oran 9.45, İddaa 6.08 (değer -36%)
 • AFC Fylde – Boreham Wood (EC, 02.01 18:00): **1-2** — olasılık %11, adil oran 9.46, İddaa 6.85 (değer -28%), MBS 3
-• Nottingham Forest – Fulham (E0, 02.01 18:00): **2-1** — olasılık %10, adil oran 9.55, İddaa 7.50 (değer -21%)
-• Inverness – Dunfermline (SC1, 02.01 18:00): **1-2** — olasılık %10, adil oran 9.57, İddaa 7.51 (değer -22%), MBS 3
-• Cordoba – FC Andorra (SP2, 03.01 16:00): **2-1** — olasılık %10, adil oran 9.62, İddaa 7.68 (değer -20%)
-• Carlisle – Solihull Moors (EC, 02.01 18:00): **2-1** — olasılık %10, adil oran 9.73, İddaa 6.50 (değer -33%), MBS 3
+• Nottingham Forest – Fulham (E0, 02.01 18:00): **2-1** — olasılık %10, adil oran 9.55, İddaa 7.60 (değer -20%)
+• Inverness – Dunfermline (SC1, 02.01 18:00): **1-2** — olasılık %10, adil oran 9.57, İddaa 7.37 (değer -23%), MBS 3
+• Cordoba – FC Andorra (SP2, 03.01 16:00): **2-1** — olasılık %10, adil oran 9.62, İddaa 7.73 (değer -20%)
+• Carlisle – Solihull Moors (EC, 02.01 18:00): **2-1** — olasılık %10, adil oran 9.73, İddaa 6.46 (değer -34%), MBS 3
 • Dundee – Dundee United (SC0, 02.01): **1-2** — olasılık %10, adil oran 9.84, İddaa oranı yok
-• Manchester City – Tottenham (E0, 03.01 19:30): **2-1** — olasılık %10, adil oran 9.86, İddaa 7.18 (değer -27%)
+• Manchester City – Tottenham (E0, 03.01 19:30): **2-1** — olasılık %10, adil oran 9.87, İddaa 7.16 (değer -27%)
 • Forest Green – Barrow (EC, 02.01 18:00): **2-1** — olasılık %10, adil oran 9.91, İddaa 6.82 (değer -31%), MBS 3
-• AC Monza – AC Milan (I1, 02.01 22:45): **1-2** — olasılık %10, adil oran 9.92, İddaa 7.37 (değer -26%)
-• Worthing – Kidderminster Harriers (EC, 02.01 18:00): **2-1** — olasılık %10, adil oran 9.99, İddaa 6.55 (değer -34%), MBS 3
-• Eibar – Real Sociedad B (SP2, 02.01 16:00): **2-1** — olasılık %10, adil oran 10.00, İddaa 7.08 (değer -29%)
+• AC Monza – AC Milan (I1, 02.01 22:45): **1-2** — olasılık %10, adil oran 9.92, İddaa 7.40 (değer -25%)
+• Worthing – Kidderminster Harriers (EC, 02.01 18:00): **2-1** — olasılık %10, adil oran 10.00, İddaa 6.54 (değer -35%), MBS 3
+• Eibar – Sociedad B (SP2, 02.01): **2-1** — olasılık %10, adil oran 10.00, İddaa oranı yok
 • Halifax Town – Southend (EC, 02.01 18:00): **2-1** — olasılık %10, adil oran 10.08, İddaa 7.74 (değer -23%), MBS 3
 • St Mirren – Aberdeen (SC0, 03.01): **2-1** — olasılık %10, adil oran 10.09, İddaa oranı yok
-• Rodez AF – Red Star FC (F2, 02.01 21:00): **1-2** — olasılık %10, adil oran 10.15, İddaa 8.60 (değer -15%)
+• Rodez AF – Red Star FC (F2, 02.01 21:00): **1-2** — olasılık %10, adil oran 10.15, İddaa 8.71 (değer -14%)
 • Moreirense – A. de Viseu  (P1, 03.01 18:30): **1-0** — olasılık %10, adil oran 10.25, İddaa 7.11 (değer -31%)
-• Cambridge – Mansfield (E2, 02.01 18:00): **2-1** — olasılık %10, adil oran 10.37, İddaa 6.92 (değer -33%), MBS 2
+• Cambridge – Mansfield (E2, 02.01 18:00): **2-1** — olasılık %10, adil oran 10.38, İddaa 7.08 (değer -32%), MBS 2
 • Udinese – Atalanta (I1, 03.01 17:00): **1-2** — olasılık %10, adil oran 10.44, İddaa 7.70 (değer -26%)
+• Arsenal – Ipswich Town (E0, 02.01 18:00): **2-1** — olasılık %10, adil oran 10.49, İddaa 8.37 (değer -20%)
 • Le Mans – Lyon (F1, 03.01 17:00): **1-2** — olasılık %10, adil oran 10.52, İddaa 7.52 (değer -28%)
-• Boston United – Eastleigh (EC, 02.01 18:00): **2-1** — olasılık %10, adil oran 10.53, İddaa 7.08 (değer -33%), MBS 3
-• Troyes – Rennes (F1, 02.01 23:00): **1-2** — olasılık %9, adil oran 10.61, İddaa 7.56 (değer -29%)
-• Clermont – Pau (F2, 02.01 21:00): **1-2** — olasılık %9, adil oran 10.63, İddaa 8.48 (değer -20%)
+• Boston United – Eastleigh (EC, 02.01 18:00): **2-1** — olasılık %9, adil oran 10.53, İddaa 7.00 (değer -34%), MBS 3
+• Clermont – Pau (F2, 02.01 21:00): **1-2** — olasılık %9, adil oran 10.63, İddaa 8.15 (değer -23%)
 • Lille – Strasbourg (F1, 03.01 19:15): **2-1** — olasılık %9, adil oran 10.65, İddaa 7.39 (değer -31%)
-• Inter – Sassuolo (I1, 03.01 14:30): **2-1** — olasılık %9, adil oran 10.78, İddaa 8.10 (değer -25%)
-• Dijon – Nantes (F2, 02.01 21:00): **1-2** — olasılık %9, adil oran 10.82, İddaa 8.40 (değer -22%)
+• Bournemouth – Aston Villa (E0, 02.01 20:30): **2-1** — olasılık %9, adil oran 10.71, İddaa 7.81 (değer -27%)
+• Inter – Sassuolo (I1, 03.01 14:30): **2-1** — olasılık %9, adil oran 10.78, İddaa 8.14 (değer -25%)
+• Dijon – Nantes (F2, 02.01 21:00): **1-2** — olasılık %9, adil oran 10.82, İddaa 8.76 (değer -19%)
 • Malaga CF – Elche (SP1, 03.01 20:30): **2-1** — olasılık %9, adil oran 10.94, İddaa 8.39 (değer -23%)
 • Motherwell – St Johnstone (SC0, 02.01): **2-1** — olasılık %9, adil oran 10.95, İddaa oranı yok
-• Monaco – Nice (F1, 02.01 23:00): **2-1** — olasılık %9, adil oran 11.23, İddaa 7.37 (değer -34%)
-• AS Roma – Frosinone (I1, 02.01 20:00): **3-0** — olasılık %9, adil oran 11.23, İddaa 13.25 (değer +18%)
-• Hornchurch – Hartlepool (EC, 02.01 18:00): **1-2** — olasılık %9, adil oran 11.59, İddaa 7.50 (değer -35%), MBS 3
+• Monaco – Nice (F1, 02.01 23:00): **2-1** — olasılık %9, adil oran 11.23, İddaa 7.58 (değer -33%)
+• Hornchurch – Hartlepool (EC, 02.01 18:00): **1-2** — olasılık %9, adil oran 11.58, İddaa 7.50 (değer -35%), MBS 3
 • Villarreal – Sevilla (SP1, 03.01 16:00): **2-1** — olasılık %9, adil oran 11.67, İddaa 7.48 (değer -36%)
 • Cadiz – Albacete (SP2, 03.01 18:15): **2-1** — olasılık %8, adil oran 11.77, İddaa 8.50 (değer -28%)
-• Torino – Venezia (I1, 02.01 17:00): **2-1** — olasılık %8, adil oran 11.84, İddaa 8.07 (değer -32%)
-• Bournemouth – Aston Villa (E0, 02.01 20:30): **1-2** — olasılık %8, adil oran 12.41, İddaa 9.55 (değer -23%)
-• Dunkerque – US Boulogne (F2, 02.01 21:00): **2-1** — olasılık %8, adil oran 12.68, İddaa 8.48 (değer -33%)
+• Torino – Venezia (I1, 02.01): **2-1** — olasılık %8, adil oran 11.84, İddaa oranı yok
+• Dunkerque – US Boulogne (F2, 02.01 21:00): **2-1** — olasılık %8, adil oran 12.68, İddaa 8.78 (değer -31%)
 • Estoril Praia – Maritimo (P1, 04.01 23:15): **2-1** — olasılık %8, adil oran 12.68, İddaa 7.70 (değer -39%)
 • Brest – Marsilya (F1, 02.01 19:00): **2-1** — olasılık %8, adil oran 12.94, İddaa 8.98 (değer -31%)
 • Woking – Scunthorpe (EC, 02.01 18:00): **1-2** — olasılık %8, adil oran 13.01, İddaa 9.64 (değer -26%), MBS 3
-• Levante – Valencia (SP1, 02.01 18:15): **2-1** — olasılık %7, adil oran 13.34, İddaa 8.93 (değer -33%)
-• Fiorentina – Lazio (I1, 02.01 17:00): **2-1** — olasılık %7, adil oran 13.41, İddaa 10.30 (değer -23%)
+• Levante – Valencia (SP1, 02.01 18:15): **2-1** — olasılık %7, adil oran 13.34, İddaa 8.98 (değer -33%)
+• Troyes – Rennes (F1, 02.01 23:00): **2-1** — olasılık %6, adil oran 15.94, İddaa 10.45 (değer -34%)
 
 ## 2️⃣ 2'li kupon
 
@@ -512,75 +505,78 @@ Ayak oranı 1.70-2.50, hepsi farklı maçlar; toplam oran **5,88**, tutma olası
 
 ## 3️⃣ 3'lü kupon
 
-• Stockport – Burton Albion (E2, 02.01 18:00): **MS 1 & KG Var** — olasılık %37, adil oran 2.68, İddaa 2.68 (değer +0% 💎), MBS 2
-• RC Lens – Paris Saint Germain (F1, 03.01 22:45): **En çok korner 1** — olasılık %41, adil oran 2.43, İddaa 2.65 (değer +9%) _(korner modeli)_
-• Nottingham Forest – Fulham (E0, 02.01 18:00): **En çok korner 2** — olasılık %41, adil oran 2.43, İddaa 2.52 (değer +4%) _(korner modeli)_
+• Montrose – Cove Rangers (SC2, 02.01 18:00): **MS 1** — olasılık %37, adil oran 2.73, İddaa 2.94 (değer +8% 💎), MBS 3
+• Queen of The South – Alloa (SC2, 02.01 18:00): **MS 2** — olasılık %41, adil oran 2.46, İddaa 2.47 (değer +0% 💎), MBS 3
+• RC Lens – Paris Saint Germain (F1, 03.01 22:45): **En çok korner 1** — olasılık %41, adil oran 2.43, İddaa 2.68 (değer +10%) _(korner modeli)_
 
-Ayak oranı 2.00-3.20, hepsi farklı maçlar; toplam oran **17,90**, tutma olasılığı yaklaşık 1/16.
+Ayak oranı 2.00-3.20, hepsi farklı maçlar; toplam oran **19,46**, tutma olasılığı yaklaşık 1/16.
 
 ## 4️⃣ 4'lü kupon
 
-• Queen of The South – Alloa (SC2, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %30, adil oran 3.36, İddaa 3.47 (değer +3% 💎), MBS 3
-• AC Monza – AC Milan (I1, 02.01 22:45): **En çok korner 1** — olasılık %44, adil oran 2.26, İddaa 2.24 (değer -1%) _(korner modeli)_
-• Clermont – Pau (F2, 02.01 21:00): **MS 2** — olasılık %43, adil oran 2.33, İddaa 2.30 (değer -1%)
-• Real Madrid – Getafe (SP1, 03.01 18:15): **MS 1 & KG Var** — olasılık %37, adil oran 2.73, İddaa 2.65 (değer -3%)
+• Nottingham Forest – Fulham (E0, 02.01 18:00): **En çok korner 2** — olasılık %41, adil oran 2.43, İddaa 2.55 (değer +5%) _(korner modeli)_
+• Arsenal – Ipswich Town (E0, 02.01 18:00): **MS 1 & KG Var** — olasılık %36, adil oran 2.80, İddaa 2.75 (değer -2%)
+• Real Madrid – Getafe (SP1, 03.01 18:15): **MS 1 & KG Var** — olasılık %37, adil oran 2.73, İddaa 2.66 (değer -2%)
+• Lorient – AJ Auxerre (F1, 02.01 23:00): **En çok korner 2** — olasılık %35, adil oran 2.82, İddaa 2.69 (değer -5%) _(korner modeli)_
 
-Ayak oranı 2.20-3.50, hepsi farklı maçlar; toplam oran **47,38**, tutma olasılığı yaklaşık 1/48.
+Ayak oranı 2.20-3.50, hepsi farklı maçlar; toplam oran **50,18**, tutma olasılığı yaklaşık 1/52.
 
 ## 📌 Kupon adayları
 
 Kuponlara girebilecek tüm ayaklar (oran 1.60+; MS, MS & 2.5 Üst, MS & KG Var, en çok korner; değer %-10 ile %+20 arası), en değerliden. Kendi kuponunu kurmak için.
 
-• Queen of The South – Alloa (SC2, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %30, adil oran 3.36, İddaa 3.47 (değer +3% 💎), MBS 3
-• Stockport – Burton Albion (E2, 02.01 18:00): **MS 1 & KG Var** — olasılık %37, adil oran 2.68, İddaa 2.68 (değer +0% 💎), MBS 2
+• Montrose – Cove Rangers (SC2, 02.01 18:00): **MS 1** — olasılık %37, adil oran 2.73, İddaa 2.94 (değer +8% 💎), MBS 3
+• Queen of The South – Alloa (SC2, 02.01 18:00): **MS 2** — olasılık %41, adil oran 2.46, İddaa 2.47 (değer +0% 💎), MBS 3
 • Girona – CE Sabadell FC (SP2, 02.01 18:15): **En çok korner 2** — olasılık %47, adil oran 2.11, İddaa 2.40 (değer +14%) _(korner modeli)_
-• RC Lens – Paris Saint Germain (F1, 03.01 22:45): **En çok korner 1** — olasılık %41, adil oran 2.43, İddaa 2.65 (değer +9%) _(korner modeli)_
+• RC Lens – Paris Saint Germain (F1, 03.01 22:45): **En çok korner 1** — olasılık %41, adil oran 2.43, İddaa 2.68 (değer +10%) _(korner modeli)_
 • Bologna – Juventus (I1, 03.01 22:45): **En çok korner 1** — olasılık %43, adil oran 2.31, İddaa 2.45 (değer +6%) _(korner modeli)_
-• Nottingham Forest – Fulham (E0, 02.01 18:00): **En çok korner 2** — olasılık %41, adil oran 2.43, İddaa 2.52 (değer +4%) _(korner modeli)_
-• Fiorentina – Lazio (I1, 02.01 17:00): **En çok korner 1** — olasılık %54, adil oran 1.86, İddaa 1.85 (değer -0%) _(korner modeli)_
-• Troyes – Rennes (F1, 02.01 23:00): **En çok korner 1** — olasılık %48, adil oran 2.07, İddaa 2.06 (değer -0%) _(korner modeli)_
-• Queen of The South – Alloa (SC2, 02.01 18:00): **MS 2** — olasılık %41, adil oran 2.46, İddaa 2.45 (değer -1%), MBS 3
-• AC Monza – AC Milan (I1, 02.01 22:45): **En çok korner 1** — olasılık %44, adil oran 2.26, İddaa 2.24 (değer -1%) _(korner modeli)_
-• Clermont – Pau (F2, 02.01 21:00): **MS 2** — olasılık %43, adil oran 2.33, İddaa 2.30 (değer -1%)
-• Real Madrid – Getafe (SP1, 03.01 18:15): **MS 1 & KG Var** — olasılık %37, adil oran 2.73, İddaa 2.65 (değer -3%)
-• Lorient – AJ Auxerre (F1, 02.01 23:00): **En çok korner 2** — olasılık %35, adil oran 2.82, İddaa 2.68 (değer -5%) _(korner modeli)_
-• Eibar – Real Sociedad B (SP2, 02.01 16:00): **En çok korner 2** — olasılık %33, adil oran 3.06, İddaa 2.90 (değer -5%) _(korner modeli)_
-• Brest – Marsilya (F1, 02.01 19:00): **En çok korner 2** — olasılık %59, adil oran 1.69, İddaa 1.60 (değer -5%) _(korner modeli)_
+• Nottingham Forest – Fulham (E0, 02.01 18:00): **En çok korner 2** — olasılık %41, adil oran 2.43, İddaa 2.55 (değer +5%) _(korner modeli)_
+• Brest – Marsilya (F1, 02.01 19:00): **En çok korner 2** — olasılık %59, adil oran 1.69, İddaa 1.70 (değer +1%) _(korner modeli)_
+• Arsenal – Ipswich Town (E0, 02.01 18:00): **MS 1 & KG Var** — olasılık %36, adil oran 2.80, İddaa 2.75 (değer -2%)
+• Real Madrid – Getafe (SP1, 03.01 18:15): **MS 1 & KG Var** — olasılık %37, adil oran 2.73, İddaa 2.66 (değer -2%)
+• Troyes – Rennes (F1, 02.01 23:00): **En çok korner 1** — olasılık %48, adil oran 2.07, İddaa 1.99 (değer -4%) _(korner modeli)_
+• Lorient – AJ Auxerre (F1, 02.01 23:00): **En çok korner 2** — olasılık %35, adil oran 2.82, İddaa 2.69 (değer -5%) _(korner modeli)_
+• Airdrieonian – East Kilbri (SC2, 02.01 18:00): **MS 1** — olasılık %35, adil oran 2.83, İddaa 2.69 (değer -5%), MBS 3
+• Stockport – Burton Albion (E2, 02.01 18:00): **MS 1 & KG Var** — olasılık %37, adil oran 2.68, İddaa 2.54 (değer -5%), MBS 2
+• AC Monza – AC Milan (I1, 02.01 22:45): **MS 2 & 2.5 Üst** — olasılık %35, adil oran 2.86, İddaa 2.71 (değer -5%)
 • Tamworth – Gateshead (EC, 02.01 18:00): **MS 1** — olasılık %59, adil oran 1.70, İddaa 1.60 (değer -6%), MBS 3
-• Arsenal – Ipswich Town (E0, 02.01 18:00): **MS 1 & KG Var** — olasılık %36, adil oran 2.80, İddaa 2.64 (değer -6%)
 • Le Mans – Lyon (F1, 03.01 17:00): **En çok korner 1** — olasılık %45, adil oran 2.22, İddaa 2.09 (değer -6%) _(korner modeli)_
-• AC Monza – AC Milan (I1, 02.01 22:45): **MS 2 & 2.5 Üst** — olasılık %35, adil oran 2.86, İddaa 2.68 (değer -6%)
+• Dunkerque – US Boulogne (F2, 02.01 21:00): **MS 1** — olasılık %39, adil oran 2.58, İddaa 2.43 (değer -6%)
+• AC Monza – AC Milan (I1, 02.01 22:45): **MS 2** — olasılık %55, adil oran 1.83, İddaa 1.72 (değer -6%)
+• Girona – CE Sabadell FC (SP2, 02.01 18:15): **MS 1 & 2.5 Üst** — olasılık %28, adil oran 3.51, İddaa 3.28 (değer -7%)
+• Edinburgh – Elgin City (SC3, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %29, adil oran 3.40, İddaa 3.17 (değer -7%), MBS 3
 • Tamworth – Gateshead (EC, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %43, adil oran 2.33, İddaa 2.17 (değer -7%), MBS 3
-• Malaga CF – Elche (SP1, 03.01 20:30): **En çok korner 2** — olasılık %47, adil oran 2.13, İddaa 1.98 (değer -7%) _(korner modeli)_
-• AC Monza – AC Milan (I1, 02.01 22:45): **MS 2** — olasılık %55, adil oran 1.83, İddaa 1.70 (değer -7%)
+• Girona – CE Sabadell FC (SP2, 02.01 18:15): **MS 1** — olasılık %51, adil oran 1.95, İddaa 1.81 (değer -7%)
 • Tamworth – Gateshead (EC, 02.01 18:00): **MS 1 & KG Var** — olasılık %33, adil oran 3.00, İddaa 2.78 (değer -7%), MBS 3
-• Liverpool – Coventry (E0, 02.01 18:00): **MS 1 & KG Var** — olasılık %42, adil oran 2.36, İddaa 2.18 (değer -8%)
 • Real Oviedo – Castellon (SP2, 03.01 20:30): **En çok korner 1** — olasılık %38, adil oran 2.66, İddaa 2.46 (değer -8%) _(korner modeli)_
-• Levante – Valencia (SP1, 02.01 18:15): **En çok korner 2** — olasılık %40, adil oran 2.52, İddaa 2.32 (değer -8%) _(korner modeli)_
+• Malaga CF – Elche (SP1, 03.01 20:30): **En çok korner 2** — olasılık %47, adil oran 2.13, İddaa 1.97 (değer -8%) _(korner modeli)_
+• Paris – Le Havre (F1, 03.01 19:15): **MS 1 & KG Var** — olasılık %35, adil oran 2.82, İddaa 2.59 (değer -8%)
+• Monaco – Nice (F1, 02.01 23:00): **MS 1 & 2.5 Üst** — olasılık %33, adil oran 3.01, İddaa 2.75 (değer -8%)
+• Bournemouth – Aston Villa (E0, 02.01 20:30): **MS 2** — olasılık %32, adil oran 3.13, İddaa 2.86 (değer -9%)
 • Manchester City – Tottenham (E0, 03.01 19:30): **En çok korner 2** — olasılık %27, adil oran 3.69, İddaa 3.37 (değer -9%) _(korner modeli)_
 • Granada – Almeria (SP2, 02.01 23:00): **En çok korner 1** — olasılık %55, adil oran 1.83, İddaa 1.67 (değer -9%) _(korner modeli)_
 • Espanyol – Barcelona (SP1, 02.01 23:00): **MS 2 & KG Var** — olasılık %47, adil oran 2.15, İddaa 1.96 (değer -9%)
-• Paris – Le Havre (F1, 03.01 19:15): **MS 1 & KG Var** — olasılık %35, adil oran 2.82, İddaa 2.57 (değer -9%)
-• Cagliari – Genoa (I1, 02.01 14:30): **En çok korner 1** — olasılık %53, adil oran 1.90, İddaa 1.73 (değer -9%) _(korner modeli)_
+• Dijon – Nantes (F2, 02.01 21:00): **MS 2** — olasılık %38, adil oran 2.64, İddaa 2.40 (değer -9%)
+• Monaco – Nice (F1, 02.01 23:00): **MS 1** — olasılık %49, adil oran 2.04, İddaa 1.85 (değer -9%)
 • Woking – Scunthorpe (EC, 02.01 18:00): **MS 2** — olasılık %28, adil oran 3.55, İddaa 3.21 (değer -9%), MBS 3
-• Vallecano – Atletico Madrid (SP1, 02.01 16:00): **En çok korner 1** — olasılık %39, adil oran 2.54, İddaa 2.29 (değer -10%) _(korner modeli)_
+• AC Monza – AC Milan (I1, 02.01 22:45): **En çok korner 1** — olasılık %44, adil oran 2.26, İddaa 2.04 (değer -10%) _(korner modeli)_
+• Clermont – Pau (F2, 02.01 21:00): **MS 2** — olasılık %43, adil oran 2.33, İddaa 2.10 (değer -10%)
 
 ## 💎 Değeri pozitif olanlar (risk seviyesinden bağımsız)
 
 Uzun vadede kâr beklentisi olan tek grup bu: oran, keskin piyasanın (Pinnacle / Betfair) adil fiyatının üstünde. Sadece modelin gördüğü değerler buraya alınmaz (backtest'te kapanışı yenmedi).
 
-• AS Roma – Frosinone (I1, 02.01 20:00): **KG Yok** — olasılık %34, adil oran 2.98, İddaa 3.08 (değer +3% 💎)
-• Queen of The South – Alloa (SC2, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %30, adil oran 3.36, İddaa 3.47 (değer +3% 💎), MBS 3
-• Sunderland – Hull City (E0, 02.01 18:00): **2.5 Üst** — olasılık %42, adil oran 2.37, İddaa 2.38 (değer +1% 💎)
-• Stockport – Burton Albion (E2, 02.01 18:00): **MS 1 & KG Var** — olasılık %37, adil oran 2.68, İddaa 2.68 (değer +0% 💎), MBS 2
+• Montrose – Cove Rangers (SC2, 02.01 18:00): **MS 1** — olasılık %37, adil oran 2.73, İddaa 2.94 (değer +8% 💎), MBS 3
+• Queen of The South – Alloa (SC2, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %30, adil oran 3.36, İddaa 3.58 (değer +7% 💎), MBS 3
+• Airdrieonian – East Kilbri (SC2, 02.01 18:00): **MS 1 & 2.5 Üst** — olasılık %26, adil oran 3.90, İddaa 4.02 (değer +3% 💎), MBS 3
+• Queen of The South – Alloa (SC2, 02.01 18:00): **MS 2** — olasılık %41, adil oran 2.46, İddaa 2.47 (değer +0% 💎), MBS 3
 
 ## 🎲 Çılgın kupon
 
 • Real Madrid – Getafe (SP1, 03.01 18:15): **İY/MS 2/1** — olasılık %4, adil oran 22.32, İddaa 27.50 (değer +23% 💎)
-• Espanyol – Barcelona (SP1, 02.01 23:00): **İY/MS 1/2** — olasılık %7, adil oran 15.03, İddaa 18.05 (değer +20% 💎)
-• Stockport – Burton Albion (E2, 02.01 18:00): **İY/MS 2/1** — olasılık %5, adil oran 19.91, İddaa 22.45 (değer +13% 💎), MBS 2
+• Espanyol – Barcelona (SP1, 02.01 23:00): **İY/MS 1/2** — olasılık %7, adil oran 15.03, İddaa 18.25 (değer +21% 💎)
 • Stenhousemuir – P. Thistle (SC1, 02.01 18:00): **İY/MS 1/2** — olasılık %5, adil oran 20.16, İddaa 22.45 (değer +11% 💎), MBS 3
-• AS Roma – Frosinone (I1, 02.01 20:00): **KG Yok** — olasılık %34, adil oran 2.98, İddaa 3.08 (değer +3% 💎)
-• Queen of The South – Alloa (SC2, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %30, adil oran 3.36, İddaa 3.47 (değer +3% 💎), MBS 3
+• Stockport – Burton Albion (E2, 02.01 18:00): **İY/MS 2/1** — olasılık %5, adil oran 19.91, İddaa 21.90 (değer +10% 💎), MBS 2
+• Montrose – Cove Rangers (SC2, 02.01 18:00): **MS 1** — olasılık %37, adil oran 2.73, İddaa 2.94 (değer +8% 💎), MBS 3
+• Queen of The South – Alloa (SC2, 02.01 18:00): **MS 2 & 2.5 Üst** — olasılık %30, adil oran 3.36, İddaa 3.58 (değer +7% 💎), MBS 3
 
-Toplam oran **2.673.762,22**, tutma olasılığı yaklaşık 1/1.345.458. Piyango gibidir; ayaklar İddaa oranına göre en değerli dönüşlerden (dönüş olasılıkları geçmiş maçlara göre düzeltilmiş) seçildi.
+Toplam oran **2.597.086,29**, tutma olasılığı yaklaşık 1/1.236.296. Piyango gibidir; ayaklar İddaa oranına göre en değerli dönüşlerden (dönüş olasılıkları geçmiş maçlara göre düzeltilmiş) seçildi.

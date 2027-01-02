@@ -2,20 +2,137 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1687/3239 tuttu** (isabet %52, beklenen %58) · -548.58 birim · 167 tahmin sonuç bekliyor
+**1687/3240 tuttu** (isabet %52, beklenen %58) · -549.58 birim · 216 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 03.01.2027 Pazar
+
+**14:30 · Inter – Sassuolo**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.54
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.92
+
+**16:00 · Villarreal – Sevilla**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.21
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.40
+
+**16:00 · Cordoba – FC Andorra**
+
+- ⏳ 🟢 En çok korner 1 · @1.28
+
+**17:00 · Udinese – Atalanta**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.27
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.49
+
+**17:00 · Como 1907 – Lecce**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.30
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.55
+
+**17:00 · Le Mans – Lyon**
+
+- ⏳ 🟢 Korner 7.5 Üst · @1.20
+- ⏳ 🟡 ↳ Korner 8.5 Üst · @1.43
+
+**17:00 · Chelsea – Newcastle United**
+
+- ⏳ 🟡 En çok korner 1 · @1.40
+
+**18:15 · Real Madrid – Getafe**
+
+- ⏳ 🟢 Korner 12.5 Alt · @1.21
+- ⏳ 🟡 ↳ Korner 11.5 Alt · @1.40
+
+**18:15 · Cadiz – Albacete**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.45
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @1.78
+
+**18:30 · Moreirense – A. de Viseu **
+
+- ⏳ 🟢 Korner 10.5 Alt · @1.28
+- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.52
+
+**19:15 · Lille – Strasbourg**
+
+- ⏳ 🟡 En çok korner 1 · @1.40
+
+**19:15 · Paris – Le Havre**
+
+- ⏳ 🟡 Korner 9.5 Alt · @1.48
+- ⏳ 🔴 ↳ Korner 8.5 Alt · @1.85
+
+**19:30 · Manchester City – Tottenham**
+
+- ⏳ 🟢 Korner 12.5 Alt · @1.21
+- ⏳ 🟡 ↳ Korner 11.5 Alt · @1.40
+
+**20:00 · Parma – Napoli**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.30
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.54
+
+**20:30 · Las Palmas – Tenerife**
+
+- ⏳ 🟢 Korner 10.5 Alt · @1.28
+- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.51
+
+**20:30 · Real Oviedo – Castellon**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.20
+- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.68
+
+**20:30 · Malaga CF – Elche**
+
+- ⏳ 🟡 Korner 9.5 Alt · @1.63
+- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.08
+
+**20:30 · Santander – Athletic Bilbao**
+
+- ⏳ 🟡 Korner 10.5 Alt · @1.90
+- ⏳ 🔴 ↳ Korner 9.5 Alt · @2.46
+
+**22:45 · Bologna – Juventus**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.24
+- ⏳ 🟡 ↳ Korner 10.5 Alt · @1.45
+- ⏳ 2 En çok korner 1 · @2.45
+
+**22:45 · RC Lens – Paris Saint Germain**
+
+- ⏳ 🟡 Korner 9.5 Alt · @1.65
+- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.10
+- ⏳ 3 En çok korner 1 · @2.65
+
+**23:00 · Mallorca – S.Gijon**
+
+- ⏳ 🟢 Korner 11.5 Alt · @1.21
+- ⏳ 🟡 ↳ Korner 9.5 Alt · @1.69
+
+**23:00 · Celta Vigo – Deportivo La Coruna**
+
+- ⏳ 🟡 Korner 9.5 Alt · @1.50
+- ⏳ 🔴 ↳ Korner 8.5 Alt · @1.88
+
+**23:30 · Vitoria Guimaraes – Rio Ave**
+
+- ⏳ 🟡 Korner 9.5 Üst · @1.56
+- ⏳ 🔴 ↳ Korner 10.5 Üst · @1.94
 
 ## 02.01.2027 Cumartesi
 
 **14:30 · Cagliari – Genoa**
 
-- ⏳ 🟡 En çok korner 1 · @1.84
+- ❌ 🟡 En çok korner 1 · @1.84 · korner 3-3
 
 **15:30 · Brighton – Manchester United**
 
 - ⏳ 🟡 Korner 9.5 Alt · @1.76
 - ⏳ 🔴 ↳ Korner 8.5 Alt · @2.29
+- ⏳ 🟡 Korner 10.5 Alt · @1.41
 
 **16:00 · Eibar – Real Sociedad B**
 
@@ -43,6 +160,7 @@
 
 - ⏳ 🟢 Korner 11.5 Alt · @1.20
 - ⏳ 🟡 ↳ Korner 9.5 Alt · @1.67
+- ⏳ 🔴 ↳ Korner 8.5 Alt · @2.09
 
 **18:00 · Nottingham Forest – Fulham**
 
@@ -50,6 +168,7 @@
 - ⏳ 🟡 ↳ Korner 8.5 Üst · @1.48
 - ⏳ 3 En çok korner 2 · @2.53
 - ⏳ 3 En çok korner 2 · @2.55
+- ⏳ 3 En çok korner 2 · @2.52
 
 **18:00 · Brentford – Crystal Palace**
 
@@ -70,6 +189,7 @@
 
 - ⏳ 🟢 Korner 10.5 Alt · @1.21
 - ⏳ 🟡 ↳ Korner 9.5 Alt · @1.42
+- ⏳ 2 En çok korner 2 · @2.40
 - ⏳ 2 En çok korner 2 · @2.40
 
 **18:15 · Levante – Valencia**
@@ -103,6 +223,7 @@
 - ⏳ 🟢 Korner 10.5 Alt · @1.24
 - ⏳ 🟡 ↳ Korner 9.5 Alt · @1.46
 - ⏳ 4 En çok korner 1 · @2.26
+- ⏳ 4 En çok korner 1 · @2.24
 - ⏳ 4 En çok korner 1 · @2.24
 
 **23:00 · Toulouse – Angers**

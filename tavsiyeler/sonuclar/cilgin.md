@@ -2,9 +2,20 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**42/391 tuttu** (isabet %11, beklenen %11) · +285.36 birim · 80 tahmin sonuç bekliyor
+**42/391 tuttu** (isabet %11, beklenen %11) · +285.36 birim · 86 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 02.01 09:44 gönderilen kupon · 6 maç, oran 2.673.762,22
+
+sonuç bekleniyor (0 maç tuttu, diğerleri ⏳)
+
+- ⏳ 02.01 18:00 Stockport – Burton Albion · İY/MS 2/1 · @22.45
+- ⏳ 02.01 18:00 Stenhousemuir – P. Thistle · İY/MS 1/2 · @22.45
+- ⏳ 02.01 18:00 Queen of The South – Alloa · MS 2 & 2.5 Üst · @3.47
+- ⏳ 02.01 20:00 AS Roma – Frosinone · KG Yok · @3.08
+- ⏳ 02.01 23:00 Espanyol – Barcelona · İY/MS 1/2 · @18.05
+- ⏳ 03.01 18:15 Real Madrid – Getafe · İY/MS 2/1 · @27.50
 
 ## 01.01 18:29 gönderilen kupon · 4 maç, oran 178.069,49
 

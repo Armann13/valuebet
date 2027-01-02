@@ -2,9 +2,74 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**1205/1709 tuttu** (isabet %71, beklenen %73) · -216.42 birim · 124 tahmin sonuç bekliyor
+**1205/1709 tuttu** (isabet %71, beklenen %73) · -216.42 birim · 145 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 03.01.2027 Pazar
+
+**16:00 · Villarreal – Sevilla**
+
+- ⏳ Korner 11.5 Alt · @1.21
+
+**16:00 · Cordoba – FC Andorra**
+
+- ⏳ En çok korner 1 · @1.28
+
+**17:00 · Udinese – Atalanta**
+
+- ⏳ Korner 11.5 Alt · @1.27
+
+**17:00 · Como 1907 – Lecce**
+
+- ⏳ Korner 11.5 Alt · @1.30
+
+**17:00 · Le Mans – Lyon**
+
+- ⏳ Korner 7.5 Üst · @1.20
+
+**18:15 · Real Madrid – Getafe**
+
+- ⏳ 2.5 Üst · @1.20
+- ⏳ Korner 12.5 Alt · @1.21
+
+**18:15 · Cadiz – Albacete**
+
+- ⏳ ÇŞ 1-2 · @1.20
+
+**18:30 · Moreirense – A. de Viseu **
+
+- ⏳ ÇŞ 1-2 · @1.21
+- ⏳ Korner 10.5 Alt · @1.28
+
+**19:15 · Paris – Le Havre**
+
+- ⏳ MS 1 · @1.21
+
+**19:30 · Manchester City – Tottenham**
+
+- ⏳ Korner 12.5 Alt · @1.21
+
+**20:00 · Parma – Napoli**
+
+- ⏳ Korner 11.5 Alt · @1.30
+
+**20:30 · Las Palmas – Tenerife**
+
+- ⏳ ÇŞ 1-2 · @1.21
+- ⏳ Korner 10.5 Alt · @1.28
+
+**20:30 · Real Oviedo – Castellon**
+
+- ⏳ Korner 11.5 Alt · @1.20
+
+**22:45 · Bologna – Juventus**
+
+- ⏳ Korner 11.5 Alt · @1.24
+
+**23:00 · Mallorca – S.Gijon**
+
+- ⏳ Korner 11.5 Alt · @1.21
 
 ## 02.01.2027 Cumartesi
 
@@ -19,6 +84,7 @@
 **17:00 · Torino – Venezia**
 
 - ⏳ ÇŞ 1-2 · @1.21
+- ⏳ ÇŞ 1-X · @1.21
 
 **17:00 · Fiorentina – Lazio**
 
@@ -55,6 +121,10 @@
 
 - ⏳ Korner 7.5 Üst · @1.24
 
+**18:00 · Inverness – Dunfermline**
+
+- ⏳ ÇŞ X-2 · @1.22
+
 **18:15 · Levante – Valencia**
 
 - ⏳ ÇŞ 1-2 · @1.21
@@ -79,6 +149,7 @@
 **21:00 · Clermont – Pau**
 
 - ⏳ ÇŞ 1-2 · @1.21
+- ⏳ ÇŞ X-2 · @1.30
 
 **21:00 · Dijon – Nantes**
 

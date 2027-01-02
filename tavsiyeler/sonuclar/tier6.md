@@ -2,15 +2,102 @@
 
 [← Tüm sonuçlar](../sonuclar.md)
 
-**243/2263 tuttu** (isabet %11, beklenen %11) · -492.67 birim · 128 tahmin sonuç bekliyor
+**243/2265 tuttu** (isabet %11, beklenen %11) · -494.67 birim · 164 tahmin sonuç bekliyor
 
 <i>✅ tuttu · ❌ tutmadı · ⏳ sonuç bekleniyor · 🚫 iptal (hesaba girmez) · ↳ bir üst seviyedeki tahminin aynı maçta devamı · @ İddaa oranı</i>
+
+## 03.01.2027 Pazar
+
+**14:30 · Inter – Sassuolo**
+
+- ⏳ 2-1 · @8.10
+
+**16:00 · Cordoba – FC Andorra**
+
+- ⏳ 2-1 · @7.68
+
+**16:00 · Villarreal – Sevilla**
+
+- ⏳ 2-1 · @7.48
+
+**17:00 · Como 1907 – Lecce**
+
+- ⏳ 3-0 · @6.71
+
+**17:00 · Chelsea – Newcastle United**
+
+- ⏳ 2-1 · @7.28
+
+**17:00 · Udinese – Atalanta**
+
+- ⏳ 1-2 · @7.70
+
+**17:00 · Le Mans – Lyon**
+
+- ⏳ 1-2 · @7.52
+
+**18:15 · Real Madrid – Getafe**
+
+- ⏳ 2-1 · @10.80
+
+**18:15 · Cadiz – Albacete**
+
+- ⏳ 2-1 · @8.50
+
+**18:30 · Moreirense – A. de Viseu **
+
+- ⏳ 1-0 · @7.11
+
+**19:15 · Paris – Le Havre**
+
+- ⏳ 2-1 · @7.25
+
+**19:15 · Lille – Strasbourg**
+
+- ⏳ 2-1 · @7.39
+
+**19:30 · Manchester City – Tottenham**
+
+- ⏳ 2-1 · @7.18
+
+**20:30 · Real Oviedo – Castellon**
+
+- ⏳ 0-1 · @6.70
+
+**20:30 · Santander – Athletic Bilbao**
+
+- ⏳ 1-2 · @7.51
+
+**20:30 · Las Palmas – Tenerife**
+
+- ⏳ 1-0 · @6.00
+
+**20:30 · Malaga CF – Elche**
+
+- ⏳ 2-1 · @8.39
+
+**22:45 · Bologna – Juventus**
+
+- ⏳ 0-1 · @5.69
+
+**22:45 · RC Lens – Paris Saint Germain**
+
+- ⏳ 1-2 · @7.34
+
+**23:00 · Mallorca – S.Gijon**
+
+- ⏳ 1-0 · @5.21
+
+**23:00 · Celta Vigo – Deportivo La Coruna**
+
+- ⏳ 1-0 · @5.83
 
 ## 02.01.2027 Cumartesi
 
 **14:30 · Cagliari – Genoa**
 
-- ⏳ 1-0 · @5.98
+- ❌ 1-0 · @5.98 · 2-1
+- ❌ 0-0 · @5.83 · 2-1
 
 **15:30 · Brighton – Manchester United**
 
@@ -31,10 +118,12 @@
 **17:00 · Fiorentina – Lazio**
 
 - ⏳ 1-2 · @7.46
+- ⏳ 2-1 · @10.30
 
 **17:00 · Torino – Venezia**
 
 - ⏳ 1-0 · @6.78
+- ⏳ 2-1 · @8.07
 
 **18:00 · Stockport – Burton Albion**
 
@@ -47,6 +136,7 @@
 **18:00 · Gillingham – Exeter City**
 
 - ⏳ 1-0 · @5.37
+- ⏳ 1-1 · @4.73
 
 **18:00 · G. Morton – Livingston**
 
@@ -59,6 +149,7 @@
 **18:00 · Nottingham Forest – Fulham**
 
 - ⏳ 1-0 · @6.01
+- ⏳ 2-1 · @7.50
 
 **18:00 · Liverpool – Coventry**
 
@@ -71,10 +162,12 @@
 **18:00 · Inverness – Dunfermline**
 
 - ⏳ 0-1 · @5.77
+- ⏳ 1-2 · @7.51
 
 **18:00 · Northampton – Bristol Rovers**
 
 - ⏳ 0-1 · @5.82
+- ⏳ 1-1 · @4.52
 
 **18:00 · AFC Fylde – Boreham Wood**
 
@@ -95,6 +188,7 @@
 **18:00 · Woking – Scunthorpe**
 
 - ⏳ 2-1 · @6.77
+- ⏳ 1-2 · @9.64
 
 **18:00 · Carlisle – Solihull Moors**
 
@@ -115,6 +209,7 @@
 **18:00 · Halifax Town – Southend**
 
 - ⏳ 1-2 · @7.47
+- ⏳ 2-1 · @7.74
 
 **18:00 · Cambridge – Mansfield**
 
@@ -123,10 +218,12 @@
 **18:00 · Arsenal – Ipswich Town**
 
 - ⏳ 2-1 · @8.75
+- ⏳ 2-0 · @5.27
 
 **18:00 · Sutton United – Harrogate**
 
 - ⏳ 1-2 · @6.71
+- ⏳ 1-1 · @5.02
 
 **18:00 · Hornchurch – Hartlepool**
 
@@ -139,14 +236,17 @@
 **18:15 · Levante – Valencia**
 
 - ⏳ 1-0 · @7.06
+- ⏳ 2-1 · @8.93
 
 **19:00 · Brest – Marsilya**
 
 - ⏳ 1-2 · @8.27
+- ⏳ 2-1 · @8.98
 
 **20:00 · AS Roma – Frosinone**
 
 - ⏳ 2-1 · @8.61
+- ⏳ 3-0 · @13.25
 
 **20:30 · Real Valladolid – CF Burgos**
 
@@ -159,6 +259,7 @@
 **20:30 · Bournemouth – Aston Villa**
 
 - ⏳ 2-1 · @8.10
+- ⏳ 1-2 · @9.55
 
 **21:00 · Grenoble – Sochaux**
 
@@ -167,6 +268,7 @@
 **21:00 · Clermont – Pau**
 
 - ⏳ 0-1 · @6.64
+- ⏳ 1-2 · @8.48
 
 **21:00 · Montpellier – Guingamp**
 
@@ -179,6 +281,7 @@
 **21:00 · Rodez AF – Red Star FC**
 
 - ⏳ 2-1 · @8.62
+- ⏳ 1-2 · @8.60
 
 **21:00 · Dunkerque – US Boulogne**
 
